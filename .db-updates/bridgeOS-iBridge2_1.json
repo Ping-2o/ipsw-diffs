@@ -1,0 +1,13 @@
+{
+  "os": "bridgeOS",
+  "device": "iBridge2,1",
+  "status": "baseline_recorded",
+  "do_diff": false,
+  "prev_build": "",
+  "prev_version": "",
+  "next_build": "24P6005",
+  "next_version": "11.0",
+  "next_major": "11",
+  "next_released": "2026-09-14",
+  "path": ""
+}
