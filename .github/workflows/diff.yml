@@ -1,18 +1,14 @@
 name: Diff
 
-# Fork of blacktop/ipsw-diffs. Same pipeline as upstream (download IPSW pair,
-# diff with ipsw, commit the result), extended to all Apple OSes:
-#   * `os` supports `all` or any individual Apple OS (iOS, iPadOS, macOS,
-#     watchOS, tvOS, visionOS, audioOS, bridgeOS, HomeView);
-#   * `devices` accepts space-separated device IDs (or falls back to each OS's
-#     default device when left empty);
-#   * each leg diffs into <OS>/<device>/ and its own .cache/<OS>-<device>.json
-#     so multiple OSes and devices run in parallel without colliding.
-# Manual overrides (prev_build/next_build) still skip the AppleDB baseline and
-# never advance the cache.
+# Fork of blacktop/ipsw-diffs. Extended to all Apple OSes and optimized for
+# maximum caching and minimal wall-clock runtime:
+#   * Sparse partial checkout downloads only .cache and <OS>/<device>;
+#   * Resolves tool/DB versions once in `prepare` to avoid N-way API calls;
+#   * Caches ipsw, AppleDB (keyed by upstream commit SHA), compiled apfs-fuse,
+#     and kernel symbolicator signatures;
+#   * Defers disk cleanup, swap, and FUSE setup until a new build is detected;
+#   * Downloads prev and next IPSWs concurrently.
 on:
-  # Dispatch only: this fork exists to produce specific diffs on demand, not to
-  # mirror upstream's daily build polling.
   workflow_dispatch:
     inputs:
       os:
@@ -45,25 +41,44 @@ on:
         required: false
         type: string
 
-# Least privilege: nothing by default, the job opts into contents:write so it
-# can commit and push new diffs.
 permissions: {}
 
-# Serialize runs so overlapping dispatches never race on the push. Never cancel
-# a run mid-diff: an interrupted diff leaves a partial directory.
 concurrency:
   group: auto-diff
   cancel-in-progress: false
 
+env:
+  APFS_FUSE_SHA: 66b86bd525e8cb90f9012543be89b1f092b75cf3
+
 jobs:
-  # Build the matrix from the dispatch inputs. Device IDs contain a comma
-  # ("iPhone17,5"), so the device list is whitespace-separated and each leg
-  # gets its own output root (<OS>/<device>) to avoid collisions on push.
+  # Build the matrix and resolve upstream tool/DB revisions once for all legs.
   prepare:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.matrix.outputs.matrix }}
+      ipsw_tag: ${{ steps.refs.outputs.ipsw_tag }}
+      ipsw_url: ${{ steps.refs.outputs.ipsw_url }}
+      appledb_sha: ${{ steps.refs.outputs.appledb_sha }}
+      symbolicator_sha: ${{ steps.refs.outputs.symbolicator_sha }}
     steps:
+      - id: refs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ipsw_json="$(gh api repos/blacktop/ipsw/releases/latest)"
+          ipsw_tag="$(jq -r '.tag_name' <<<"$ipsw_json")"
+          ipsw_url="$(jq -r '.assets[] | select(.name | test("^ipsw_.*linux_x86_64\\.deb$")) | .browser_download_url' <<<"$ipsw_json")"
+          appledb_sha="$(git ls-remote https://github.com/littlebyteorg/appledb.git HEAD | awk '{print $1}')"
+          symbolicator_sha="$(git ls-remote https://github.com/blacktop/symbolicator.git HEAD | awk '{print $1}')"
+
+          {
+            echo "ipsw_tag=${ipsw_tag:-latest}"
+            echo "ipsw_url=${ipsw_url}"
+            echo "appledb_sha=${appledb_sha:-unknown}"
+            echo "symbolicator_sha=${symbolicator_sha:-unknown}"
+          } >> "$GITHUB_OUTPUT"
+
       - id: matrix
         env:
           REQUESTED_OS: ${{ github.event.inputs.os }}
@@ -123,8 +138,6 @@ jobs:
             matched=()
             if [ "${#custom_list[@]}" -gt 0 ]; then
               if [ "$os" = "all" ]; then
-                # In 'all' mode, route custom devices to their matching OS;
-                # any OS without custom overrides falls back to its default.
                 for dev in "${custom_list[@]}"; do
                   [ -z "$dev" ] && continue
                   if [ "$(os_for_device "$dev")" = "$target_os" ]; then
@@ -132,7 +145,6 @@ jobs:
                   fi
                 done
               else
-                # Single-OS mode: use all supplied devices for that OS.
                 for dev in "${custom_list[@]}"; do
                   [ -z "$dev" ] && continue
                   matched+=("$dev")
@@ -170,49 +182,52 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      # Legs are independent VMs diffing different OSes/devices; the push step
-      # retries with a rebase, so parallel legs cannot collide on the branch.
-      max-parallel: 4
+      # Run all 9 OS legs simultaneously in one wave; git push retries with rebase.
+      max-parallel: 9
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
     env:
       DIFF_OUTPUT: ${{ matrix.output }}
     steps:
+      # Sparse cone-mode checkout implicitly uses blob:none partial clone,
+      # skipping all other historical diff folders in the repository.
       - name: Checkout
-        # persist-credentials stays on (default): the job pushes new diffs.
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 1
+          fetch-depth: 5
+          sparse-checkout: |
+            .cache
+            ${{ matrix.output }}
 
-      # A diff of two IPSWs needs both present at once; UniversalMac images are
-      # ~15 GB each, so reclaim the preinstalled toolchains a standard runner
-      # ships with to fit the pair plus extraction. Swap is kept (16 GB RAM).
-      - name: Free up disk space
-        uses: jlumbroso/free-disk-space@ceedf095f4ec1a097402bc6bd80831f2e1a6fde6 # v2.0.0
+      # Cache 1: ipsw CLI binary keyed by release tag.
+      - name: Cache ipsw
+        id: cache-ipsw
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          tool-cache: true
-          swap-storage: false
+          path: /usr/local/bin/ipsw
+          key: ipsw-${{ runner.os }}-${{ needs.prepare.outputs.ipsw_tag }}
 
       - name: Install ipsw
+        if: steps.cache-ipsw.outputs.cache-hit != 'true'
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          IPSW_URL: ${{ needs.prepare.outputs.ipsw_url }}
         run: |
           set -euo pipefail
-          url="$(gh api repos/blacktop/ipsw/releases/latest \
-            --jq '.assets[] | select(.name | test("^ipsw_.*linux_x86_64\\.deb$")) | .browser_download_url')"
-          curl -fsSL -o /tmp/ipsw.deb "$url"
+          curl -fsSL -o /tmp/ipsw.deb "$IPSW_URL"
           sudo dpkg -i /tmp/ipsw.deb
+          rm -f /tmp/ipsw.deb
           ipsw version
 
-      # AppleDB is cloned locally for --show-latest; cache it so each poll
-      # doesn't re-clone hundreds of MB.
+      # Cache 2: AppleDB keyed by upstream HEAD SHA so immutable caches never
+      # go stale; restore-keys falls back to the nearest snapshot for a fast delta pull.
       - name: Cache AppleDB
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.config/ipsw
-          key: appledb-${{ runner.os }}
+          key: appledb-${{ runner.os }}-${{ needs.prepare.outputs.appledb_sha }}
+          restore-keys: |
+            appledb-${{ runner.os }}-
 
-      # Decide whether there is a new build to diff. Writes prev/next build
-      # info to the step outputs consumed by the diff step.
+      # Check for a new build BEFORE running heavy disk cleanup, swap, or FUSE setup.
       - name: Detect new build
         id: detect
         env:
@@ -227,7 +242,6 @@ jobs:
           device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
           cache_file=".cache/${MATRIX_OS}-${device_key}.json"
 
-          # Manual override: caller supplied both builds explicitly.
           if [ -n "$MANUAL_PREV" ] && [ -n "$MANUAL_NEXT" ]; then
             echo "Manual override: $MANUAL_PREV -> $MANUAL_NEXT"
             {
@@ -242,7 +256,6 @@ jobs:
             exit 0
           fi
 
-          # Latest available build for this OS and device, as JSON.
           latest_json="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color)"
           next_version="$(printf '%s' "$latest_json" | jq -r '.version')"
           next_build="$(printf '%s' "$latest_json" | jq -r '.build')"
@@ -253,10 +266,6 @@ jobs:
             exit 0
           fi
 
-          # Major version: the integer before the first dot of e.g. "27.0 beta".
-          # The cache is keyed by this so overlapping beta tracks never diff
-          # against each other — a build is only ever diffed against the
-          # previous build of its OWN major, and only forward in time.
           next_major="$(printf '%s' "$next_version" | grep -oE '^[0-9]+' || true)"
           next_major="${next_major:-unknown}"
           echo "Latest $MATRIX_OS: $next_version ($next_build), major ${next_major}"
@@ -275,7 +284,6 @@ jobs:
             mv "$tmp" "$cache_file"
           }
 
-          # Bootstrap: no cache yet — record this major's latest as its baseline.
           if [ ! -f "$cache_file" ]; then
             record_baseline
             echo "Bootstrapped $cache_file at $next_build; nothing to diff yet"
@@ -288,9 +296,6 @@ jobs:
           prev_version="$(jq -r --arg m "$next_major" '.[$m].version // empty' "$cache_file")"
           prev_released="$(jq -r --arg m "$next_major" '.[$m].released // empty' "$cache_file")"
 
-          # First sighting of this major. Record the baseline but do not diff
-          # across majors; a milestone diff is run by hand via workflow_dispatch
-          # with explicit prev/next builds.
           if [ -z "$prev_build" ]; then
             record_baseline
             echo "First $MATRIX_OS ${next_major}.x build ($next_build); recorded baseline, not diffing across majors"
@@ -299,25 +304,18 @@ jobs:
             exit 0
           fi
 
-          # Already current for this major.
           if [ "$prev_build" = "$next_build" ]; then
             echo "No new $MATRIX_OS ${next_major}.x build (still $next_build)"
             echo "do_diff=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
-          # Forward only: never diff backwards within a major (guards against
-          # AppleDB re-surfacing a pulled build). Dates are ISO 8601, so a
-          # lexical compare orders them correctly.
           if [ -n "$prev_released" ] && [ -n "$next_released" ] && [[ "$next_released" < "$prev_released" ]]; then
             echo "::warning::Latest ${next_major}.x build $next_build ($next_released) is older than recorded $prev_build ($prev_released); skipping"
             echo "do_diff=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
-          # Belt-and-suspenders: a diff directory already ending in the next
-          # build means we produced it before (e.g. cache lost). Re-record and
-          # skip rather than redo the work.
           if compgen -G "$DIFF_OUTPUT/*_${next_build}" > /dev/null; then
             echo "Diff dir for $next_build already exists; re-recording cache, skipping"
             record_baseline
@@ -337,45 +335,71 @@ jobs:
             echo "next_released=$next_released"
           } >> "$GITHUB_OUTPUT"
 
-      # To diff the dyld_shared_cache, MachOs, files and entitlements, ipsw
-      # mounts the decrypted APFS volumes (root fs, SystemOS, AppOS, ExclaveOS).
-      # On Linux that mount needs apfs-fuse, which the runner does not ship, so
-      # build it (pinned) — only when we are actually about to diff.
+      # Reclaim ~30 GB in ~1-2 seconds by removing the largest preinstalled SDKs.
+      - name: Free up disk space
+        if: steps.detect.outputs.do_diff == 'true'
+        run: |
+          sudo rm -rf \
+            /usr/share/dotnet \
+            /usr/local/lib/android \
+            /opt/ghc \
+            /usr/local/share/powershell \
+            /usr/local/share/boost
+          df -h /
+
+      # Cache 3: Precompiled apfs-fuse binary keyed by pinned commit SHA.
+      - name: Cache apfs-fuse
+        id: cache-apfs
+        if: steps.detect.outputs.do_diff == 'true'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /usr/local/bin/apfs-fuse
+          key: apfs-fuse-${{ runner.os }}-${{ env.APFS_FUSE_SHA }}
+
       - name: Install apfs-fuse
         if: steps.detect.outputs.do_diff == 'true'
-        env:
-          # Pinned: sgan81/apfs-fuse master has been stable since 2023-03-12.
-          APFS_FUSE_SHA: 66b86bd525e8cb90f9012543be89b1f092b75cf3
         run: |
           set -euo pipefail
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            fuse3 libfuse3-dev libbz2-dev libattr1-dev zlib1g-dev cmake g++ git
-          src="$RUNNER_TEMP/apfs-fuse"
-          git clone --quiet https://github.com/sgan81/apfs-fuse.git "$src"
-          git -C "$src" checkout --quiet "$APFS_FUSE_SHA"
-          git -C "$src" submodule update --init --recursive --quiet
-          # apfs-fuse's CMakeLists declares cmake_minimum_required(VERSION 2.8)
-          # and runner images ship CMake >= 4, which dropped support for < 3.5
-          # and hard-errors. Pin the policy floor instead of downgrading CMake.
-          cmake -S "$src" -B "$src/build" -DCMAKE_BUILD_TYPE=Release \
-            -DCMAKE_POLICY_VERSION_MINIMUM=3.5
-          cmake --build "$src/build" --parallel "$(nproc)"
-          sudo install -m 0755 "$src/build/apfs-fuse" /usr/local/bin/apfs-fuse
+          if [ "${{ steps.cache-apfs.outputs.cache-hit }}" = "true" ]; then
+            sudo apt-get install -y --no-install-recommends fuse3
+          else
+            sudo apt-get install -y --no-install-recommends \
+              fuse3 libfuse3-dev libbz2-dev libattr1-dev zlib1g-dev cmake g++ git
+            src="$RUNNER_TEMP/apfs-fuse"
+            git clone --quiet https://github.com/sgan81/apfs-fuse.git "$src"
+            git -C "$src" checkout --quiet "$APFS_FUSE_SHA"
+            git -C "$src" submodule update --init --recursive --quiet
+            cmake -S "$src" -B "$src/build" -DCMAKE_BUILD_TYPE=Release \
+              -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+            cmake --build "$src/build" --parallel "$(nproc)"
+            sudo install -m 0755 "$src/build/apfs-fuse" /usr/local/bin/apfs-fuse
+            rm -rf "$src"
+          fi
           command -v apfs-fuse
 
-      # Kernel symbolicator signatures, so the kernelcache/KEXT diff carries
-      # function names. Version-keyed under kernel/; ipsw picks the right set.
-      - name: Fetch symbolicator signatures
+      # Cache 4: Kernel symbolicator signatures keyed by upstream HEAD SHA.
+      - name: Cache symbolicator signatures
+        id: cache-symbolicator
         if: steps.detect.outputs.do_diff == 'true'
-        run: git clone --quiet --depth 1 https://github.com/blacktop/symbolicator.git "$RUNNER_TEMP/symbolicator"
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/symbolicator
+          key: symbolicator-${{ needs.prepare.outputs.symbolicator_sha }}
+          restore-keys: |
+            symbolicator-
 
-      # The dyld_shared_cache diff holds ~14M symbols in memory and OOM-kills the
-      # 16 GB runner mid-diff (the VM dies -> "runner received a shutdown
-      # signal", not a timeout). Back the spike with a big swapfile. Prefer /mnt
-      # (separate ephemeral disk, away from the IPSWs under $RUNNER_TEMP on /);
-      # GitHub is moving to single-disk images where /mnt may be absent, so fall
-      # back to / and size to whatever the chosen disk can spare.
+      - name: Fetch symbolicator signatures
+        if: steps.detect.outputs.do_diff == 'true' && steps.cache-symbolicator.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          dir="$RUNNER_TEMP/symbolicator"
+          if [ -d "$dir/.git" ]; then
+            git -C "$dir" pull --ff-only --quiet
+          else
+            git clone --quiet --depth 1 https://github.com/blacktop/symbolicator.git "$dir"
+          fi
+
       - name: Add swap
         if: steps.detect.outputs.do_diff == 'true'
         run: |
@@ -383,7 +407,6 @@ jobs:
           swapdir=/mnt
           df "$swapdir" >/dev/null 2>&1 || swapdir=/
           avail_g="$(df -P "$swapdir" | awk 'NR==2 {print int($4/1024/1024)}')"
-          # Leave the disk headroom; cap the swapfile at 28G.
           size_g=$(( avail_g - 10 )); [ "$size_g" -gt 28 ] && size_g=28
           if [ "$size_g" -lt 8 ]; then
             echo "::warning::Only ${avail_g}G free on ${swapdir}; skipping swap (diff may OOM)"
@@ -415,11 +438,21 @@ jobs:
           next_dir="$RUNNER_TEMP/next"
           mkdir -p "$prev_dir" "$next_dir"
 
-          echo "::group::Download $APPLEDB_OS $PREV_BUILD"
-          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm
-          echo "::endgroup::"
-          echo "::group::Download $APPLEDB_OS $NEXT_BUILD"
-          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm
+          # Download both IPSWs concurrently to cut download wall-clock time in half.
+          echo "::group::Download $APPLEDB_OS $PREV_BUILD and $NEXT_BUILD (parallel)"
+          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+          pid_prev=$!
+          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+          pid_next=$!
+
+          rc=0
+          wait "$pid_prev" || rc=$?
+          cat "$RUNNER_TEMP/dl_prev.log"
+          [ "$rc" -eq 0 ] || exit "$rc"
+
+          wait "$pid_next" || rc=$?
+          cat "$RUNNER_TEMP/dl_next.log"
+          [ "$rc" -eq 0 ] || exit "$rc"
           echo "::endgroup::"
 
           echo "::group::Diff"
@@ -440,8 +473,8 @@ jobs:
             "$next_dir"/*.ipsw
           echo "::endgroup::"
 
-          # Record the build we just diffed up to, under its major-version key
-          # (skipped on a manual override where the real version is unknown).
+          rm -rf "$prev_dir" "$next_dir"
+
           if [ "$NEXT_VERSION" != "manual" ]; then
             mkdir -p .cache
             device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
@@ -452,9 +485,6 @@ jobs:
             mv "$tmp" "$cache_file"
           fi
 
-      # Single commit/push path for all outcomes: a fresh diff, a bootstrapped
-      # baseline, or a re-recorded cache. Skips cleanly when nothing changed
-      # (e.g. "no new build").
       - name: Commit and push
         env:
           MATRIX_OS: ${{ matrix.os }}
@@ -479,9 +509,7 @@ jobs:
           fi
           git commit -m "$msg"
 
-          # Retry-with-rebase guards against concurrently-finishing matrix legs
-          # (each leg touches disjoint files, so rebases are conflict-free).
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5; do
             if git push; then
               break
             fi
