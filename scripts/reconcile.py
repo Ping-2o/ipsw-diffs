@@ -27,7 +27,7 @@ OS_META = {
     "iPadOS":   {"desc": "iPad firmware", "default_device": "iPad16,6"},
     "macOS":    {"desc": "Apple Silicon Mac Universal IPSWs", "default_device": "Mac17,6"},
     "watchOS":  {"desc": "Apple Watch firmware", "default_device": "Watch7,11"},
-    "tvOS":     {"desc": "Apple TV firmware", "default_device": "AppleTV14,1"},
+    "tvOS":     {"desc": "Apple TV firmware", "default_device": "AppleTV5,3"},
     "visionOS": {"desc": "Apple Vision Pro firmware", "default_device": "RealityDevice14,1"},
     "audioOS":  {"desc": "HomePod and HomePod mini firmware", "default_device": "AudioAccessory6,1"},
     "bridgeOS": {"desc": "T2 Security Chip and Studio Display firmware", "default_device": "iBridge2,1"},
