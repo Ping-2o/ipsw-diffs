@@ -2,6 +2,8 @@ name: Diff
 
 # Fork of blacktop/ipsw-diffs. Extended to all Apple OSes and optimized for
 # maximum caching and minimal wall-clock runtime:
+#   * Supports all 9 Apple platforms (iOS, iPadOS, macOS, watchOS, tvOS,
+#     visionOS, audioOS, bridgeOS, HomeView) individually or via `all`;
 #   * Sparse partial checkout downloads only .cache and <OS>/<device>;
 #   * Resolves tool/DB versions once in `prepare` to avoid N-way API calls;
 #   * Caches ipsw, AppleDB (keyed by upstream commit SHA), compiled apfs-fuse,
@@ -118,9 +120,11 @@ jobs:
             esac
           }
 
+          # `ipsw dl appledb --os` only accepts the 9 standard OS names; leave
+          # empty for HomeView so downstream steps route through `ipsw dl ipsw`.
           appledb_os_for_os() {
             case "$1" in
-              HomeView) echo "HomeView Software" ;;
+              HomeView) echo "" ;;
               *)        echo "$1" ;;
             esac
           }
@@ -162,7 +166,7 @@ jobs:
             appledb_os="$(appledb_os_for_os "$target_os")"
             for dev in "${matched[@]}"; do
               [ -z "$dev" ] && continue
-              echo "${target_os} (${appledb_os}) leg: ${dev}"
+              echo "${target_os} (${appledb_os:-ipsw.me}) leg: ${dev}"
               legs="$(jq -c --arg o "$target_os" --arg ao "$appledb_os" --arg d "$dev" \
                 '. + [{os:$o, appledb_os:$ao, device:$d, output:($o + "/" + ($d | gsub(","; "_")))}]' <<<"$legs")"
             done
@@ -256,12 +260,21 @@ jobs:
             exit 0
           fi
 
-          latest_json="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color)"
-          next_version="$(printf '%s' "$latest_json" | jq -r '.version')"
-          next_build="$(printf '%s' "$latest_json" | jq -r '.build')"
-          next_released="$(printf '%s' "$latest_json" | jq -r '.released // empty')"
+          if [ -n "$APPLEDB_OS" ]; then
+            latest_json="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color)"
+            next_version="$(printf '%s' "$latest_json" | jq -r '.version // empty')"
+            next_build="$(printf '%s' "$latest_json" | jq -r '.build // empty')"
+            next_released="$(printf '%s' "$latest_json" | jq -r '.released // empty')"
+          else
+            latest_json="$(curl -fsSL "https://api.ipsw.me/v4/device/${DEVICE}" \
+              | jq -c '.firmwares | sort_by(.releasedate) | last // empty')"
+            next_version="$(printf '%s' "$latest_json" | jq -r '.version // empty')"
+            next_build="$(printf '%s' "$latest_json" | jq -r '.buildid // empty')"
+            next_released="$(printf '%s' "$latest_json" | jq -r '(.releasedate // empty) | split("T")[0]')"
+          fi
+
           if [ -z "$next_build" ] || [ "$next_build" = "null" ]; then
-            echo "::warning::AppleDB returned no build for $APPLEDB_OS $DEVICE"
+            echo "::warning::No build returned for $MATRIX_OS $DEVICE"
             echo "do_diff=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -440,11 +453,18 @@ jobs:
           mkdir -p "$prev_dir" "$next_dir"
 
           # Download both IPSWs concurrently to cut download wall-clock time in half.
-          echo "::group::Download $APPLEDB_OS $PREV_BUILD and $NEXT_BUILD (parallel)"
-          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
-          pid_prev=$!
-          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
-          pid_next=$!
+          echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $PREV_BUILD and $NEXT_BUILD (parallel)"
+          if [ -n "$APPLEDB_OS" ]; then
+            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+            pid_prev=$!
+            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+            pid_next=$!
+          else
+            ipsw dl ipsw --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+            pid_prev=$!
+            ipsw dl ipsw --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+            pid_next=$!
+          fi
 
           rc=0
           wait "$pid_prev" || rc=$?
