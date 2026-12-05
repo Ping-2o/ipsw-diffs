@@ -1,13 +1,16 @@
 name: Diff
 
-# Fork of blacktop/ipsw-diffs. Extended to all Apple OSes and optimized for
-# maximum caching, multi-connection downloads, and an auto-generated README:
+# Fork of blacktop/ipsw-diffs. Uses database.json as the single source of truth
+# for both CI build selection and the root README.md dashboard:
+#   * Reconciles database.json with the full Git tree on every run so all
+#     pre-existing diffs (2-level upstream or 3-level per-device) are indexed;
 #   * Supports all 9 Apple platforms (iOS, iPadOS, macOS, watchOS, tvOS,
 #     visionOS, audioOS, bridgeOS, HomeView) individually or via `all`;
-#   * Sparse partial checkout downloads only .cache and <OS>/<device>;
+#   * Automatically diffs the latest pair (N-1 -> N) when bootstrapping a new
+#     platform/device when `bootstrap_diff` is enabled;
 #   * Caches ipsw, AppleDB, compiled apfs-fuse, and symbolicator signatures;
 #   * Uses aria2c (16 concurrent connections across prev/next) for fast IPSW pulls;
-#   * Generates a structured root README.md with separate tables for every OS.
+#   * Generates a structured, emoji-free root README.md from database.json.
 on:
   workflow_dispatch:
     inputs:
@@ -32,13 +35,20 @@ on:
         required: false
         default: ''
         type: string
-      prev_build:
-        description: 'Previous build (manual override; requires next_build)'
+      bootstrap_diff:
+        description: 'Diff latest pair (N-1 -> N) when a platform has no baseline yet'
         required: false
+        default: true
+        type: boolean
+      prev_build:
+        description: 'Previous build (manual override; optional if next_build is set)'
+        required: false
+        default: ''
         type: string
       next_build:
-        description: 'Next build (manual override; requires prev_build)'
+        description: 'Next build (manual override; e.g. "24V560")'
         required: false
+        default: ''
         type: string
 
 permissions: {}
@@ -51,8 +61,11 @@ env:
   APFS_FUSE_SHA: 66b86bd525e8cb90f9012543be89b1f092b75cf3
 
 jobs:
-  # Build the matrix and resolve upstream tool/DB revisions once for all legs.
+  # Reconcile database.json with pre-existing diffs in the repository, resolve
+  # upstream tool/DB revisions once, and build the execution matrix.
   prepare:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.matrix.outputs.matrix }}
@@ -61,6 +74,14 @@ jobs:
       appledb_sha: ${{ steps.refs.outputs.appledb_sha }}
       symbolicator_sha: ${{ steps.refs.outputs.symbolicator_sha }}
     steps:
+      - name: Checkout database & cache
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 5
+          sparse-checkout: |
+            database.json
+            .cache
+
       - id: refs
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -79,6 +100,188 @@ jobs:
             echo "symbolicator_sha=${symbolicator_sha:-unknown}"
           } >> "$GITHUB_OUTPUT"
 
+      - name: Reconcile database.json with repository tree
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import glob
+          import json
+          import os
+          import re
+          import subprocess
+
+          OS_META = {
+              "iOS":      {"desc": "iPhone and iPod touch firmware", "default_device": "iPhone18,1"},
+              "iPadOS":   {"desc": "iPad firmware", "default_device": "iPad16,6"},
+              "macOS":    {"desc": "Apple Silicon Mac Universal IPSWs", "default_device": "Mac17,6"},
+              "watchOS":  {"desc": "Apple Watch firmware", "default_device": "Watch7,11"},
+              "tvOS":     {"desc": "Apple TV firmware", "default_device": "AppleTV14,1"},
+              "visionOS": {"desc": "Apple Vision Pro firmware", "default_device": "RealityDevice14,1"},
+              "audioOS":  {"desc": "HomePod and HomePod mini firmware", "default_device": "AudioAccessory6,1"},
+              "bridgeOS": {"desc": "T2 Security Chip and Studio Display firmware", "default_device": "iBridge2,1"},
+              "HomeView": {"desc": "Apple Home Hub / HomeAccessory firmware", "default_device": "HomeAccessory17,1"},
+          }
+
+          def pretty_version(raw: str) -> str:
+              v = re.sub(r"(?<=\d)_(?=\d)", ".", raw)
+              return v.replace("_", " ").strip()
+
+          def major_of(version: str, build: str) -> str:
+              m = re.match(r"^(\d+)", version or "")
+              if m:
+                  return m.group(1)
+              m_b = re.match(r"^(\d+)", build or "")
+              return m_b.group(1) if m_b else "unknown"
+
+          def parse_endpoint(token: str):
+              if "_" in token:
+                  ver_raw, build = token.rsplit("_", 1)
+                  return pretty_version(ver_raw), build
+              return "", token
+
+          # Load existing database.json if present
+          db = {"schema_version": 1, "updated_at": "", "platforms": {}, "diffs": []}
+          if os.path.exists("database.json"):
+              try:
+                  with open("database.json", "r", encoding="utf-8") as f:
+                      loaded = json.load(f)
+                  if isinstance(loaded, dict):
+                      db.update(loaded)
+              except Exception:
+                  pass
+
+          platforms = db.setdefault("platforms", {})
+          for os_name, meta in OS_META.items():
+              p = platforms.setdefault(os_name, {})
+              p.setdefault("description", meta["desc"])
+              p.setdefault("default_device", meta["default_device"])
+              p.setdefault("baselines", {})
+
+          # Migrate any legacy .cache/<OS>-<device_key>.json baselines into database.json
+          for path in sorted(glob.glob(".cache/*.json")):
+              stem = os.path.splitext(os.path.basename(path))[0]
+              if "-" not in stem:
+                  continue
+              os_name, dev_key = stem.split("-", 1)
+              dev_id = dev_key.replace("_", ",")
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  if isinstance(data, dict):
+                      p = platforms.setdefault(
+                          os_name,
+                          {"description": f"{os_name} firmware", "default_device": dev_id, "baselines": {}},
+                      )
+                      dev_tracks = p.setdefault("baselines", {}).setdefault(dev_id, {})
+                      for maj, info in data.items():
+                          if isinstance(info, dict) and info.get("build") and maj not in dev_tracks:
+                              dev_tracks[maj] = info
+              except Exception:
+                  pass
+
+          # Index existing diffs in database.json by path
+          existing_by_path = {d["path"]: d for d in db.get("diffs", []) if isinstance(d, dict) and "path" in d}
+
+          # Discover all pre-existing diffs in HEAD (supports both 2-level upstream
+          # <OS>/<prev>__vs_<next> and 3-level <OS>/<device>/<prev>__vs_<next>)
+          tree_files = subprocess.check_output(
+              ["git", "ls-tree", "-r", "--name-only", "HEAD"], text=True
+          ).splitlines()
+
+          dir_files = {}
+          for rel in tree_files:
+              parts = rel.split("/")
+              if len(parts) < 3:
+                  continue
+              os_name = parts[0]
+              if os_name not in platforms and os_name.startswith("."):
+                  continue
+              # Check 2-level (<OS>/<diff_dir>/file) and 3-level (<OS>/<device>/<diff_dir>/file)
+              if len(parts) >= 3 and ("__vs_" in parts[1] or "_vs_" in parts[1]):
+                  diff_dir = "/".join(parts[:2])
+                  dir_files.setdefault(diff_dir, []).append(parts[-1])
+              elif len(parts) >= 4 and ("__vs_" in parts[2] or "_vs_" in parts[2]):
+                  diff_dir = "/".join(parts[:3])
+                  dir_files.setdefault(diff_dir, []).append(parts[-1])
+
+          reconciled_diffs = []
+          for diff_dir, files in sorted(dir_files.items()):
+              parts = diff_dir.split("/")
+              os_name = parts[0]
+              if len(parts) == 3:
+                  dev_id = parts[1].replace("_", ",")
+                  folder = parts[2]
+              else:
+                  dev_id = platforms.get(os_name, {}).get("default_device", "Default")
+                  folder = parts[1]
+
+              sep = "__vs_" if "__vs_" in folder else "_vs_"
+              prev_tok, next_tok = folder.split(sep, 1)
+              prev_ver, prev_build = parse_endpoint(prev_tok)
+              next_ver, next_build = parse_endpoint(next_tok)
+
+              prev_rec = existing_by_path.get(diff_dir, {})
+              report_path = f"{diff_dir}/README.md" if "README.md" in files else diff_dir
+
+              rec = {
+                  "id": diff_dir,
+                  "os": os_name,
+                  "device": prev_rec.get("device") or dev_id,
+                  "prev_version": prev_rec.get("prev_version") or prev_ver,
+                  "prev_build": prev_rec.get("prev_build") or prev_build,
+                  "next_version": prev_rec.get("next_version") or next_ver,
+                  "next_build": prev_rec.get("next_build") or next_build,
+                  "released": prev_rec.get("released", ""),
+                  "path": diff_dir,
+                  "report": report_path,
+              }
+              reconciled_diffs.append(rec)
+
+              # Seed baseline from pre-existing diff if this OS/device/major has none yet
+              p = platforms.setdefault(
+                  os_name,
+                  {"description": f"{os_name} firmware", "default_device": rec["device"], "baselines": {}},
+              )
+              maj = major_of(rec["next_version"], rec["next_build"])
+              dev_tracks = p.setdefault("baselines", {}).setdefault(rec["device"], {})
+              cur = dev_tracks.get(maj)
+              if not cur or rec["next_build"] > cur.get("build", ""):
+                  dev_tracks[maj] = {
+                      "version": rec["next_version"] or cur.get("version", "") if cur else rec["next_version"],
+                      "build": rec["next_build"],
+                      "released": (cur.get("released", "") if cur else "") or rec["released"],
+                  }
+
+          reconciled_diffs.sort(key=lambda d: (d["os"], d["next_build"], d["path"]), reverse=True)
+          db["diffs"] = reconciled_diffs
+          if not db.get("updated_at"):
+              db["updated_at"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+          with open("database.json", "w", encoding="utf-8") as f:
+              json.dump(db, f, indent=2, sort_keys=True)
+              f.write("\n")
+
+          print(f"Reconciled database.json: {len(reconciled_diffs)} diffs across {len(platforms)} platforms")
+          PY
+
+      - name: Commit database.json if updated
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add database.json
+          if git diff --cached --quiet; then
+            echo "database.json already synchronized"
+            exit 0
+          fi
+          git commit -m "chore(db): sync database.json with existing repository diffs"
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              break
+            fi
+            git pull --rebase --autostash
+          done
+
       - id: matrix
         env:
           REQUESTED_OS: ${{ github.event.inputs.os }}
@@ -89,18 +292,7 @@ jobs:
           devices="${DEVICES:-}"
 
           default_devices_for_os() {
-            case "$1" in
-              iOS)      echo "iPhone18,1" ;;
-              iPadOS)   echo "iPad16,6" ;;
-              macOS)    echo "Mac17,6" ;;
-              watchOS)  echo "Watch7,11" ;;
-              tvOS)     echo "AppleTV14,1" ;;
-              visionOS) echo "RealityDevice14,1" ;;
-              audioOS)  echo "AudioAccessory6,1" ;;
-              bridgeOS) echo "iBridge2,1" ;;
-              HomeView) echo "HomeAccessory17,1" ;;
-              *)        echo "" ;;
-            esac
+            jq -r --arg o "$1" '.platforms[$o].default_device // empty' database.json
           }
 
           os_for_device() {
@@ -119,7 +311,7 @@ jobs:
           }
 
           # `ipsw dl appledb --os` only accepts the 9 standard OS names; leave
-          # empty for HomeView so downstream steps route through `ipsw dl ipsw`.
+          # empty for HomeView so downstream steps route through `ipsw.me`.
           appledb_os_for_os() {
             case "$1" in
               HomeView) echo "" ;;
@@ -194,7 +386,8 @@ jobs:
         with:
           fetch-depth: 5
           sparse-checkout: |
-            .cache
+            database.json
+            .db-updates
             ${{ matrix.output }}
 
       - name: Cache ipsw
@@ -223,121 +416,299 @@ jobs:
           restore-keys: |
             appledb-${{ runner.os }}-
 
-      - name: Detect new build
+      # Query database.json + AppleDB/ipsw.me to determine prev_build -> next_build.
+      # Automatically selects N-1 -> N when bootstrapping a new platform if
+      # `bootstrap_diff` is enabled.
+      - name: Detect build pair from database.json
         id: detect
         env:
           MATRIX_OS: ${{ matrix.os }}
           APPLEDB_OS: ${{ matrix.appledb_os }}
           DEVICE: ${{ matrix.device }}
+          BOOTSTRAP_DIFF: ${{ github.event.inputs.bootstrap_diff }}
           MANUAL_PREV: ${{ github.event.inputs.prev_build }}
           MANUAL_NEXT: ${{ github.event.inputs.next_build }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
-          cache_file=".cache/${MATRIX_OS}-${device_key}.json"
-
-          if [ -n "$MANUAL_PREV" ] && [ -n "$MANUAL_NEXT" ]; then
-            echo "Manual override: $MANUAL_PREV -> $MANUAL_NEXT"
-            {
-              echo "do_diff=true"
-              echo "prev_build=$MANUAL_PREV"
-              echo "prev_version=manual"
-              echo "next_build=$MANUAL_NEXT"
-              echo "next_version=manual"
-              echo "next_major=manual"
-              echo "next_released="
-            } >> "$GITHUB_OUTPUT"
-            exit 0
+          # Ensure AppleDB local clone exists for fast multi-build queries
+          if [ -n "$APPLEDB_OS" ] && ! find "$HOME/.config/ipsw" -maxdepth 3 -type d -name osFiles 2>/dev/null | grep -q .; then
+            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1 || true
           fi
 
-          if [ -n "$APPLEDB_OS" ]; then
-            latest_json="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color)"
-            next_version="$(printf '%s' "$latest_json" | jq -r '.version // empty')"
-            next_build="$(printf '%s' "$latest_json" | jq -r '.build // empty')"
-            next_released="$(printf '%s' "$latest_json" | jq -r '.released // empty')"
-          else
-            latest_json="$(curl -fsSL "https://api.ipsw.me/v4/device/${DEVICE}" \
-              | jq -c '.firmwares | sort_by(.releasedate) | last // empty')"
-            next_version="$(printf '%s' "$latest_json" | jq -r '.version // empty')"
-            next_build="$(printf '%s' "$latest_json" | jq -r '.buildid // empty')"
-            next_released="$(printf '%s' "$latest_json" | jq -r '(.releasedate // empty) | split("T")[0]')"
-          fi
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import subprocess
+          import urllib.request
 
-          if [ -z "$next_build" ] || [ "$next_build" = "null" ]; then
-            echo "::warning::No build returned for $MATRIX_OS $DEVICE"
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          matrix_os = os.environ["MATRIX_OS"]
+          appledb_os = os.environ.get("APPLEDB_OS", "").strip()
+          device = os.environ["DEVICE"]
+          bootstrap_diff = os.environ.get("BOOTSTRAP_DIFF", "true").lower() == "true"
+          manual_prev = os.environ.get("MANUAL_PREV", "").strip()
+          manual_next = os.environ.get("MANUAL_NEXT", "").strip()
+          diff_output = os.environ["DIFF_OUTPUT"]
+          gh_output = os.environ["GITHUB_OUTPUT"]
 
-          next_major="$(printf '%s' "$next_version" | grep -oE '^[0-9]+' || true)"
-          next_major="${next_major:-unknown}"
-          echo "Latest $MATRIX_OS: $next_version ($next_build), major ${next_major}"
+          def write_out(kv: dict):
+              with open(gh_output, "a", encoding="utf-8") as f:
+                  for k, v in kv.items():
+                      f.write(f"{k}={v}\n")
 
-          record_baseline() {
-            mkdir -p .cache
-            local tmp
-            tmp="$(mktemp)"
-            if [ -f "$cache_file" ]; then
-              jq --arg m "$next_major" --arg v "$next_version" --arg b "$next_build" --arg r "$next_released" \
-                '.[$m] = {version:$v, build:$b, released:$r}' "$cache_file" > "$tmp"
-            else
-              jq -n --arg m "$next_major" --arg v "$next_version" --arg b "$next_build" --arg r "$next_released" \
-                '{($m): {version:$v, build:$b, released:$r}}' > "$tmp"
-            fi
-            mv "$tmp" "$cache_file"
-          }
+          def major_of(version: str, build: str) -> str:
+              m = re.match(r"^(\d+)", version or "")
+              if m:
+                  return m.group(1)
+              m_b = re.match(r"^(\d+)", build or "")
+              return m_b.group(1) if m_b else "unknown"
 
-          if [ ! -f "$cache_file" ]; then
-            record_baseline
-            echo "Bootstrapped $cache_file at $next_build; nothing to diff yet"
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            echo "bootstrap=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          # Load database.json
+          db = {"platforms": {}, "diffs": []}
+          if os.path.exists("database.json"):
+              with open("database.json", "r", encoding="utf-8") as f:
+                  db = json.load(f)
 
-          prev_build="$(jq -r --arg m "$next_major" '.[$m].build // empty' "$cache_file")"
-          prev_version="$(jq -r --arg m "$next_major" '.[$m].version // empty' "$cache_file")"
-          prev_released="$(jq -r --arg m "$next_major" '.[$m].released // empty' "$cache_file")"
+          baselines = (
+              db.get("platforms", {})
+              .get(matrix_os, {})
+              .get("baselines", {})
+              .get(device, {})
+          )
 
-          if [ -z "$prev_build" ]; then
-            record_baseline
-            echo "First $MATRIX_OS ${next_major}.x build ($next_build); recorded baseline, not diffing across majors"
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            echo "new_major=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          # Collect available IPSW builds for (os, device) sorted chronologically
+          builds = []
+          if appledb_os:
+              os_files_root = None
+              home_ipsw = os.path.expanduser("~/.config/ipsw")
+              for root, dirs, _ in os.walk(home_ipsw):
+                  if "osFiles" in dirs:
+                      os_files_root = os.path.join(root, "osFiles", appledb_os)
+                      break
 
-          if [ "$prev_build" = "$next_build" ]; then
-            echo "No new $MATRIX_OS ${next_major}.x build (still $next_build)"
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+              if os_files_root and os.path.isdir(os_files_root):
+                  for root, _, files in os.walk(os_files_root):
+                      for fn in files:
+                          if not fn.endswith(".json"):
+                              continue
+                          try:
+                              with open(os.path.join(root, fn), "r", encoding="utf-8") as f:
+                                  data = json.load(f)
+                              if device not in data.get("deviceMap", []):
+                                  continue
+                              # Verify an actual IPSW link exists for this device
+                              has_ipsw = False
+                              for src in data.get("sources", []):
+                                  if src.get("type") == "ipsw" and device in src.get("deviceMap", []):
+                                      if any(l.get("active", True) for l in src.get("links", [])):
+                                          has_ipsw = True
+                                          break
+                              if not has_ipsw:
+                                  continue
+                              builds.append({
+                                  "version": str(data.get("version", "")),
+                                  "build": str(data.get("build", "")),
+                                  "released": str(data.get("released", "")),
+                              })
+                          except Exception:
+                              pass
 
-          if [ -n "$prev_released" ] && [ -n "$next_released" ] && [[ "$next_released" < "$prev_released" ]]; then
-            echo "::warning::Latest ${next_major}.x build $next_build ($next_released) is older than recorded $prev_build ($prev_released); skipping"
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+              # Fallback to CLI if local osFiles scan returned nothing
+              if not builds:
+                  raw = subprocess.check_output(
+                      ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-color"],
+                      text=True,
+                  )
+                  info = json.loads(raw)
+                  if info.get("build"):
+                      builds.append({
+                          "version": str(info.get("version", "")),
+                          "build": str(info.get("build", "")),
+                          "released": str(info.get("released", "")),
+                      })
+          else:
+              url = f"https://api.ipsw.me/v4/device/{device}"
+              with urllib.request.urlopen(url, timeout=30) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+              for fw in payload.get("firmwares", []):
+                  if fw.get("buildid"):
+                      builds.append({
+                          "version": str(fw.get("version", "")),
+                          "build": str(fw.get("buildid", "")),
+                          "released": str(fw.get("releasedate", "")).split("T")[0],
+                      })
 
-          if compgen -G "$DIFF_OUTPUT/*_${next_build}" > /dev/null; then
-            echo "Diff dir for $next_build already exists; re-recording cache, skipping"
-            record_baseline
-            echo "do_diff=false" >> "$GITHUB_OUTPUT"
-            echo "recache_only=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
+          # Deduplicate and sort oldest -> newest
+          dedup = {}
+          for b in builds:
+              if b["build"]:
+                  dedup[b["build"]] = b
+          ordered = sorted(
+              dedup.values(),
+              key=lambda x: (x.get("released") or "0000-00-00", x.get("build") or ""),
+          )
+          by_build = {b["build"]: b for b in ordered}
 
-          echo "New $MATRIX_OS ${next_major}.x build: $prev_build -> $next_build"
-          {
-            echo "do_diff=true"
-            echo "prev_build=$prev_build"
-            echo "prev_version=$prev_version"
-            echo "next_build=$next_build"
-            echo "next_version=$next_version"
-            echo "next_major=$next_major"
-            echo "next_released=$next_released"
-          } >> "$GITHUB_OUTPUT"
+          # Case 1: Manual override (both prev_build and next_build, or single next_build)
+          if manual_next:
+              next_info = by_build.get(manual_next, {"version": "manual", "build": manual_next, "released": ""})
+              next_major = major_of(next_info["version"], manual_next)
+              if manual_prev:
+                  prev_info = by_build.get(manual_prev, {"version": "manual", "build": manual_prev, "released": ""})
+                  write_out({
+                      "do_diff": "true",
+                      "status": "manual_diff",
+                      "reason": f"Manual override {manual_prev} -> {manual_next}",
+                      "prev_build": manual_prev,
+                      "prev_version": prev_info["version"] or "manual",
+                      "next_build": manual_next,
+                      "next_version": next_info["version"] or "manual",
+                      "next_major": next_major,
+                      "next_released": next_info["released"],
+                  })
+                  raise SystemExit(0)
+
+              # Single manual next_build: resolve prev_build from baseline or N-1
+              base = baselines.get(next_major)
+              if base and base.get("build") and base["build"] != manual_next:
+                  write_out({
+                      "do_diff": "true",
+                      "status": "manual_diff",
+                      "reason": f"Manual target {base['build']} -> {manual_next}",
+                      "prev_build": base["build"],
+                      "prev_version": base.get("version", "manual"),
+                      "next_build": manual_next,
+                      "next_version": next_info["version"] or "manual",
+                      "next_major": next_major,
+                      "next_released": next_info["released"],
+                  })
+                  raise SystemExit(0)
+
+              same_major = [b for b in ordered if major_of(b["version"], b["build"]) == next_major]
+              idx = next((i for i, b in enumerate(same_major) if b["build"] == manual_next), -1)
+              if idx > 0:
+                  prev_item = same_major[idx - 1]
+                  write_out({
+                      "do_diff": "true",
+                      "status": "manual_diff",
+                      "reason": f"Manual target {prev_item['build']} -> {manual_next}",
+                      "prev_build": prev_item["build"],
+                      "prev_version": prev_item["version"],
+                      "next_build": manual_next,
+                      "next_version": next_info["version"],
+                      "next_major": next_major,
+                      "next_released": next_info["released"],
+                  })
+                  raise SystemExit(0)
+
+              write_out({
+                  "do_diff": "false",
+                  "status": "manual_missing_prev",
+                  "reason": f"No baseline or prior build found for manual target {manual_next}; supply prev_build",
+              })
+              raise SystemExit(0)
+
+          if not ordered:
+              write_out({
+                  "do_diff": "false",
+                  "status": "no_builds_found",
+                  "reason": f"No IPSW builds returned for {matrix_os} ({device})",
+              })
+              raise SystemExit(0)
+
+          latest = ordered[-1]
+          next_build = latest["build"]
+          next_version = latest["version"]
+          next_released = latest["released"]
+          next_major = major_of(next_version, next_build)
+
+          # Check if diff already exists in database.json or disk
+          already_in_db = any(
+              d.get("os") == matrix_os and d.get("next_build") == next_build
+              for d in db.get("diffs", [])
+          )
+
+          base = baselines.get(next_major)
+
+          # Case 2: Existing baseline in database.json for this major track
+          if base and base.get("build"):
+              prev_build = base["build"]
+              prev_version = base.get("version", "")
+              prev_released = base.get("released", "")
+
+              if prev_build == next_build:
+                  write_out({
+                      "do_diff": "false",
+                      "status": "up_to_date",
+                      "reason": f"Already up to date at {next_version} ({next_build})",
+                      "next_build": next_build,
+                      "next_version": next_version,
+                      "next_major": next_major,
+                      "next_released": next_released,
+                  })
+                  raise SystemExit(0)
+
+              if prev_released and next_released and next_released < prev_released:
+                  write_out({
+                      "do_diff": "false",
+                      "status": "older_skipped",
+                      "reason": f"Latest build {next_build} ({next_released}) is older than baseline {prev_build} ({prev_released})",
+                  })
+                  raise SystemExit(0)
+
+              if already_in_db:
+                  write_out({
+                      "do_diff": "false",
+                      "status": "already_exists",
+                      "reason": f"Diff to {next_build} already exists in database.json; updating baseline",
+                      "next_build": next_build,
+                      "next_version": next_version,
+                      "next_major": next_major,
+                      "next_released": next_released,
+                  })
+                  raise SystemExit(0)
+
+              write_out({
+                  "do_diff": "true",
+                  "status": "diff",
+                  "reason": f"New {matrix_os} {next_major}.x build: {prev_build} -> {next_build}",
+                  "prev_build": prev_build,
+                  "prev_version": prev_version,
+                  "next_build": next_build,
+                  "next_version": next_version,
+                  "next_major": next_major,
+                  "next_released": next_released,
+              })
+              raise SystemExit(0)
+
+          # Case 3: No baseline yet for this major track -> bootstrap N-1 -> N if enabled
+          same_major = [b for b in ordered if major_of(b["version"], b["build"]) == next_major]
+          if bootstrap_diff and len(same_major) >= 2 and not already_in_db:
+              prev_item = same_major[-2]
+              write_out({
+                  "do_diff": "true",
+                  "status": "bootstrap_diff",
+                  "reason": f"Initial bootstrap diff {prev_item['build']} -> {next_build}",
+                  "prev_build": prev_item["build"],
+                  "prev_version": prev_item["version"],
+                  "next_build": next_build,
+                  "next_version": next_version,
+                  "next_major": next_major,
+                  "next_released": next_released,
+              })
+              raise SystemExit(0)
+
+          write_out({
+              "do_diff": "false",
+              "status": "baseline_recorded",
+              "reason": f"Recorded baseline {next_version} ({next_build}) for major {next_major}",
+              "next_build": next_build,
+              "next_version": next_version,
+              "next_major": next_major,
+              "next_released": next_released,
+          })
+          PY
+          echo "Decision: status=${status:-unknown} | ${reason:-}"
 
       - name: Free up disk space
         if: steps.detect.outputs.do_diff == 'true'
@@ -431,9 +802,6 @@ jobs:
           DEVICE: ${{ matrix.device }}
           PREV_BUILD: ${{ steps.detect.outputs.prev_build }}
           NEXT_BUILD: ${{ steps.detect.outputs.next_build }}
-          NEXT_VERSION: ${{ steps.detect.outputs.next_version }}
-          NEXT_MAJOR: ${{ steps.detect.outputs.next_major }}
-          NEXT_RELEASED: ${{ steps.detect.outputs.next_released }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
@@ -441,8 +809,6 @@ jobs:
           next_dir="$RUNNER_TEMP/next"
           mkdir -p "$prev_dir" "$next_dir"
 
-          # Resolve direct Apple CDN URLs via --urls and fetch with multi-connection aria2c
-          # (8 connections per file x 2 files in parallel = 16 concurrent streams).
           fetch_ipsw() {
             local build="$1"
             local out_dir="$2"
@@ -515,26 +881,58 @@ jobs:
 
           rm -rf "$prev_dir" "$next_dir"
 
-          if [ "$NEXT_VERSION" != "manual" ]; then
-            mkdir -p .cache
-            device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
-            cache_file=".cache/${MATRIX_OS}-${device_key}.json"
-            tmp="$(mktemp)"
-            jq --arg m "$NEXT_MAJOR" --arg v "$NEXT_VERSION" --arg b "$NEXT_BUILD" --arg r "$NEXT_RELEASED" \
-              '.[$m] = {version:$v, build:$b, released:$r}' "$cache_file" > "$tmp"
-            mv "$tmp" "$cache_file"
-          fi
-
-      - name: Commit and push
+      # Write a per-leg database delta file (.db-updates/<OS>-<device>.json) so
+      # parallel legs never conflict on database.json or README.md.
+      - name: Record leg update & push
         env:
           MATRIX_OS: ${{ matrix.os }}
           DEVICE: ${{ matrix.device }}
-          PREV_BUILD: ${{ steps.detect.outputs.prev_build }}
-          NEXT_BUILD: ${{ steps.detect.outputs.next_build }}
+          STATUS: ${{ steps.detect.outputs.status }}
           DO_DIFF: ${{ steps.detect.outputs.do_diff }}
+          PREV_BUILD: ${{ steps.detect.outputs.prev_build }}
+          PREV_VERSION: ${{ steps.detect.outputs.prev_version }}
+          NEXT_BUILD: ${{ steps.detect.outputs.next_build }}
+          NEXT_VERSION: ${{ steps.detect.outputs.next_version }}
+          NEXT_MAJOR: ${{ steps.detect.outputs.next_major }}
+          NEXT_RELEASED: ${{ steps.detect.outputs.next_released }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
+
+          if [ "$DO_DIFF" = "true" ] || [ "$STATUS" = "baseline_recorded" ] || [ "$STATUS" = "already_exists" ]; then
+            mkdir -p .db-updates
+            diff_dir=""
+            if [ "$DO_DIFF" = "true" ]; then
+              diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${NEXT_BUILD}" | head -n1 || true)"
+            fi
+            jq -n \
+              --arg os "$MATRIX_OS" \
+              --arg dev "$DEVICE" \
+              --arg status "$STATUS" \
+              --arg do_diff "$DO_DIFF" \
+              --arg pb "$PREV_BUILD" \
+              --arg pv "$PREV_VERSION" \
+              --arg nb "$NEXT_BUILD" \
+              --arg nv "$NEXT_VERSION" \
+              --arg nm "$NEXT_MAJOR" \
+              --arg nr "$NEXT_RELEASED" \
+              --arg path "$diff_dir" \
+              '{
+                os: $os,
+                device: $dev,
+                status: $status,
+                do_diff: ($do_diff == "true"),
+                prev_build: $pb,
+                prev_version: $pv,
+                next_build: $nb,
+                next_version: $nv,
+                next_major: $nm,
+                next_released: $nr,
+                path: $path
+              }' > ".db-updates/${MATRIX_OS}-${device_key}.json"
+          fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
@@ -545,7 +943,7 @@ jobs:
           if [ "$DO_DIFF" = "true" ]; then
             msg="Automated Diff of ${MATRIX_OS} ${DEVICE} ${PREV_BUILD} -> ${NEXT_BUILD}"
           else
-            msg="chore(${MATRIX_OS} ${DEVICE}): record build baseline"
+            msg="chore(${MATRIX_OS} ${DEVICE}): record baseline ${NEXT_BUILD}"
           fi
           git commit -m "$msg"
 
@@ -561,30 +959,17 @@ jobs:
         env:
           MATRIX_OS: ${{ matrix.os }}
           DEVICE: ${{ matrix.device }}
-          DO_DIFF: ${{ steps.detect.outputs.do_diff }}
-          PREV_BUILD: ${{ steps.detect.outputs.prev_build }}
-          NEXT_BUILD: ${{ steps.detect.outputs.next_build }}
-          BOOTSTRAP: ${{ steps.detect.outputs.bootstrap }}
-          RECACHE: ${{ steps.detect.outputs.recache_only }}
-          NEW_MAJOR: ${{ steps.detect.outputs.new_major }}
+          STATUS: ${{ steps.detect.outputs.status }}
+          REASON: ${{ steps.detect.outputs.reason }}
         run: |
           {
-            echo "### ${MATRIX_OS} ${DEVICE}"
-            if [ "$DO_DIFF" = "true" ]; then
-              echo "- Diffed \`${PREV_BUILD}\` → \`${NEXT_BUILD}\`"
-            elif [ "$BOOTSTRAP" = "true" ]; then
-              echo "- Bootstrapped baseline; nothing to diff yet"
-            elif [ "$NEW_MAJOR" = "true" ]; then
-              echo "- First build of a new major; recorded baseline (no cross-major diff)"
-            elif [ "$RECACHE" = "true" ]; then
-              echo "- Diff already existed; re-recorded cache only"
-            else
-              echo "- No new build"
-            fi
+            echo "### ${MATRIX_OS} (${DEVICE})"
+            echo "- **Status:** \`${STATUS}\`"
+            echo "- **Details:** ${REASON}"
           } >> "$GITHUB_STEP_SUMMARY"
 
-  # Regenerate the root README.md dashboard in a single race-free step after
-  # all matrix legs have finished pushing.
+  # Merge all leg updates into database.json and render the emoji-free,
+  # per-system root README.md dashboard from database.json.
   dashboard:
     needs: diff
     if: ${{ !cancelled() }}
@@ -592,14 +977,15 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout root & cache
+      - name: Checkout database & leg deltas
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 5
           sparse-checkout: |
-            .cache
+            database.json
+            .db-updates
 
-      - name: Generate README.md dashboard
+      - name: Update database.json & generate README.md
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
@@ -610,10 +996,10 @@ jobs:
           import os
           import re
           import subprocess
-          from collections import defaultdict
 
           repo = os.environ.get("GITHUB_REPOSITORY", "")
-          now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          now_iso = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+          now_disp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
           OS_ORDER = [
               "iOS",
@@ -628,220 +1014,297 @@ jobs:
           ]
 
           OS_META = {
-              "iOS":      {"icon": "📱", "desc": "iPhone & iPod touch firmware"},
-              "iPadOS":   {"icon": "📲", "desc": "iPad firmware"},
-              "macOS":    {"icon": "💻", "desc": "Apple Silicon Mac Universal IPSWs"},
-              "watchOS":  {"icon": "⌚", "desc": "Apple Watch firmware"},
-              "tvOS":     {"icon": "📺", "desc": "Apple TV firmware"},
-              "visionOS": {"icon": "🥽", "desc": "Apple Vision Pro firmware"},
-              "audioOS":  {"icon": "🔊", "desc": "HomePod & HomePod mini firmware"},
-              "bridgeOS": {"icon": "🌉", "desc": "T2 Security Chip & Studio Display firmware"},
-              "HomeView": {"icon": "🏠", "desc": "Apple Home Hub / HomeAccessory firmware"},
+              "iOS":      {"desc": "iPhone and iPod touch firmware", "default_device": "iPhone18,1"},
+              "iPadOS":   {"desc": "iPad firmware", "default_device": "iPad16,6"},
+              "macOS":    {"desc": "Apple Silicon Mac Universal IPSWs", "default_device": "Mac17,6"},
+              "watchOS":  {"desc": "Apple Watch firmware", "default_device": "Watch7,11"},
+              "tvOS":     {"desc": "Apple TV firmware", "default_device": "AppleTV14,1"},
+              "visionOS": {"desc": "Apple Vision Pro firmware", "default_device": "RealityDevice14,1"},
+              "audioOS":  {"desc": "HomePod and HomePod mini firmware", "default_device": "AudioAccessory6,1"},
+              "bridgeOS": {"desc": "T2 Security Chip and Studio Display firmware", "default_device": "iBridge2,1"},
+              "HomeView": {"desc": "Apple Home Hub / HomeAccessory firmware", "default_device": "HomeAccessory17,1"},
           }
 
           def pretty_version(raw: str) -> str:
               v = re.sub(r"(?<=\d)_(?=\d)", ".", raw)
-              return v.replace("_", " ")
+              return v.replace("_", " ").strip()
+
+          def major_of(version: str, build: str) -> str:
+              m = re.match(r"^(\d+)", version or "")
+              if m:
+                  return m.group(1)
+              m_b = re.match(r"^(\d+)", build or "")
+              return m_b.group(1) if m_b else "unknown"
 
           def parse_endpoint(token: str):
               if "_" in token:
                   ver_raw, build = token.rsplit("_", 1)
                   return pretty_version(ver_raw), build
-              return "—", token
+              return "", token
 
-          # 1. Load cached baselines (.cache/<OS>-<device_key>.json)
-          baselines = defaultdict(dict)  # os -> device_id -> {major: info}
-          for path in sorted(glob.glob(".cache/*.json")):
-              stem = os.path.splitext(os.path.basename(path))[0]
-              if "-" not in stem:
-                  continue
-              os_name, dev_key = stem.split("-", 1)
-              dev_id = dev_key.replace("_", ",")
+          # 1. Load database.json
+          db = {"schema_version": 1, "updated_at": now_iso, "platforms": {}, "diffs": []}
+          if os.path.exists("database.json"):
+              with open("database.json", "r", encoding="utf-8") as f:
+                  db = json.load(f)
+
+          platforms = db.setdefault("platforms", {})
+          for os_name, meta in OS_META.items():
+              p = platforms.setdefault(os_name, {})
+              p.setdefault("description", meta["desc"])
+              p.setdefault("default_device", meta["default_device"])
+              p.setdefault("baselines", {})
+
+          # 2. Merge .db-updates/*.json leg deltas
+          leg_updates = {}
+          for path in sorted(glob.glob(".db-updates/*.json")):
               try:
                   with open(path, "r", encoding="utf-8") as f:
-                      data = json.load(f)
-                  if isinstance(data, dict):
-                      baselines[os_name][dev_id] = data
+                      upd = json.load(f)
+                  os_name = upd.get("os")
+                  dev = upd.get("device")
+                  if not os_name or not dev:
+                      continue
+                  if upd.get("path"):
+                      leg_updates[upd["path"]] = upd
+                  # Update baseline unless manual override
+                  nv = upd.get("next_version", "")
+                  nb = upd.get("next_build", "")
+                  nm = upd.get("next_major", "")
+                  nr = upd.get("next_released", "")
+                  if nb and nv != "manual" and nm and nm != "manual":
+                      p = platforms.setdefault(
+                          os_name,
+                          {"description": f"{os_name} firmware", "default_device": dev, "baselines": {}},
+                      )
+                      p.setdefault("baselines", {}).setdefault(dev, {})[nm] = {
+                          "version": nv,
+                          "build": nb,
+                          "released": nr,
+                      }
               except Exception:
                   pass
 
-          # 2. Discover all diff directories from Git tree without checking out blobs
-          tree_out = subprocess.check_output(
+          # 3. Reconcile all diffs from full Git tree
+          existing_by_path = {d["path"]: d for d in db.get("diffs", []) if isinstance(d, dict) and "path" in d}
+          tree_files = subprocess.check_output(
               ["git", "ls-tree", "-r", "--name-only", "HEAD"], text=True
-          )
-          diffs_by_os = defaultdict(list)
-          pattern = re.compile(r"^([^/]+)/([^/]+)/([^/]+__vs_[^/]+)/README\.md$")
+          ).splitlines()
 
-          for line in tree_out.splitlines():
-              m = pattern.match(line.strip())
-              if not m:
+          dir_files = {}
+          for rel in tree_files:
+              parts = rel.split("/")
+              if len(parts) < 3 or parts[0].startswith("."):
                   continue
-              os_name, dev_dir, diff_folder = m.groups()
-              dev_id = dev_dir.replace("_", ",")
-              prev_tok, next_tok = diff_folder.split("__vs_", 1)
+              if len(parts) >= 3 and ("__vs_" in parts[1] or "_vs_" in parts[1]):
+                  diff_dir = "/".join(parts[:2])
+                  dir_files.setdefault(diff_dir, []).append(parts[-1])
+              elif len(parts) >= 4 and ("__vs_" in parts[2] or "_vs_" in parts[2]):
+                  diff_dir = "/".join(parts[:3])
+                  dir_files.setdefault(diff_dir, []).append(parts[-1])
+
+          all_diffs = []
+          for diff_dir, files in sorted(dir_files.items()):
+              parts = diff_dir.split("/")
+              os_name = parts[0]
+              if len(parts) == 3:
+                  dev_id = parts[1].replace("_", ",")
+                  folder = parts[2]
+              else:
+                  dev_id = platforms.get(os_name, {}).get("default_device", "Default")
+                  folder = parts[1]
+
+              sep = "__vs_" if "__vs_" in folder else "_vs_"
+              prev_tok, next_tok = folder.split(sep, 1)
               prev_ver, prev_build = parse_endpoint(prev_tok)
               next_ver, next_build = parse_endpoint(next_tok)
-              diffs_by_os[os_name].append(
-                  {
-                      "device_id": dev_id,
-                      "device_dir": dev_dir,
-                      "folder": diff_folder,
-                      "prev_ver": prev_ver,
-                      "prev_build": prev_build,
-                      "next_ver": next_ver,
-                      "next_build": next_build,
-                      "readme_path": f"{os_name}/{dev_dir}/{diff_folder}/README.md",
-                      "dir_path": f"{os_name}/{dev_dir}/{diff_folder}",
-                  }
-              )
 
-          # Sort diffs newest-first per OS
-          for os_name in diffs_by_os:
-              diffs_by_os[os_name].sort(
-                  key=lambda d: (d["next_build"], d["folder"]), reverse=True
-              )
+              prev_rec = existing_by_path.get(diff_dir, {})
+              upd_rec = leg_updates.get(diff_dir, {})
+              report_path = f"{diff_dir}/README.md" if "README.md" in files else diff_dir
 
+              pv = upd_rec.get("prev_version") if upd_rec.get("prev_version") not in (None, "", "manual") else (prev_rec.get("prev_version") or prev_ver)
+              nv = upd_rec.get("next_version") if upd_rec.get("next_version") not in (None, "", "manual") else (prev_rec.get("next_version") or next_ver)
+              rel_date = upd_rec.get("next_released") or prev_rec.get("released", "")
+
+              rec = {
+                  "id": diff_dir,
+                  "os": os_name,
+                  "device": upd_rec.get("device") or prev_rec.get("device") or dev_id,
+                  "prev_version": pv,
+                  "prev_build": upd_rec.get("prev_build") or prev_rec.get("prev_build") or prev_build,
+                  "next_version": nv,
+                  "next_build": upd_rec.get("next_build") or prev_rec.get("next_build") or next_build,
+                  "released": rel_date,
+                  "path": diff_dir,
+                  "report": report_path,
+              }
+              all_diffs.append(rec)
+
+          all_diffs.sort(key=lambda d: (d["os"], d["next_build"], d["path"]), reverse=True)
+          db["diffs"] = all_diffs
+          db["updated_at"] = now_iso
+
+          with open("database.json", "w", encoding="utf-8") as f:
+              json.dump(db, f, indent=2, sort_keys=True)
+              f.write("\n")
+
+          # 4. Render structured, emoji-free README.md purely from database.json
           all_oses = list(OS_ORDER)
-          for extra in sorted(set(baselines.keys()) | set(diffs_by_os.keys())):
+          for extra in sorted(platforms.keys()):
               if extra not in all_oses:
                   all_oses.append(extra)
 
-          total_diffs = sum(len(v) for v in diffs_by_os.values())
+          diffs_by_os = {o: [] for o in all_oses}
+          for d in all_diffs:
+              diffs_by_os.setdefault(d["os"], []).append(d)
+
+          for o in diffs_by_os:
+              diffs_by_os[o].sort(key=lambda d: (d["next_build"], d["path"]), reverse=True)
+
+          total_diffs = len(all_diffs)
           tracked_devices = sum(
-              len(set(baselines[o].keys()) | {d["device_id"] for d in diffs_by_os[o]})
+              len(set(platforms.get(o, {}).get("baselines", {}).keys()) | {d["device"] for d in diffs_by_os.get(o, [])})
               for o in all_oses
           )
 
           out = []
-          out.append("# 🍎 Apple IPSW Firmware Diffs")
+          out.append("# Apple IPSW Firmware Diffs")
           out.append("")
           out.append(
-              "Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and filesystem diffs across Apple's platforms — powered by [`blacktop/ipsw`](https://github.com/blacktop/ipsw)."
+              "Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and filesystem diffs across Apple platforms — powered by [`blacktop/ipsw`](https://github.com/blacktop/ipsw) and backed by [`database.json`](database.json)."
           )
           out.append("")
           out.append(
               f"![Total Diffs](https://img.shields.io/badge/Total_Diffs-{total_diffs}-blue?style=flat-square) "
-              f"![Platforms](https://img.shields.io/badge/Platforms-{len(all_oses)}-black?style=flat-square&logo=apple) "
+              f"![Platforms](https://img.shields.io/badge/Platforms-{len(all_oses)}-black?style=flat-square) "
               f"![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-{tracked_devices}-success?style=flat-square) "
-              f"![Last Sync](https://img.shields.io/badge/Updated-{now_utc.replace(' ', '_').replace(':', '%3A')}-informational?style=flat-square)"
+              f"![Last Sync](https://img.shields.io/badge/Updated-{now_disp.replace(' ', '_').replace(':', '%3A')}-informational?style=flat-square)"
           )
           if repo:
               out.append("")
               out.append(
-                  f"> ⚡ **On-Demand Diffs:** Trigger a new comparison anytime from [**Actions → Diff**](https://github.com/{repo}/actions/workflows/diff.yml)."
+                  f"> **On-Demand Diffs:** Trigger a comparison anytime from [**Actions -> Diff**](https://github.com/{repo}/actions/workflows/diff.yml)."
               )
           out.append("")
 
-          # Quick-jump anchor bar
-          nav_links = []
-          for o in all_oses:
-              icon = OS_META.get(o, {}).get("icon", "📦")
-              count = len(diffs_by_os[o])
-              nav_links.append(f"[{icon} {o} ({count})](#{o.lower()})")
-          out.append("**Jump to System:** " + " · ".join(nav_links))
+          nav_links = [f"[{o} ({len(diffs_by_os.get(o, []))})](#{o.lower()})" for o in all_oses]
+          out.append("**Jump to System:** " + " | ".join(nav_links))
           out.append("")
           out.append("---")
           out.append("")
 
-          # Top-level Platform Overview Table
-          out.append("## 📊 Platform Overview")
+          # Overview table
+          out.append("## Platform Overview")
           out.append("")
-          out.append("| System | Tracked Devices | Latest Cached Baseline | Diffs | Latest Report |")
+          out.append("| System | Tracked Devices | Latest Baseline | Diffs | Latest Report |")
           out.append("| :--- | :--- | :--- | :---: | :--- |")
 
           for o in all_oses:
-              icon = OS_META.get(o, {}).get("icon", "📦")
-              os_diffs = diffs_by_os[o]
-              devs = sorted(set(baselines[o].keys()) | {d["device_id"] for d in os_diffs})
+              p_data = platforms.get(o, {})
+              p_baselines = p_data.get("baselines", {})
+              os_diffs = diffs_by_os.get(o, [])
+
+              devs = sorted(set(p_baselines.keys()) | {d["device"] for d in os_diffs})
               dev_str = ", ".join(f"`{d}`" for d in devs) if devs else "—"
 
-              # Pick the highest major track from cache
-              latest_base_str = "—"
               best_entry = None
-              for dev_id, tracks in baselines[o].items():
+              for dev_id, tracks in p_baselines.items():
                   for maj, info in tracks.items():
                       rel = info.get("released") or ""
                       bld = info.get("build") or ""
                       ver = info.get("version") or ""
-                      key = (rel, int(maj) if maj.isdigit() else -1, bld)
+                      key = (rel, int(maj) if str(maj).isdigit() else -1, bld)
                       if best_entry is None or key > best_entry[0]:
                           best_entry = (key, ver, bld, rel)
+
               if best_entry:
                   _, ver, bld, rel = best_entry
-                  rel_suffix = f" ({rel})" if rel else ""
-                  latest_base_str = f"**{ver}** `{bld}`{rel_suffix}"
+                  ver_part = f"**{ver}** " if ver else ""
+                  rel_part = f" ({rel})" if rel else ""
+                  latest_base_str = f"{ver_part}`{bld}`{rel_part}"
+              else:
+                  latest_base_str = "—"
 
               if os_diffs:
                   top = os_diffs[0]
-                  latest_link = f"[`{top['prev_build']}` → `{top['next_build']}`]({top['readme_path']})"
+                  latest_link = f"[`{top['prev_build']}` -> `{top['next_build']}`]({top['report']})"
               else:
-                  latest_link = "*Awaiting next build*"
+                  latest_link = "Pending"
 
               out.append(
-                  f"| [{icon} **{o}**](#{o.lower()}) | {dev_str} | {latest_base_str} | **{len(os_diffs)}** | {latest_link} |"
+                  f"| [**{o}**](#{o.lower()}) | {dev_str} | {latest_base_str} | **{len(os_diffs)}** | {latest_link} |"
               )
 
           out.append("")
           out.append("---")
           out.append("")
 
-          # Individual Per-System Sections & Tables
+          # Dedicated section and separated tables per system
           for o in all_oses:
-              meta = OS_META.get(o, {"icon": "📦", "desc": f"{o} firmware diffs"})
-              icon = meta["icon"]
-              desc = meta["desc"]
-              os_diffs = diffs_by_os[o]
+              p_data = platforms.get(o, {})
+              desc = p_data.get("description", f"{o} firmware diffs")
+              p_baselines = p_data.get("baselines", {})
+              os_diffs = diffs_by_os.get(o, [])
 
-              out.append(f"## {icon} {o}")
+              out.append(f"## {o}")
               out.append("")
               out.append(f"*{desc}*")
               out.append("")
 
-              # Active baseline pills for this OS
-              if baselines[o]:
-                  pills = []
-                  for dev_id in sorted(baselines[o].keys()):
-                      tracks = baselines[o][dev_id]
-                      for maj in sorted(tracks.keys(), key=lambda x: int(x) if x.isdigit() else -1, reverse=True):
+              # Table A: Active Baselines for this system
+              if p_baselines:
+                  out.append("### Active Baselines")
+                  out.append("")
+                  out.append("| Device | Major | Version | Build | Released |")
+                  out.append("| :--- | :---: | :--- | :---: | :---: |")
+                  for dev_id in sorted(p_baselines.keys()):
+                      tracks = p_baselines[dev_id]
+                      for maj in sorted(tracks.keys(), key=lambda x: int(x) if str(x).isdigit() else -1, reverse=True):
                           info = tracks[maj]
-                          ver = info.get("version", "?")
-                          bld = info.get("build", "?")
-                          rel = info.get("released", "")
-                          rel_txt = f" · {rel}" if rel else ""
-                          pills.append(f"`{dev_id}` **{ver}** (`{bld}`{rel_txt})")
-                  out.append("**Active Baselines:** " + " | ".join(pills))
+                          ver = info.get("version") or "—"
+                          bld = info.get("build") or "—"
+                          rel = info.get("released") or "—"
+                          out.append(f"| `{dev_id}` | `{maj}.x` | **{ver}** | `{bld}` | {rel} |")
                   out.append("")
 
+              # Table B: Diff History for this system
+              out.append("### Diff History")
+              out.append("")
               if not os_diffs:
                   out.append("| Device | Status | Notes |")
                   out.append("| :--- | :--- | :--- |")
-                  devs = sorted(baselines[o].keys()) or ["Default device"]
+                  devs = sorted(p_baselines.keys()) or [p_data.get("default_device", "Default")]
                   for dev_id in devs:
                       out.append(
-                          f"| `{dev_id}` | ⏳ Baseline Tracked | Diff will appear automatically on the next build release |"
+                          f"| `{dev_id}` | Baseline Tracked | Next build release will automatically generate a diff |"
                       )
                   out.append("")
                   continue
 
-              recent = os_diffs[:10]
-              older = os_diffs[10:]
+              recent = os_diffs[:15]
+              older = os_diffs[15:]
 
               out.append("| Device | From Version | From Build | To Version | To Build | Report |")
               out.append("| :--- | :--- | :---: | :--- | :---: | :--- |")
               for d in recent:
+                  pv = d["prev_version"] or "—"
+                  nv = d["next_version"] or "—"
                   out.append(
-                      f"| `{d['device_id']}` | {d['prev_ver']} | `{d['prev_build']}` | **{d['next_ver']}** | **`{d['next_build']}`** | [📄 Markdown]({d['readme_path']}) · [📂 Files]({d['dir_path']}) |"
+                      f"| `{d['device']}` | {pv} | `{d['prev_build']}` | **{nv}** | **`{d['next_build']}`** | [Markdown]({d['report']}) / [Directory]({d['path']}) |"
                   )
               out.append("")
 
               if older:
-                  out.append(f"<details><summary>📦 Archive ({len(older)} older {o} diffs)</summary>")
+                  out.append(f"<details><summary>Archive ({len(older)} older {o} diffs)</summary>")
                   out.append("")
                   out.append("| Device | From Version | From Build | To Version | To Build | Report |")
                   out.append("| :--- | :--- | :---: | :--- | :---: | :--- |")
                   for d in older:
+                      pv = d["prev_version"] or "—"
+                      nv = d["next_version"] or "—"
                       out.append(
-                          f"| `{d['device_id']}` | {d['prev_ver']} | `{d['prev_build']}` | **{d['next_ver']}** | **`{d['next_build']}`** | [📄 Markdown]({d['readme_path']}) · [📂 Files]({d['dir_path']}) |"
+                          f"| `{d['device']}` | {pv} | `{d['prev_build']}` | **{nv}** | **`{d['next_build']}`** | [Markdown]({d['report']}) / [Directory]({d['path']}) |"
                       )
                   out.append("")
                   out.append("</details>")
@@ -850,20 +1313,21 @@ jobs:
           with open("README.md", "w", encoding="utf-8") as f:
               f.write("\n".join(out).rstrip() + "\n")
 
-          print(f"Generated README.md ({total_diffs} diffs across {len(all_oses)} OSes)")
+          print(f"Updated database.json and README.md ({total_diffs} total diffs across {len(all_oses)} systems)")
           PY
 
-      - name: Commit and push README.md
+      - name: Clean processed leg deltas & push database.json + README.md
         run: |
           set -euo pipefail
+          rm -rf .db-updates
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add -A
           if git diff --cached --quiet; then
-            echo "README.md is already up to date"
+            echo "database.json and README.md are already up to date"
             exit 0
           fi
-          git commit -m "docs: update README.md dashboard"
+          git commit -m "docs(db): update database.json and README.md dashboard"
           for attempt in 1 2 3 4 5; do
             if git push; then
               break
