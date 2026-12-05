@@ -25,6 +25,18 @@
       "report": "visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a/README.md"
     },
     {
+      "device": "AppleTV5,3",
+      "id": "tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3",
+      "next_build": "AppleTV5,3",
+      "next_version": "26.6.1.23L781",
+      "os": "tvOS",
+      "path": "tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3",
+      "prev_build": "23L773",
+      "prev_version": "26.6",
+      "released": "",
+      "report": "tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3/README.md"
+    },
+    {
       "device": "Mac17,6",
       "id": "macOS/27_0_26A5421a_vs_27_0_26A5425a",
       "next_build": "26A5425a",
@@ -2365,7 +2377,15 @@
       "description": "Apple Silicon Mac Universal IPSWs"
     },
     "tvOS": {
-      "baselines": {},
+      "baselines": {
+        "AppleTV5,3": {
+          "26": {
+            "build": "AppleTV5,3",
+            "released": "",
+            "version": "26.6.1.23L781"
+          }
+        }
+      },
       "default_device": "AppleTV5,3",
       "description": "Apple TV firmware"
     },
@@ -2397,5 +2417,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:52:18Z"
+  "updated_at": "2026-12-05T11:00:11Z"
 }
