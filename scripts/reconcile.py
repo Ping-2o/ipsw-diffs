@@ -163,11 +163,12 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
     for diff_dir, files in sorted(dir_files.items()):
         parts = diff_dir.split("/")
         os_name = parts[0]
-        if len(parts) == 3:
+        has_device_dir = len(parts) == 3
+        if has_device_dir:
             dev_id = parts[1].replace("_", ",")
             folder = parts[2]
         else:
-            dev_id = platforms[os_name]["default_device"]
+            dev_id = "Legacy"
             folder = parts[1]
 
         sep = "__vs_" if "__vs_" in folder else "_vs_"
@@ -191,10 +192,14 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
         )
         rel_date = upd_rec.get("next_released") or prev_rec.get("released", "")
 
+        resolved_dev = upd_rec.get("device") or (
+            prev_rec.get("device") if has_device_dir else dev_id
+        ) or dev_id
+
         rec = {
             "id": diff_dir,
             "os": os_name,
-            "device": upd_rec.get("device") or prev_rec.get("device") or dev_id,
+            "device": resolved_dev,
             "prev_version": pv,
             "prev_build": upd_rec.get("prev_build") or prev_rec.get("prev_build") or prev_build,
             "next_version": nv,
@@ -205,22 +210,23 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
         }
         all_diffs.append(rec)
 
-        # Seed missing/older baseline from existing diffs using chronological + build rank
-        maj = major_of(rec["next_version"], rec["next_build"])
-        dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(rec["device"], {})
-        cur = dev_tracks.get(maj)
-        rec_rank = (rec["released"] or "0000-00-00", build_sort_key(rec["next_build"]))
-        cur_rank = (
-            (cur.get("released") or "0000-00-00", build_sort_key(cur.get("build", "")))
-            if cur
-            else None
-        )
-        if cur_rank is None or rec_rank > cur_rank:
-            dev_tracks[maj] = {
-                "version": rec["next_version"] or (cur.get("version", "") if cur else ""),
-                "build": rec["next_build"],
-                "released": (cur.get("released", "") if cur else "") or rec["released"],
-            }
+        # Seed missing/older baseline only from device-scoped (<OS>/<device>/<diff>) folders
+        if has_device_dir:
+            maj = major_of(rec["next_version"], rec["next_build"])
+            dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(rec["device"], {})
+            cur = dev_tracks.get(maj)
+            rec_rank = (rec["released"] or "0000-00-00", build_sort_key(rec["next_build"]))
+            cur_rank = (
+                (cur.get("released") or "0000-00-00", build_sort_key(cur.get("build", "")))
+                if cur
+                else None
+            )
+            if cur_rank is None or rec_rank > cur_rank:
+                dev_tracks[maj] = {
+                    "version": rec["next_version"] or (cur.get("version", "") if cur else ""),
+                    "build": rec["next_build"],
+                    "released": (cur.get("released", "") if cur else "") or rec["released"],
+                }
 
     all_diffs.sort(
         key=lambda d: (
@@ -266,7 +272,7 @@ def render_readme(db: dict, repo: str) -> str:
     tracked_devices = sum(
         len(
             set(platforms.get(o, {}).get("baselines", {}).keys())
-            | {d["device"] for d in diffs_by_os.get(o, [])}
+            | {d["device"] for d in diffs_by_os.get(o, []) if d["device"] != "Legacy"}
         )
         for o in OS_ORDER
     )
@@ -315,7 +321,10 @@ def render_readme(db: dict, repo: str) -> str:
         p_baselines = p_data.get("baselines", {})
         os_diffs = diffs_by_os.get(o, [])
 
-        devs = sorted(set(p_baselines.keys()) | {d["device"] for d in os_diffs})
+        devs = sorted(
+            set(p_baselines.keys())
+            | {d["device"] for d in os_diffs if d["device"] != "Legacy"}
+        )
         dev_str = ", ".join(f"`{d}`" for d in devs) if devs else "—"
 
         best_entry = None
