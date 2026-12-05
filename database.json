@@ -37,7 +37,7 @@
       "report": "tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5421a_vs_27_0_26A5425a",
       "next_build": "26A5425a",
       "next_version": "27.0",
@@ -49,7 +49,7 @@
       "report": "macOS/27_0_26A5421a_vs_27_0_26A5425a/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5388g_vs_27_0_26A5421a",
       "next_build": "26A5421a",
       "next_version": "27.0",
@@ -61,7 +61,7 @@
       "report": "macOS/27_0_26A5388g_vs_27_0_26A5421a/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5378n_vs_27_0_26A5388g",
       "next_build": "26A5388g",
       "next_version": "27.0",
@@ -73,7 +73,7 @@
       "report": "macOS/27_0_26A5378n_vs_27_0_26A5388g/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5378j_vs_27_0_26A5378n",
       "next_build": "26A5378n",
       "next_version": "27.0",
@@ -85,7 +85,7 @@
       "report": "macOS/27_0_26A5378j_vs_27_0_26A5378n/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5368g_vs_27_0_26A5378j",
       "next_build": "26A5378j",
       "next_version": "27.0",
@@ -97,7 +97,7 @@
       "report": "macOS/27_0_26A5368g_vs_27_0_26A5378j/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A5353q_vs_27_0_26A5368g",
       "next_build": "26A5368g",
       "next_version": "27.0",
@@ -109,7 +109,7 @@
       "report": "macOS/27_0_26A5353q_vs_27_0_26A5368g/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_7_1_25G309_vs_26_7_1_25G313",
       "next_build": "25G313",
       "next_version": "26.7.1",
@@ -121,7 +121,7 @@
       "report": "macOS/26_7_1_25G309_vs_26_7_1_25G313/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_7_25G229_vs_26_7_1_25G309",
       "next_build": "25G309",
       "next_version": "26.7.1",
@@ -133,7 +133,7 @@
       "report": "macOS/26_7_25G229_vs_26_7_1_25G309/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_7_25G229_vs_26_7_1_25G241",
       "next_build": "25G241",
       "next_version": "26.7.1",
@@ -145,7 +145,7 @@
       "report": "macOS/26_7_25G229_vs_26_7_1_25G241/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_7_25G224_vs_26_7_25G227",
       "next_build": "25G227",
       "next_version": "26.7",
@@ -157,7 +157,7 @@
       "report": "macOS/26_7_25G224_vs_26_7_25G227/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_7_25G220_vs_26_7_25G224",
       "next_build": "25G224",
       "next_version": "26.7",
@@ -169,7 +169,7 @@
       "report": "macOS/26_7_25G220_vs_26_7_25G224/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_2_25G83_vs_26_7_25G220",
       "next_build": "25G220",
       "next_version": "26.7",
@@ -181,7 +181,7 @@
       "report": "macOS/26_6_2_25G83_vs_26_7_25G220/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_2_25G82_vs_26_6_2_25G83",
       "next_build": "25G83",
       "next_version": "26.6.2",
@@ -193,7 +193,7 @@
       "report": "macOS/26_6_2_25G82_vs_26_6_2_25G83/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_1_25G76_vs_26_6_2_25G82",
       "next_build": "25G82",
       "next_version": "26.6.2",
@@ -205,7 +205,7 @@
       "report": "macOS/26_6_1_25G76_vs_26_6_2_25G82/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_25G72_vs_26_6_1_25G76",
       "next_build": "25G76",
       "next_version": "26.6.1",
@@ -217,7 +217,7 @@
       "report": "macOS/26_6_25G72_vs_26_6_1_25G76/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_25G70_vs_26_6_25G72",
       "next_build": "25G72",
       "next_version": "26.6",
@@ -229,7 +229,7 @@
       "report": "macOS/26_6_25G70_vs_26_6_25G72/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_25G5043d_vs_26_6_25G5052e",
       "next_build": "25G5052e",
       "next_version": "26.6",
@@ -241,7 +241,7 @@
       "report": "macOS/26_6_25G5043d_vs_26_6_25G5052e/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_6_25G5028f_vs_26_6_25G5043d",
       "next_build": "25G5043d",
       "next_version": "26.6",
@@ -253,7 +253,7 @@
       "report": "macOS/26_6_25G5028f_vs_26_6_25G5043d/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_5_25F71__vs_26_5_1_25F80",
       "next_build": "25F80",
       "next_version": "26.5.1",
@@ -265,7 +265,7 @@
       "report": "macOS/26_5_25F71__vs_26_5_1_25F80/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_4_25E246_vs_26_4_1_25E253",
       "next_build": "25E253",
       "next_version": "26.4.1",
@@ -277,7 +277,7 @@
       "report": "macOS/26_4_25E246_vs_26_4_1_25E253/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/26_3_25D5087f__vs_26_3_25D5101c",
       "next_build": "25D5101c",
       "next_version": "26.3",
@@ -289,7 +289,7 @@
       "report": "macOS/26_3_25D5087f__vs_26_3_25D5101c/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/15_4_24E248__vs_15_5_24F5042g",
       "next_build": "24F5042g",
       "next_version": "15.5",
@@ -301,7 +301,7 @@
       "report": "macOS/15_4_24E248__vs_15_5_24F5042g/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/15_3_2_24D81__vs_15_4_24E248",
       "next_build": "24E248",
       "next_version": "15.4",
@@ -313,7 +313,7 @@
       "report": "macOS/15_3_2_24D81__vs_15_4_24E248/README.md"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/15_0_24A5279h__vs_15_0_24A5289g",
       "next_build": "24A5289g",
       "next_version": "15.0",
@@ -325,7 +325,7 @@
       "report": "macOS/15_0_24A5279h__vs_15_0_24A5289g"
     },
     {
-      "device": "Mac17,6",
+      "device": "Legacy",
       "id": "macOS/27_0_26A428_vs_27_2_26B5086k_Mac18,5",
       "next_build": "Mac18,5",
       "next_version": "27.2.26B5086k",
@@ -361,7 +361,7 @@
       "report": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B115_vs_27_3_24C5037i",
       "next_build": "24C5037i",
       "next_version": "27.3",
@@ -373,7 +373,7 @@
       "report": "iOS/27_2_24B115_vs_27_3_24C5037i/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B115_vs_27_2_1_24B156",
       "next_build": "24B156",
       "next_version": "27.2.1",
@@ -385,7 +385,7 @@
       "report": "iOS/27_2_24B115_vs_27_2_1_24B156/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B5110a_vs_27_2_24B115",
       "next_build": "24B115",
       "next_version": "27.2",
@@ -397,7 +397,7 @@
       "report": "iOS/27_2_24B5110a_vs_27_2_24B115/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B5099f_vs_27_2_24B5110a",
       "next_build": "24B5110a",
       "next_version": "27.2",
@@ -409,7 +409,7 @@
       "report": "iOS/27_2_24B5099f_vs_27_2_24B5110a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B5089g_vs_27_2_24B5099f",
       "next_build": "24B5099f",
       "next_version": "27.2",
@@ -421,7 +421,7 @@
       "report": "iOS/27_2_24B5089g_vs_27_2_24B5099f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_2_24B5084k_vs_27_2_24B5089g",
       "next_build": "24B5089g",
       "next_version": "27.2",
@@ -433,7 +433,7 @@
       "report": "iOS/27_2_24B5084k_vs_27_2_24B5089g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A437_vs_27_2_24B5084k",
       "next_build": "24B5084k",
       "next_version": "27.2",
@@ -445,7 +445,7 @@
       "report": "iOS/27_0_24A437_vs_27_2_24B5084k/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A437_vs_27_0_1_24A446",
       "next_build": "24A446",
       "next_version": "27.0.1",
@@ -457,7 +457,7 @@
       "report": "iOS/27_0_24A437_vs_27_0_1_24A446/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A435_vs_27_0_24A437",
       "next_build": "24A437",
       "next_version": "27.0",
@@ -469,7 +469,7 @@
       "report": "iOS/27_0_24A435_vs_27_0_24A437/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5430a_vs_27_0_24A435",
       "next_build": "24A435",
       "next_version": "27.0",
@@ -481,7 +481,7 @@
       "report": "iOS/27_0_24A5430a_vs_27_0_24A435/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5424a_vs_27_0_24A5430a",
       "next_build": "24A5430a",
       "next_version": "27.0",
@@ -493,7 +493,7 @@
       "report": "iOS/27_0_24A5424a_vs_27_0_24A5430a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5418b_vs_27_0_24A5424a",
       "next_build": "24A5424a",
       "next_version": "27.0",
@@ -505,7 +505,7 @@
       "report": "iOS/27_0_24A5418b_vs_27_0_24A5424a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5408d_vs_27_0_24A5418b",
       "next_build": "24A5418b",
       "next_version": "27.0",
@@ -517,7 +517,7 @@
       "report": "iOS/27_0_24A5408d_vs_27_0_24A5418b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5390f_vs_27_0_24A5408d",
       "next_build": "24A5408d",
       "next_version": "27.0",
@@ -529,7 +529,7 @@
       "report": "iOS/27_0_24A5390f_vs_27_0_24A5408d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5380h_vs_27_0_24A5390f",
       "next_build": "24A5390f",
       "next_version": "27.0",
@@ -541,7 +541,7 @@
       "report": "iOS/27_0_24A5380h_vs_27_0_24A5390f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5370h_vs_27_0_24A5380h",
       "next_build": "24A5380h",
       "next_version": "27.0",
@@ -553,7 +553,7 @@
       "report": "iOS/27_0_24A5370h_vs_27_0_24A5380h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/27_0_24A5355q_vs_27_0_24A5370h",
       "next_build": "24A5370h",
       "next_version": "27.0",
@@ -565,7 +565,7 @@
       "report": "iOS/27_0_24A5355q_vs_27_0_24A5370h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F77_vs_27_0_24A5355q",
       "next_build": "24A5355q",
       "next_version": "27.0",
@@ -577,7 +577,7 @@
       "report": "iOS/26_5_23F77_vs_27_0_24A5355q/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_7_23H24_vs_26_7_1_23H30",
       "next_build": "23H30",
       "next_version": "26.7.1",
@@ -589,7 +589,7 @@
       "report": "iOS/26_7_23H24_vs_26_7_1_23H30/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G71_vs_26_6_1_23G83",
       "next_build": "23G83",
       "next_version": "26.6.1",
@@ -601,7 +601,7 @@
       "report": "iOS/26_6_23G71_vs_26_6_1_23G83/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G71_vs_26_6_1_23G82",
       "next_build": "23G82",
       "next_version": "26.6.1",
@@ -613,7 +613,7 @@
       "report": "iOS/26_6_23G71_vs_26_6_1_23G82/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G5065a_vs_26_6_23G71",
       "next_build": "23G71",
       "next_version": "26.6",
@@ -625,7 +625,7 @@
       "report": "iOS/26_6_23G5065a_vs_26_6_23G71/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G5057c_vs_26_6_23G5065a",
       "next_build": "23G5065a",
       "next_version": "26.6",
@@ -637,7 +637,7 @@
       "report": "iOS/26_6_23G5057c_vs_26_6_23G5065a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G5052d_vs_26_6_23G5057c",
       "next_build": "23G5057c",
       "next_version": "26.6",
@@ -649,7 +649,7 @@
       "report": "iOS/26_6_23G5052d_vs_26_6_23G5057c/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G5043d_vs_26_6_23G5052d",
       "next_build": "23G5052d",
       "next_version": "26.6",
@@ -661,7 +661,7 @@
       "report": "iOS/26_6_23G5043d_vs_26_6_23G5052d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_6_23G5028e_vs_26_6_23G5043d",
       "next_build": "23G5043d",
       "next_version": "26.6",
@@ -673,7 +673,7 @@
       "report": "iOS/26_6_23G5028e_vs_26_6_23G5043d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F77_vs_26_6_23G5028e",
       "next_build": "23G5028e",
       "next_version": "26.6",
@@ -685,7 +685,7 @@
       "report": "iOS/26_5_23F77_vs_26_6_23G5028e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_1_23F81_vs_26_5_2_23F84",
       "next_build": "23F84",
       "next_version": "26.5.2",
@@ -697,7 +697,7 @@
       "report": "iOS/26_5_1_23F81_vs_26_5_2_23F84/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F77_vs_26_5_1_23F81",
       "next_build": "23F81",
       "next_version": "26.5.1",
@@ -709,7 +709,7 @@
       "report": "iOS/26_5_23F77_vs_26_5_1_23F81/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F75_vs_26_5_23F77",
       "next_build": "23F77",
       "next_version": "26.5",
@@ -721,7 +721,7 @@
       "report": "iOS/26_5_23F75_vs_26_5_23F77/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F5069b_vs_26_5_23F75",
       "next_build": "23F75",
       "next_version": "26.5",
@@ -733,7 +733,7 @@
       "report": "iOS/26_5_23F5069b_vs_26_5_23F75/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F5059e_vs_26_5_23F5069b",
       "next_build": "23F5069b",
       "next_version": "26.5",
@@ -745,7 +745,7 @@
       "report": "iOS/26_5_23F5059e_vs_26_5_23F5069b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F5054h_vs_26_5_23F5059e",
       "next_build": "23F5059e",
       "next_version": "26.5",
@@ -757,7 +757,7 @@
       "report": "iOS/26_5_23F5054h_vs_26_5_23F5059e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F5043k_vs_26_5_23F5054h",
       "next_build": "23F5054h",
       "next_version": "26.5",
@@ -769,7 +769,7 @@
       "report": "iOS/26_5_23F5043k_vs_26_5_23F5054h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_5_23F5043g__vs_26_5_23F5043k",
       "next_build": "23F5043k",
       "next_version": "26.5",
@@ -781,7 +781,7 @@
       "report": "iOS/26_5_23F5043g__vs_26_5_23F5043k/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E246__vs_26_5_23F5043g",
       "next_build": "23F5043g",
       "next_version": "26.5",
@@ -793,7 +793,7 @@
       "report": "iOS/26_4_23E246__vs_26_5_23F5043g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_1_23E254_vs_26_4_2_23E261",
       "next_build": "23E261",
       "next_version": "26.4.2",
@@ -805,7 +805,7 @@
       "report": "iOS/26_4_1_23E254_vs_26_4_2_23E261/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E246_vs_26_4_1_23E254",
       "next_build": "23E254",
       "next_version": "26.4.1",
@@ -817,7 +817,7 @@
       "report": "iOS/26_4_23E246_vs_26_4_1_23E254/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E244__vs_26_4_23E246",
       "next_build": "23E246",
       "next_version": "26.4",
@@ -829,7 +829,7 @@
       "report": "iOS/26_4_23E244__vs_26_4_23E246/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E5234a__vs_26_4_23E244",
       "next_build": "23E244",
       "next_version": "26.4",
@@ -841,7 +841,7 @@
       "report": "iOS/26_4_23E5234a__vs_26_4_23E244/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E5223k__vs_26_4_23E5234a",
       "next_build": "23E5234a",
       "next_version": "26.4",
@@ -853,7 +853,7 @@
       "report": "iOS/26_4_23E5223k__vs_26_4_23E5234a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E5223f__vs_26_4_23E5223k",
       "next_build": "23E5223k",
       "next_version": "26.4",
@@ -865,7 +865,7 @@
       "report": "iOS/26_4_23E5223f__vs_26_4_23E5223k/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E5218e__vs_26_4_23E5223f",
       "next_build": "23E5223f",
       "next_version": "26.4",
@@ -877,7 +877,7 @@
       "report": "iOS/26_4_23E5218e__vs_26_4_23E5223f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_4_23E5207q__vs_26_4_23E5218e",
       "next_build": "23E5218e",
       "next_version": "26.4",
@@ -889,7 +889,7 @@
       "report": "iOS/26_4_23E5207q__vs_26_4_23E5218e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D127__vs_26_4_23E5207q",
       "next_build": "23E5207q",
       "next_version": "26.4",
@@ -901,7 +901,7 @@
       "report": "iOS/26_3_23D127__vs_26_4_23E5207q/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D127__vs_26_3_1_23D8133",
       "next_build": "23D8133",
       "next_version": "26.3.1",
@@ -913,7 +913,7 @@
       "report": "iOS/26_3_23D127__vs_26_3_1_23D8133/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D125__vs_26_3_23D127",
       "next_build": "23D127",
       "next_version": "26.3",
@@ -925,7 +925,7 @@
       "report": "iOS/26_3_23D125__vs_26_3_23D127/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D5114d__vs_26_3_23D125",
       "next_build": "23D125",
       "next_version": "26.3",
@@ -937,7 +937,7 @@
       "report": "iOS/26_3_23D5114d__vs_26_3_23D125/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D5103d__vs_26_3_23D5114d",
       "next_build": "23D5114d",
       "next_version": "26.3",
@@ -949,7 +949,7 @@
       "report": "iOS/26_3_23D5103d__vs_26_3_23D5114d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_3_23D5089e__vs_26_3_23D5103d",
       "next_build": "23D5103d",
       "next_version": "26.3",
@@ -961,7 +961,7 @@
       "report": "iOS/26_3_23D5089e__vs_26_3_23D5103d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C55__vs_26_3_23D5089e",
       "next_build": "23D5089e",
       "next_version": "26.3",
@@ -973,7 +973,7 @@
       "report": "iOS/26_2_23C55__vs_26_3_23D5089e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C55__vs_26_2_1_23C71",
       "next_build": "23C71",
       "next_version": "26.2.1",
@@ -985,7 +985,7 @@
       "report": "iOS/26_2_23C55__vs_26_2_1_23C71/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C54__vs_26_2_23C55",
       "next_build": "23C55",
       "next_version": "26.2",
@@ -997,7 +997,7 @@
       "report": "iOS/26_2_23C54__vs_26_2_23C55/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C52__vs_26_2_23C54",
       "next_build": "23C54",
       "next_version": "26.2",
@@ -1009,7 +1009,7 @@
       "report": "iOS/26_2_23C52__vs_26_2_23C54/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C5044b__vs_26_2_23C52",
       "next_build": "23C52",
       "next_version": "26.2",
@@ -1021,7 +1021,7 @@
       "report": "iOS/26_2_23C5044b__vs_26_2_23C52/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C5033h__vs_26_2_23C5044b",
       "next_build": "23C5044b",
       "next_version": "26.2",
@@ -1033,7 +1033,7 @@
       "report": "iOS/26_2_23C5033h__vs_26_2_23C5044b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_2_23C5027f__vs_26_2_23C5033h",
       "next_build": "23C5033h",
       "next_version": "26.2",
@@ -1045,7 +1045,7 @@
       "report": "iOS/26_2_23C5027f__vs_26_2_23C5033h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B85__vs_26_2_23C5027f",
       "next_build": "23C5027f",
       "next_version": "26.2",
@@ -1057,7 +1057,7 @@
       "report": "iOS/26_1_23B85__vs_26_2_23C5027f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B82__vs_26_1_23B85",
       "next_build": "23B85",
       "next_version": "26.1",
@@ -1069,7 +1069,7 @@
       "report": "iOS/26_1_23B82__vs_26_1_23B85/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B5073a__vs_26_1_23B82",
       "next_build": "23B82",
       "next_version": "26.1",
@@ -1081,7 +1081,7 @@
       "report": "iOS/26_1_23B5073a__vs_26_1_23B82/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B5064e__vs_26_1_23B5073a",
       "next_build": "23B5073a",
       "next_version": "26.1",
@@ -1093,7 +1093,7 @@
       "report": "iOS/26_1_23B5064e__vs_26_1_23B5073a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B5059e__vs_26_1_23B5064e",
       "next_build": "23B5064e",
       "next_version": "26.1",
@@ -1105,7 +1105,7 @@
       "report": "iOS/26_1_23B5059e__vs_26_1_23B5064e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_1_23B5044l__vs_26_1_23B5059e",
       "next_build": "23B5059e",
       "next_version": "26.1",
@@ -1117,7 +1117,7 @@
       "report": "iOS/26_1_23B5044l__vs_26_1_23B5059e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A345__vs_26_1_23B5044l",
       "next_build": "23B5044l",
       "next_version": "26.1",
@@ -1129,7 +1129,7 @@
       "report": "iOS/26_0_23A345__vs_26_1_23B5044l/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A345__vs_26_0_1_23A355",
       "next_build": "23A355",
       "next_version": "26.0.1",
@@ -1141,7 +1141,7 @@
       "report": "iOS/26_0_23A345__vs_26_0_1_23A355/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A341__vs_26_0_23A345",
       "next_build": "23A345",
       "next_version": "26.0",
@@ -1153,7 +1153,7 @@
       "report": "iOS/26_0_23A341__vs_26_0_23A345/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A340__vs_26_0_23A341",
       "next_build": "23A341",
       "next_version": "26.0",
@@ -1165,7 +1165,7 @@
       "report": "iOS/26_0_23A340__vs_26_0_23A341/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5336a__vs_26_0_23A340",
       "next_build": "23A340",
       "next_version": "26.0",
@@ -1177,7 +1177,7 @@
       "report": "iOS/26_0_23A5336a__vs_26_0_23A340/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5326a__vs_26_0_23A340",
       "next_build": "23A340",
       "next_version": "26.0",
@@ -1189,7 +1189,7 @@
       "report": "iOS/26_0_23A5326a__vs_26_0_23A340/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5330a__vs_26_0_23A5336a",
       "next_build": "23A5336a",
       "next_version": "26.0",
@@ -1201,7 +1201,7 @@
       "report": "iOS/26_0_23A5330a__vs_26_0_23A5336a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5326a__vs_26_0_23A5330a",
       "next_build": "23A5330a",
       "next_version": "26.0",
@@ -1213,7 +1213,7 @@
       "report": "iOS/26_0_23A5326a__vs_26_0_23A5330a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5318c__vs_26_0_23A5326a",
       "next_build": "23A5326a",
       "next_version": "26.0",
@@ -1225,7 +1225,7 @@
       "report": "iOS/26_0_23A5318c__vs_26_0_23A5326a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5308g__vs_26_0_23A5318c",
       "next_build": "23A5318c",
       "next_version": "26.0",
@@ -1237,7 +1237,7 @@
       "report": "iOS/26_0_23A5308g__vs_26_0_23A5318c/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5297i__vs_26_0_23A5308g",
       "next_build": "23A5308g",
       "next_version": "26.0",
@@ -1249,7 +1249,7 @@
       "report": "iOS/26_0_23A5297i__vs_26_0_23A5308g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5287g__vs_26_0_23A5297i",
       "next_build": "23A5297i",
       "next_version": "26.0",
@@ -1261,7 +1261,7 @@
       "report": "iOS/26_0_23A5287g__vs_26_0_23A5297i/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5276f__vs_26_0_23A5287g",
       "next_build": "23A5287g",
       "next_version": "26.0",
@@ -1273,7 +1273,7 @@
       "report": "iOS/26_0_23A5276f__vs_26_0_23A5287g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5260u__vs_26_0_23A5276f",
       "next_build": "23A5276f",
       "next_version": "26.0",
@@ -1285,7 +1285,7 @@
       "report": "iOS/26_0_23A5260u__vs_26_0_23A5276f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/26_0_23A5260n__vs_26_0_23A5260u",
       "next_build": "23A5260u",
       "next_version": "26.0",
@@ -1297,7 +1297,7 @@
       "report": "iOS/26_0_23A5260n__vs_26_0_23A5260u/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F76__vs_26_0_23A5260n",
       "next_build": "23A5260n",
       "next_version": "26.0",
@@ -1309,7 +1309,7 @@
       "report": "iOS/18_5_22F76__vs_26_0_23A5260n/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_7_7_22H333__vs_18_7_7_22H340",
       "next_build": "22H340",
       "next_version": "18.7.7",
@@ -1321,7 +1321,7 @@
       "report": "iOS/18_7_7_22H333__vs_18_7_7_22H340/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_7_6_22H320__vs_18_7_7_22H340",
       "next_build": "22H340",
       "next_version": "18.7.7",
@@ -1333,7 +1333,7 @@
       "report": "iOS/18_7_6_22H320__vs_18_7_7_22H340/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_7_2_22H124__vs_18_7_3_22H217",
       "next_build": "22H217",
       "next_version": "18.7.3",
@@ -1345,7 +1345,7 @@
       "report": "iOS/18_7_2_22H124__vs_18_7_3_22H217/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_7_1_22H31__vs_18_7_2_22H124",
       "next_build": "22H124",
       "next_version": "18.7.2",
@@ -1357,7 +1357,7 @@
       "report": "iOS/18_7_1_22H31__vs_18_7_2_22H124/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_1_22G90__vs_18_6_2_22G100",
       "next_build": "22G100",
       "next_version": "18.6.2",
@@ -1369,7 +1369,7 @@
       "report": "iOS/18_6_1_22G90__vs_18_6_2_22G100/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_22G86__vs_18_6_1_22G90",
       "next_build": "22G90",
       "next_version": "18.6.1",
@@ -1381,7 +1381,7 @@
       "report": "iOS/18_6_22G86__vs_18_6_1_22G90/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_22G84__vs_18_6_22G86",
       "next_build": "22G86",
       "next_version": "18.6",
@@ -1393,7 +1393,7 @@
       "report": "iOS/18_6_22G84__vs_18_6_22G86/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_22G5073b__vs_18_6_22G84",
       "next_build": "22G84",
       "next_version": "18.6",
@@ -1405,7 +1405,7 @@
       "report": "iOS/18_6_22G5073b__vs_18_6_22G84/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_22G5064d__vs_18_6_22G5073b",
       "next_build": "22G5073b",
       "next_version": "18.6",
@@ -1417,7 +1417,7 @@
       "report": "iOS/18_6_22G5064d__vs_18_6_22G5073b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_6_22G5054d__vs_18_6_22G5064d",
       "next_build": "22G5064d",
       "next_version": "18.6",
@@ -1429,7 +1429,7 @@
       "report": "iOS/18_6_22G5054d__vs_18_6_22G5064d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F76__vs_18_6_22G5054d",
       "next_build": "22G5054d",
       "next_version": "18.6",
@@ -1441,7 +1441,7 @@
       "report": "iOS/18_5_22F76__vs_18_6_22G5054d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F75__vs_18_5_22F76",
       "next_build": "22F76",
       "next_version": "18.5",
@@ -1453,7 +1453,7 @@
       "report": "iOS/18_5_22F75__vs_18_5_22F76/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F5068a__vs_18_5_22F75",
       "next_build": "22F75",
       "next_version": "18.5",
@@ -1465,7 +1465,7 @@
       "report": "iOS/18_5_22F5068a__vs_18_5_22F75/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F5053j__vs_18_5_22F5068a",
       "next_build": "22F5068a",
       "next_version": "18.5",
@@ -1477,7 +1477,7 @@
       "report": "iOS/18_5_22F5053j__vs_18_5_22F5068a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F5053f__vs_18_5_22F5053j",
       "next_build": "22F5053j",
       "next_version": "18.5",
@@ -1489,7 +1489,7 @@
       "report": "iOS/18_5_22F5053f__vs_18_5_22F5053j/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_5_22F5042g__vs_18_5_22F5053f",
       "next_build": "22F5053f",
       "next_version": "18.5",
@@ -1501,7 +1501,7 @@
       "report": "iOS/18_5_22F5042g__vs_18_5_22F5053f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E240__vs_18_5_22F5042g",
       "next_build": "22F5042g",
       "next_version": "18.5",
@@ -1513,7 +1513,7 @@
       "report": "iOS/18_4_22E240__vs_18_5_22F5042g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E240__vs_18_4_1_22E252",
       "next_build": "22E252",
       "next_version": "18.4.1",
@@ -1525,7 +1525,7 @@
       "report": "iOS/18_4_22E240__vs_18_4_1_22E252/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E239__vs_18_4_22E240",
       "next_build": "22E240",
       "next_version": "18.4",
@@ -1537,7 +1537,7 @@
       "report": "iOS/18_4_22E239__vs_18_4_22E240/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E5232a__vs_18_4_22E239",
       "next_build": "22E239",
       "next_version": "18.4",
@@ -1549,7 +1549,7 @@
       "report": "iOS/18_4_22E5232a__vs_18_4_22E239/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E5222f__vs_18_4_22E5232a",
       "next_build": "22E5232a",
       "next_version": "18.4",
@@ -1573,7 +1573,7 @@
       "report": "iOS/iPhone17_5/18_4_22E5216h__vs_18_4_22E5222f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E5216h__vs_18_4_22E5222f",
       "next_build": "22E5222f",
       "next_version": "18.4",
@@ -1585,7 +1585,7 @@
       "report": "iOS/18_4_22E5216h__vs_18_4_22E5222f/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_4_22E5200s__vs_18_4_22E5216h",
       "next_build": "22E5216h",
       "next_version": "18.4",
@@ -1597,7 +1597,7 @@
       "report": "iOS/18_4_22E5200s__vs_18_4_22E5216h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_1_22D8075__vs_18_4_22E5216h",
       "next_build": "22E5216h",
       "next_version": "18.4",
@@ -1609,7 +1609,7 @@
       "report": "iOS/18_3_1_22D8075__vs_18_4_22E5216h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_1_22D72__vs_18_4_22E5200s",
       "next_build": "22E5200s",
       "next_version": "18.4",
@@ -1621,7 +1621,7 @@
       "report": "iOS/18_3_1_22D72__vs_18_4_22E5200s/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_1_22D72__vs_18_3_2_22D82",
       "next_build": "22D82",
       "next_version": "18.3.2",
@@ -1633,7 +1633,7 @@
       "report": "iOS/18_3_1_22D72__vs_18_3_2_22D82/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D63__vs_18_3_1_22D72",
       "next_build": "22D72",
       "next_version": "18.3.1",
@@ -1645,7 +1645,7 @@
       "report": "iOS/18_3_22D63__vs_18_3_1_22D72/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D63__vs_18_3_22D64",
       "next_build": "22D64",
       "next_version": "18.3",
@@ -1657,7 +1657,7 @@
       "report": "iOS/18_3_22D63__vs_18_3_22D64/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D60__vs_18_3_22D63",
       "next_build": "22D63",
       "next_version": "18.3",
@@ -1669,7 +1669,7 @@
       "report": "iOS/18_3_22D60__vs_18_3_22D63/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D5055b__vs_18_3_22D60",
       "next_build": "22D60",
       "next_version": "18.3",
@@ -1681,7 +1681,7 @@
       "report": "iOS/18_3_22D5055b__vs_18_3_22D60/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D5040d__vs_18_3_22D5055b",
       "next_build": "22D5055b",
       "next_version": "18.3",
@@ -1693,7 +1693,7 @@
       "report": "iOS/18_3_22D5040d__vs_18_3_22D5055b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_3_22D5034e__vs_18_3_22D5040d",
       "next_build": "22D5040d",
       "next_version": "18.3",
@@ -1705,7 +1705,7 @@
       "report": "iOS/18_3_22D5034e__vs_18_3_22D5040d/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C152__vs_18_3_22D5034e",
       "next_build": "22D5034e",
       "next_version": "18.3",
@@ -1717,7 +1717,7 @@
       "report": "iOS/18_2_22C152__vs_18_3_22D5034e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C152__vs_18_2_1_22C161",
       "next_build": "22C161",
       "next_version": "18.2.1",
@@ -1729,7 +1729,7 @@
       "report": "iOS/18_2_22C152__vs_18_2_1_22C161/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C151__vs_18_2_22C152",
       "next_build": "22C152",
       "next_version": "18.2",
@@ -1741,7 +1741,7 @@
       "report": "iOS/18_2_22C151__vs_18_2_22C152/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C150__vs_18_2_22C151",
       "next_build": "22C151",
       "next_version": "18.2",
@@ -1753,7 +1753,7 @@
       "report": "iOS/18_2_22C150__vs_18_2_22C151/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C5142a__vs_18_2_22C150",
       "next_build": "22C150",
       "next_version": "18.2",
@@ -1765,7 +1765,7 @@
       "report": "iOS/18_2_22C5142a__vs_18_2_22C150/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C5131e__vs_18_2_22C5142a",
       "next_build": "22C5142a",
       "next_version": "18.2",
@@ -1777,7 +1777,7 @@
       "report": "iOS/18_2_22C5131e__vs_18_2_22C5142a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C5125e__vs_18_2_22C5131e",
       "next_build": "22C5131e",
       "next_version": "18.2",
@@ -1789,7 +1789,7 @@
       "report": "iOS/18_2_22C5125e__vs_18_2_22C5131e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_2_22C5109p__vs_18_2_22C5125e",
       "next_build": "22C5125e",
       "next_version": "18.2",
@@ -1801,7 +1801,7 @@
       "report": "iOS/18_2_22C5109p__vs_18_2_22C5125e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B82__vs_18_2_22C5109p",
       "next_build": "22C5109p",
       "next_version": "18.2",
@@ -1813,7 +1813,7 @@
       "report": "iOS/18_1_22B82__vs_18_2_22C5109p/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B82__vs_18_1_1_22B91",
       "next_build": "22B91",
       "next_version": "18.1.1",
@@ -1825,7 +1825,7 @@
       "report": "iOS/18_1_22B82__vs_18_1_1_22B91/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5075a__vs_18_1_22B82",
       "next_build": "22B82",
       "next_version": "18.1",
@@ -1837,7 +1837,7 @@
       "report": "iOS/18_1_22B5075a__vs_18_1_22B82/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5069a__vs_18_1_22B5075a",
       "next_build": "22B5075a",
       "next_version": "18.1",
@@ -1849,7 +1849,7 @@
       "report": "iOS/18_1_22B5069a__vs_18_1_22B5075a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5054e__vs_18_1_22B5069a",
       "next_build": "22B5069a",
       "next_version": "18.1",
@@ -1861,7 +1861,7 @@
       "report": "iOS/18_1_22B5054e__vs_18_1_22B5069a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5045h__vs_18_1_22B5054e",
       "next_build": "22B5054e",
       "next_version": "18.1",
@@ -1873,7 +1873,7 @@
       "report": "iOS/18_1_22B5045h__vs_18_1_22B5054e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5045g__vs_18_1_22B5045h",
       "next_build": "22B5045h",
       "next_version": "18.1",
@@ -1885,7 +1885,7 @@
       "report": "iOS/18_1_22B5045g__vs_18_1_22B5045h/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5034e__vs_18_1_22B5045g",
       "next_build": "22B5045g",
       "next_version": "18.1",
@@ -1897,7 +1897,7 @@
       "report": "iOS/18_1_22B5034e__vs_18_1_22B5045g/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5023e__vs_18_1_22B5034e",
       "next_build": "22B5034e",
       "next_version": "18.1",
@@ -1909,7 +1909,7 @@
       "report": "iOS/18_1_22B5023e__vs_18_1_22B5034e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_1_22B5007p__vs_18_1_22B5023e",
       "next_build": "22B5023e",
       "next_version": "18.1",
@@ -1921,7 +1921,7 @@
       "report": "iOS/18_1_22B5007p__vs_18_1_22B5023e/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5316k__vs_18_1_22B5007p",
       "next_build": "22B5007p",
       "next_version": "18.1",
@@ -1933,7 +1933,7 @@
       "report": "iOS/18_0_22A5316k__vs_18_1_22B5007p"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A3354__vs_18_0_1_22A3370",
       "next_build": "22A3370",
       "next_version": "18.0.1",
@@ -1945,7 +1945,7 @@
       "report": "iOS/18_0_22A3354__vs_18_0_1_22A3370/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5350a__vs_18_0_22A3354",
       "next_build": "22A3354",
       "next_version": "18.0",
@@ -1957,7 +1957,7 @@
       "report": "iOS/18_0_22A5350a__vs_18_0_22A3354/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5346a__vs_18_0_22A5350a",
       "next_build": "22A5350a",
       "next_version": "18.0",
@@ -1969,7 +1969,7 @@
       "report": "iOS/18_0_22A5346a__vs_18_0_22A5350a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5338b__vs_18_0_22A5346a",
       "next_build": "22A5346a",
       "next_version": "18.0",
@@ -1981,7 +1981,7 @@
       "report": "iOS/18_0_22A5338b__vs_18_0_22A5346a/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5326f__vs_18_0_22A5338b",
       "next_build": "22A5338b",
       "next_version": "18.0",
@@ -1993,7 +1993,7 @@
       "report": "iOS/18_0_22A5326f__vs_18_0_22A5338b/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5316k__vs_18_0_22A5326f",
       "next_build": "22A5326f",
       "next_version": "18.0",
@@ -2005,7 +2005,7 @@
       "report": "iOS/18_0_22A5316k__vs_18_0_22A5326f"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5307i__vs_18_0_22A5316j",
       "next_build": "22A5316j",
       "next_version": "18.0",
@@ -2017,7 +2017,7 @@
       "report": "iOS/18_0_22A5307i__vs_18_0_22A5316j"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5307f__vs_18_0_22A5307i",
       "next_build": "22A5307i",
       "next_version": "18.0",
@@ -2029,7 +2029,7 @@
       "report": "iOS/18_0_22A5307f__vs_18_0_22A5307i"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5297f__vs_18_0_22A5307f",
       "next_build": "22A5307f",
       "next_version": "18.0",
@@ -2041,7 +2041,7 @@
       "report": "iOS/18_0_22A5297f__vs_18_0_22A5307f"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/18_0_22A5282m__vs_18_0_22A5297f",
       "next_build": "22A5297f",
       "next_version": "18.0",
@@ -2053,7 +2053,7 @@
       "report": "iOS/18_0_22A5282m__vs_18_0_22A5297f"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_5_1_21F90__vs_18_0_22A5282m",
       "next_build": "22A5282m",
       "next_version": "18.0",
@@ -2065,7 +2065,7 @@
       "report": "iOS/17_5_1_21F90__vs_18_0_22A5282m"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_7_7_21H433__vs_17_7_8_21H440",
       "next_build": "21H440",
       "next_version": "17.7.8",
@@ -2077,7 +2077,7 @@
       "report": "iOS/17_7_7_21H433__vs_17_7_8_21H440/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_7_5_21H420__vs_17_7_6_21H423",
       "next_build": "21H423",
       "next_version": "17.7.6",
@@ -2089,7 +2089,7 @@
       "report": "iOS/17_7_5_21H420__vs_17_7_6_21H423/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_1_21G101__vs_17_7_21H16",
       "next_build": "21H16",
       "next_version": "17.7",
@@ -2101,7 +2101,7 @@
       "report": "iOS/17_6_1_21G101__vs_17_7_21H16/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_1_21G93__vs_17_6_1_21G101",
       "next_build": "21G101",
       "next_version": "17.6.1",
@@ -2113,7 +2113,7 @@
       "report": "iOS/17_6_1_21G93__vs_17_6_1_21G101/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_21G79__vs_17_6_1_21G93",
       "next_build": "21G93",
       "next_version": "17.6.1",
@@ -2125,7 +2125,7 @@
       "report": "iOS/17_6_21G79__vs_17_6_1_21G93/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_21G5075a__vs_17_6_21G79",
       "next_build": "21G79",
       "next_version": "17.6",
@@ -2137,7 +2137,7 @@
       "report": "iOS/17_6_21G5075a__vs_17_6_21G79"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_21G5066d__vs_17_6_21G5075a",
       "next_build": "21G5075a",
       "next_version": "17.6",
@@ -2149,7 +2149,7 @@
       "report": "iOS/17_6_21G5066d__vs_17_6_21G5075a"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_21G5061c__vs_17_6_21G5066d",
       "next_build": "21G5066d",
       "next_version": "17.6",
@@ -2161,7 +2161,7 @@
       "report": "iOS/17_6_21G5061c__vs_17_6_21G5066d"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/17_6_21G5052e__vs_17_6_21G5061c",
       "next_build": "21G5061c",
       "next_version": "17.6",
@@ -2173,7 +2173,7 @@
       "report": "iOS/17_6_21G5052e__vs_17_6_21G5061c"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/16_7_14_20H370__vs_16_7_15_20H380",
       "next_build": "20H380",
       "next_version": "16.7.15",
@@ -2185,7 +2185,7 @@
       "report": "iOS/16_7_14_20H370__vs_16_7_15_20H380/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/16_7_13_20H365__vs_16_7_14_20H370",
       "next_build": "20H370",
       "next_version": "16.7.14",
@@ -2197,7 +2197,7 @@
       "report": "iOS/16_7_13_20H365__vs_16_7_14_20H370/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/15_8_6_19H402__vs_15_8_7_19H411",
       "next_build": "19H411",
       "next_version": "15.8.7",
@@ -2209,7 +2209,7 @@
       "report": "iOS/15_8_6_19H402__vs_15_8_7_19H411/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/12_5_7_16H81__vs_12_5_8_16H88",
       "next_build": "16H88",
       "next_version": "12.5.8",
@@ -2221,7 +2221,7 @@
       "report": "iOS/12_5_7_16H81__vs_12_5_8_16H88/README.md"
     },
     {
-      "device": "iPhone18,1",
+      "device": "Legacy",
       "id": "iOS/23D8133__iPhone17,1__vs_23D771330a__iPhone17,1",
       "next_build": "iPhone17,1",
       "next_version": "23D771330a",
@@ -2417,5 +2417,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:00:11Z"
+  "updated_at": "2026-12-05T11:04:05Z"
 }
