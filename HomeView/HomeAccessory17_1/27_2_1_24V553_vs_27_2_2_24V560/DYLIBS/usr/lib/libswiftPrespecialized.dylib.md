@@ -1,0 +1,68 @@
+## libswiftPrespecialized.dylib
+
+> `/usr/lib/libswiftPrespecialized.dylib`
+
+```diff
+
+   __TEXT.__text: 0x0
+   __TEXT.__cstring: 0x3b
+   __TEXT.__lldb_no_nlist: 0x0
+-  __DATA_CONST.__const: 0x32f740
++  __DATA_CONST.__const: 0x32f748
+   __DATA_CONST.__ptrhashtab: 0x4310
+   __DATA_CONST.__ptrhashtabkey: 0x6d30
+   __AUTH_CONST.__const: 0xa270
+   __AUTH.__data: 0x2ba40
+   - /usr/lib/libSystem.B.dylib
+   Functions: 0
+-  Symbols:   122377
++  Symbols:   122378
+   CStrings:  6
+ 
+Symbols:
++ _$s30IntelligenceFlowPlannerSupport25ToolRetrievalModelReleaseOMn
++ _$s9JetEngine15PipelineTaskBox19_SGMBSynthetic29404LLCy10Foundation3URLVG
++ _$s9JetEngine15PipelineTaskBox19_SGMBSynthetic29404LLCyAA08InMemoryA10PackLoaderVG
++ _$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCySayAA9StatePathVys11AnyHashableVGGG
++ _$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCySbG
++ _$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCys11AnyHashableVG
++ _$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCyytG
++ _$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySSG
++ _$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySayypGG
++ _$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySbG
++ _$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySdG
++ _$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySiG
++ __metadataMapKey_$s9JetEngine15PipelineTaskBox19_SGMBSynthetic29404LLCy10Foundation3URLVG
++ __metadataMapKey_$s9JetEngine15PipelineTaskBox19_SGMBSynthetic29404LLCyAA08InMemoryA10PackLoaderVG
++ __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCySayAA9StatePathVys11AnyHashableVGGG
++ __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCySbG
++ __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCys11AnyHashableVG
++ __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic29328LLCyytG
++ __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySSG
++ __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySayypGG
++ __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySbG
++ __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySdG
++ __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic29432LLCySiG
+- _$s9JetEngine15PipelineTaskBox19_SGMBSynthetic34102LLCy10Foundation3URLVG
+- _$s9JetEngine15PipelineTaskBox19_SGMBSynthetic34102LLCyAA08InMemoryA10PackLoaderVG
+- _$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCySayAA9StatePathVys11AnyHashableVGGG
+- _$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCySbG
+- _$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCys11AnyHashableVG
+- _$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCyytG
+- _$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySSG
+- _$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySayypGG
+- _$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySbG
+- _$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySdG
+- _$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySiG
+- __metadataMapKey_$s9JetEngine15PipelineTaskBox19_SGMBSynthetic34102LLCy10Foundation3URLVG
+- __metadataMapKey_$s9JetEngine15PipelineTaskBox19_SGMBSynthetic34102LLCyAA08InMemoryA10PackLoaderVG
+- __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCySayAA9StatePathVys11AnyHashableVGGG
+- __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCySbG
+- __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCys11AnyHashableVG
+- __metadataMapKey_$s9JetEngine16EventObserverBox19_SGMBSynthetic34026LLCyytG
+- __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySSG
+- __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySayypGG
+- __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySbG
+- __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySdG
+- __metadataMapKey_$s9JetEngine8ValueBox19_SGMBSynthetic34130LLCySiG
+```
