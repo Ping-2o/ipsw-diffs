@@ -1,0 +1,53 @@
+## PolarisExclaveSupport
+
+> `/System/Library/PrivateFrameworks/PolarisExclaveSupport.framework/PolarisExclaveSupport`
+
+```diff
+
+ 256.40.2.0.0
+-  __TEXT.__text: 0xb92b0
++  __TEXT.__text: 0xb9400
+   __TEXT.__const: 0x60f0
+   __TEXT.__constg_swiftt: 0x2580
+   __TEXT.__swift5_typeref: 0x2410
+
+   __DATA_CONST.__got: 0x0
+   __AUTH_CONST.__const: 0x3008
+   __AUTH_CONST.__objc_const: 0x36e0
+-  __AUTH_CONST.__auth_got: 0x1050
++  __AUTH_CONST.__auth_got: 0x1058
+   __DATA.__data: 0xec0
+   __DATA.__bss: 0x75a0
+   __DATA.__common: 0x18
+
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   Functions: 2688
+-  Symbols:   7584
++  Symbols:   7585
+   CStrings:  382
+ 
+Symbols:
++ _$s9Tightbeam0A15DecoderProtocolPAARi_zrlE16decodeArrayCount2ofs6UInt64Vqd__m_tlF
+Functions:
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD14ResourceSampleVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 288 -> 304
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD14ResourceSampleVAIm_tSo10tb_error_taYKF : 264 -> 284
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD8ResourceVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 500 -> 520
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD8ResourceVAIm_tSo10tb_error_taYKF : 308 -> 328
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD13ResourceArrayVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 272 -> 288
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD13ResourceArrayVAIm_tSo10tb_error_taYKF : 280 -> 300
+~ _$s21PolarisExclaveSupport25ExResourceArrayBufferSizeV4fromACxz_tSo10tb_error_taYKc9Tightbeam0L15DecoderProtocolRzRi_zlufC : 64 -> 72
+~ _$s21PolarisExclaveSupport27ExSerializedReaderDataArrayV4fromACxz_tSo10tb_error_taYKc9Tightbeam0L15DecoderProtocolRzRi_zlufCTm : 120 -> 124
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD19SerializedGraphDataVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 692 -> 728
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD19SerializedGraphDataVAIm_tSo10tb_error_taYKF : 632 -> 668
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD24SerializedGraphDataArrayVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 588 -> 604
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD24SerializedGraphDataArrayVAIm_tSo10tb_error_taYKF : 576 -> 596
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD25SerializedWriterDataArrayVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5 : 348 -> 364
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD25SerializedWriterDataArrayVAIm_tSo10tb_error_taYKF : 324 -> 344
+~ _$s21PolarisExclaveSupport27ExSerializedReaderDataArrayV4fromACxz_tSo10tb_error_taYKc9Tightbeam0L15DecoderProtocolRzRi_zlufC : 64 -> 72
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD23ResourceArrayBufferSizeVAIm_tSo10tb_error_taYKFAA0aB0V_Ttg5Tm : 308 -> 324
+~ _$s9Tightbeam0A15DecoderProtocolP21PolarisExclaveSupportRi_zrlE6decode33_E9F39956DA6C77A862F4C3FF605173E8LL2asAD02ExD23ResourceArrayBufferSizeVAIm_tSo10tb_error_taYKFTm : 300 -> 312
+~ _$s21PolarisExclaveSupport02ExA23ResourceArrayBufferSizeV15unsafeUnmarshal4fromACSrys5UInt8VG_tSo10tb_error_taYKFZAC9Tightbeam0O7MessageVnAJYKXEfU_ : 44 -> 52
+~ _$s21PolarisExclaveSupport02ExA25SerializedReaderDataArrayV15unsafeUnmarshal4fromACSrys5UInt8VG_tSo10tb_error_taYKFZAC9Tightbeam0O7MessageVnAJYKXEfU_Tm : 280 -> 296
+~ _$s21PolarisExclaveSupport02ExA25SerializedReaderDataArrayV15unsafeUnmarshal4fromACSrys5UInt8VG_tSo10tb_error_taYKFZAC9Tightbeam0O7MessageVnAJYKXEfU_ : 44 -> 52
+```

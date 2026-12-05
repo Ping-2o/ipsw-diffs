@@ -1,0 +1,7 @@
+## deflicker-binary-applegpu_g14g.metallib
+
+> `/System/Library/SubFrameworks/ARKitCore.framework/deflicker-binary-applegpu_g14g.metallib`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__metallib`
