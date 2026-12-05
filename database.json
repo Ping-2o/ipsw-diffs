@@ -2366,7 +2366,7 @@
     },
     "tvOS": {
       "baselines": {},
-      "default_device": "AppleTV14,1",
+      "default_device": "AppleTV5,3",
       "description": "Apple TV firmware"
     },
     "visionOS": {
@@ -2397,5 +2397,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:49:46Z"
+  "updated_at": "2026-12-05T10:52:18Z"
 }
