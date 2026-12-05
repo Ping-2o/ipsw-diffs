@@ -1,10 +1,13 @@
 name: Diff
 
 # Fork of blacktop/ipsw-diffs. Same pipeline as upstream (download IPSW pair,
-# diff with ipsw, commit the result), with two changes:
-#   * the iOS device list is a dispatch input, so any devices can be diffed;
-#   * each device diffs into its own iOS/<device>/ root and its own .cache file,
-#     so several devices can run in one dispatch without colliding.
+# diff with ipsw, commit the result), extended to all Apple OSes:
+#   * `os` supports `all` or any individual Apple OS (iOS, iPadOS, macOS,
+#     watchOS, tvOS, visionOS, audioOS, bridgeOS, HomeView);
+#   * `devices` accepts space-separated device IDs (or falls back to each OS's
+#     default device when left empty);
+#   * each leg diffs into <OS>/<device>/ and its own .cache/<OS>-<device>.json
+#     so multiple OSes and devices run in parallel without colliding.
 # Manual overrides (prev_build/next_build) still skip the AppleDB baseline and
 # never advance the cache.
 on:
@@ -15,16 +18,23 @@ on:
       os:
         description: 'OS to diff'
         required: false
-        default: iOS
+        default: all
         type: choice
         options:
-          - both
-          - macOS
+          - all
           - iOS
+          - iPadOS
+          - macOS
+          - watchOS
+          - tvOS
+          - visionOS
+          - audioOS
+          - bridgeOS
+          - HomeView
       devices:
-        description: 'iOS devices, space separated (e.g. "iPhone17,5 iPhone18,1")'
+        description: 'Space-separated device IDs (leave empty for per-OS defaults, e.g. "iPhone17,5 HomeAccessory17,1")'
         required: false
-        default: 'iPhone18,1'
+        default: ''
         type: string
       prev_build:
         description: 'Previous build (manual override; requires next_build)'
@@ -39,17 +49,16 @@ on:
 # can commit and push new diffs.
 permissions: {}
 
-# Serialize runs so overlapping crons never race on the push. Never cancel a
-# run mid-diff: an interrupted diff leaves a partial directory.
+# Serialize runs so overlapping dispatches never race on the push. Never cancel
+# a run mid-diff: an interrupted diff leaves a partial directory.
 concurrency:
   group: auto-diff
   cancel-in-progress: false
 
 jobs:
-  # Build the matrix from the dispatch inputs. Device ids contain a comma
-  # ("iPhone17,5"), so the device list is whitespace-separated and each iOS leg
-  # gets its own output root (iOS/<device>) — otherwise two devices would write
-  # the same version-named diff directory and collide on push.
+  # Build the matrix from the dispatch inputs. Device IDs contain a comma
+  # ("iPhone17,5"), so the device list is whitespace-separated and each leg
+  # gets its own output root (<OS>/<device>) to avoid collisions on push.
   prepare:
     runs-on: ubuntu-latest
     outputs:
@@ -61,21 +70,92 @@ jobs:
           DEVICES: ${{ github.event.inputs.devices }}
         run: |
           set -euo pipefail
-          os="${REQUESTED_OS:-iOS}"
-          devices="${DEVICES:-iPhone18,1}"
+          os="${REQUESTED_OS:-all}"
+          devices="${DEVICES:-}"
+
+          default_devices_for_os() {
+            case "$1" in
+              iOS)      echo "iPhone18,1" ;;
+              iPadOS)   echo "iPad16,6" ;;
+              macOS)    echo "Mac17,6" ;;
+              watchOS)  echo "Watch7,11" ;;
+              tvOS)     echo "AppleTV14,1" ;;
+              visionOS) echo "RealityDevice14,1" ;;
+              audioOS)  echo "AudioAccessory6,1" ;;
+              bridgeOS) echo "iBridge2,1" ;;
+              HomeView) echo "HomeAccessory17,1" ;;
+              *)        echo "" ;;
+            esac
+          }
+
+          os_for_device() {
+            case "$1" in
+              iPhone*|iPod*)          echo "iOS" ;;
+              iPad*)                  echo "iPadOS" ;;
+              Mac*)                   echo "macOS" ;;
+              Watch*)                 echo "watchOS" ;;
+              AppleTV*)               echo "tvOS" ;;
+              RealityDevice*)         echo "visionOS" ;;
+              AudioAccessory*)        echo "audioOS" ;;
+              iBridge*|AppleDisplay*) echo "bridgeOS" ;;
+              HomeAccessory*)         echo "HomeView" ;;
+              *)                      echo "" ;;
+            esac
+          }
+
+          appledb_os_for_os() {
+            case "$1" in
+              HomeView) echo "HomeView Software" ;;
+              *)        echo "$1" ;;
+            esac
+          }
+
+          if [ "$os" = "all" ]; then
+            target_oses=(iOS iPadOS macOS watchOS tvOS visionOS audioOS bridgeOS HomeView)
+          else
+            target_oses=("$os")
+          fi
+
+          read -ra custom_list <<< "$devices" || true
           legs='[]'
-          if [ "$os" = "both" ] || [ "$os" = "iOS" ]; then
-            read -ra list <<< "$devices"
-            for dev in "${list[@]}"; do
+
+          for target_os in "${target_oses[@]}"; do
+            matched=()
+            if [ "${#custom_list[@]}" -gt 0 ]; then
+              if [ "$os" = "all" ]; then
+                # In 'all' mode, route custom devices to their matching OS;
+                # any OS without custom overrides falls back to its default.
+                for dev in "${custom_list[@]}"; do
+                  [ -z "$dev" ] && continue
+                  if [ "$(os_for_device "$dev")" = "$target_os" ]; then
+                    matched+=("$dev")
+                  fi
+                done
+              else
+                # Single-OS mode: use all supplied devices for that OS.
+                for dev in "${custom_list[@]}"; do
+                  [ -z "$dev" ] && continue
+                  matched+=("$dev")
+                done
+              fi
+            fi
+
+            if [ "${#matched[@]}" -eq 0 ]; then
+              def="$(default_devices_for_os "$target_os")"
+              if [ -n "$def" ]; then
+                read -ra matched <<< "$def" || true
+              fi
+            fi
+
+            appledb_os="$(appledb_os_for_os "$target_os")"
+            for dev in "${matched[@]}"; do
               [ -z "$dev" ] && continue
-              echo "iOS leg: $dev"
-              legs="$(jq -c --arg d "$dev" '. + [{os:"iOS", device:$d, output:("iOS/" + ($d | gsub(","; "_")))}]' <<<"$legs")"
+              echo "${target_os} (${appledb_os}) leg: ${dev}"
+              legs="$(jq -c --arg o "$target_os" --arg ao "$appledb_os" --arg d "$dev" \
+                '. + [{os:$o, appledb_os:$ao, device:$d, output:($o + "/" + ($d | gsub(","; "_")))}]' <<<"$legs")"
             done
-          fi
-          if [ "$os" = "both" ] || [ "$os" = "macOS" ]; then
-            echo "macOS leg: Mac17,6"
-            legs="$(jq -c '. + [{os:"macOS", device:"Mac17,6", output:"macOS"}]' <<<"$legs")"
-          fi
+          done
+
           if [ "$(jq 'length' <<<"$legs")" = "0" ]; then
             echo "::error::no legs to run (os=$os devices=$devices)"
             exit 1
@@ -90,7 +170,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      # Legs are independent VMs diffing different devices; the push step
+      # Legs are independent VMs diffing different OSes/devices; the push step
       # retries with a rebase, so parallel legs cannot collide on the branch.
       max-parallel: 4
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
@@ -137,6 +217,7 @@ jobs:
         id: detect
         env:
           MATRIX_OS: ${{ matrix.os }}
+          APPLEDB_OS: ${{ matrix.appledb_os }}
           DEVICE: ${{ matrix.device }}
           MANUAL_PREV: ${{ github.event.inputs.prev_build }}
           MANUAL_NEXT: ${{ github.event.inputs.next_build }}
@@ -161,23 +242,23 @@ jobs:
             exit 0
           fi
 
-          # Latest available build for this device, as JSON.
-          latest_json="$(ipsw dl appledb --os "$MATRIX_OS" --device "$DEVICE" --show-latest --no-color)"
+          # Latest available build for this OS and device, as JSON.
+          latest_json="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color)"
           next_version="$(printf '%s' "$latest_json" | jq -r '.version')"
           next_build="$(printf '%s' "$latest_json" | jq -r '.build')"
           next_released="$(printf '%s' "$latest_json" | jq -r '.released // empty')"
           if [ -z "$next_build" ] || [ "$next_build" = "null" ]; then
-            echo "::warning::AppleDB returned no build for $MATRIX_OS $DEVICE"
+            echo "::warning::AppleDB returned no build for $APPLEDB_OS $DEVICE"
             echo "do_diff=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
 
           # Major version: the integer before the first dot of e.g. "27.0 beta".
-          # The cache is keyed by this so overlapping beta tracks (a 26.x
-          # maintenance line and a 27.x line releasing in the same window) never
-          # diff against each other — a build is only ever diffed against the
+          # The cache is keyed by this so overlapping beta tracks never diff
+          # against each other — a build is only ever diffed against the
           # previous build of its OWN major, and only forward in time.
-          next_major="$(printf '%s' "$next_version" | grep -oE '^[0-9]+')"
+          next_major="$(printf '%s' "$next_version" | grep -oE '^[0-9]+' || true)"
+          next_major="${next_major:-unknown}"
           echo "Latest $MATRIX_OS: $next_version ($next_build), major ${next_major}"
 
           record_baseline() {
@@ -208,8 +289,8 @@ jobs:
           prev_released="$(jq -r --arg m "$next_major" '.[$m].released // empty' "$cache_file")"
 
           # First sighting of this major. Record the baseline but do not diff
-          # across majors; a milestone diff (last 26.x -> first 27.x) is run by
-          # hand via workflow_dispatch with explicit prev/next builds.
+          # across majors; a milestone diff is run by hand via workflow_dispatch
+          # with explicit prev/next builds.
           if [ -z "$prev_build" ]; then
             record_baseline
             echo "First $MATRIX_OS ${next_major}.x build ($next_build); recorded baseline, not diffing across majors"
@@ -259,9 +340,7 @@ jobs:
       # To diff the dyld_shared_cache, MachOs, files and entitlements, ipsw
       # mounts the decrypted APFS volumes (root fs, SystemOS, AppOS, ExclaveOS).
       # On Linux that mount needs apfs-fuse, which the runner does not ship, so
-      # build it (pinned) — only when we are actually about to diff. Without it
-      # ipsw still diffs the kernelcache and firmware (they live unencrypted in
-      # the IPSW), but the filesystem half of the diff is silently empty.
+      # build it (pinned) — only when we are actually about to diff.
       - name: Install apfs-fuse
         if: steps.detect.outputs.do_diff == 'true'
         env:
@@ -322,6 +401,7 @@ jobs:
         if: steps.detect.outputs.do_diff == 'true'
         env:
           MATRIX_OS: ${{ matrix.os }}
+          APPLEDB_OS: ${{ matrix.appledb_os }}
           DEVICE: ${{ matrix.device }}
           PREV_BUILD: ${{ steps.detect.outputs.prev_build }}
           NEXT_BUILD: ${{ steps.detect.outputs.next_build }}
@@ -335,11 +415,11 @@ jobs:
           next_dir="$RUNNER_TEMP/next"
           mkdir -p "$prev_dir" "$next_dir"
 
-          echo "::group::Download $MATRIX_OS $PREV_BUILD"
-          ipsw dl appledb --os "$MATRIX_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm
+          echo "::group::Download $APPLEDB_OS $PREV_BUILD"
+          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm
           echo "::endgroup::"
-          echo "::group::Download $MATRIX_OS $NEXT_BUILD"
-          ipsw dl appledb --os "$MATRIX_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm
+          echo "::group::Download $APPLEDB_OS $NEXT_BUILD"
+          ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm
           echo "::endgroup::"
 
           echo "::group::Diff"
@@ -374,8 +454,7 @@ jobs:
 
       # Single commit/push path for all outcomes: a fresh diff, a bootstrapped
       # baseline, or a re-recorded cache. Skips cleanly when nothing changed
-      # (e.g. "no new build"). Without this, bootstrap/recache would rewrite
-      # .cache locally but never persist it, re-triggering every run.
+      # (e.g. "no new build").
       - name: Commit and push
         env:
           MATRIX_OS: ${{ matrix.os }}
@@ -386,9 +465,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          # Upstream hardcodes blacktop here; GitHub resolves that noreply
-          # address to his account, so every diff committed in a fork shows up
-          # authored by him. Attribute automation to the bot instead.
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
@@ -403,9 +479,8 @@ jobs:
           fi
           git commit -m "$msg"
 
-          # The serialized matrix makes pushes ordered, but retry-with-rebase
-          # guards against a concurrently-merged commit (the legs touch disjoint
-          # files, so a rebase is conflict-free).
+          # Retry-with-rebase guards against concurrently-finishing matrix legs
+          # (each leg touches disjoint files, so rebases are conflict-free).
           for attempt in 1 2 3; do
             if git push; then
               break
