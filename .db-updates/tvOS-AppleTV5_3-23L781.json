@@ -1,0 +1,13 @@
+{
+  "os": "tvOS",
+  "device": "AppleTV5,3",
+  "status": "bootstrap_diff",
+  "do_diff": true,
+  "prev_build": "23L773",
+  "prev_version": "26.6",
+  "next_build": "23L781",
+  "next_version": "26.6.1",
+  "next_major": "26",
+  "next_released": "2026-10-26",
+  "path": ""
+}
