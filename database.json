@@ -9,19 +9,19 @@
       "path": "watchOS/Watch7_11/27_2_24S118_vs_27_2_1_24S132",
       "prev_build": "24S118",
       "prev_version": "27.2",
-      "released": "",
+      "released": "2026-11-09",
       "report": "watchOS/Watch7_11/27_2_24S118_vs_27_2_1_24S132/README.md"
     },
     {
       "device": "RealityDevice14,1",
       "id": "visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a",
       "next_build": "24N5307a",
-      "next_version": "27.3",
+      "next_version": "27.3 beta 3",
       "os": "visionOS",
       "path": "visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a",
       "prev_build": "24N5298d",
-      "prev_version": "27.3",
-      "released": "",
+      "prev_version": "27.3 beta 2",
+      "released": "2026-11-30",
       "report": "visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a/README.md"
     },
     {
@@ -328,24 +328,24 @@
       "device": "iPad16,6",
       "id": "iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a",
       "next_build": "24C5058a",
-      "next_version": "27.3",
+      "next_version": "27.3 beta 3",
       "os": "iPadOS",
       "path": "iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a",
       "prev_build": "24C5049f",
-      "prev_version": "27.3",
-      "released": "",
+      "prev_version": "27.3 beta 2",
+      "released": "2026-11-30",
       "report": "iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a/README.md"
     },
     {
       "device": "iPhone18,1",
       "id": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a",
       "next_build": "24C5058a",
-      "next_version": "27.3",
+      "next_version": "27.3 beta 3",
       "os": "iOS",
       "path": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a",
       "prev_build": "24C5049f",
-      "prev_version": "27.3",
-      "released": "",
+      "prev_version": "27.3 beta 2",
+      "released": "2026-11-30",
       "report": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a/README.md"
     },
     {
@@ -2229,7 +2229,7 @@
       "path": "HomeView/HomeAccessory17_1/27_2_1_24V553_vs_27_2_2_24V560",
       "prev_build": "24V553",
       "prev_version": "27.2.1",
-      "released": "",
+      "released": "2026-12-02",
       "report": "HomeView/HomeAccessory17_1/27_2_1_24V553_vs_27_2_2_24V560/README.md"
     }
   ],
@@ -2248,12 +2248,28 @@
       "description": "Apple Home Hub / HomeAccessory firmware"
     },
     "audioOS": {
-      "baselines": {},
+      "baselines": {
+        "AudioAccessory6,1": {
+          "26": {
+            "build": "23L773",
+            "released": "2026-07-27",
+            "version": "26.6"
+          }
+        }
+      },
       "default_device": "AudioAccessory6,1",
       "description": "HomePod and HomePod mini firmware"
     },
     "bridgeOS": {
-      "baselines": {},
+      "baselines": {
+        "iBridge2,1": {
+          "11": {
+            "build": "24P6005",
+            "released": "2026-09-14",
+            "version": "11.0"
+          }
+        }
+      },
       "default_device": "iBridge2,1",
       "description": "T2 Security Chip and Studio Display firmware"
     },
@@ -2304,7 +2320,7 @@
           },
           "27": {
             "build": "24C5058a",
-            "released": "2026-11-30T00:00:00Z",
+            "released": "2026-11-30",
             "version": "27.3 beta 3"
           }
         }
@@ -2317,7 +2333,7 @@
         "iPad16,6": {
           "27": {
             "build": "24C5058a",
-            "released": "2026-11-30T00:00:00Z",
+            "released": "2026-11-30",
             "version": "27.3 beta 3"
           }
         }
@@ -2358,8 +2374,8 @@
         "RealityDevice14,1": {
           "27": {
             "build": "24N5307a",
-            "released": "",
-            "version": "27.3"
+            "released": "2026-11-30",
+            "version": "27.3 beta 3"
           }
         }
       },
@@ -2371,7 +2387,7 @@
         "Watch7,11": {
           "27": {
             "build": "24S132",
-            "released": "2026-11-09T00:00:00Z",
+            "released": "2026-11-09",
             "version": "27.2.1"
           }
         }
@@ -2381,5 +2397,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T10:46:28Z"
+  "updated_at": "2026-12-05T10:49:46Z"
 }
