@@ -1,15 +1,13 @@
 name: Diff
 
 # Fork of blacktop/ipsw-diffs. Extended to all Apple OSes and optimized for
-# maximum caching and minimal wall-clock runtime:
+# maximum caching, multi-connection downloads, and an auto-generated README:
 #   * Supports all 9 Apple platforms (iOS, iPadOS, macOS, watchOS, tvOS,
 #     visionOS, audioOS, bridgeOS, HomeView) individually or via `all`;
 #   * Sparse partial checkout downloads only .cache and <OS>/<device>;
-#   * Resolves tool/DB versions once in `prepare` to avoid N-way API calls;
-#   * Caches ipsw, AppleDB (keyed by upstream commit SHA), compiled apfs-fuse,
-#     and kernel symbolicator signatures;
-#   * Defers disk cleanup, swap, and FUSE setup until a new build is detected;
-#   * Downloads prev and next IPSWs concurrently.
+#   * Caches ipsw, AppleDB, compiled apfs-fuse, and symbolicator signatures;
+#   * Uses aria2c (16 concurrent connections across prev/next) for fast IPSW pulls;
+#   * Generates a structured root README.md with separate tables for every OS.
 on:
   workflow_dispatch:
     inputs:
@@ -186,14 +184,11 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      # Run all 9 OS legs simultaneously in one wave; git push retries with rebase.
       max-parallel: 9
       matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
     env:
       DIFF_OUTPUT: ${{ matrix.output }}
     steps:
-      # Sparse cone-mode checkout implicitly uses blob:none partial clone,
-      # skipping all other historical diff folders in the repository.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -202,7 +197,6 @@ jobs:
             .cache
             ${{ matrix.output }}
 
-      # Cache 1: ipsw CLI binary keyed by release tag.
       - name: Cache ipsw
         id: cache-ipsw
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -221,8 +215,6 @@ jobs:
           rm -f /tmp/ipsw.deb
           ipsw version
 
-      # Cache 2: AppleDB keyed by upstream HEAD SHA so immutable caches never
-      # go stale; restore-keys falls back to the nearest snapshot for a fast delta pull.
       - name: Cache AppleDB
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -231,7 +223,6 @@ jobs:
           restore-keys: |
             appledb-${{ runner.os }}-
 
-      # Check for a new build BEFORE running heavy disk cleanup, swap, or FUSE setup.
       - name: Detect new build
         id: detect
         env:
@@ -348,7 +339,6 @@ jobs:
             echo "next_released=$next_released"
           } >> "$GITHUB_OUTPUT"
 
-      # Reclaim ~30 GB in ~1-2 seconds by removing the largest preinstalled SDKs.
       - name: Free up disk space
         if: steps.detect.outputs.do_diff == 'true'
         run: |
@@ -360,7 +350,6 @@ jobs:
             /usr/local/share/boost
           df -h /
 
-      # Cache 3: Precompiled apfs-fuse binary keyed by pinned commit SHA.
       - name: Cache apfs-fuse
         id: cache-apfs
         if: steps.detect.outputs.do_diff == 'true'
@@ -369,16 +358,16 @@ jobs:
           path: /usr/local/bin/apfs-fuse
           key: apfs-fuse-${{ runner.os }}-${{ env.APFS_FUSE_SHA }}
 
-      - name: Install apfs-fuse
+      - name: Install aria2 and apfs-fuse
         if: steps.detect.outputs.do_diff == 'true'
         run: |
           set -euo pipefail
           sudo apt-get update
           if [ "${{ steps.cache-apfs.outputs.cache-hit }}" = "true" ]; then
-            sudo apt-get install -y --no-install-recommends fuse3
+            sudo apt-get install -y --no-install-recommends fuse3 aria2
           else
             sudo apt-get install -y --no-install-recommends \
-              fuse3 libfuse3-dev libbz2-dev libattr1-dev zlib1g-dev cmake g++ git
+              fuse3 aria2 libfuse3-dev libbz2-dev libattr1-dev zlib1g-dev cmake g++ git
             src="$RUNNER_TEMP/apfs-fuse"
             git clone --quiet https://github.com/sgan81/apfs-fuse.git "$src"
             git -C "$src" checkout --quiet "$APFS_FUSE_SHA"
@@ -390,9 +379,9 @@ jobs:
             sudo install -m 0755 "$src/build/apfs-fuse" /usr/local/bin/apfs-fuse
             rm -rf "$src"
           fi
+          command -v aria2c
           command -v apfs-fuse
 
-      # Cache 4: Kernel symbolicator signatures keyed by upstream HEAD SHA.
       - name: Cache symbolicator signatures
         id: cache-symbolicator
         if: steps.detect.outputs.do_diff == 'true'
@@ -452,19 +441,49 @@ jobs:
           next_dir="$RUNNER_TEMP/next"
           mkdir -p "$prev_dir" "$next_dir"
 
-          # Download both IPSWs concurrently to cut download wall-clock time in half.
-          echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $PREV_BUILD and $NEXT_BUILD (parallel)"
-          if [ -n "$APPLEDB_OS" ]; then
-            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
-            pid_prev=$!
-            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
-            pid_next=$!
-          else
-            ipsw dl ipsw --device "$DEVICE" --build "$PREV_BUILD" --output "$prev_dir" --confirm >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
-            pid_prev=$!
-            ipsw dl ipsw --device "$DEVICE" --build "$NEXT_BUILD" --output "$next_dir" --confirm >"$RUNNER_TEMP/dl_next.log" 2>&1 &
-            pid_next=$!
-          fi
+          # Resolve direct Apple CDN URLs via --urls and fetch with multi-connection aria2c
+          # (8 connections per file x 2 files in parallel = 16 concurrent streams).
+          fetch_ipsw() {
+            local build="$1"
+            local out_dir="$2"
+            local url=""
+
+            if [ -n "$APPLEDB_OS" ]; then
+              url="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
+                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
+            else
+              url="$(ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
+                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
+            fi
+
+            if [ -n "$url" ]; then
+              echo "aria2c downloading $build -> $url"
+              aria2c \
+                --max-connection-per-server=8 \
+                --split=8 \
+                --min-split-size=1M \
+                --max-tries=5 \
+                --retry-wait=3 \
+                --file-allocation=none \
+                --console-log-level=warn \
+                --summary-interval=15 \
+                --dir="$out_dir" \
+                "$url"
+            else
+              echo "Falling back to ipsw dl for $build"
+              if [ -n "$APPLEDB_OS" ]; then
+                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              else
+                ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              fi
+            fi
+          }
+
+          echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $PREV_BUILD and $NEXT_BUILD (aria2c parallel)"
+          fetch_ipsw "$PREV_BUILD" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+          pid_prev=$!
+          fetch_ipsw "$NEXT_BUILD" "$next_dir" >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+          pid_next=$!
 
           rc=0
           wait "$pid_prev" || rc=$?
@@ -563,3 +582,292 @@ jobs:
               echo "- No new build"
             fi
           } >> "$GITHUB_STEP_SUMMARY"
+
+  # Regenerate the root README.md dashboard in a single race-free step after
+  # all matrix legs have finished pushing.
+  dashboard:
+    needs: diff
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout root & cache
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 5
+          sparse-checkout: |
+            .cache
+
+      - name: Generate README.md dashboard
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import glob
+          import json
+          import os
+          import re
+          import subprocess
+          from collections import defaultdict
+
+          repo = os.environ.get("GITHUB_REPOSITORY", "")
+          now_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+          OS_ORDER = [
+              "iOS",
+              "iPadOS",
+              "macOS",
+              "watchOS",
+              "tvOS",
+              "visionOS",
+              "audioOS",
+              "bridgeOS",
+              "HomeView",
+          ]
+
+          OS_META = {
+              "iOS":      {"icon": "📱", "desc": "iPhone & iPod touch firmware"},
+              "iPadOS":   {"icon": "📲", "desc": "iPad firmware"},
+              "macOS":    {"icon": "💻", "desc": "Apple Silicon Mac Universal IPSWs"},
+              "watchOS":  {"icon": "⌚", "desc": "Apple Watch firmware"},
+              "tvOS":     {"icon": "📺", "desc": "Apple TV firmware"},
+              "visionOS": {"icon": "🥽", "desc": "Apple Vision Pro firmware"},
+              "audioOS":  {"icon": "🔊", "desc": "HomePod & HomePod mini firmware"},
+              "bridgeOS": {"icon": "🌉", "desc": "T2 Security Chip & Studio Display firmware"},
+              "HomeView": {"icon": "🏠", "desc": "Apple Home Hub / HomeAccessory firmware"},
+          }
+
+          def pretty_version(raw: str) -> str:
+              v = re.sub(r"(?<=\d)_(?=\d)", ".", raw)
+              return v.replace("_", " ")
+
+          def parse_endpoint(token: str):
+              if "_" in token:
+                  ver_raw, build = token.rsplit("_", 1)
+                  return pretty_version(ver_raw), build
+              return "—", token
+
+          # 1. Load cached baselines (.cache/<OS>-<device_key>.json)
+          baselines = defaultdict(dict)  # os -> device_id -> {major: info}
+          for path in sorted(glob.glob(".cache/*.json")):
+              stem = os.path.splitext(os.path.basename(path))[0]
+              if "-" not in stem:
+                  continue
+              os_name, dev_key = stem.split("-", 1)
+              dev_id = dev_key.replace("_", ",")
+              try:
+                  with open(path, "r", encoding="utf-8") as f:
+                      data = json.load(f)
+                  if isinstance(data, dict):
+                      baselines[os_name][dev_id] = data
+              except Exception:
+                  pass
+
+          # 2. Discover all diff directories from Git tree without checking out blobs
+          tree_out = subprocess.check_output(
+              ["git", "ls-tree", "-r", "--name-only", "HEAD"], text=True
+          )
+          diffs_by_os = defaultdict(list)
+          pattern = re.compile(r"^([^/]+)/([^/]+)/([^/]+__vs_[^/]+)/README\.md$")
+
+          for line in tree_out.splitlines():
+              m = pattern.match(line.strip())
+              if not m:
+                  continue
+              os_name, dev_dir, diff_folder = m.groups()
+              dev_id = dev_dir.replace("_", ",")
+              prev_tok, next_tok = diff_folder.split("__vs_", 1)
+              prev_ver, prev_build = parse_endpoint(prev_tok)
+              next_ver, next_build = parse_endpoint(next_tok)
+              diffs_by_os[os_name].append(
+                  {
+                      "device_id": dev_id,
+                      "device_dir": dev_dir,
+                      "folder": diff_folder,
+                      "prev_ver": prev_ver,
+                      "prev_build": prev_build,
+                      "next_ver": next_ver,
+                      "next_build": next_build,
+                      "readme_path": f"{os_name}/{dev_dir}/{diff_folder}/README.md",
+                      "dir_path": f"{os_name}/{dev_dir}/{diff_folder}",
+                  }
+              )
+
+          # Sort diffs newest-first per OS
+          for os_name in diffs_by_os:
+              diffs_by_os[os_name].sort(
+                  key=lambda d: (d["next_build"], d["folder"]), reverse=True
+              )
+
+          all_oses = list(OS_ORDER)
+          for extra in sorted(set(baselines.keys()) | set(diffs_by_os.keys())):
+              if extra not in all_oses:
+                  all_oses.append(extra)
+
+          total_diffs = sum(len(v) for v in diffs_by_os.values())
+          tracked_devices = sum(
+              len(set(baselines[o].keys()) | {d["device_id"] for d in diffs_by_os[o]})
+              for o in all_oses
+          )
+
+          out = []
+          out.append("# 🍎 Apple IPSW Firmware Diffs")
+          out.append("")
+          out.append(
+              "Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and filesystem diffs across Apple's platforms — powered by [`blacktop/ipsw`](https://github.com/blacktop/ipsw)."
+          )
+          out.append("")
+          out.append(
+              f"![Total Diffs](https://img.shields.io/badge/Total_Diffs-{total_diffs}-blue?style=flat-square) "
+              f"![Platforms](https://img.shields.io/badge/Platforms-{len(all_oses)}-black?style=flat-square&logo=apple) "
+              f"![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-{tracked_devices}-success?style=flat-square) "
+              f"![Last Sync](https://img.shields.io/badge/Updated-{now_utc.replace(' ', '_').replace(':', '%3A')}-informational?style=flat-square)"
+          )
+          if repo:
+              out.append("")
+              out.append(
+                  f"> ⚡ **On-Demand Diffs:** Trigger a new comparison anytime from [**Actions → Diff**](https://github.com/{repo}/actions/workflows/diff.yml)."
+              )
+          out.append("")
+
+          # Quick-jump anchor bar
+          nav_links = []
+          for o in all_oses:
+              icon = OS_META.get(o, {}).get("icon", "📦")
+              count = len(diffs_by_os[o])
+              nav_links.append(f"[{icon} {o} ({count})](#{o.lower()})")
+          out.append("**Jump to System:** " + " · ".join(nav_links))
+          out.append("")
+          out.append("---")
+          out.append("")
+
+          # Top-level Platform Overview Table
+          out.append("## 📊 Platform Overview")
+          out.append("")
+          out.append("| System | Tracked Devices | Latest Cached Baseline | Diffs | Latest Report |")
+          out.append("| :--- | :--- | :--- | :---: | :--- |")
+
+          for o in all_oses:
+              icon = OS_META.get(o, {}).get("icon", "📦")
+              os_diffs = diffs_by_os[o]
+              devs = sorted(set(baselines[o].keys()) | {d["device_id"] for d in os_diffs})
+              dev_str = ", ".join(f"`{d}`" for d in devs) if devs else "—"
+
+              # Pick the highest major track from cache
+              latest_base_str = "—"
+              best_entry = None
+              for dev_id, tracks in baselines[o].items():
+                  for maj, info in tracks.items():
+                      rel = info.get("released") or ""
+                      bld = info.get("build") or ""
+                      ver = info.get("version") or ""
+                      key = (rel, int(maj) if maj.isdigit() else -1, bld)
+                      if best_entry is None or key > best_entry[0]:
+                          best_entry = (key, ver, bld, rel)
+              if best_entry:
+                  _, ver, bld, rel = best_entry
+                  rel_suffix = f" ({rel})" if rel else ""
+                  latest_base_str = f"**{ver}** `{bld}`{rel_suffix}"
+
+              if os_diffs:
+                  top = os_diffs[0]
+                  latest_link = f"[`{top['prev_build']}` → `{top['next_build']}`]({top['readme_path']})"
+              else:
+                  latest_link = "*Awaiting next build*"
+
+              out.append(
+                  f"| [{icon} **{o}**](#{o.lower()}) | {dev_str} | {latest_base_str} | **{len(os_diffs)}** | {latest_link} |"
+              )
+
+          out.append("")
+          out.append("---")
+          out.append("")
+
+          # Individual Per-System Sections & Tables
+          for o in all_oses:
+              meta = OS_META.get(o, {"icon": "📦", "desc": f"{o} firmware diffs"})
+              icon = meta["icon"]
+              desc = meta["desc"]
+              os_diffs = diffs_by_os[o]
+
+              out.append(f"## {icon} {o}")
+              out.append("")
+              out.append(f"*{desc}*")
+              out.append("")
+
+              # Active baseline pills for this OS
+              if baselines[o]:
+                  pills = []
+                  for dev_id in sorted(baselines[o].keys()):
+                      tracks = baselines[o][dev_id]
+                      for maj in sorted(tracks.keys(), key=lambda x: int(x) if x.isdigit() else -1, reverse=True):
+                          info = tracks[maj]
+                          ver = info.get("version", "?")
+                          bld = info.get("build", "?")
+                          rel = info.get("released", "")
+                          rel_txt = f" · {rel}" if rel else ""
+                          pills.append(f"`{dev_id}` **{ver}** (`{bld}`{rel_txt})")
+                  out.append("**Active Baselines:** " + " | ".join(pills))
+                  out.append("")
+
+              if not os_diffs:
+                  out.append("| Device | Status | Notes |")
+                  out.append("| :--- | :--- | :--- |")
+                  devs = sorted(baselines[o].keys()) or ["Default device"]
+                  for dev_id in devs:
+                      out.append(
+                          f"| `{dev_id}` | ⏳ Baseline Tracked | Diff will appear automatically on the next build release |"
+                      )
+                  out.append("")
+                  continue
+
+              recent = os_diffs[:10]
+              older = os_diffs[10:]
+
+              out.append("| Device | From Version | From Build | To Version | To Build | Report |")
+              out.append("| :--- | :--- | :---: | :--- | :---: | :--- |")
+              for d in recent:
+                  out.append(
+                      f"| `{d['device_id']}` | {d['prev_ver']} | `{d['prev_build']}` | **{d['next_ver']}** | **`{d['next_build']}`** | [📄 Markdown]({d['readme_path']}) · [📂 Files]({d['dir_path']}) |"
+                  )
+              out.append("")
+
+              if older:
+                  out.append(f"<details><summary>📦 Archive ({len(older)} older {o} diffs)</summary>")
+                  out.append("")
+                  out.append("| Device | From Version | From Build | To Version | To Build | Report |")
+                  out.append("| :--- | :--- | :---: | :--- | :---: | :--- |")
+                  for d in older:
+                      out.append(
+                          f"| `{d['device_id']}` | {d['prev_ver']} | `{d['prev_build']}` | **{d['next_ver']}** | **`{d['next_build']}`** | [📄 Markdown]({d['readme_path']}) · [📂 Files]({d['dir_path']}) |"
+                      )
+                  out.append("")
+                  out.append("</details>")
+                  out.append("")
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write("\n".join(out).rstrip() + "\n")
+
+          print(f"Generated README.md ({total_diffs} diffs across {len(all_oses)} OSes)")
+          PY
+
+      - name: Commit and push README.md
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README.md is already up to date"
+            exit 0
+          fi
+          git commit -m "docs: update README.md dashboard"
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              break
+            fi
+            echo "push failed (attempt $attempt); rebasing"
+            git pull --rebase --autostash
+          done
