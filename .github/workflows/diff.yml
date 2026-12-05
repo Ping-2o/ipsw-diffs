@@ -371,7 +371,8 @@ jobs:
             git -C "$src" checkout --quiet "$APFS_FUSE_SHA"
             git -C "$src" submodule update --init --recursive --quiet
             cmake -S "$src" -B "$src/build" -DCMAKE_BUILD_TYPE=Release \
-              -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+              -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+              -DCMAKE_CXX_FLAGS="-include cstdint"
             cmake --build "$src/build" --parallel "$(nproc)"
             sudo install -m 0755 "$src/build/apfs-fuse" /usr/local/bin/apfs-fuse
             rm -rf "$src"
