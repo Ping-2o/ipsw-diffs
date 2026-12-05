@@ -561,8 +561,20 @@ jobs:
                           notes.append(f"{maj}.x: latest {nb} ({nr}) is older than baseline {pb} ({pr}); skipped")
                           continue
 
-                      if not pr and not nr and build_sort_key(nb) <= build_sort_key(pb):
+                      if build_sort_key(nb) <= build_sort_key(pb):
                           notes.append(f"{maj}.x: latest {nb} is not newer than baseline {pb}; skipped")
+                          continue
+
+                      if by_build and pb not in by_build:
+                          notes.append(f"{maj}.x: baseline {pb} has no IPSW for {device}; resetting baseline to {nv} ({nb})")
+                          baseline_updates.append({
+                              "status": "baseline_recorded",
+                              "reason": f"Baseline {pb} unavailable for {device}; updated to {nv} ({nb})",
+                              "next_build": nb,
+                              "next_version": nv,
+                              "next_major": maj,
+                              "next_released": nr,
+                          })
                           continue
 
                       if diff_exists_for_device(nb):
@@ -764,6 +776,11 @@ jobs:
               else
                 ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
               fi
+            fi
+
+            if ! compgen -G "$out_dir/*.ipsw" > /dev/null; then
+              echo "::error::No IPSW file downloaded for ${APPLEDB_OS:-$MATRIX_OS} ($DEVICE) build $build"
+              return 1
             fi
           }
 
