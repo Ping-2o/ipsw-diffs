@@ -428,17 +428,21 @@ jobs:
                               pass
 
               if not builds:
-                  raw = subprocess.check_output(
-                      ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-color"],
-                      text=True,
-                  )
-                  info = json.loads(raw)
-                  if info.get("build"):
-                      builds.append({
-                          "version": str(info.get("version", "")),
-                          "build": str(info.get("build", "")),
-                          "released": str(info.get("released", "")),
-                      })
+                  try:
+                      raw = subprocess.check_output(
+                          ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-color"],
+                          text=True,
+                          stderr=subprocess.DEVNULL,
+                      )
+                      info = json.loads(raw)
+                      if info.get("build"):
+                          builds.append({
+                              "version": str(info.get("version", "")),
+                              "build": str(info.get("build", "")),
+                              "released": str(info.get("released", "")),
+                          })
+                  except subprocess.CalledProcessError:
+                      pass
           else:
               url = f"https://api.ipsw.me/v4/device/{device}"
               with urllib.request.urlopen(url, timeout=30) as resp:
@@ -798,6 +802,7 @@ jobs:
             echo "::group::Diff $prev_build -> $next_build"
             mkdir -p "$DIFF_OUTPUT"
             ipsw diff --output "$DIFF_OUTPUT" \
+              --device "$DEVICE" \
               --markdown \
               --fw \
               --launchd \
