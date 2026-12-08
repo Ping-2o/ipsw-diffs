@@ -1,0 +1,1300 @@
+## SiriAnalytics
+
+> `/System/Library/PrivateFrameworks/SiriAnalytics.framework/SiriAnalytics`
+
+```diff
+
+-3600.85.1.0.0
+-  __TEXT.__text: 0x10c5bc
+-  __TEXT.__objc_methlist: 0x2210
+-  __TEXT.__const: 0xb870
+-  __TEXT.__constg_swiftt: 0x3ec8
+-  __TEXT.__swift5_typeref: 0x3960
+-  __TEXT.__swift5_reflstr: 0x243d
+-  __TEXT.__swift5_fieldmd: 0x3124
+-  __TEXT.__swift5_builtin: 0x1b8
+-  __TEXT.__swift5_assocty: 0x6a8
+-  __TEXT.__cstring: 0x3f15
+-  __TEXT.__swift5_proto: 0x794
+-  __TEXT.__swift5_types: 0x474
+-  __TEXT.__swift_as_entry: 0x39c
+-  __TEXT.__swift_as_ret: 0x404
+-  __TEXT.__swift_as_cont: 0x780
+-  __TEXT.__swift5_protos: 0x5c
+-  __TEXT.__swift5_capture: 0x17a4
+-  __TEXT.__oslogstring: 0x3c30
+-  __TEXT.__swift5_mpenum: 0x7c
+-  __TEXT.__gcc_except_tab: 0x2d0
+-  __TEXT.__unwind_info: 0x5970
+-  __TEXT.__eh_frame: 0xae5c
++3610.17.1.0.0
++  __TEXT.__text: 0xbf550
++  __TEXT.__objc_methlist: 0x2164
++  __TEXT.__const: 0x9cd0
++  __TEXT.__constg_swiftt: 0x30b4
++  __TEXT.__swift5_typeref: 0x29e0
++  __TEXT.__swift5_reflstr: 0x1a6d
++  __TEXT.__swift5_fieldmd: 0x2328
++  __TEXT.__swift5_builtin: 0x140
++  __TEXT.__swift5_assocty: 0x600
++  __TEXT.__cstring: 0x3d59
++  __TEXT.__swift5_proto: 0x700
++  __TEXT.__swift5_types: 0x354
++  __TEXT.__swift_as_entry: 0x2ec
++  __TEXT.__swift_as_ret: 0x2e8
++  __TEXT.__swift_as_cont: 0x590
++  __TEXT.__swift5_protos: 0x3c
++  __TEXT.__swift5_capture: 0xea0
++  __TEXT.__oslogstring: 0x2795
++  __TEXT.__swift5_mpenum: 0x54
++  __TEXT.__gcc_except_tab: 0x2dc
++  __TEXT.__unwind_info: 0x48d8
++  __TEXT.__eh_frame: 0x88ec
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0xfc0
+-  __DATA_CONST.__objc_classlist: 0x368
++  __DATA_CONST.__const: 0x1068
++  __DATA_CONST.__objc_classlist: 0x320
+   __DATA_CONST.__objc_catlist: 0x20
+-  __DATA_CONST.__objc_protolist: 0xe8
++  __DATA_CONST.__objc_protolist: 0xd8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x14a8
+-  __DATA_CONST.__objc_protorefs: 0x70
++  __DATA_CONST.__objc_selrefs: 0x1200
++  __DATA_CONST.__objc_protorefs: 0x60
+   __DATA_CONST.__objc_superrefs: 0xd0
+-  __DATA_CONST.__got: 0x850
+-  __AUTH_CONST.__const: 0x8f68
+-  __AUTH_CONST.__cfstring: 0xec0
+-  __AUTH_CONST.__objc_const: 0x6ac8
+-  __AUTH_CONST.__auth_got: 0x1700
+-  __AUTH.__objc_data: 0xb88
+-  __AUTH.__data: 0x17d0
++  __DATA_CONST.__got: 0x6c8
++  __AUTH_CONST.__const: 0x5b18
++  __AUTH_CONST.__cfstring: 0xf20
++  __AUTH_CONST.__objc_const: 0x60f0
++  __AUTH_CONST.__auth_got: 0x1478
+   __DATA.__objc_ivar: 0x1f8
+-  __DATA.__data: 0x2b68
+-  __DATA.__bss: 0xc790
+-  __DATA.__common: 0x2b8
+-  __DATA_DIRTY.__objc_data: 0x2020
+-  __DATA_DIRTY.__data: 0x2c28
+-  __DATA_DIRTY.__bss: 0x338
+-  __DATA_DIRTY.__common: 0x1d8
++  __DATA.__data: 0x1f78
++  __DATA.__bss: 0xcf80
++  __DATA.__common: 0x270
++  __DATA_DIRTY.__objc_data: 0x29c8
++  __DATA_DIRTY.__data: 0x3a80
++  __DATA_DIRTY.__bss: 0x428
++  __DATA_DIRTY.__common: 0x148
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/ExtensionFoundation.framework/ExtensionFoundation
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+
+   - /System/Library/PrivateFrameworks/FeedbackLogger.framework/FeedbackLogger
+   - /System/Library/PrivateFrameworks/MobileKeyBag.framework/MobileKeyBag
+   - /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
+-  - /System/Library/PrivateFrameworks/RunningBoardServices.framework/RunningBoardServices
+   - /System/Library/PrivateFrameworks/SchemaTypesCore.framework/SchemaTypesCore
+   - /System/Library/PrivateFrameworks/SiriInstrumentation.framework/SiriInstrumentation
+   - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  - /usr/lib/libsqlite3.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+
+   - /usr/lib/swift/libswift_DarwinFoundation3.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 7817
+-  Symbols:   3505
+-  CStrings:  716
++  Functions: 6026
++  Symbols:   2930
++  CStrings:  595
+ 
+Symbols:
++ -[AssistantSiriAnalyticsClockWatcher initWithInternalTelemetry:sensitiveConditionsObservers:messageResolution:metastore:scheduler:dataPolicyObserver:]
++ -[AssistantSiriAnalyticsService handler:ensureActiveClockWithCompletion:]
++ -[AssistantSiriAnalyticsService handler:largeMessageReceivedWithPath:requestIdentifier:messageWrapper:cache:completion:]
++ -[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]
++ -[SiriAnalyticsSensitiveConditionsObservers pollAllObservers]
++ -[SiriAnalyticsWhiteRose ensureActiveClockWithCompletion:]
++ -[SiriAnalyticsXPCConnection _ensureActiveClockWithCompletion:]
++ -[SiriAnalyticsXPCConnection ensureActiveClockWithCompletion:]
++ -[SiriAnalyticsXPCConnectionHandler ensureActiveClockWithCompletion:]
++ GCC_except_table166
++ GCC_except_table170
++ GCC_except_table178
++ GCC_except_table326
++ GCC_except_table329
++ GCC_except_table336
++ GCC_except_table343
++ GCC_except_table350
++ GCC_except_table375
++ GCC_except_table382
++ GCC_except_table389
++ GCC_except_table395
++ GCC_except_table401
++ GCC_except_table408
++ GCC_except_table415
++ GCC_except_table81
++ GCC_except_table97
++ _OBJC_CLASS_$_SiriAnalyticsInputDataStorageMaintenance
++ _OBJC_CLASS_$_SiriAnalyticsLargeMessageUploadCache
++ _OBJC_IVAR_$_AssistantSiriAnalyticsService._inputStorageMaintenance
++ _OBJC_IVAR_$_SiriAnalyticsXPCConnectionHandler._largeMessageUploadCache
++ _OBJC_METACLASS_$_SiriAnalyticsInputDataStorageMaintenance
++ _OBJC_METACLASS_$_SiriAnalyticsLargeMessageUploadCache
++ __DATA_SiriAnalyticsInputDataStorageMaintenance
++ __DATA_SiriAnalyticsLargeMessageUploadCache
++ __DATA__TtC13SiriAnalytics21MessageStagingService
++ __DATA__TtC13SiriAnalytics24InstrumentationPublisher
++ __INSTANCE_METHODS_SiriAnalyticsInputDataStorageMaintenance
++ __INSTANCE_METHODS_SiriAnalyticsLargeMessageUploadCache
++ __IVARS_SiriAnalyticsInputDataStorageMaintenance
++ __IVARS_SiriAnalyticsLargeMessageUploadCache
++ __IVARS__TtC13SiriAnalytics21MessageStagingService
++ __IVARS__TtC13SiriAnalytics24InstrumentationPublisher
++ __METACLASS_DATA_SiriAnalyticsInputDataStorageMaintenance
++ __METACLASS_DATA_SiriAnalyticsLargeMessageUploadCache
++ __METACLASS_DATA__TtC13SiriAnalytics21MessageStagingService
++ __METACLASS_DATA__TtC13SiriAnalytics24InstrumentationPublisher
++ ___120-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke
++ ___120-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke_2
++ ___120-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke_3
++ ___120-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke_4
++ ___58-[SiriAnalyticsWhiteRose ensureActiveClockWithCompletion:]_block_invoke
++ ___58-[SiriAnalyticsWhiteRose ensureActiveClockWithCompletion:]_block_invoke_2
++ ___61-[SiriAnalyticsSensitiveConditionsObservers pollAllObservers]_block_invoke
++ ___62-[SiriAnalyticsXPCConnection ensureActiveClockWithCompletion:]_block_invoke
++ ___63-[SiriAnalyticsXPCConnection _ensureActiveClockWithCompletion:]_block_invoke
++ ___63-[SiriAnalyticsXPCConnection _ensureActiveClockWithCompletion:]_block_invoke_2
++ ___69-[SiriAnalyticsXPCConnectionHandler ensureActiveClockWithCompletion:]_block_invoke
++ ___73-[AssistantSiriAnalyticsService handler:ensureActiveClockWithCompletion:]_block_invoke
++ ___block_descriptor_40_e8_32bs_e32_v16?0"SiriAnalyticsRootClock"8ls32l8
++ ___block_descriptor_48_e8_32s40bs_e28_v24?0"NSUUID"8"NSError"16ls32l8s40l8
++ ___block_descriptor_56_e8_32s40bs48w_e28_v24?0"NSUUID"8"NSError"16ls32l8w48l8s40l8
++ ___block_descriptor_80_e8_32s40s48s56s64s72bs_e5_v8?0ls32l8s40l8s48l8s56l8s72l8s64l8
++ ___swift_closure_destructor.8Tm
++ ___unnamed_2
++ _associated conformance 13SiriAnalytics11ComponentIdV8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics12TraceContextV11ProtoFieldsOSHAASQ
++ _associated conformance 13SiriAnalytics12TraceContextV11ProtoFieldsOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite12ProtoMessageAA0F6FieldsAdEP_SY
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite12ProtoMessageAA0F6FieldsAdEP_s12CaseIterable
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite12ProtoMessageAaD0fG6Reader
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite12ProtoMessageAaD0fG6Writer
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite12ProtoMessageAaD17DataRepresentable
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite17DataRepresentableAaD0F8Readable
++ _associated conformance 13SiriAnalytics12TraceContextV8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics12TraceContextVSHAASQ
++ _associated conformance 13SiriAnalytics16RuntimeXPCClientC10ClockErrorOSHAASQ
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV11ProtoFieldsOSHAASQ
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV11ProtoFieldsOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoMessageAA0G6FieldsAdEP_SY
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoMessageAA0G6FieldsAdEP_s12CaseIterable
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoMessageAaD0gH6Reader
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoMessageAaD0gH6Writer
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoMessageAaD17DataRepresentable
++ _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO11ProtoFieldsOSHAASQ
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO11ProtoFieldsOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite12ProtoMessageAA0F6FieldsAdEP_SY
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite12ProtoMessageAA0F6FieldsAdEP_s12CaseIterable
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite12ProtoMessageAaD0fG6Reader
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite12ProtoMessageAaD0fG6Writer
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite12ProtoMessageAaD17DataRepresentable
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite17DataRepresentableAaD0F8Readable
++ _associated conformance 13SiriAnalytics18GroupingIdentifierO8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics18GroupingIdentifierOSHAASQ
++ _associated conformance 13SiriAnalytics18MonotonicTimestampV8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV11ProtoFieldsOSHAASQ
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV11ProtoFieldsOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite12ProtoMessageAA0G6FieldsAdEP_SY
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite12ProtoMessageAA0G6FieldsAdEP_s12CaseIterable
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite12ProtoMessageAaD0gH6Reader
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite12ProtoMessageAaD0gH6Writer
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite12ProtoMessageAaD17DataRepresentable
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite17DataRepresentableAaD0G8Readable
++ _associated conformance 13SiriAnalytics22GroupingIdentifierLinkV8Dendrite18ProtoMessageReaderAaD10AnyBuilder
++ _associated conformance 13SiriAnalytics22MessageGroupIdentifierOSHAASQ
++ _associated conformance 13SiriAnalytics8AnyEventV11ProtoFieldsOSHAASQ
++ _associated conformance 13SiriAnalytics8AnyEventV11ProtoFieldsOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 13SiriAnalytics8AnyEventV8Dendrite12ProtoMessageAA0F6FieldsAdEP_SY
++ _associated conformance 13SiriAnalytics8AnyEventV8Dendrite12ProtoMessageAA0F6FieldsAdEP_s12CaseIterable
++ _associated conformance 13SiriAnalytics8AnyEventV8Dendrite12ProtoMessageAaD0fG6Reader
++ _associated conformance 13SiriAnalytics8AnyEventV8Dendrite12ProtoMessageAaD0fG6Writer
++ _associated conformance 13SiriAnalytics8AnyEventV8Dendrite12ProtoMessageAaD17DataRepresentable
++ _get_enum_tag_for_layout_string 13SiriAnalytics12StreamHandleOyAA16StagingPoolEntryVG
++ _get_enum_tag_for_layout_string 13SiriAnalytics12StreamHandleOyxG
++ _get_enum_tag_for_layout_string 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic $7_
++ _symbolic $s13SiriAnalytics26DeterministicUUIDComponentP
++ _symbolic $s8Dendrite12ProtoMessageP
++ _symbolic SDy_____AAG 10Foundation4UUIDV
++ _symbolic SDy_____Say_____GG 10Foundation4UUIDV 13SiriAnalytics21SensitiveConditionTagV
++ _symbolic SDy_____Say_____GGSg 10Foundation4UUIDV 13SiriAnalytics7TagShimC
++ _symbolic Say_____G 13SiriAnalytics12TraceContextV11ProtoFieldsO
++ _symbolic Say_____G 13SiriAnalytics16StagingPoolEntryV11ProtoFieldsO
++ _symbolic Say_____G 13SiriAnalytics18GroupingIdentifierO11ProtoFieldsO
++ _symbolic Say_____G 13SiriAnalytics22GroupingIdentifierLinkV11ProtoFieldsO
++ _symbolic Say_____G 13SiriAnalytics8AnyEventV11ProtoFieldsO
++ _symbolic Sb_SDy_____Say_____GGt 10Foundation4UUIDV 13SiriAnalytics7TagShimC
++ _symbolic ScCySS______t______pG 10Foundation3URLV s5ErrorP
++ _symbolic ScCySb_SDy_____Say_____GGt______pG 10Foundation4UUIDV 13SiriAnalytics7TagShimC s5ErrorP
++ _symbolic ScCySb______pG s5ErrorP
++ _symbolic ScCy___________pG 10Foundation4UUIDV s5ErrorP
++ _symbolic ScSy_____G 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____ 13SiriAnalytics12TraceContextV
++ _symbolic _____ 13SiriAnalytics12TraceContextV11ProtoFieldsO
++ _symbolic _____ 13SiriAnalytics13OpenTelemetryO
++ _symbolic _____ 13SiriAnalytics13OpenTelemetryO12TraceContextV
++ _symbolic _____ 13SiriAnalytics16RuntimeXPCClientC10ClockErrorO
++ _symbolic _____ 13SiriAnalytics16StagingPoolEntryV11ProtoFieldsO
++ _symbolic _____ 13SiriAnalytics18GroupingIdentifierO
++ _symbolic _____ 13SiriAnalytics18GroupingIdentifierO11ProtoFieldsO
++ _symbolic _____ 13SiriAnalytics20LargeMessageSnapshotV
++ _symbolic _____ 13SiriAnalytics21MessageStagingServiceC
++ _symbolic _____ 13SiriAnalytics22GroupingIdentifierLinkV
++ _symbolic _____ 13SiriAnalytics22GroupingIdentifierLinkV11ProtoFieldsO
++ _symbolic _____ 13SiriAnalytics23LargeMessageUploadCacheC
++ _symbolic _____ 13SiriAnalytics23RuntimeHostAccessDemandV
++ _symbolic _____ 13SiriAnalytics24InstrumentationPublisherC
++ _symbolic _____ 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____ 13SiriAnalytics25DirectStagingAccessDemandV
++ _symbolic _____ 13SiriAnalytics27InputDataStorageMaintenanceV
++ _symbolic _____ 13SiriAnalytics31InputDataStorageMaintenanceShimC
++ _symbolic _____ 13SiriAnalytics8AnyEventV11ProtoFieldsO
++ _symbolic _____Sg 10Foundation3URLV
++ _symbolic _____Sg 13SiriAnalytics12TraceContextV
++ _symbolic _____Sg 13SiriAnalytics13OpenTelemetryO12TraceContextV
++ _symbolic _____Sg 13SiriAnalytics16StagingPoolEntryV
++ _symbolic _____Sg 13SiriAnalytics17MonotonicIntervalV
++ _symbolic _____Sg 13SiriAnalytics20LargeMessageSnapshotV
++ _symbolic _____Sg 13SiriAnalytics22GroupingIdentifierLinkV
++ _symbolic _____Sg 13SiriAnalytics23LargeMessageUploadCacheC
++ _symbolic _____Sg 13SiriAnalytics29ClockComponentIdComprehensionV
++ _symbolic _____Sg 13SiriAnalytics8AnyEventV
++ _symbolic _____Sg So21SISchemaComponentNameV
++ _symbolic _____Sg_ABt 13SiriAnalytics12TraceContextV
++ _symbolic _____Sg_____SgIegnr_ 13SiriAnalytics13OpenTelemetryO12TraceContextV AaDV
++ _symbolic _____SgyYbc 13SiriAnalytics16StagingPoolEntryV
++ _symbolic _____XDXMT 13SiriAnalytics21MessageStagingServiceC
++ _symbolic ______AAt 13SiriAnalytics18GroupingIdentifierO
++ _symbolic ___________t 13SiriAnalytics18GroupingIdentifierO11ProtoFieldsO AC
++ _symbolic ______p 8Dendrite21ProtoDecodingProviderP
++ _symbolic ______p 8Dendrite21ProtoEncodingProviderP
++ _symbolic ______pSg s5ErrorP
++ _symbolic _____y$7______G s11InlineArrayVsRi__rlE s5UInt8V
++ _symbolic _____yScTyyt_____GSgG 2os21OSAllocatedUnfairLockV s5NeverO
++ _symbolic _____yScTyyt_____GSg_____G s13ManagedBufferCsRi__rlE s5NeverO So16os_unfair_lock_sV
++ _symbolic _____y_____ABG s17_NativeDictionaryV 10Foundation4UUIDV
++ _symbolic _____y_____G 13SiriAnalytics12StreamHandleO AA16StagingPoolEntryV
++ _symbolic _____y_____G 19SiriInstrumentation5GraphV 0A9Analytics11ComponentIdV
++ _symbolic _____y_____G 19SiriInstrumentation5GraphV 0A9Analytics18GroupingIdentifierO
++ _symbolic _____y_____GSg 13SiriAnalytics12StreamHandleO AA16StagingPoolEntryV
++ _symbolic _____y_____Say_____GG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics21SensitiveConditionTagV
++ _symbolic _____y______G 19SiriInstrumentation5GraphV4EdgeV 0A9Analytics18GroupingIdentifierO
++ _symbolic _____y______G ScS12ContinuationV 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____y______G ScS8IteratorV 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____y_______G ScS12ContinuationV11YieldResultO 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____y_______G ScS12ContinuationV15BufferingPolicyO 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _symbolic _____y__________SgG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics29ClockComponentIdComprehensionV
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 13SiriAnalytics26DeterministicUUIDComponentP
++ _symbolic _____y_____y______pcG s17_NativeDictionaryV 10Foundation4UUIDV s5ErrorP
++ _symbolic _____yxG6stream______16sandboxExtensiont 8Dendrite11TypedStreamC 13SiriAnalytics16SandboxExtensionC
++ _symbolic _____yxG6stream_t 8Dendrite11TypedStreamC
++ _symbolic yyYbc
++ _type_layout_string 13SiriAnalytics20LargeMessageSnapshotV
++ _type_layout_string 13SiriAnalytics24InstrumentationPublisherC8EmitWorkO
++ _type_layout_string 13SiriAnalytics27InputDataStorageMaintenanceV
++ _type_layout_string 8Dendrite17DataRepresentableRzl13SiriAnalytics12StreamHandleOyxG
+- -[AssistantSiriAnalyticsClockWatcher initWithInternalTelemetry:sensitiveConditionsObservers:messageResolution:preprocessor:metastore:scheduler:dataPolicyObserver:]
+- -[AssistantSiriAnalyticsService _getPreprocessor]
+- -[AssistantSiriAnalyticsService handler:largeMessageReceivedWithPath:requestIdentifier:messageWrapper:completion:]
+- -[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]
+- -[SiriAnalyticsSensitiveConditionsObservers pollAllObserversWithCompletion:]
+- -[SiriAnalyticsWhiteRose bootstrapWithCompletion:]
+- GCC_except_table101
+- GCC_except_table171
+- GCC_except_table175
+- GCC_except_table183
+- GCC_except_table331
+- GCC_except_table334
+- GCC_except_table341
+- GCC_except_table348
+- GCC_except_table373
+- GCC_except_table380
+- GCC_except_table387
+- GCC_except_table393
+- GCC_except_table399
+- GCC_except_table406
+- GCC_except_table413
+- GCC_except_table83
+- GCC_except_table84
+- GCC_except_table85
+- _MobileGestalt_get_deviceSupportsGenerativeModelSystems
+- _OBJC_CLASS_$_BMLighthouseTaskStatus
+- _OBJC_CLASS_$_LRSchemaLRClientEvent
+- _OBJC_CLASS_$_LRSchemaLRComponentIdentifierRedactionSignal
+- _OBJC_CLASS_$_LRSchemaLRPreprocessorInfo
+- _OBJC_CLASS_$_LRSchemaLRRedactionSignal
+- _OBJC_CLASS_$_LRSchemaLRRedactionSummaryReported
+- _OBJC_CLASS_$_LRSchemaLRTimespanRedactionSignal
+- _OBJC_CLASS_$_PFAAnyEventTypeStatistics
+- _OBJC_CLASS_$_PFAEventStatistics
+- _OBJC_CLASS_$_PFAIngestExtensionStatistics
+- _OBJC_CLASS_$_PFAPFAEventMetadata
+- _OBJC_CLASS_$_PFAPreprocessorExecutionContext
+- _OBJC_CLASS_$_PFAPreprocessorExecutionEnded
+- _OBJC_CLASS_$_PFAPreprocessorExecutionFailed
+- _OBJC_CLASS_$_PFAPreprocessorExecutionMetrics
+- _OBJC_CLASS_$_PFAPreprocessorExecutionStarted
+- _OBJC_CLASS_$_PFAPreprocessorOrchestratorResultsStatsReported
+- _OBJC_CLASS_$_PFAPreprocessorSessionEndStatsReported
+- _OBJC_CLASS_$_PFAPreprocessorSessionStartStatsReported
+- _OBJC_CLASS_$_PFAProcessedClockStatistics
+- _OBJC_CLASS_$_PLATFORMProvisionalConnectecedComponentIdentifier
+- _OBJC_CLASS_$_PLATFORMProvisionalConnectedComponents
+- _OBJC_CLASS_$_PLATFORMProvisionalConnectedComponentsByClock
+- _OBJC_CLASS_$_PLATFORMProvisionalConnectedComponentsWrapper
+- _OBJC_CLASS_$_RBSProcessIdentifier
+- _OBJC_CLASS_$_RBSProcessPredicate
+- _OBJC_CLASS_$_RBSTerminateContext
+- _OBJC_CLASS_$_RBSTerminateRequest
+- _OBJC_CLASS_$_SISchemaClientEvent
+- _OBJC_CLASS_$_SUTSchemaTestExecutionEvent
+- _OBJC_CLASS_$_SiriAnalyticsMetastoreDb
+- _OBJC_CLASS_$_SiriAnalyticsPreprocessor
+- _OBJC_CLASS_$__TtC13SiriAnalytics15StagingPoolHost
+- _OBJC_IVAR_$_AssistantSiriAnalyticsClockWatcher._preprocessor
+- _OBJC_IVAR_$_AssistantSiriAnalyticsService._preprocessor
+- _OBJC_METACLASS_$_SiriAnalyticsMetastoreDb
+- _OBJC_METACLASS_$_SiriAnalyticsPreprocessor
+- _OBJC_METACLASS_$__TtC13SiriAnalytics15StagingPoolHost
+- _OUTLINED_FUNCTION_100
+- _OUTLINED_FUNCTION_101
+- _OUTLINED_FUNCTION_102
+- _OUTLINED_FUNCTION_103
+- _OUTLINED_FUNCTION_104
+- _OUTLINED_FUNCTION_105
+- _OUTLINED_FUNCTION_106
+- _OUTLINED_FUNCTION_107
+- _OUTLINED_FUNCTION_108
+- _OUTLINED_FUNCTION_109
+- _OUTLINED_FUNCTION_110
+- _OUTLINED_FUNCTION_111
+- _OUTLINED_FUNCTION_112
+- _OUTLINED_FUNCTION_113
+- _OUTLINED_FUNCTION_114
+- _OUTLINED_FUNCTION_115
+- _OUTLINED_FUNCTION_116
+- _OUTLINED_FUNCTION_117
+- _OUTLINED_FUNCTION_118
+- _OUTLINED_FUNCTION_119
+- _OUTLINED_FUNCTION_120
+- _OUTLINED_FUNCTION_121
+- _OUTLINED_FUNCTION_122
+- _OUTLINED_FUNCTION_123
+- _OUTLINED_FUNCTION_124
+- _OUTLINED_FUNCTION_125
+- _OUTLINED_FUNCTION_126
+- _OUTLINED_FUNCTION_127
+- _OUTLINED_FUNCTION_128
+- _OUTLINED_FUNCTION_129
+- _OUTLINED_FUNCTION_130
+- _OUTLINED_FUNCTION_131
+- _OUTLINED_FUNCTION_132
+- _OUTLINED_FUNCTION_133
+- _OUTLINED_FUNCTION_134
+- _OUTLINED_FUNCTION_135
+- _OUTLINED_FUNCTION_136
+- _OUTLINED_FUNCTION_137
+- _OUTLINED_FUNCTION_138
+- _OUTLINED_FUNCTION_139
+- _OUTLINED_FUNCTION_140
+- _OUTLINED_FUNCTION_141
+- _OUTLINED_FUNCTION_142
+- _OUTLINED_FUNCTION_143
+- _OUTLINED_FUNCTION_144
+- _OUTLINED_FUNCTION_145
+- _OUTLINED_FUNCTION_146
+- _OUTLINED_FUNCTION_147
+- _OUTLINED_FUNCTION_148
+- _OUTLINED_FUNCTION_149
+- _OUTLINED_FUNCTION_150
+- _OUTLINED_FUNCTION_151
+- _OUTLINED_FUNCTION_152
+- _OUTLINED_FUNCTION_153
+- _OUTLINED_FUNCTION_154
+- _OUTLINED_FUNCTION_155
+- _OUTLINED_FUNCTION_156
+- _OUTLINED_FUNCTION_157
+- _OUTLINED_FUNCTION_158
+- _OUTLINED_FUNCTION_159
+- _OUTLINED_FUNCTION_160
+- _OUTLINED_FUNCTION_161
+- _OUTLINED_FUNCTION_162
+- _OUTLINED_FUNCTION_163
+- _OUTLINED_FUNCTION_164
+- _OUTLINED_FUNCTION_165
+- _OUTLINED_FUNCTION_166
+- _OUTLINED_FUNCTION_167
+- _OUTLINED_FUNCTION_168
+- _OUTLINED_FUNCTION_169
+- _OUTLINED_FUNCTION_170
+- _OUTLINED_FUNCTION_171
+- _OUTLINED_FUNCTION_172
+- _OUTLINED_FUNCTION_173
+- _OUTLINED_FUNCTION_174
+- _OUTLINED_FUNCTION_175
+- _OUTLINED_FUNCTION_176
+- _OUTLINED_FUNCTION_177
+- _OUTLINED_FUNCTION_178
+- _OUTLINED_FUNCTION_179
+- _OUTLINED_FUNCTION_180
+- _OUTLINED_FUNCTION_181
+- _OUTLINED_FUNCTION_182
+- _OUTLINED_FUNCTION_183
+- _OUTLINED_FUNCTION_184
+- _OUTLINED_FUNCTION_185
+- _OUTLINED_FUNCTION_186
+- _OUTLINED_FUNCTION_187
+- _OUTLINED_FUNCTION_188
+- _OUTLINED_FUNCTION_189
+- _OUTLINED_FUNCTION_190
+- _OUTLINED_FUNCTION_191
+- _OUTLINED_FUNCTION_192
+- _OUTLINED_FUNCTION_193
+- _OUTLINED_FUNCTION_194
+- _OUTLINED_FUNCTION_195
+- _OUTLINED_FUNCTION_196
+- _OUTLINED_FUNCTION_197
+- _OUTLINED_FUNCTION_198
+- _OUTLINED_FUNCTION_199
+- _OUTLINED_FUNCTION_200
+- _OUTLINED_FUNCTION_201
+- _OUTLINED_FUNCTION_202
+- _OUTLINED_FUNCTION_203
+- _OUTLINED_FUNCTION_204
+- _OUTLINED_FUNCTION_205
+- _OUTLINED_FUNCTION_206
+- _OUTLINED_FUNCTION_207
+- _OUTLINED_FUNCTION_208
+- _OUTLINED_FUNCTION_209
+- _OUTLINED_FUNCTION_210
+- _OUTLINED_FUNCTION_211
+- _OUTLINED_FUNCTION_212
+- _OUTLINED_FUNCTION_213
+- _OUTLINED_FUNCTION_214
+- _OUTLINED_FUNCTION_215
+- _OUTLINED_FUNCTION_216
+- _OUTLINED_FUNCTION_217
+- _OUTLINED_FUNCTION_218
+- _OUTLINED_FUNCTION_219
+- _OUTLINED_FUNCTION_220
+- _OUTLINED_FUNCTION_221
+- _OUTLINED_FUNCTION_222
+- _OUTLINED_FUNCTION_223
+- _OUTLINED_FUNCTION_224
+- _OUTLINED_FUNCTION_225
+- _OUTLINED_FUNCTION_226
+- _OUTLINED_FUNCTION_227
+- _OUTLINED_FUNCTION_228
+- _OUTLINED_FUNCTION_229
+- _OUTLINED_FUNCTION_230
+- _OUTLINED_FUNCTION_231
+- _OUTLINED_FUNCTION_232
+- _OUTLINED_FUNCTION_233
+- _OUTLINED_FUNCTION_53
+- _OUTLINED_FUNCTION_54
+- _OUTLINED_FUNCTION_55
+- _OUTLINED_FUNCTION_56
+- _OUTLINED_FUNCTION_57
+- _OUTLINED_FUNCTION_58
+- _OUTLINED_FUNCTION_59
+- _OUTLINED_FUNCTION_60
+- _OUTLINED_FUNCTION_61
+- _OUTLINED_FUNCTION_62
+- _OUTLINED_FUNCTION_63
+- _OUTLINED_FUNCTION_64
+- _OUTLINED_FUNCTION_65
+- _OUTLINED_FUNCTION_66
+- _OUTLINED_FUNCTION_67
+- _OUTLINED_FUNCTION_68
+- _OUTLINED_FUNCTION_69
+- _OUTLINED_FUNCTION_70
+- _OUTLINED_FUNCTION_71
+- _OUTLINED_FUNCTION_72
+- _OUTLINED_FUNCTION_73
+- _OUTLINED_FUNCTION_74
+- _OUTLINED_FUNCTION_75
+- _OUTLINED_FUNCTION_76
+- _OUTLINED_FUNCTION_77
+- _OUTLINED_FUNCTION_78
+- _OUTLINED_FUNCTION_79
+- _OUTLINED_FUNCTION_80
+- _OUTLINED_FUNCTION_81
+- _OUTLINED_FUNCTION_82
+- _OUTLINED_FUNCTION_83
+- _OUTLINED_FUNCTION_84
+- _OUTLINED_FUNCTION_85
+- _OUTLINED_FUNCTION_86
+- _OUTLINED_FUNCTION_87
+- _OUTLINED_FUNCTION_88
+- _OUTLINED_FUNCTION_89
+- _OUTLINED_FUNCTION_90
+- _OUTLINED_FUNCTION_91
+- _OUTLINED_FUNCTION_92
+- _OUTLINED_FUNCTION_93
+- _OUTLINED_FUNCTION_94
+- _OUTLINED_FUNCTION_95
+- _OUTLINED_FUNCTION_96
+- _OUTLINED_FUNCTION_97
+- _OUTLINED_FUNCTION_98
+- _OUTLINED_FUNCTION_99
+- __DATA_SiriAnalyticsMetastoreDb
+- __DATA_SiriAnalyticsPreprocessor
+- __DATA__TtC13SiriAnalytics12Preprocessor
+- __DATA__TtC13SiriAnalytics15StagingPoolHost
+- __DATA__TtC13SiriAnalytics16MetastoreStreams
+- __DATA__TtC13SiriAnalytics17MetadataExtractor
+- __DATA__TtC13SiriAnalytics18LogicalClockRecord
+- __DATA__TtC13SiriAnalytics19ExtensionConnection
+- __DATA__TtC13SiriAnalytics21ExternalDataIngestion
+- __DATA__TtC13SiriAnalytics22SessionBoundIdDetector
+- __DATA__TtC13SiriAnalytics31ExtensionOrchestratorConnection
+- __DATA__TtC13SiriAnalytics9DbStorage
+- __DATA__TtCV13SiriAnalytics11AhoCorasickP33_6CAD5E5F60A95F936EF30427E37BF1DD9BuildNode
+- __INSTANCE_METHODS_SiriAnalyticsMetastoreDb
+- __INSTANCE_METHODS_SiriAnalyticsPreprocessor
+- __INSTANCE_METHODS__TtC13SiriAnalytics15StagingPoolHost
+- __IVARS_SiriAnalyticsMetastoreDb
+- __IVARS_SiriAnalyticsPreprocessor
+- __IVARS__TtC13SiriAnalytics12Preprocessor
+- __IVARS__TtC13SiriAnalytics15StagingPoolHost
+- __IVARS__TtC13SiriAnalytics16MetastoreStreams
+- __IVARS__TtC13SiriAnalytics17MetadataExtractor
+- __IVARS__TtC13SiriAnalytics18LogicalClockRecord
+- __IVARS__TtC13SiriAnalytics19ExtensionConnection
+- __IVARS__TtC13SiriAnalytics21ExternalDataIngestion
+- __IVARS__TtC13SiriAnalytics22SessionBoundIdDetector
+- __IVARS__TtC13SiriAnalytics31ExtensionOrchestratorConnection
+- __IVARS__TtC13SiriAnalytics9DbStorage
+- __IVARS__TtCV13SiriAnalytics11AhoCorasickP33_6CAD5E5F60A95F936EF30427E37BF1DD9BuildNode
+- __METACLASS_DATA_SiriAnalyticsMetastoreDb
+- __METACLASS_DATA_SiriAnalyticsPreprocessor
+- __METACLASS_DATA__TtC13SiriAnalytics12Preprocessor
+- __METACLASS_DATA__TtC13SiriAnalytics15StagingPoolHost
+- __METACLASS_DATA__TtC13SiriAnalytics16MetastoreStreams
+- __METACLASS_DATA__TtC13SiriAnalytics17MetadataExtractor
+- __METACLASS_DATA__TtC13SiriAnalytics18LogicalClockRecord
+- __METACLASS_DATA__TtC13SiriAnalytics19ExtensionConnection
+- __METACLASS_DATA__TtC13SiriAnalytics21ExternalDataIngestion
+- __METACLASS_DATA__TtC13SiriAnalytics22SessionBoundIdDetector
+- __METACLASS_DATA__TtC13SiriAnalytics31ExtensionOrchestratorConnection
+- __METACLASS_DATA__TtC13SiriAnalytics9DbStorage
+- __METACLASS_DATA__TtCV13SiriAnalytics11AhoCorasickP33_6CAD5E5F60A95F936EF30427E37BF1DD9BuildNode
+- __PROTOCOLS__TtC13SiriAnalytics15StagingPoolHost
+- __PROTOCOL_INSTANCE_METHODS__TtP13SiriAnalytics29ExtensionOrchestratorProtocol_
+- __PROTOCOL_INSTANCE_METHODS__TtP13SiriAnalytics33ExtensionOrchestratorHostProtocol_
+- __PROTOCOL_METHOD_TYPES__TtP13SiriAnalytics29ExtensionOrchestratorProtocol_
+- __PROTOCOL_METHOD_TYPES__TtP13SiriAnalytics33ExtensionOrchestratorHostProtocol_
+- __PROTOCOL__TtP13SiriAnalytics29ExtensionOrchestratorProtocol_
+- __PROTOCOL__TtP13SiriAnalytics33ExtensionOrchestratorHostProtocol_
+- ___114-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke
+- ___114-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke_2
+- ___114-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke_3
+- ___114-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke_4
+- ___50-[SiriAnalyticsWhiteRose bootstrapWithCompletion:]_block_invoke
+- ___58-[AssistantSiriAnalyticsService _buildDependenciesOnQueue]_block_invoke_3
+- ___58-[AssistantSiriAnalyticsService _buildDependenciesOnQueue]_block_invoke_4
+- ___61-[AssistantSiriAnalyticsService _pruneStorageWithCompletion:]_block_invoke_4
+- ___76-[AssistantSiriAnalyticsService _setupMaintenanceWorkOnQueueWithCompletion:]_block_invoke
+- ___76-[AssistantSiriAnalyticsService _setupMaintenanceWorkOnQueueWithCompletion:]_block_invoke_2
+- ___76-[SiriAnalyticsSensitiveConditionsObservers pollAllObserversWithCompletion:]_block_invoke
+- ___76-[SiriAnalyticsSensitiveConditionsObservers pollAllObserversWithCompletion:]_block_invoke_2
+- ___swift_closure_destructor.10Tm
+- ___swift_closure_destructor.16Tm
+- ___swift_closure_destructor.21Tm
+- ___swift_closure_destructor.75Tm
+- ___swift_memcpy112_8
+- ___swift_memcpy18_8
+- ___swift_memcpy20_8
+- ___swift_memcpy32_4
+- ___swift_memcpy33_8
+- ___swift_memcpy41_8
+- ___swift_memcpy56_8
+- ___swift_memcpy64_8
+- ___swift_memcpy88_8
+- ___swift_memcpy9_8
+- ___unnamed_5
+- _associated conformance 13SiriAnalytics12PreprocessorC5StepsOSHAASQ
+- _associated conformance 13SiriAnalytics13DbTableColumnVSHAASQ
+- _associated conformance 13SiriAnalytics15ProcessingErrorOSHAASQ
+- _associated conformance 13SiriAnalytics16ProcessingReasonOSHAASQ
+- _associated conformance 13SiriAnalytics16StagingPoolEntryV8Dendrite12ProtoCodableAaD17DataRepresentable
+- _associated conformance 13SiriAnalytics16StagingPoolEntryV9ProtoTagsOSHAASQ
+- _associated conformance 13SiriAnalytics18DbDataTypeAffinityOSHAASQ
+- _associated conformance 13SiriAnalytics18LogicalClocksTableVAA02DbE10DefinitionAA12UpdateRecordAaDP_AA0fiH0
+- _associated conformance 13SiriAnalytics18LogicalClocksTableVAA02DbE10DefinitionAA6RecordAaDP_AA0fH6Mapper
+- _associated conformance 13SiriAnalytics18LogicalClocksTableVAA02DbE10DefinitionAA7ColumnsAaDP_AA0feH0
+- _associated conformance 13SiriAnalytics18LogicalClocksTableVAA02DbE10DefinitionAA9PredicateAaDP_AA12SQLStatement
+- _associated conformance 13SiriAnalytics22PreprocessorCounterKeyVSHAASQ
+- _associated conformance 13SiriAnalytics22StorageProtectionClassOSHAASQ
+- _associated conformance 13SiriAnalytics24ExtensionConnectionErrorOSHAASQ
+- _associated conformance 13SiriAnalytics25ComponentIdentifiersTableVAA02DbE10DefinitionAA12UpdateRecordAaDP_AA0fiH0
+- _associated conformance 13SiriAnalytics25ComponentIdentifiersTableVAA02DbE10DefinitionAA6RecordAaDP_AA0fH6Mapper
+- _associated conformance 13SiriAnalytics25ComponentIdentifiersTableVAA02DbE10DefinitionAA7ColumnsAaDP_AA0feH0
+- _associated conformance 13SiriAnalytics25ComponentIdentifiersTableVAA02DbE10DefinitionAA9PredicateAaDP_AA12SQLStatement
+- _associated conformance 13SiriAnalytics26PreprocessorTelemetryErrorOSHAASQ
+- _associated conformance 13SiriAnalytics27TextClassificationProcessorV0cD6PolicyOSHAASQ
+- _associated conformance 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV0F3KeyVSHAASQ
+- _associated conformance 13SiriAnalytics28FullyQualifiedMessageTypeKeyVSHAASQ
+- _associated conformance 13SiriAnalytics28PreprocessorResultCounterKeyV09RedactionD0OSHAASQ
+- _associated conformance 13SiriAnalytics28PreprocessorResultCounterKeyVSHAASQ
+- _associated conformance 13SiriAnalytics8AnyEventV8Dendrite19KeyPathBoundMessageAaD05ProtoI6Reader
+- _associated conformance 13SiriAnalytics8AnyEventV8Dendrite19KeyPathBoundMessageAaD05ProtoI6Writer
+- _associated conformance 13SiriAnalytics8AnyEventV8Dendrite19KeyPathBoundMessageAaD17DataRepresentable
+- _associated conformance 13SiriAnalytics9TagsTableVAA02DbD10DefinitionAA12UpdateRecordAaDP_AA0ehG0
+- _associated conformance 13SiriAnalytics9TagsTableVAA02DbD10DefinitionAA6RecordAaDP_AA0eG6Mapper
+- _associated conformance 13SiriAnalytics9TagsTableVAA02DbD10DefinitionAA7ColumnsAaDP_AA0edG0
+- _associated conformance 13SiriAnalytics9TagsTableVAA02DbD10DefinitionAA9PredicateAaDP_AA12SQLStatement
+- _associated conformance So18LRSchemaLRDataKindVSHSCSQ
+- _dyld_get_active_platform
+- _dynamic_cast_existential_1_conditional
+- _flat unique 13SiriAnalytics20IngestionXPCProtocol_p
+- _flat unique 13SiriAnalytics29ExtensionOrchestratorProtocol_p
+- _flat unique 13SiriAnalytics33ExtensionOrchestratorHostProtocol_p
+- _get_enum_tag_for_layout_string 13SiriAnalytics11DbDataValueO
+- _get_enum_tag_for_layout_string 13SiriAnalytics11SQLSetValueO
+- _get_enum_tag_for_layout_string 13SiriAnalytics12SQLParameterO
+- _get_enum_tag_for_layout_string 13SiriAnalytics12SQLStatement_pSg
+- _get_enum_tag_for_layout_string 13SiriAnalytics12StreamHandleO
+- _get_enum_tag_for_layout_string 13SiriAnalytics25CompositeMessagePredicateO
+- _get_enum_tag_for_layout_string 13SiriAnalytics26OrchestratedExtensionErrorO
+- _get_enum_tag_for_layout_string 13SiriAnalytics9SQLSelectV7OrderByO
+- _sqlite3_bind_blob
+- _sqlite3_bind_double
+- _sqlite3_bind_int64
+- _sqlite3_bind_null
+- _sqlite3_bind_parameter_count
+- _sqlite3_bind_parameter_index
+- _sqlite3_bind_text
+- _sqlite3_close_v2
+- _sqlite3_column_blob
+- _sqlite3_column_bytes
+- _sqlite3_column_count
+- _sqlite3_column_double
+- _sqlite3_column_int64
+- _sqlite3_column_name
+- _sqlite3_column_text
+- _sqlite3_column_type
+- _sqlite3_errstr
+- _sqlite3_exec
+- _sqlite3_extended_errcode
+- _sqlite3_finalize
+- _sqlite3_open_v2
+- _sqlite3_prepare_v2
+- _sqlite3_step
+- _sqlite3_wal_checkpoint_v2
+- _swift_conformsToProtocol2
+- _swift_deallocUninitializedObject
+- _swift_getFunctionTypeMetadata0
+- _swift_release_n
+- _swift_release_x10
+- _swift_release_x11
+- _swift_retain_x9
+- _swift_task_future_wait_throwing
+- _symbolic $s13SiriAnalytics11SQLFragmentP
+- _symbolic $s13SiriAnalytics12SQLStatementP
+- _symbolic $s13SiriAnalytics14DbRecordMapperP
+- _symbolic $s13SiriAnalytics14DbRecordReaderP
+- _symbolic $s13SiriAnalytics14DbRecordUpdateP
+- _symbolic $s13SiriAnalytics14DbTableColumnsP
+- _symbolic $s13SiriAnalytics17DbTableDefinitionP
+- _symbolic $s13SiriAnalytics19DbDataRepresentableP
+- _symbolic $s13SiriAnalytics25PrunableDbTableDefinitionP
+- _symbolic $s13SiriAnalytics29ExtensionOrchestratorProtocolP
+- _symbolic $s13SiriAnalytics33ExtensionOrchestratorHostProtocolP
+- _symbolic 12UpdateRecord_____Qz 13SiriAnalytics17DbTableDefinitionP
+- _symbolic 6Record_____Qz 13SiriAnalytics17DbTableDefinitionP
+- _symbolic 7Columns_____Qz 13SiriAnalytics17DbTableDefinitionP
+- _symbolic 9Predicate_____Qz 13SiriAnalytics17DbTableDefinitionP
+- _symbolic SDySJSiG
+- _symbolic SDySNy_____G_____G s6UInt64V 10Foundation4DataV
+- _symbolic SDySS_____G 13SiriAnalytics11DbDataValueO
+- _symbolic SDySS_____G 13SiriAnalytics13StagingReportC
+- _symbolic SDySS_____G 13SiriAnalytics22TextDataClassificationV
+- _symbolic SDy_____SDy__________GG 10Foundation4UUIDV 19SiriInstrumentation19ComponentIdentifierC s6UInt64V
+- _symbolic SDy_____SayAAGG 10Foundation4UUIDV
+- _symbolic SDy_____ShyAAGG 10Foundation4UUIDV
+- _symbolic SDy_____So34LRSchemaLRRedactionSummaryReportedCG 10Foundation4UUIDV
+- _symbolic SDy__________G 10Foundation4DataV s6UInt64V
+- _symbolic SDy__________G 10Foundation4UUIDV 13SiriAnalytics12SUTProcessorV13EventMetadata33_5E8F79C176DCE4CC59FBFC2F3ABF48D3LLV
+- _symbolic SDy__________G 10Foundation4UUIDV 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV
+- _symbolic SDy__________G 10Foundation4UUIDV 19SiriInstrumentation21ConnectedComponentIdsC
+- _symbolic SDy__________G 13SiriAnalytics13DbTableColumnV AA0C9DataValueO
+- _symbolic SDy__________G 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV0F3KeyV s6UInt64V
+- _symbolic SDy__________y_Say_____GGG 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AD28SensitiveConditionMessageTagV
+- _symbolic SDy__________y______GG 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AD27TextClassificationProcessorV0H3SetV
+- _symbolic SDy__________y______GG 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AD29UserRequestDataClassificationV
+- _symbolic SNy_____G s6UInt64V
+- _symbolic SNy_____GIegr_ s6UInt64V
+- _symbolic SNyxG_AAtAA_AAtc
+- _symbolic SS4name_Sb10descendingt
+- _symbolic SS______t 13SiriAnalytics11DbDataValueO
+- _symbolic SaySJG
+- _symbolic SaySNyxGG
+- _symbolic Say_____G 13SiriAnalytics12SQLParameterO
+- _symbolic Say_____G 13SiriAnalytics13DbTableColumnV
+- _symbolic Say_____G 13SiriAnalytics18LogicalClockRecordC
+- _symbolic Say_____G 13SiriAnalytics18LogicalClocksTableV6RecordV
+- _symbolic Say_____G 13SiriAnalytics22TextDataClassificationV
+- _symbolic Say_____G 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic Say_____G 19ExtensionFoundation03AppA8IdentityV
+- _symbolic Say_____G s5Int32V
+- _symbolic Say_____G s6UInt32V
+- _symbolic Say_____GIegr_ 10Foundation4UUIDV
+- _symbolic Say_____GIegr_ So30SISchemaDeviceSensitivityStateV
+- _symbolic Say_____GSg 13SiriAnalytics13DbTableColumnV
+- _symbolic Say_____GSg 13SiriAnalytics9SQLSelectV7OrderByO
+- _symbolic Say_____GSg So30SISchemaDeviceSensitivityStateV
+- _symbolic Say_____GSg s6UInt32V
+- _symbolic Say___________tG 13SiriAnalytics12PreprocessorC5StepsO AA15PerfMeasurementV
+- _symbolic Say______pG 13SiriAnalytics16MessagePredicateP
+- _symbolic Say______pG 13SiriAnalytics17StreamMaintenanceP
+- _symbolic Say______pXpG 13SiriAnalytics17DbTableDefinitionP
+- _symbolic Say_____y_____GG 10Foundation17KeyPathComparatorV 13SiriAnalytics18LogicalClockRecordC
+- _symbolic Sb10descending_t
+- _symbolic ScCySDySS_____G______pG 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic ScCy___________pG 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic ScCy___________pGSg 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic SccySS______pG s5ErrorP
+- _symbolic SccySb_SDy_____Say_____GGt______pG 10Foundation4UUIDV 13SiriAnalytics7TagShimC s5ErrorP
+- _symbolic Sccy__________G 10Foundation3URLV s5NeverO
+- _symbolic Scgy___________pG 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic Sf
+- _symbolic Shy_____GSg 10Foundation4UUIDV
+- _symbolic SiIegd_
+- _symbolic SiIegr_
+- _symbolic SiSg
+- _symbolic Sny_____G SS5IndexV
+- _symbolic So12NSDictionaryCm
+- _symbolic So25SISchemaTopLevelUnionTypeC______t 13SiriAnalytics16ProcessingResultV
+- _symbolic So5NSURLCIeyBy_
+- _symbolic So7NSErrorCSg
+- _symbolic So7NSErrorCm
+- _symbolic So8BMSourceCySo22BMLighthouseTaskStatusCG
+- _symbolic So8BMStreamCySo22BMLighthouseTaskStatusCG
+- _symbolic So8NSStringCSgSo7NSErrorCSgIeyByy_
+- _symbolic So8NSStringCm
+- _symbolic SuIegd_
+- _symbolic SuIegr_
+- _symbolic SuSg
+- _symbolic _____ 13SiriAnalytics10DbResourceV
+- _symbolic _____ 13SiriAnalytics10SQLSettersV
+- _symbolic _____ 13SiriAnalytics11AhoCorasickV
+- _symbolic _____ 13SiriAnalytics11AhoCorasickV5MatchV
+- _symbolic _____ 13SiriAnalytics11AhoCorasickV9BuildNode33_6CAD5E5F60A95F936EF30427E37BF1DDLLC
+- _symbolic _____ 13SiriAnalytics11DbDataValueO
+- _symbolic _____ 13SiriAnalytics11MetastoreDbC
+- _symbolic _____ 13SiriAnalytics11SQLSetValueO
+- _symbolic _____ 13SiriAnalytics12DbFieldValueO
+- _symbolic _____ 13SiriAnalytics12OrchestratorV
+- _symbolic _____ 13SiriAnalytics12PreprocessorC
+- _symbolic _____ 13SiriAnalytics12PreprocessorC5StepsO
+- _symbolic _____ 13SiriAnalytics12SQLDropIndexV
+- _symbolic _____ 13SiriAnalytics12SQLParameterO
+- _symbolic _____ 13SiriAnalytics12SQLTableInfoV
+- _symbolic _____ 13SiriAnalytics12SQLTableInfoV6RecordV
+- _symbolic _____ 13SiriAnalytics12SUTProcessorV
+- _symbolic _____ 13SiriAnalytics12SUTProcessorV13EventMetadata33_5E8F79C176DCE4CC59FBFC2F3ABF48D3LLV
+- _symbolic _____ 13SiriAnalytics13DbTableColumnV
+- _symbolic _____ 13SiriAnalytics13PerfMeasuringV
+- _symbolic _____ 13SiriAnalytics14ClosedRangeSetV
+- _symbolic _____ 13SiriAnalytics14ExtensionPointV
+- _symbolic _____ 13SiriAnalytics14MessageOnClockV
+- _symbolic _____ 13SiriAnalytics14SQLCreateIndexV
+- _symbolic _____ 13SiriAnalytics15PerfMeasurementV
+- _symbolic _____ 13SiriAnalytics15ProcessingErrorO
+- _symbolic _____ 13SiriAnalytics15SQLTableIndexesV
+- _symbolic _____ 13SiriAnalytics15SQLTableIndexesV6RecordV
+- _symbolic _____ 13SiriAnalytics15StagingPoolHostC
+- _symbolic _____ 13SiriAnalytics16MetastoreStreamsC
+- _symbolic _____ 13SiriAnalytics16PreprocessorShimC
+- _symbolic _____ 13SiriAnalytics16ProcessingReasonO
+- _symbolic _____ 13SiriAnalytics16ProcessingResultV
+- _symbolic _____ 13SiriAnalytics16StagingPoolEntryV9ProtoTagsO
+- _symbolic _____ 13SiriAnalytics17MetadataExtractorC
+- _symbolic _____ 13SiriAnalytics17SelectRootClockIdV
+- _symbolic _____ 13SiriAnalytics17SelectRootClockIdV9PredicateV
+- _symbolic _____ 13SiriAnalytics18DbDataTypeAffinityO
+- _symbolic _____ 13SiriAnalytics18LogicalClockRecordC
+- _symbolic _____ 13SiriAnalytics18LogicalClocksTableV
+- _symbolic _____ 13SiriAnalytics18LogicalClocksTableV12UpdateRecordV
+- _symbolic _____ 13SiriAnalytics18LogicalClocksTableV6RecordV
+- _symbolic _____ 13SiriAnalytics18LogicalClocksTableV7ColumnsV
+- _symbolic _____ 13SiriAnalytics18LogicalClocksTableV9PredicateV
+- _symbolic _____ 13SiriAnalytics19ExtensionConnectionC
+- _symbolic _____ 13SiriAnalytics19MessageInClockIdSetV
+- _symbolic _____ 13SiriAnalytics20UserRequestAnnotatorV
+- _symbolic _____ 13SiriAnalytics21ExternalDataIngestionC
+- _symbolic _____ 13SiriAnalytics21MessageHasComponentIdV
+- _symbolic _____ 13SiriAnalytics21PreprocessorTelemetryV
+- _symbolic _____ 13SiriAnalytics22MessageInAnyEventTypesV
+- _symbolic _____ 13SiriAnalytics22OrchestrationTelemetryV
+- _symbolic _____ 13SiriAnalytics22PreprocessorCounterKeyV
+- _symbolic _____ 13SiriAnalytics22SessionBoundIdDetectorC
+- _symbolic _____ 13SiriAnalytics22StorageProtectionClassO
+- _symbolic _____ 13SiriAnalytics23MessageInComponentIdSetV
+- _symbolic _____ 13SiriAnalytics23MessageInTimestampRangeV
+- _symbolic _____ 13SiriAnalytics24ExtensionConnectionErrorO
+- _symbolic _____ 13SiriAnalytics25ComponentIdentifiersTableV
+- _symbolic _____ 13SiriAnalytics25ComponentIdentifiersTableV12UpdateRecordV
+- _symbolic _____ 13SiriAnalytics25ComponentIdentifiersTableV6RecordV
+- _symbolic _____ 13SiriAnalytics25ComponentIdentifiersTableV7ColumnsV
+- _symbolic _____ 13SiriAnalytics25ComponentIdentifiersTableV9PredicateV
+- _symbolic _____ 13SiriAnalytics25CompositeMessagePredicateO
+- _symbolic _____ 13SiriAnalytics26OrchestratedExtensionErrorO
+- _symbolic _____ 13SiriAnalytics26PreprocessorTelemetryErrorO
+- _symbolic _____ 13SiriAnalytics27TextClassificationProcessorV
+- _symbolic _____ 13SiriAnalytics27TextClassificationProcessorV0D3SetV
+- _symbolic _____ 13SiriAnalytics27TextClassificationProcessorV0cD6PolicyO
+- _symbolic _____ 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV
+- _symbolic _____ 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV0F3KeyV
+- _symbolic _____ 13SiriAnalytics28DataCollectionPolicyResolverV
+- _symbolic _____ 13SiriAnalytics28FullyQualifiedMessageTypeKeyV
+- _symbolic _____ 13SiriAnalytics28PreprocessorResultCounterKeyV
+- _symbolic _____ 13SiriAnalytics28PreprocessorResultCounterKeyV09RedactionD0O
+- _symbolic _____ 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic _____ 13SiriAnalytics28SensitiveConditionsProcessorV
+- _symbolic _____ 13SiriAnalytics29SelectRootAndDerivativeClocksV
+- _symbolic _____ 13SiriAnalytics29SelectRootAndDerivativeClocksV9PredicateV
+- _symbolic _____ 13SiriAnalytics31ExtensionOrchestratorConnectionC
+- _symbolic _____ 13SiriAnalytics8PatternsV
+- _symbolic _____ 13SiriAnalytics8PatternsV7FetchedO
+- _symbolic _____ 13SiriAnalytics9DbStorageC
+- _symbolic _____ 13SiriAnalytics9SQLDeleteV
+- _symbolic _____ 13SiriAnalytics9SQLSelectV
+- _symbolic _____ 13SiriAnalytics9SQLSelectV7OrderByO
+- _symbolic _____ 13SiriAnalytics9SQLUpdateV
+- _symbolic _____ 13SiriAnalytics9TagsTableV
+- _symbolic _____ 13SiriAnalytics9TagsTableV12UpdateRecordV
+- _symbolic _____ 13SiriAnalytics9TagsTableV6RecordV
+- _symbolic _____ 13SiriAnalytics9TagsTableV7ColumnsV
+- _symbolic _____ 13SiriAnalytics9TagsTableV9PredicateV
+- _symbolic _____ 19ExtensionFoundation03AppA7ProcessV
+- _symbolic _____ 19ExtensionFoundation03AppA8IdentityV
+- _symbolic _____ 19SiriInstrumentation16LogicalTimestampC
+- _symbolic _____ 19SiriInstrumentation19StoragePolicyRealmsV
+- _symbolic _____ So13audit_token_ta
+- _symbolic _____ So18LRSchemaLRDataKindV
+- _symbolic _____ s5Int64V
+- _symbolic _____14classification_Sny_____G5ranget 13SiriAnalytics22TextDataClassificationV SS5IndexV
+- _symbolic _____3key_SDy__________G5valuet 10Foundation4UUIDV 19SiriInstrumentation19ComponentIdentifierC s6UInt64V
+- _symbolic _____3key_Say_____G5valuet 10Foundation4UUIDV 13SiriAnalytics9TagsTableV6RecordV
+- _symbolic _____3key_ShyAAG5valuet 10Foundation4UUIDV
+- _symbolic _____3key_So25SISchemaTopLevelUnionTypeC______t5valuet 19SiriInstrumentation19StoragePolicyRealmsV 0A9Analytics16ProcessingResultV
+- _symbolic _____3key_So25SISchemaTopLevelUnionTypeC______t5valuetSg 19SiriInstrumentation19StoragePolicyRealmsV 0A9Analytics16ProcessingResultV
+- _symbolic _____3key_So34LRSchemaLRRedactionSummaryReportedC5valuet 10Foundation4UUIDV
+- _symbolic _____3key______5valuet 13SiriAnalytics22PreprocessorCounterKeyV s6UInt64V
+- _symbolic _____3key______5valuet 13SiriAnalytics28PreprocessorResultCounterKeyV s6UInt64V
+- _symbolic _____Iegd_ s6UInt64V
+- _symbolic _____Iegr_ So30SISchemaDeviceSensitivityStateV
+- _symbolic _____Iegr_ s6UInt64V
+- _symbolic _____Sg 13SiriAnalytics12SUTProcessorV
+- _symbolic _____Sg 13SiriAnalytics15IdentifiableTagV
+- _symbolic _____Sg 13SiriAnalytics18LogicalClocksTableV6RecordV
+- _symbolic _____Sg 13SiriAnalytics18LogicalClocksTableV9PredicateV
+- _symbolic _____Sg 13SiriAnalytics21DataClassificationTagV
+- _symbolic _____Sg 13SiriAnalytics25ComponentIdentifiersTableV6RecordV
+- _symbolic _____Sg 13SiriAnalytics25ComponentIdentifiersTableV9PredicateV
+- _symbolic _____Sg 13SiriAnalytics27TextClassificationProcessorV0D3SetV
+- _symbolic _____Sg 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic _____Sg 13SiriAnalytics9DbStorageC
+- _symbolic _____Sg 13SiriAnalytics9TagsTableV6RecordV
+- _symbolic _____Sg 13SiriAnalytics9TagsTableV9PredicateV
+- _symbolic _____Sg 19SiriInstrumentation19ComponentIdentifierC
+- _symbolic _____Sg So20SISchemaAnyEventTypeV
+- _symbolic _____Sg s13OpaquePointerV
+- _symbolic _____Sg5start_AB3endt 10Foundation4DateV
+- _symbolic _____Sg5start_AB3endt s6UInt64V
+- _symbolic _____Sg5start_AB3endtSg 10Foundation4DateV
+- _symbolic _____Sg5start_AB3endtSg s6UInt64V
+- _symbolic _____SgXw 13SiriAnalytics16PreprocessorShimC
+- _symbolic _____SgXw 13SiriAnalytics19ExtensionConnectionC
+- _symbolic _____SgXw 13SiriAnalytics31ExtensionOrchestratorConnectionC
+- _symbolic _____SgXwz_Xx 13SiriAnalytics16PreprocessorShimC
+- _symbolic _____SgXwz_Xx 13SiriAnalytics31ExtensionOrchestratorConnectionC
+- _symbolic _____Sg______pSgIeggg_ 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic _____Sgz_Xx 13SiriAnalytics12SUTProcessorV
+- _symbolic ______A7At s6UInt32V
+- _symbolic ______Sny_____Gt 13SiriAnalytics22TextDataClassificationV SS5IndexV
+- _symbolic ______So25SISchemaTopLevelUnionTypeC______tt 19SiriInstrumentation19StoragePolicyRealmsV 0A9Analytics16ProcessingResultV
+- _symbolic ___________t 13SiriAnalytics12PreprocessorC5StepsO AA15PerfMeasurementV
+- _symbolic ___________t 13SiriAnalytics13DbTableColumnV AA11SQLSetValueO
+- _symbolic ___________y_____Gt s6UInt32V 8Dendrite18SchemaBoundKeyPathV 13SiriAnalytics8AnyEventV
+- _symbolic ______p 13SiriAnalytics16MessagePredicateP
+- _symbolic ______p 13SiriAnalytics20IngestionXPCProtocolP
+- _symbolic ______p 13SiriAnalytics29ExtensionOrchestratorProtocolP
+- _symbolic ______p 13SiriAnalytics33ExtensionOrchestratorHostProtocolP
+- _symbolic ______p 19SiriInstrumentation22ExtractableIdentifiersP
+- _symbolic ______p 19SiriInstrumentation33MessageContainsTextClassificationP
+- _symbolic ______pSg 13SiriAnalytics12SQLStatementP
+- _symbolic ______pSg 13SiriAnalytics16MessagePredicateP
+- _symbolic ______pSg 13SiriAnalytics20IngestionXPCProtocolP
+- _symbolic _____m 13SiriAnalytics13StagingReportC
+- _symbolic _____ySDySS_____GG s23_ContiguousArrayStorageC 13SiriAnalytics11DbDataValueO
+- _symbolic _____ySDy_____ScCy___________pGGG 2os21OSAllocatedUnfairLockV 10Foundation4UUIDV 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic _____ySDy_____ScCy___________pGG_____G s13ManagedBufferCsRi__rlE 10Foundation4UUIDV 13SiriAnalytics13StagingReportC s5ErrorP So16os_unfair_lock_sV
+- _symbolic _____ySJG s23_ContiguousArrayStorageC
+- _symbolic _____ySJSiG s17_NativeDictionaryV
+- _symbolic _____ySJSi_G SD8_VariantV
+- _symbolic _____ySNy_____GG s23_ContiguousArrayStorageC s6UInt64V
+- _symbolic _____ySNy_____G_____G s17_NativeDictionaryV s6UInt64V 10Foundation4DataV
+- _symbolic _____ySSG s11_SetStorageC
+- _symbolic _____ySSSo8NSObjectCG s17_NativeDictionaryV
+- _symbolic _____ySS_____G s17_NativeDictionaryV 13SiriAnalytics11DbDataValueO
+- _symbolic _____ySS_____G s17_NativeDictionaryV 13SiriAnalytics13StagingReportC
+- _symbolic _____ySS_____G s17_NativeDictionaryV 13SiriAnalytics22TextDataClassificationV
+- _symbolic _____ySay_____GG s23_ContiguousArrayStorageC 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic _____ySay_____GG s23_ContiguousArrayStorageC So30SISchemaDeviceSensitivityStateV
+- _symbolic _____ySiG s23_ContiguousArrayStorageC
+- _symbolic _____y_____14classification_Sny_____G5rangetG s23_ContiguousArrayStorageC 13SiriAnalytics22TextDataClassificationV SS5IndexV
+- _symbolic _____y_____G 10Foundation17KeyPathComparatorV 13SiriAnalytics18LogicalClockRecordC
+- _symbolic _____y_____G 13SiriAnalytics12DbFieldValueO 10Foundation4UUIDV
+- _symbolic _____y_____G 13SiriAnalytics14ClosedRangeSetV s6UInt64V
+- _symbolic _____y_____G 13SiriAnalytics24QueueCoordinatedResourceC AA11MetastoreDbC
+- _symbolic _____y_____G 8Dendrite18SchemaBoundKeyPathV 13SiriAnalytics8AnyEventV
+- _symbolic _____y_____G s11_SetStorageC 13SiriAnalytics13DbTableColumnV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics11AhoCorasickV5MatchV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics11DbDataValueO
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics12SQLDropIndexV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics12SQLParameterO
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics12SQLTableInfoV6RecordV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics13DbTableColumnV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics14SQLCreateIndexV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics15SQLTableIndexesV6RecordV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics18LogicalClocksTableV6RecordV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics21DataClassificationTagV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics22TextDataClassificationV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics25ComponentIdentifiersTableV6RecordV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics29UserRequestDataClassificationV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 13SiriAnalytics9TagsTableV6RecordV
+- _symbolic _____y_____G s23_ContiguousArrayStorageC s5Int32V
+- _symbolic _____y_____G6stream______16sandboxExtensiont 8Dendrite11TypedStreamC 13SiriAnalytics16StagingPoolEntryV AD16SandboxExtensionC
+- _symbolic _____y_____G6stream_t 8Dendrite11TypedStreamC 13SiriAnalytics16StagingPoolEntryV
+- _symbolic _____y_____GSg 13SiriAnalytics12DbFieldValueO 10Foundation4UUIDV
+- _symbolic _____y_____SDy__________GG s17_NativeDictionaryV 10Foundation4UUIDV 19SiriInstrumentation19ComponentIdentifierC s6UInt64V
+- _symbolic _____y_____SayABGG s17_NativeDictionaryV 10Foundation4UUIDV
+- _symbolic _____y_____Say_____GG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics9TagsTableV6RecordV
+- _symbolic _____y_____Say_____GG s17_NativeDictionaryV So30SISchemaDeviceSensitivityStateV 13SiriAnalytics28SensitiveConditionMessageTagV
+- _symbolic _____y_____Say_____GG s18_DictionaryStorageC 10Foundation4UUIDV 13SiriAnalytics15IdentifiableTagV
+- _symbolic _____y_____ScCy___________pGG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics13StagingReportC s5ErrorP
+- _symbolic _____y_____SgSay_____GG s18_DictionaryStorageC 19SiriInstrumentation19ComponentIdentifierC 0C9Analytics0E16IdentifiersTableV6RecordV
+- _symbolic _____y_____ShyABGG s17_NativeDictionaryV 10Foundation4UUIDV
+- _symbolic _____y_____So25PFAAnyEventTypeStatisticsCG s17_NativeDictionaryV So20SISchemaAnyEventTypeV
+- _symbolic _____y_____So34LRSchemaLRRedactionSummaryReportedCG s17_NativeDictionaryV 10Foundation4UUIDV
+- _symbolic _____y______G 13SiriAnalytics8PatternsV7FetchedO AA27TextClassificationProcessorV0F3SetV
+- _symbolic _____y______G 19SiriInstrumentation5GraphV4EdgeV AA19ComponentIdentifierC
+- _symbolic _____y______G 8Dendrite28DataFrameStreamTypedIteratorC7ElementV 13SiriAnalytics16StagingPoolEntryV
+- _symbolic _____y______G Sh5IndexV 19SiriInstrumentation19ComponentIdentifierC
+- _symbolic _____y______GSg 8Dendrite28DataFrameStreamTypedIteratorC7ElementV 13SiriAnalytics16StagingPoolEntryV
+- _symbolic _____y______Sny_____GtG s23_ContiguousArrayStorageC 13SiriAnalytics22TextDataClassificationV SS5IndexV
+- _symbolic _____y______So25SISchemaTopLevelUnionTypeC______ttG s23_ContiguousArrayStorageC 19SiriInstrumentation0C12PolicyRealmsV 0D9Analytics16ProcessingResultV
+- _symbolic _____y__________G 13SiriAnalytics13CounterDigestV AA012PreprocessorC3KeyV s6UInt64V
+- _symbolic _____y__________G 13SiriAnalytics13CounterDigestV AA018PreprocessorResultC3KeyV s6UInt64V
+- _symbolic _____y__________G 13SiriAnalytics13CounterDigestV So18LRSchemaLRDataKindV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4DataV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics12SUTProcessorV13EventMetadata33_5E8F79C176DCE4CC59FBFC2F3ABF48D3LLV
+- _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV
+- _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4UUIDV 19SiriInstrumentation21ConnectedComponentIdsC
+- _symbolic _____y__________G s17_NativeDictionaryV 10Foundation4UUIDV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 13SiriAnalytics13DbTableColumnV AC0E9DataValueO
+- _symbolic _____y__________G s17_NativeDictionaryV 13SiriAnalytics22PreprocessorCounterKeyV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV0H3KeyV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 13SiriAnalytics28FullyQualifiedMessageTypeKeyV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 13SiriAnalytics28PreprocessorResultCounterKeyV s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV 19SiriInstrumentation19ComponentIdentifierC s6UInt64V
+- _symbolic _____y__________G s17_NativeDictionaryV So18LRSchemaLRDataKindV s6UInt64V
+- _symbolic _____y___________tG s23_ContiguousArrayStorageC 13SiriAnalytics12PreprocessorC5StepsO AC15PerfMeasurementV
+- _symbolic _____y___________tG s23_ContiguousArrayStorageC 13SiriAnalytics13DbTableColumnV AC11SQLSetValueO
+- _symbolic _____y___________y_____GtG s23_ContiguousArrayStorageC s6UInt32V 8Dendrite18SchemaBoundKeyPathV 13SiriAnalytics8AnyEventV
+- _symbolic _____y__________y_Say_____GGG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AF28SensitiveConditionMessageTagV
+- _symbolic _____y__________y______GG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AF27TextClassificationProcessorV0J3SetV
+- _symbolic _____y__________y______GG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AF29ClockComponentIdComprehensionV
+- _symbolic _____y__________y______GG s17_NativeDictionaryV 10Foundation4UUIDV 13SiriAnalytics8PatternsV7FetchedO AF29UserRequestDataClassificationV
+- _symbolic _____y______pG s23_ContiguousArrayStorageC 13SiriAnalytics16MessagePredicateP
+- _symbolic _____y______pG s23_ContiguousArrayStorageC 13SiriAnalytics17StreamMaintenanceP
+- _symbolic _____y______pXpG s23_ContiguousArrayStorageC 13SiriAnalytics17DbTableDefinitionP
+- _symbolic _____y_____y_____GG s23_ContiguousArrayStorageC 10Foundation17KeyPathComparatorV 13SiriAnalytics18LogicalClockRecordC
+- _symbolic _____yy_____cG s23_ContiguousArrayStorageC 13SiriAnalytics13StagedMessageV
+- _symbolic _____yypG s23_ContiguousArrayStorageC
+- _symbolic _____z_Xx 13SiriAnalytics20UserRequestAnnotatorV
+- _symbolic _____z_Xx 13SiriAnalytics21PreprocessorTelemetryV
+- _symbolic _____z_Xx 13SiriAnalytics27TextClassificationProcessorV
+- _symbolic _____z_Xx 13SiriAnalytics28SensitiveConditionsProcessorV
+- _symbolic x3val_t
+- _symbolic ySo16SISchemaAnyEventCYaKc
+- _type_layout_string 13SiriAnalytics10SQLSettersV
+- _type_layout_string 13SiriAnalytics11AhoCorasickV
+- _type_layout_string 13SiriAnalytics11AhoCorasickV5MatchV
+- _type_layout_string 13SiriAnalytics11DbDataValueO
+- _type_layout_string 13SiriAnalytics11SQLSetValueO
+- _type_layout_string 13SiriAnalytics12OrchestratorV
+- _type_layout_string 13SiriAnalytics12SQLDropIndexV
+- _type_layout_string 13SiriAnalytics12SQLParameterO
+- _type_layout_string 13SiriAnalytics12SQLTableInfoV6RecordV
+- _type_layout_string 13SiriAnalytics12SUTProcessorV
+- _type_layout_string 13SiriAnalytics12SUTProcessorV13EventMetadata33_5E8F79C176DCE4CC59FBFC2F3ABF48D3LLV
+- _type_layout_string 13SiriAnalytics12StreamHandleO
+- _type_layout_string 13SiriAnalytics13DbTableColumnV
+- _type_layout_string 13SiriAnalytics13PerfMeasuringV
+- _type_layout_string 13SiriAnalytics14ExtensionPointV
+- _type_layout_string 13SiriAnalytics14SQLCreateIndexV
+- _type_layout_string 13SiriAnalytics15PerfMeasurementV
+- _type_layout_string 13SiriAnalytics15SQLTableIndexesV6RecordV
+- _type_layout_string 13SiriAnalytics16ProcessingResultV
+- _type_layout_string 13SiriAnalytics19MessageInClockIdSetV
+- _type_layout_string 13SiriAnalytics21MessageHasComponentIdV
+- _type_layout_string 13SiriAnalytics22OrchestrationTelemetryV
+- _type_layout_string 13SiriAnalytics23MessageInTimestampRangeV
+- _type_layout_string 13SiriAnalytics25ComponentIdentifiersTableV12UpdateRecordV
+- _type_layout_string 13SiriAnalytics25CompositeMessagePredicateO
+- _type_layout_string 13SiriAnalytics26OrchestratedExtensionErrorO
+- _type_layout_string 13SiriAnalytics27TextClassificationProcessorV
+- _type_layout_string 13SiriAnalytics27TextClassificationProcessorV0D3SetV
+- _type_layout_string 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV
+- _type_layout_string 13SiriAnalytics27TextClassificationProcessorV19ReplacementProviderV0F3KeyV
+- _type_layout_string 13SiriAnalytics28DataCollectionPolicyResolverV
+- _type_layout_string 13SiriAnalytics28FullyQualifiedMessageTypeKeyV
+- _type_layout_string 13SiriAnalytics28SensitiveConditionMessageTagV
+- _type_layout_string 13SiriAnalytics29SelectRootAndDerivativeClocksV
+- _type_layout_string 13SiriAnalytics29SelectRootAndDerivativeClocksV9PredicateV
+- _type_layout_string 13SiriAnalytics9SQLDeleteV
+- _type_layout_string 13SiriAnalytics9SQLSelectV
+- _type_layout_string 13SiriAnalytics9SQLSelectV7OrderByO
+- _type_layout_string 13SiriAnalytics9SQLUpdateV
+- _type_layout_string 13SiriAnalytics9TagsTableV12UpdateRecordV
+- _type_layout_string SLRzl13SiriAnalytics14ClosedRangeSetVyxG
+- _type_layout_string So13audit_token_ta
+CStrings:
++ "%s Ensured active clock: %@"
++ "%s Ensured active clock: %@ for connection:%@"
++ "%s Ensuring active clock"
++ "%s Ensuring active logical clock for connection: %@"
++ "%s Failed to ensure active logical clock due to %@"
++ "%s polling completed: %@"
++ "%s polling started: %@"
++ ", componentName: "
++ "-[AssistantSiriAnalyticsService handler:ensureActiveClockWithCompletion:]"
++ "-[AssistantSiriAnalyticsService handler:ensureActiveClockWithCompletion:]_block_invoke"
++ "-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke"
++ "-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:cache:completion:]_block_invoke_4"
++ "-[SiriAnalyticsSensitiveConditionsObservers pollAllObservers]_block_invoke"
++ "-[SiriAnalyticsXPCConnection _ensureActiveClockWithCompletion:]"
++ "-[SiriAnalyticsXPCConnection _ensureActiveClockWithCompletion:]_block_invoke"
++ "Applied retention policy to stagingPool."
++ "Applying retention policy to stagingPool."
++ "COMPONENTNAME_RI"
++ "COMPONENTNAME_RISESSION"
++ "COMPONENTNAME_TC"
++ "Clearing stream and clockId"
++ "Direct staging with clockId: %s"
++ "Error emitting: %@"
++ "Failed to stage entry: %@"
++ "Failed to wrap: %@ as anyEvent"
++ "No intersecting tags causing a suppression for %@"
++ "No tags found for %@."
++ "Path to stagingPool does not exist."
++ "SchemaSpec decoding not supported."
++ "SchemaSpec encoding not supported."
++ "SiriAnalytics.InputDataStorageMaintenanceShim"
++ "Suppressing large upload for %@"
++ "Unknown fqn: %s for message, dropping message."
++ "Unsupported decoder: "
++ "Unsupported encoder: "
++ "emitting anyEventType: %s, context: %s, mach: %llu, bootSessionUUID: %s"
++ "emitting typeId: %s, context: %s, mach: %llu, bootSessionUUID: %s"
++ "ensureActiveClock()"
++ "linking from: %s, to: %s, mach: %llu, bootSessionUUID: %s"
++ "sensitiveCondition(_:endedAt:)"
++ "sensitiveCondition(_:startedAt:)"
++ "vendResource(_:readonly:)"
+- " INDEX IF NOT EXISTS "
+- "%ld redaction summaries accumulated."
+- "%s Backdating root clock: %@ start from: %lu to: %lu"
+- "%s on: %llu reason: %lu"
+- "%s root: %s bootSessionUUID:%s on: %llu"
+- ") DO UPDATE SET "
+- "-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke"
+- "-[SiriAnalyticsLargeMessageStorage enqueueLargeMessageObjectFromPath:messageWrapper:requestIdentifier:completion:]_block_invoke_4"
+- "-[SiriAnalyticsSensitiveConditionsObservers pollAllObserversWithCompletion:]_block_invoke"
+- "-[SiriAnalyticsWhiteRose bootstrapWithCompletion:]_block_invoke"
+- "-[SiriAnalyticsWhiteRose markTimeForAnnotatedMessage:withRootClock:]"
+- "Access vending is disabled. Internal is %{bool}d, UnilogMigration: %{bool}d"
+- "Adding new columns for %s: %s"
+- "Adding opted in search request exceptions for %s"
+- "Aligned %llu : %s to clock: %s"
+- "Asking host to vend staging access for extension: %s "
+- "Begin fetching sensitive conditions for logical clock: %s, root clock: %s"
+- "Begin processing reason:%s executionId:%s"
+- "Beginning ingest with extension: %s"
+- "CREATE TABLE IF NOT EXISTS "
+- "Calling ingest on %s"
+- "Can't convert set of supported classes for interface"
+- "Can't get XPC connection for %s"
+- "Can't instantiate extension %s"
+- "Can't terminate: failed to get pid for %s"
+- "Checkpointing db at %s"
+- "Cleaning up abandoned clock identifiers: %s"
+- "Connection error to %s: %@"
+- "Could not unwrap message for processing, dropping"
+- "DROP INDEX IF EXISTS "
+- "DROP TABLE IF EXISTS "
+- "Data pool ordered event contained no anyEvent"
+- "Data pool ordered event did not unwrap properly/"
+- "Deallocating"
+- "Detected %ld unique chatIds for clock %s, tagging as concurrent chat session"
+- "Dropping provisional message: %@ on seed/customer images"
+- "Emitting redaction summary for %s"
+- "End fetching sensitive conditions for logical clock: %s"
+- "End processing with processedMessages: %llu of total staged: %llu"
+- "Error checkpointing StagingPool: %@"
+- "Error checkpointing: %@"
+- "Error getting extension process for %s"
+- "Error ingesting with %s"
+- "Error mapping tag record: %@"
+- "Error querying extensions: %@"
+- "Error serializing tag: %@"
+- "Error updating tag: %@"
+- "Error with remoteObjectProxy: %@"
+- "Even worse, they have the same TextExecutionEnd with the same timestamp: %llu and %llu"
+- "Event does not have any cluster ID."
+- "Extension %s will be terminated because it hit the hard timeout"
+- "Extension timed out and terminated: %s"
+- "Extension timed out: %s, error: %@"
+- "External data ingestion disabled"
+- "External data ingestion enabled"
+- "Failed processing message of type %s due to %@"
+- "Failed to alter %s."
+- "Failed to connect to db at: %s with error: %@"
+- "Failed to create new indexes for %s, failing alter."
+- "Failed to create or alter table schema for %s"
+- "Failed to create or alter table: %s"
+- "Failed to drop unexpected indexes for %s, failing alter."
+- "Failed to emit telemetry: %@"
+- "Failed to end stored clock."
+- "Failed to open path: %s"
+- "Failed to prepare for message staging %s"
+- "Failed to prune table: %s"
+- "Failed to pulse stored clock."
+- "Failed to store created clock."
+- "Failed to unwrap AnyEvent"
+- "Failed to update abandoned clock records"
+- "First pass analysis running"
+- "Found %ld ingestion extensions."
+- "Found %ld open clock records."
+- "Found multiple user request tags for requestId: %s. Data will not be annotated."
+- "Found sensitive conditions: %s for logical clock: %s"
+- "Found sensitive conditions: <none> for logical clock: %s"
+- "Found user request tag for %s"
+- "Found user request tag: <none> for %s"
+- "Ignoring infeasible timestamp: %llu, substituting with: %llu"
+- "Ingestion extension does not implement protocol: %s"
+- "Integrating staging pool data into message staging..."
+- "Integration step finished, %llu messages integrated to staging"
+- "Mapping composite predicate for %s to old clock scoped predicate. This represents a loss in fidelity."
+- "Message did not wrap as AnyEvent: %@"
+- "Metastore storage: %s"
+- "Multiple closed clocks: %s contain timestamp: %llu"
+- "No abandoned clock records found."
+- "No aligned logical clock found for %llu : %s"
+- "No clock record found for %s"
+- "No clock records found."
+- "No completed clock records found."
+- "No existing schema found for %s, creating."
+- "No intersecting tags causing a suppression for %@ on %s"
+- "No new columns for %s, skipping alter."
+- "No open clock records found."
+- "No registered ingestion extensions found."
+- "No tags found for clockId %s"
+- "No tags found."
+- "Orchestrator failed with %@"
+- "PRAGMA journal_mode=WAL"
+- "PRAGMA page_size="
+- "PRAGMA table_info("
+- "Preprocessor was deallocated waiting for the task"
+- "Process queue"
+- "RBS request failed: %@"
+- "RBS request termination for process: %d"
+- "Running orchestrator"
+- "SELECT COALESCE("
+- "SELECT name\nFROM sqlite_master\nWHERE type=\"index\" and tbl_name=\""
+- "SUTSchemaTestExecutionEvent event types unknown: %lu"
+- "Saving component: %s, component Id: %s, clusterIdentifier: %s, startedOn: %llu, onClock: %s"
+- "SiriAnalytics.MetastoreShim"
+- "SiriAnalytics.PreprocessorShim"
+- "SiriAnalytics.StagingPoolHost"
+- "SiriAnalytics/ExtensionOrchestratorConnection.swift"
+- "Skipping processing due to preferences"
+- "Staged event was not ordered"
+- "StagedMessage of anyEventType: %s did not have a timestamp, dropping event"
+- "Start unstaging messages"
+- "Suppressing large upload for %@ on %s"
+- "Suppressing large upload for fuzzed requestID: %s on %s"
+- "Suppressing message of type %s from off-device due to %s"
+- "Suppressing message of type %s from on-device and off-device due to %s"
+- "Suppressing message of type %s from on-device due to %s"
+- "Tag serialized to empty data."
+- "TextSubstitution"
+- "Timestamp using continuous clock instead of suspending"
+- "Two TextExecutionBegin events have the same timestamp: %llu and %llu"
+- "Unable to acquire message staging"
+- "Unable to create PBDataReader"
+- "Unable to package telemetry for upload"
+- "Unable to set page_size to %ld"
+- "Unable to stage data pool message, aborting pool drain."
+- "Unable to wrap %@ as AnyEvent"
+- "Unexpected error: Fingerprint for range %s doesn't exist."
+- "Unknown tag space: %u"
+- "Unmatched TestExecutionEnd for fingerprint: %s"
+- "Unmatched TestExecutionEnd for malformed fingerprint Data: %s"
+- "all db schemas created"
+- "all db tables pruned"
+- "applied %ld transforms across %ld classifications to %s"
+- "boot_session_uuid"
+- "bootstrap failed"
+- "closing db handle"
+- "com.apple.lighthouse.SAExtensionOrchestrator"
+- "com.apple.lighthouse.SAOrchestratedExtension"
+- "com.apple.siri.analytics.messageStream.processing"
+- "component_identifiers"
+- "conditionType: %s for requestId: %s affects subsequent requests: %s"
+- "db storage connected at: %s"
+- "error: %d extended: %d"
+- "error: %d extended: %d description: %s"
+- "execution: %s step: %s at %lldns"
+- "ingest()"
+- "processedInNanoseconds"
+- "processing text classifications for %s on clock %s"
+- "prune failed"
+- "representative_component"
+- "representative_id"
+- "resetLogicalClock"
+- "sensitive_condition_ranges"
+- "timeToFirstMessage"
+```

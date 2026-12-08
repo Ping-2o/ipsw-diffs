@@ -1,0 +1,116 @@
+## com.apple.CloudDocs.iCloudDriveFileProvider
+
+> `/System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/com.apple.CloudDocs.iCloudDriveFileProvider`
+
+### Sections with Same Size but Changed Content
+
+- `__DATA_CONST.__cfstring`
+- `__DATA_CONST.__objc_classlist`
+- `__DATA_CONST.__objc_catlist`
+- `__DATA_CONST.__objc_protolist`
+- `__DATA_CONST.__objc_protorefs`
+- `__DATA_CONST.__objc_superrefs`
+- `__DATA.__objc_data`
+- `__DATA.__data`
+
+```diff
+
+-5168.0.55.0.0
+-  __TEXT.__text: 0x23ebc
++5168.60.18.0.0
++  __TEXT.__text: 0x23cec
+   __TEXT.__auth_stubs: 0x640
+-  __TEXT.__objc_stubs: 0x2c60
+-  __TEXT.__objc_methlist: 0x1e1c
++  __TEXT.__objc_stubs: 0x2dc0
++  __TEXT.__objc_methlist: 0x1e64
+   __TEXT.__const: 0xb8
+-  __TEXT.__gcc_except_tab: 0x23b8
+-  __TEXT.__objc_methname: 0x5366
+-  __TEXT.__cstring: 0x44f8
+-  __TEXT.__oslogstring: 0x247e
++  __TEXT.__gcc_except_tab: 0x22dc
++  __TEXT.__objc_methname: 0x551c
++  __TEXT.__cstring: 0x4568
++  __TEXT.__oslogstring: 0x24ee
+   __TEXT.__objc_classname: 0x6d5
+-  __TEXT.__objc_methtype: 0x3620
+-  __TEXT.__unwind_info: 0xa40
+-  __DATA_CONST.__const: 0x10d0
++  __TEXT.__objc_methtype: 0x367b
++  __TEXT.__unwind_info: 0xa68
++  __DATA_CONST.__const: 0x10f0
+   __DATA_CONST.__cfstring: 0x280
+   __DATA_CONST.__objc_classlist: 0xe0
+   __DATA_CONST.__objc_catlist: 0x10
+
+   __DATA_CONST.__objc_protorefs: 0x20
+   __DATA_CONST.__objc_superrefs: 0xc0
+   __DATA_CONST.__auth_got: 0x330
+-  __DATA_CONST.__got: 0x270
+-  __DATA.__objc_const: 0x7d70
+-  __DATA.__objc_selrefs: 0x1278
+-  __DATA.__objc_ivar: 0x138
++  __DATA_CONST.__got: 0x288
++  __DATA.__objc_const: 0x7df8
++  __DATA.__objc_selrefs: 0x12e0
++  __DATA.__objc_ivar: 0x13c
+   __DATA.__objc_data: 0x8c0
+   __DATA.__data: 0xae0
+-  __DATA.__bss: 0x90
++  __DATA.__bss: 0xa0
+   - /System/Library/Frameworks/Accounts.framework/Accounts
+   - /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+   - /System/Library/Frameworks/CloudKit.framework/CloudKit
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libprequelite.dylib
+   - /usr/lib/libsqlite3.dylib
+-  Functions: 609
+-  Symbols:   189
+-  CStrings:  1438
++  Functions: 620
++  Symbols:   192
++  CStrings:  1459
+ 
+Symbols:
++ _BRNSUbiquitousContainers
++ _OBJC_CLASS_$_BRRuntimeBehavior
++ _OBJC_CLASS_$_NSRecursiveLock
+CStrings:
++ "+[BRDaemonConnection(FPFSExtensionAdditions) registerPersonaDomainIdentifer:databaseID:backingStoreIdentity:delegate:]"
++ "-[ICDFileProviderClientSideCollaborationServiceSource listener:shouldAcceptNewConnection:]"
++ "T@\"NSData\",R,N,V_backingStoreIdentity"
++ "TB,R,N"
++ "[DEBUG] Item %@ is not sharable.%@"
++ "[ERROR] Declining connections to the service - this is only for automation%@"
++ "_backingStoreIdentity"
++ "addDelegate:"
++ "allObjects"
++ "backingStoreIdentity"
++ "getDefaultAppContainerItemForContainerID:localBundleDeclaresDocumentScopePublic:recreateDocumentsIfNeeded:reply:"
++ "hasDelegates"
++ "infoDictionary"
++ "initWithDomainIdentifier:databaseID:backingStoreIdentity:delegate:"
++ "isInternalBuild"
++ "lock"
++ "objectForKey:ofClass:"
++ "registerPersonaDomainIdentifer:databaseID:backingStoreIdentity:delegate:"
++ "removeDelegate:"
++ "ubiquitousContainers:declarePublicDocumentScopeForContainerID:"
++ "unlock"
++ "updateBackingStoreIdentity:"
++ "uv2MigrationPendingItemCountWithReply:"
++ "v40@0:8@\"NSString\"16B24B28@?<v@?@\"BRQueryItem\"@\"NSError\">32"
++ "v48@0:8@\"NSString\"16@\"NSString\"24@\"NSData\"32@?<v@?@\"NSError\">40"
++ "v48@0:8@16@24@32@40"
++ "v48@0:8@16@24@32@?40"
++ "validateConnectionDomainWithDomainIdentifier:databaseID:backingStoreIdentity:reply:"
+- "+[BRDaemonConnection(FPFSExtensionAdditions) registerPersonaDomainIdentifer:databaseID:delegate:]"
+- "getDefaultAppContainerItemForContainerID:recreateDocumentsIfNeeded:reply:"
+- "initWithDomainIdentifier:databaseID:delegate:"
+- "registerPersonaDomainIdentifer:databaseID:delegate:"
+- "v36@0:8@\"NSString\"16B24@?<v@?@\"BRQueryItem\"@\"NSError\">28"
+- "v40@0:8@16@24@32"
+- "validateConnectionDomainWithDomainIdentifier:databaseID:reply:"
+```

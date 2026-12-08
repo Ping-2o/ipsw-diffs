@@ -1,0 +1,13 @@
+{
+  "os": "iOS",
+  "device": "iPhone17,5",
+  "status": "manual_diff",
+  "do_diff": true,
+  "prev_build": "24A435",
+  "prev_version": "27.0 RC",
+  "next_build": "24C65",
+  "next_version": "27.3 RC",
+  "next_major": "27",
+  "next_released": "2026-12-07",
+  "path": ""
+}

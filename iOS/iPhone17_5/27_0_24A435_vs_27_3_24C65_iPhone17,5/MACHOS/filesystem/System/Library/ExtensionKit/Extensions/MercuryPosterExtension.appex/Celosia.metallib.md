@@ -1,0 +1,21 @@
+## Celosia.metallib
+
+> `/System/Library/ExtensionKit/Extensions/MercuryPosterExtension.appex/Celosia.metallib`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__vertex`
+
+```diff
+
+   __TEXT.__reflection: 0x2430
+   __TEXT.__vertex: 0x2b20
+-  __TEXT.__fragment: 0x4430
++  __TEXT.__fragment: 0x4420
+   __TEXT.__descriptor: 0x200
+-  __TEXT.__metallib: 0x138740
++  __TEXT.__metallib: 0x1518f0
+   Functions: 0
+   Symbols:   0
+   CStrings:  0
+```

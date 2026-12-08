@@ -1,0 +1,557 @@
+## MusicKit
+
+> `/System/Library/Frameworks/MusicKit.framework/MusicKit`
+
+```diff
+
+-4026.110.3.0.0
+-  __TEXT.__text: 0x541bdc
+-  __TEXT.__objc_methlist: 0x229c
+-  __TEXT.__const: 0x54d24
+-  __TEXT.__gcc_except_tab: 0x2088
+-  __TEXT.__cstring: 0x110b2
+-  __TEXT.__dlopen_cstrs: 0xa32
+-  __TEXT.__oslogstring: 0x1892
+-  __TEXT.__swift5_typeref: 0x12204
+-  __TEXT.__swift5_reflstr: 0xc03b
+-  __TEXT.__swift5_assocty: 0x3050
+-  __TEXT.__constg_swiftt: 0xbf24
+-  __TEXT.__swift5_fieldmd: 0xe908
++4026.300.21.0.0
++  __TEXT.__text: 0x5521b4
++  __TEXT.__objc_methlist: 0x247c
++  __TEXT.__const: 0x56354
++  __TEXT.__gcc_except_tab: 0x2138
++  __TEXT.__cstring: 0x11392
++  __TEXT.__dlopen_cstrs: 0xae0
++  __TEXT.__oslogstring: 0x19e2
++  __TEXT.__swift5_typeref: 0x126a0
++  __TEXT.__swift5_reflstr: 0xc4bb
++  __TEXT.__swift5_assocty: 0x3000
++  __TEXT.__constg_swiftt: 0xc048
++  __TEXT.__swift5_fieldmd: 0xee44
+   __TEXT.__swift5_builtin: 0x35c
+-  __TEXT.__swift5_capture: 0x4378
+-  __TEXT.__swift5_proto: 0x44b4
+-  __TEXT.__swift5_types: 0xf9c
+-  __TEXT.__swift5_protos: 0x1f4
+-  __TEXT.__swift_as_entry: 0xb74
+-  __TEXT.__swift_as_ret: 0x1070
+-  __TEXT.__swift_as_cont: 0x1ec8
++  __TEXT.__swift5_capture: 0x4418
++  __TEXT.__swift5_proto: 0x45b4
++  __TEXT.__swift5_types: 0xfcc
++  __TEXT.__swift5_protos: 0x1fc
++  __TEXT.__swift_as_entry: 0xb3c
++  __TEXT.__swift_as_ret: 0x1044
++  __TEXT.__swift_as_cont: 0x1ed0
+   __TEXT.__swift5_mpenum: 0x220
+   __TEXT.__lldbsummaries: 0x34
+-  __TEXT.__unwind_info: 0x18a08
+-  __TEXT.__eh_frame: 0x27598
++  __TEXT.__unwind_info: 0x18d80
++  __TEXT.__eh_frame: 0x27614
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x1558
+-  __DATA_CONST.__objc_classlist: 0x320
++  __DATA_CONST.__const: 0x1588
++  __DATA_CONST.__objc_classlist: 0x328
+   __DATA_CONST.__objc_catlist: 0x20
+-  __DATA_CONST.__objc_protolist: 0x70
++  __DATA_CONST.__objc_protolist: 0x78
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x1b58
+-  __DATA_CONST.__objc_protorefs: 0x28
+-  __DATA_CONST.__objc_superrefs: 0x168
++  __DATA_CONST.__objc_selrefs: 0x1cc0
++  __DATA_CONST.__objc_protorefs: 0x30
++  __DATA_CONST.__objc_superrefs: 0x170
+   __DATA_CONST.__objc_arraydata: 0x168
+-  __DATA_CONST.__got: 0x9e8
+-  __AUTH_CONST.__const: 0x2a880
+-  __AUTH_CONST.__cfstring: 0xe60
+-  __AUTH_CONST.__objc_const: 0x70d0
++  __DATA_CONST.__got: 0xa10
++  __AUTH_CONST.__const: 0x2afb0
++  __AUTH_CONST.__cfstring: 0xee0
++  __AUTH_CONST.__objc_const: 0x73e0
+   __AUTH_CONST.__objc_doubleobj: 0x90
+   __AUTH_CONST.__objc_arrayobj: 0x108
+-  __AUTH_CONST.__objc_intobj: 0x78
+-  __AUTH_CONST.__auth_got: 0x1a08
+-  __AUTH.__objc_data: 0x90
+-  __AUTH.__data: 0x2e58
+-  __DATA.__objc_ivar: 0x160
+-  __DATA.__data: 0xa498
+-  __DATA.__bss: 0x61d40
+-  __DATA.__common: 0x190
+-  __DATA_DIRTY.__objc_data: 0x14d0
+-  __DATA_DIRTY.__data: 0xc300
+-  __DATA_DIRTY.__bss: 0x186a0
+-  __DATA_DIRTY.__common: 0xb28
++  __AUTH_CONST.__objc_intobj: 0x90
++  __AUTH_CONST.__auth_got: 0x1a30
++  __AUTH.__objc_data: 0xa0
++  __AUTH.__data: 0x40
++  __DATA.__objc_ivar: 0x194
++  __DATA.__data: 0xa610
++  __DATA.__bss: 0x63900
++  __DATA.__common: 0x228
++  __DATA_DIRTY.__objc_data: 0x1510
++  __DATA_DIRTY.__data: 0xf428
++  __DATA_DIRTY.__bss: 0x18ac0
++  __DATA_DIRTY.__common: 0xb18
+   - /System/Library/Frameworks/Combine.framework/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 44349
+-  Symbols:   11785
+-  CStrings:  1763
++  Functions: 45049
++  Symbols:   11939
++  CStrings:  1796
+ 
+Symbols:
++ +[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]
++ +[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]
++ +[MusicKit_SoftLinking_MPModelAlbum albumTypeForRawValue:]
++ +[MusicKit_SoftLinking_MPModelAlbum rawValueForAlbumType:]
++ +[MusicKit_SoftLinking_MPModelSong rawValueForVisualTraits:]
++ +[MusicKit_SoftLinking_MPModelSong visualTraitsForRawValue:]
++ -[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue .cxx_destruct]
++ -[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue description]
++ -[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue initWithRawArtworkCatalogs:]
++ -[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue makeModelKeyValue]
++ -[MusicKit_SoftLinking_MPMediaLibrary artworkCatalogForPersistentID:entityType:artworkType:variantType:mediaLibraryMediaType:artworkTokens:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens .cxx_destruct]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens availableArtworkToken]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens backgroundColor]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens fetchableArtworkSourceType]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens fetchableArtworkToken]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens gradientColorEndPosition]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens gradientColorStartPosition]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens gradientColor]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens gradientTextColors]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens primaryTextColor]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens quaternaryTextColor]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens secondaryTextColor]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setAvailableArtworkToken:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setBackgroundColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setFetchableArtworkSourceType:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setFetchableArtworkToken:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setGradientColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setGradientColorEndPosition:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setGradientColorStartPosition:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setGradientTextColors:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setPrimaryTextColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setQuaternaryTextColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setSecondaryTextColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens setTertiaryTextColor:]
++ -[MusicKit_SoftLinking_MPMediaLibraryArtworkTokens tertiaryTextColor]
++ -[NSObject(MusicKit_SoftLinking_MPIdentifierSet) musicKit_versionHash]
++ GCC_except_table120
++ GCC_except_table134
++ GCC_except_table141
++ GCC_except_table143
++ GCC_except_table48
++ _MediaServicesLibraryCore.frameworkLibrary
++ _MusicLibraryLibraryCore.frameworkLibrary
++ _OBJC_CLASS_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ _OBJC_CLASS_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue._artworkCatalogs
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._availableArtworkToken
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._backgroundColor
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._fetchableArtworkSourceType
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._fetchableArtworkToken
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._gradientColor
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._gradientColorEndPosition
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._gradientColorStartPosition
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._gradientTextColors
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._primaryTextColor
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._quaternaryTextColor
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._secondaryTextColor
++ _OBJC_IVAR_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens._tertiaryTextColor
++ _OBJC_METACLASS_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ _OBJC_METACLASS_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_$_INSTANCE_METHODS_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_$_INSTANCE_METHODS_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_$_INSTANCE_VARIABLES_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_$_INSTANCE_VARIABLES_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_$_PROP_LIST_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_$_PROP_LIST_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_MusicKit_SoftLinking_MPModelPropertyValue
++ __OBJC_$_PROTOCOL_METHOD_TYPES_MusicKit_SoftLinking_MPModelPropertyValue
++ __OBJC_$_PROTOCOL_REFS_MusicKit_SoftLinking_MPModelPropertyValue
++ __OBJC_CLASS_PROTOCOLS_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_CLASS_RO_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_CLASS_RO_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_LABEL_PROTOCOL_$_MusicKit_SoftLinking_MPModelPropertyValue
++ __OBJC_METACLASS_RO_$_MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue
++ __OBJC_METACLASS_RO_$_MusicKit_SoftLinking_MPMediaLibraryArtworkTokens
++ __OBJC_PROTOCOL_$_MusicKit_SoftLinking_MPModelPropertyValue
++ __OBJC_PROTOCOL_REFERENCE_$_MusicKit_SoftLinking_MPModelPropertyValue
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke_2
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke_3
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke_4
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke_5
++ ___307+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:versionHash:modelObjectType:source:]_block_invoke_6
++ ___81-[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue makeModelKeyValue]_block_invoke
++ ___81-[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue makeModelKeyValue]_block_invoke_2
++ ___91-[MusicKit_SoftLinking_MPEditorialArtworkCatalogsPropertyValue initWithRawArtworkCatalogs:]_block_invoke
++ ___MediaServicesLibraryCore_block_invoke
++ ___MusicLibraryLibraryCore_block_invoke
++ ___block_descriptor_160_e8_32s40s48s56s64s72s80s88s96s104s112s120s128s136s144s_e55_v16?0"MPIdentifierSet<MPMutableMusicKitIdentifiers>"8ls32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8s96l8s104l8s112l8s120l8s128l8s136l8s144l8
++ ___block_descriptor_40_e8_32s_e37_"NSDictionary"16?0"MPModelObject"8ls32l8
++ ___getML3ArtworkColorAnalysisClass_block_invoke
++ ___getMPMediaLibraryArtworkRequestClass_block_invoke
++ ___getMPModelPropertyAlbumCloudChannelNameSymbolLoc_block_invoke
++ ___getMPModelPropertyAlbumHasAllTracksSymbolLoc_block_invoke
++ ___getMPModelPropertyAlbumShouldShowCountdownTimerSymbolLoc_block_invoke
++ ___getMPModelPropertySongVisualTraitsSymbolLoc_block_invoke
++ ___getMSVArtworkColorAnalysisClass_block_invoke
++ ___swift_closure_destructor.435Tm
++ ___swift_exist.box.addr_destructor.35Tm
++ ___swift_exist.box.addr_destructor.38Tm
++ ___swift_exist.box.addr_destructor.419Tm
++ ___swift_exist.box.addr_destructor.42Tm
++ ___swift_exist.box.addr_destructor.44Tm
++ ___swift_memcpy185_8
++ ___swift_memcpy209_8
++ ___swift_memcpy385_8
++ ___swift_memcpy392_8
++ ___swift_memcpy416_8
++ ___swift_memcpy440_8
++ ___swift_memcpy448_8
++ ___swift_memcpy472_8
++ ___swift_memcpy496_8
++ ___swift_memcpy512_8
++ ___swift_memcpy553_8
++ ___swift_memcpy634_8
++ ___swift_memcpy737_8
++ ___swift_memcpy738_8
++ ___swift_memcpy754_8
++ _associated conformance 8MusicKit0A12SubscriptionV13UpdateTriggerOSHAASQ
++ _associated conformance 8MusicKit0A20CatalogSearchRequestVAA0acE0AA8ResponseAaDP_AA01_A15LibraryMappable
++ _associated conformance 8MusicKit0A30PersonalRecommendationsRequestVAA0a7CatalogE0AA8ResponseAaDP_AA01_A15LibraryMappable
++ _associated conformance 8MusicKit0A31CatalogSearchSuggestionsRequestVAA0acF0AA8ResponseAaDP_AA01_A15LibraryMappable
++ _associated conformance 8MusicKit12CloudConcertV0C12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLOSHAASQ
++ _associated conformance 8MusicKit12CloudConcertV0C12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit12CloudConcertV0C12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit12CloudConcertV0C12DataProviderVSHAASQ
++ _associated conformance 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOSHAASQ
++ _associated conformance 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOSHAASQ
++ _associated conformance 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit16CloudHeroArtworkV7ContentVSHAASQ
++ _associated conformance 8MusicKit16CloudHeroArtworkVSHAASQ
++ _associated conformance 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLOSHAASQ
++ _associated conformance 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit17CloudUniversalTagVSHAASQ
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOSHAASQ
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO12EpCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO12EpCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO16DeluxeCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO16DeluxeCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO16SingleCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO16SingleCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO18StandardCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO18StandardCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO21CompilationCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindO21CompilationCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8MusicKit20LegacyModelAlbumKindOSHAASQ
++ _associated conformance 8MusicKit20LegacyModelAlbumKindOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 8MusicKit27LegacyModelSongVisualTraitsVSHAASQ
++ _associated conformance 8MusicKit27LegacyModelSongVisualTraitsVs10SetAlgebraAASQ
++ _associated conformance 8MusicKit27LegacyModelSongVisualTraitsVs10SetAlgebraAAs25ExpressibleByArrayLiteral
++ _associated conformance 8MusicKit27LegacyModelSongVisualTraitsVs9OptionSetAASY
++ _associated conformance 8MusicKit27LegacyModelSongVisualTraitsVs9OptionSetAAs0I7Algebra
++ _associated conformance 8MusicKit7ArtworkV14LibraryRequestV4KindOSHAASQ
++ _associated conformance 8MusicKit7ArtworkV14LibraryRequestV6EntityOSHAASQ
++ _associated conformance 8MusicKit7ArtworkV14LibraryRequestV7VariantOSHAASQ
++ _audit_stringMediaServices
++ _audit_stringMusicLibrary
++ _flat unique 8MusicKit0A22CatalogExtendedRequest_px8ResponseAA0acE0PRts_XP
++ _getML3ArtworkColorAnalysisClass.softClass
++ _getMPMediaLibraryArtworkRequestClass.softClass
++ _getMPModelPropertyAlbumCloudChannelNameSymbolLoc.ptr
++ _getMPModelPropertyAlbumHasAllTracksSymbolLoc.ptr
++ _getMPModelPropertyAlbumShouldShowCountdownTimerSymbolLoc.ptr
++ _getMPModelPropertySongVisualTraits
++ _getMPModelPropertySongVisualTraitsSymbolLoc.ptr
++ _getMSVArtworkColorAnalysisClass.softClass
++ _get_enum_tag_for_layout_string 8MusicKit7ArtworkV14LibraryRequestV6TokensVSg
++ _objc_retain_x7
++ _swift_release_x11
++ _symbolic $s8MusicKit08ExtendedA21LibraryRequestRoutingP
++ _symbolic $s8MusicKit0A40DataRequestExtendedConfigurationProviderP
++ _symbolic 8Response_____Qyd__ 8MusicKit0A14CatalogRequestP
++ _symbolic 8Response_____Qz 8MusicKit0A14CatalogRequestP
++ _symbolic Say_____G 8MusicKit16CloudHeroArtworkV
++ _symbolic Say_____G 8MusicKit16CloudHeroArtworkV7ContentV
++ _symbolic Say_____G 8MusicKit20LegacyModelAlbumKindO
++ _symbolic Say_____GSg 8MusicKit16CloudHeroArtworkV
++ _symbolic Say_____GSg 8MusicKit16CloudHeroArtworkV7ContentV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA0A5VideoV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA11RecordLabelV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA4SongV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA5GenreV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA6ArtistV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA7CuratorV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA7StationV
++ _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA9RadioShowV
++ _symbolic Say_____y_____GG 8MusicKit14CloudAttributeV AA0C12UniversalTagV
++ _symbolic Say_____y_____GG 8MusicKit14CloudAttributeV AA0C7ConcertV0C12DataProviderV
++ _symbolic Say_____y_____GGSg 8MusicKit14CloudAttributeV AA0C12UniversalTagV
++ _symbolic Say_____y_____GGSg 8MusicKit14CloudAttributeV AA0C7ConcertV0C12DataProviderV
++ _symbolic ScSy_____G 8MusicKit0A12SubscriptionV13UpdateTriggerO
++ _symbolic So27ICCloudServiceStatusMonitorC
++ _symbolic _____ 8MusicKit12CloudConcertV0C12DataProviderV
++ _symbolic _____ 8MusicKit12CloudConcertV0C12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLO
++ _symbolic _____ 8MusicKit16CloudHeroArtworkV
++ _symbolic _____ 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____ 8MusicKit16CloudHeroArtworkV7ContentV
++ _symbolic _____ 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____ 8MusicKit17CloudUniversalTagV
++ _symbolic _____ 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO12EpCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO16DeluxeCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO16SingleCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO18StandardCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit20LegacyModelAlbumKindO21CompilationCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____ 8MusicKit27LegacyModelSongVisualTraitsV
++ _symbolic _____ 8MusicKit7ArtworkV14LibraryRequestV
++ _symbolic _____ 8MusicKit7ArtworkV14LibraryRequestV4KindO
++ _symbolic _____ 8MusicKit7ArtworkV14LibraryRequestV6EntityO
++ _symbolic _____ 8MusicKit7ArtworkV14LibraryRequestV6TokensV
++ _symbolic _____ 8MusicKit7ArtworkV14LibraryRequestV7VariantO
++ _symbolic _____Sg 8MusicKit0A12SubscriptionV
++ _symbolic _____Sg 8MusicKit20LegacyModelAlbumKindO
++ _symbolic _____Sg 8MusicKit27LegacyModelSongVisualTraitsV
++ _symbolic _____Sg 8MusicKit7ArtworkV14LibraryRequestV6TokensV
++ _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px8ResponseRts_XPXGMq AA0a23PersonalRecommendationsF0V
++ _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px8ResponseRts_XPXGMq AA0ac17SearchSuggestionsF0V
++ _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px8ResponseRts_XPXGMq AA0ac6SearchF0V
++ _symbolic ______pXmT 8MusicKit0A40DataRequestExtendedConfigurationProviderP
++ _symbolic _____y_____G 8MusicKit14CloudAttributeV AA0C12UniversalTagV
++ _symbolic _____y_____G 8MusicKit14CloudAttributeV AA0C7ConcertV0C12DataProviderV
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit12CloudConcertV0F12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO12EpCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO16DeluxeCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO16SingleCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO18StandardCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit20LegacyModelAlbumKindO21CompilationCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit12CloudConcertV0F12DataProviderV10CodingKeys33_386C520BD12A65B93DA32110B9F85C8BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit16CloudHeroArtworkV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit16CloudHeroArtworkV7ContentV10CodingKeys33_240675AC51D4B1D9B51658FD8864E14BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit17CloudUniversalTagV10CodingKeys33_14273FD8BE839BCEE74CAD05419E6D7ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO10CodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO12EpCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO16DeluxeCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO16SingleCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO18StandardCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit20LegacyModelAlbumKindO21CompilationCodingKeys33_41C9BDFCF3219D2888482DC4B65C0AD0LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8MusicKit16CloudHeroArtworkV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8MusicKit16CloudHeroArtworkV7ContentV
++ _symbolic _____y_____GSg 8MusicKit14CloudAttributeV AA0C7ConcertV0C12DataProviderV
++ _symbolic _____y_____GSg_ADt 8MusicKit14CloudAttributeV AA0C7ConcertV0C12DataProviderV
++ _symbolic _____y_____Say_____y_____GGG 8MusicKit0A25ExtendedAttributePropertyC AA4SongV AA05CloudD0V AA0G12UniversalTagV
++ _symbolic _____y_____SbG 8MusicKit0A25ExtendedAttributePropertyC AA5AlbumV
++ _symbolic _____y______G ScS12ContinuationV 8MusicKit0B12SubscriptionV13UpdateTriggerO
++ _symbolic _____y______G ScS8IteratorV 8MusicKit0B12SubscriptionV13UpdateTriggerO
++ _symbolic _____y_______G ScS12ContinuationV11YieldResultO 8MusicKit0D12SubscriptionV13UpdateTriggerO
++ _symbolic _____y_______G ScS12ContinuationV15BufferingPolicyO 8MusicKit0D12SubscriptionV13UpdateTriggerO
++ _symbolic _____y__________G 8MusicKit0A17AttributePropertyC AA5AlbumV AA011LegacyModelE4KindO
++ _symbolic _____y__________G 8MusicKit0A25ExtendedAttributePropertyC AA4SongV AA011LegacyModelF12VisualTraitsV
++ _symbolic _____y__________G 8MusicKit0A25ExtendedAttributePropertyC AA6ArtistV AA7ArtworkV
++ _type_layout_string 8MusicKit0A12SubscriptionV7UpdatesV
++ _type_layout_string 8MusicKit16CloudHeroArtworkV
++ _type_layout_string 8MusicKit16CloudHeroArtworkV7ContentV
++ _type_layout_string 8MusicKit17CloudUniversalTagV
++ _type_layout_string 8MusicKit27LegacyModelSongVisualTraitsV
++ _type_layout_string 8MusicKit7ArtworkV14LibraryRequestV
++ _type_layout_string 8MusicKit7ArtworkV14LibraryRequestV6TokensV
++ _type_layout_string So24ICCloudServiceCapabilityV
+- +[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]
+- GCC_except_table122
+- GCC_except_table135
+- GCC_except_table142
+- _OUTLINED_FUNCTION_2170
+- _OUTLINED_FUNCTION_2171
+- _OUTLINED_FUNCTION_2172
+- _OUTLINED_FUNCTION_2173
+- _OUTLINED_FUNCTION_2174
+- _OUTLINED_FUNCTION_2175
+- _OUTLINED_FUNCTION_2176
+- _OUTLINED_FUNCTION_2177
+- _OUTLINED_FUNCTION_2178
+- _OUTLINED_FUNCTION_2179
+- _OUTLINED_FUNCTION_2180
+- _OUTLINED_FUNCTION_2181
+- _OUTLINED_FUNCTION_2182
+- _OUTLINED_FUNCTION_2183
+- _OUTLINED_FUNCTION_2184
+- _OUTLINED_FUNCTION_2185
+- _OUTLINED_FUNCTION_2186
+- _OUTLINED_FUNCTION_2187
+- _OUTLINED_FUNCTION_2188
+- _OUTLINED_FUNCTION_2189
+- _OUTLINED_FUNCTION_2190
+- _OUTLINED_FUNCTION_2191
+- _OUTLINED_FUNCTION_2192
+- _OUTLINED_FUNCTION_2193
+- _OUTLINED_FUNCTION_2194
+- _OUTLINED_FUNCTION_2195
+- _OUTLINED_FUNCTION_2196
+- _OUTLINED_FUNCTION_2197
+- _OUTLINED_FUNCTION_2198
+- _OUTLINED_FUNCTION_2199
+- _OUTLINED_FUNCTION_2200
+- _OUTLINED_FUNCTION_2201
+- _OUTLINED_FUNCTION_2202
+- _OUTLINED_FUNCTION_2203
+- __DATA__TtCVV8MusicKit17MusicSubscription14UpdateTriggers8Iterator
+- __IVARS__TtCVV8MusicKit17MusicSubscription14UpdateTriggers8Iterator
+- __METACLASS_DATA__TtCVV8MusicKit17MusicSubscription14UpdateTriggers8Iterator
+- ___118+[MusicKit_SoftLinking_MPModelObject _createUnderlyingModelObjectWithIdentifierSet:modelObjectType:storageDictionary:]_block_invoke_4
+- ___118+[MusicKit_SoftLinking_MPModelObject _createUnderlyingModelObjectWithIdentifierSet:modelObjectType:storageDictionary:]_block_invoke_5
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke_2
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke_3
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke_4
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke_5
+- ___295+[MusicKit_SoftLinking(MusicKit_SoftLinking_MPIdentifierSet) _identifierSetWithCatalogID:libraryID:cloudAlbumLibraryID:cloudID:reportingAdamID:purchasedAdamID:assetAdamID:deviceLocalID:possibleDeviceLocalID:occurrenceID:containedDeviceLocalID:syncID:playbackID:formerIDs:modelObjectType:source:]_block_invoke_6
+- ___block_descriptor_152_e8_32s40s48s56s64s72s80s88s96s104s112s120s128s136s_e55_v16?0"MPIdentifierSet<MPMutableMusicKitIdentifiers>"8ls32l8s40l8s48l8s56l8s64l8s72l8s80l8s88l8s96l8s104l8s112l8s120l8s128l8s136l8
+- ___block_descriptor_40_e8_32s_e44_"NSMutableDictionary"16?0"MPModelObject"8ls32l8
+- ___swift_closure_destructor.431Tm
+- ___swift_exist.box.addr_destructor.34Tm
+- ___swift_exist.box.addr_destructor.37Tm
+- ___swift_exist.box.addr_destructor.415Tm
+- ___swift_exist.box.addr_destructor.41Tm
+- ___swift_exist.box.addr_destructor.43Tm
+- ___swift_memcpy27_8
+- ___swift_memcpy28_8
+- ___swift_memcpy369_8
+- ___swift_memcpy376_8
+- ___swift_memcpy400_8
+- ___swift_memcpy464_8
+- ___swift_memcpy488_8
+- ___swift_memcpy504_8
+- ___swift_memcpy545_8
+- ___swift_memcpy626_8
+- ___swift_memcpy729_8
+- ___swift_memcpy730_8
+- ___swift_memcpy746_8
+- _associated conformance 8MusicKit0A12SubscriptionV14UpdateTriggersV8IteratorCScIAA7FailureScI_s5Error
+- _associated conformance 8MusicKit0A12SubscriptionV14UpdateTriggersVSciAA13AsyncIteratorSci_ScI
+- _associated conformance 8MusicKit0A12SubscriptionV15FailableUpdatesV8IteratorVScIAA7FailureScI_s5Error
+- _associated conformance 8MusicKit0A12SubscriptionV15FailableUpdatesVSciAA13AsyncIteratorSci_ScI
+- _associated conformance 8MusicKit0A12SubscriptionV15ThrowingUpdatesV8IteratorVScIAA7FailureScI_s5Error
+- _associated conformance 8MusicKit0A12SubscriptionV15ThrowingUpdatesVSciAA13AsyncIteratorSci_ScI
+- _associated conformance 8MusicKit0A12SubscriptionV22GenericUpdatesIteratorVy_xGScIAA7FailureScI_s5Error
+- _associated conformance 8MusicKit0A20CatalogSearchRequestVAA0acE0AA12ResponseTypeAaDP_AA01_A15LibraryMappable
+- _associated conformance 8MusicKit0A30PersonalRecommendationsRequestVAA0a7CatalogE0AA12ResponseTypeAaDP_AA01_A15LibraryMappable
+- _associated conformance 8MusicKit0A31CatalogSearchSuggestionsRequestVAA0acF0AA12ResponseTypeAaDP_AA01_A15LibraryMappable
+- _associated conformance 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLOSHAASQ
+- _associated conformance 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderVSHAASQ
+- _flat unique 8MusicKit0A22CatalogExtendedRequest_px12ResponseTypeAA0acE0PRts_XP
+- _symbolic 12ResponseType_____Qyd__ 8MusicKit0A14CatalogRequestP
+- _symbolic 12ResponseType_____Qz 8MusicKit0A14CatalogRequestP
+- _symbolic Say_____y_____GG 8MusicKit07PartialA8PropertyC AA5AlbumV
+- _symbolic _____ 8MusicKit0A12SubscriptionV14UpdateTriggersV
+- _symbolic _____ 8MusicKit0A12SubscriptionV14UpdateTriggersV8IteratorC
+- _symbolic _____ 8MusicKit0A12SubscriptionV15FailableUpdatesV
+- _symbolic _____ 8MusicKit0A12SubscriptionV15FailableUpdatesV8IteratorV
+- _symbolic _____ 8MusicKit0A12SubscriptionV15ThrowingUpdatesV
+- _symbolic _____ 8MusicKit0A12SubscriptionV15ThrowingUpdatesV8IteratorV
+- _symbolic _____ 8MusicKit0A12SubscriptionV22GenericUpdatesIteratorV
+- _symbolic _____ 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderV
+- _symbolic _____ 8MusicKit12CloudConcertV0C6TicketV0C12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLO
+- _symbolic _____Sg 8MusicKit0A12SubscriptionV13UpdateTriggerO
+- _symbolic _____Sg So20NSNotificationCenterC10FoundationE13NotificationsC
+- _symbolic _____Sg So20NSNotificationCenterC10FoundationE13NotificationsC8IteratorV
+- _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px12ResponseTypeRts_XPXGMq AA0a23PersonalRecommendationsF0V
+- _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px12ResponseTypeRts_XPXGMq AA0ac17SearchSuggestionsF0V
+- _symbolic __________Xj l8MusicKit0A22CatalogExtendedRequest_px12ResponseTypeRts_XPXGMq AA0ac6SearchF0V
+- _symbolic _____y_____G 8MusicKit14CloudAttributeV AA0C7ConcertV0C6TicketV0C12DataProviderV
+- _symbolic _____y_____G 8MusicKit28UncheckedSendableWeakWrapperV AA0A12SubscriptionV14UpdateTriggersV8IteratorC
+- _symbolic _____y_____G s22KeyedDecodingContainerV 8MusicKit12CloudConcertV0F6TicketV0F12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 8MusicKit12CloudConcertV0F6TicketV0F12DataProviderV10CodingKeys33_C7F008B7795B2BDCFFF36C0AECF06BB1LLO
+- _symbolic _____y_____GSg 8MusicKit14CloudAttributeV AA0C7ConcertV0C6TicketV0C12DataProviderV
+- _symbolic _____y_____GSg_ADt 8MusicKit14CloudAttributeV AA0C7ConcertV0C6TicketV0C12DataProviderV
+- _symbolic _____y______G 8MusicKit0A12SubscriptionV22GenericUpdatesIteratorV AC
+- _symbolic _____y__________G s6ResultOsRi_zRi0_zrlE 8MusicKit0B12SubscriptionV AE5ErrorO
+- _symbolic _____y______y__________GG 8MusicKit0A12SubscriptionV22GenericUpdatesIteratorV s6ResultOsRi_zRi0_zrlE AC AC5ErrorO
+- _symbolic xyYaKc
+- _type_layout_string 8MusicKit0A12SubscriptionV15FailableUpdatesV8IteratorV
+- _type_layout_string 8MusicKit0A12SubscriptionV15ThrowingUpdatesV8IteratorV
+- _type_layout_string 8MusicKit0A12SubscriptionV7UpdatesV8IteratorV
+- _type_layout_string So43MusicKit_SoftLinking_MPModelPlaylistOptionsV
+CStrings:
++ "\f"
++ " "
++ ", "
++ "<%@: %p; flavors = %@>"
++ "@\"NSDictionary\"16@?0@\"MPModelObject\"8"
++ "Array<UniversalTag>"
++ "ColorAnalysis"
++ "Could not get the latest music subscription for %{public}@ because of %{public}@. Defaulting to `placeholder`."
++ "Editorial artwork for flavor %{public}@ was %{public}@, not an artwork catalog. Dropping it."
++ "Latest music subscription for %{public}@: %{public}s."
++ "LegacyModelSongVisualTraits"
++ "ML3ArtworkColorAnalysis"
++ "MPMediaLibraryArtworkRequest"
++ "MPModelPropertyAlbumCloudChannelName"
++ "MPModelPropertyAlbumHasAllTracks"
++ "MPModelPropertyAlbumShouldShowCountdownTimer"
++ "MPModelPropertyAlbumType"
++ "MPModelPropertyRadioStationEditorialArtworks"
++ "MPModelPropertySongVisualTraits"
++ "MSVArtworkColorAnalysis"
++ "MusicSubscription Updates got trigger %{public}s."
++ "Siri"
++ "SiriMultiEntityIVQ"
++ "SpatialTimingInformation"
++ "alf"
++ "capabilitiesChanged"
++ "com.apple.TVMusic"
++ "countryCodeChanged"
++ "eventDataProviders"
++ "isReleaseCountdownEnabled"
++ "live_release_albums"
++ "plainEditorialCard"
++ "plainEditorialNotes"
++ "pushNotificationChannelId"
++ "recommendedCropCodes"
++ "requiresUpdatedPayloadForPlayback"
++ "softlink:r:path:/System/Library/PrivateFrameworks/MediaServices.framework/MediaServices"
++ "softlink:r:path:/System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary"
++ "supportsSelfieSing"
+- "@\"NSMutableDictionary\"16@?0@\"MPModelObject\"8"
+- "CloudAttribute<CloudSpatialTimingInformation>"
+- "MusicSubscription.UpdateTriggers.UpdateTrigger"
+- "concert_tours"
+- "on_device_concert_ranking"
+- "underlyingNotification"
+```

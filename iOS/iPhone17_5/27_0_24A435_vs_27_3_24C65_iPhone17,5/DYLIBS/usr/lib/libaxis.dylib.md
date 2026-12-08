@@ -1,0 +1,470 @@
+## libaxis.dylib
+
+> `/usr/lib/libaxis.dylib`
+
+```diff
+
+-8.1.11.0.0
+-  __TEXT.__text: 0x55aff8
+-  __TEXT.__const: 0xf854
+-  __TEXT.__gcc_except_tab: 0x48888
+-  __TEXT.__cstring: 0x1678a
+-  __TEXT.__unwind_info: 0x11c00
++8.3.1.0.0
++  __TEXT.__text: 0x53fcb4
++  __TEXT.__const: 0xf804
++  __TEXT.__gcc_except_tab: 0x46df4
++  __TEXT.__cstring: 0x17881
++  __TEXT.__unwind_info: 0x11278
+   __TEXT.__eh_frame: 0x80
+   __TEXT.__auth_stubs: 0x0
+   __DATA_CONST.__const: 0xc0
+   __DATA_CONST.__weak_got: 0x680
+-  __DATA_CONST.__got: 0x1a8
+-  __AUTH_CONST.__const: 0x9138
+-  __AUTH_CONST.__weak_auth_got: 0x450
++  __DATA_CONST.__got: 0x1b8
++  __AUTH_CONST.__const: 0x9148
++  __AUTH_CONST.__weak_auth_got: 0x3d0
+   __AUTH_CONST.__auth_got: 0x0
+   __AUTH.__data: 0x10
+   __AUTH.__thread_vars: 0x288
+   __AUTH.__thread_data: 0x10
+   __AUTH.__thread_bss: 0x180
+-  __DATA.__data: 0x1838
+-  __DATA.__bss: 0x13ee8
++  __DATA.__data: 0x1858
++  __DATA.__bss: 0x13ec8
+   __DATA.__common: 0x8
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+-  Functions: 10038
+-  Symbols:   2776
+-  CStrings:  1932
++  Functions: 9714
++  Symbols:   2708
++  CStrings:  2078
+ 
+Symbols:
++ __ZN5terra13GeoTIFFReader11read_memoryEPKhm
++ __ZNK4axis9LineSeg2D24intersection_with_circleERKNS_11PointData2DEd
++ __ZNK4axis9LineSeg2D25intersection_with_obroundERKNS_11PointData2DES3_d
++ __ZNK5terra19TriangulatedTerrain18get_elevation_implERKN4axis11PointData2DERiS5_
+- __ZN4axis11InterpolateILi2EE8linearLLERKNS_10Polyline2DEd
+- __ZN4axis11InterpolateILi3EE8linearLLERKN5terra10Polyline3DEd
+- __ZN4axis14NormalFormBaseILi2EE11getWithInfoENSt3__110shared_ptrINS_12MultiPoint2DEEERNS2_6vectorIiNS2_9allocatorIiEEEERKNS1_7OptionsE
+- __ZN4axis14NormalFormBaseILi3EE11getWithInfoENSt3__110shared_ptrIN5terra12MultiPoint3DEEERNS2_6vectorIiNS2_9allocatorIiEEEERKNS1_7OptionsE
+- __ZN4axis14SpatialBooleanILi2EE20setEnableFastBooleanEb
+- __ZN4axis14SpatialBooleanILi3EE20setEnableFastBooleanEb
+- __ZN4axis7DensifyILi2EE12ifLongerThanERKNS_10Geometry2DEd
+- __ZN4axis7DensifyILi2EE12ifLongerThanERKNS_10Polyline2DEd
+- __ZN4axis7DensifyILi2EE12ifLongerThanERKNS_9Polygon2DEd
+- __ZN4axis7DensifyILi2EE16ifLongerThanSnapERKNS_10Geometry2DEdd
+- __ZN4axis7DensifyILi2EE16ifLongerThanSnapERKNS_10Polyline2DEdd
+- __ZN4axis7DensifyILi2EE16ifLongerThanSnapERKNS_9Polygon2DEdd
+- __ZN4axis7DensifyILi3EE12ifLongerThanERKN5terra10Geometry3DEd
+- __ZN4axis7DensifyILi3EE12ifLongerThanERKN5terra10Polyline3DEd
+- __ZN4axis7DensifyILi3EE12ifLongerThanERKN5terra9Polygon3DEd
+- __ZN4axis7DensifyILi3EE16ifLongerThanSnapERKN5terra10Geometry3DEdd
+- __ZN4axis7DensifyILi3EE16ifLongerThanSnapERKN5terra10Polyline3DEdd
+- __ZN4axis7DensifyILi3EE16ifLongerThanSnapERKN5terra9Polygon3DEdd
+- __ZN5terra13GeoTIFFReader11read_memoryEPKh
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE11setBoundaryENSt3__110shared_ptrINS_14MultiPolygon3DEEE
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE12extractTMeshERNSt3__16vectorIdNS3_9allocatorIdEEEERNS4_IiNS5_IiEEEE
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE12extractTMeshEv
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE13setZToleranceEd
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE14getMaxVerticesEv
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE14setInteractiveEb
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE14setMaxVerticesEm
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE15getInputIndicesEv
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE15simplifyTerrainEv
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE17setMaxAspectRatioEd
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE26setMinRelativeTriangleSizeEd
+- __ZN5terra21TerrainSimplificationINS_5TMeshEE38configureBoundaryCollinearPointRemovalEd
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE11setBoundaryENSt3__110shared_ptrINS_14MultiPolygon3DEEE
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE12extractTMeshERNSt3__16vectorIdNS4_9allocatorIdEEEERNS5_IiNS6_IiEEEE
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE12extractTMeshEv
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE13setZToleranceEd
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE14getMaxVerticesEv
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE14setInteractiveEb
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE14setMaxVerticesEm
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE15getInputIndicesEv
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE15simplifyTerrainEv
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE17setMaxAspectRatioEd
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE26setMinRelativeTriangleSizeEd
+- __ZN5terra21TerrainSimplificationINS_9GeoRasterIfEEE38configureBoundaryCollinearPointRemovalEd
+- __ZN5terra9GeoRasterIfE10columnFromEiRKS1_i
+- __ZN5terra9GeoRasterIfE10columnIntoEiiRKS1_i
+- __ZN5terra9GeoRasterIfE7rowFromEiRKS1_i
+- __ZN5terra9GeoRasterIfE7rowIntoEiiRKS1_i
+- __ZN5terra9GeoRasterIfE8getValueEii
+- __ZN5terra9GeoRasterIfE8setValueEiif
+- __ZNK4axis14SpatialBooleanILi2EE20getEnableFastBooleanEv
+- __ZNK4axis14SpatialBooleanILi3EE20getEnableFastBooleanEv
+- __ZNK5terra21TerrainSimplificationINS_5TMeshEE17getMaxAspectRatioEv
+- __ZNK5terra21TerrainSimplificationINS_5TMeshEE26getMinRelativeTriangleSizeEv
+- __ZNK5terra21TerrainSimplificationINS_9GeoRasterIfEEE17getMaxAspectRatioEv
+- __ZNK5terra21TerrainSimplificationINS_9GeoRasterIfEEE26getMinRelativeTriangleSizeEv
+- __ZNK5terra9GeoRasterIfE10getNumRowsEv
+- __ZNK5terra9GeoRasterIfE11numVerticesEv
+- __ZNK5terra9GeoRasterIfE12getPixelBBoxEii
+- __ZNK5terra9GeoRasterIfE13getEmptyValueEv
+- __ZNK5terra9GeoRasterIfE13getNumColumnsEv
+- __ZNK5terra9GeoRasterIfE14asMultiPoint3DEv
+- __ZNK5terra9GeoRasterIfE14getRasterPixelEv
+- __ZNK5terra9GeoRasterIfE19isValuesInitializedEv
+- __ZNK5terra9GeoRasterIfE7getBBoxEv
+- __ZNK5terra9GeoRasterIfE8getPointERKN4axis11PointData2DE
+- __ZNK5terra9GeoRasterIfE8getValueEii
+- __ZNK5terra9GeoRasterIfE8sameGridERKS1_
+- __ZNK5terra9GeoRasterIfE9getPixelXEi
+- __ZNK5terra9GeoRasterIfE9getPixelYEi
+- __ZNK5terra9GeoRasterIfE9getVertexEi
+- __ZNK5terra9GeoRasterIfE9getVertexEii
+- __ZNK5terra9GeoRasterIfE9subRasterEiiii
+CStrings:
++ " (cycle visits "
++ " (face "
++ " (faces "
++ " (infinite face "
++ " (triangles "
++ " SHORT values, but holds only "
++ " and StripByteCounts holds "
++ " and a full strip holds "
++ " and lie on the same side of it)\n"
++ " at hull position "
++ " available"
++ " boundary vertices)\n"
++ " bytes"
++ " bytes available for that tag"
++ " bytes exceeds the "
++ " bytes from file: "
++ " bytes needed, "
++ " bytes remain"
++ " bytes remaining"
++ " bytes the raster needs"
++ " bytes where the "
++ " coordinates but only "
++ " declares "
++ " disagree on shared edge "
++ " edge "
++ " ends at v"
++ " exceed the supported maximum"
++ " faces)\n"
++ " faces, expected "
++ " float raster cannot fit in "
++ " for "
++ " for a "
++ " has type "
++ " hex chars, have "
++ " hull vertices)\n"
++ " infinite faces)\n"
++ " infinite faces, none starting on the hull)\n"
++ " input bytes"
++ " is out of range for this API"
++ " is supported"
++ " keys, which need "
++ " leaves no room for a coordinate delta"
++ " lies outside the input: offset "
++ " of the "
++ " origin "
++ " points but decoded "
++ " precision cannot be encoded, got "
++ " precision is not usable for decoding, got "
++ " raster"
++ " raster by pixel"
++ " row(s) it covers need "
++ " share edge "
++ " strips but StripOffsets holds "
++ " used vertices)\n"
++ " value(s)"
++ " value(s) at index "
++ " values, only a single sample per pixel is supported"
++ " where BYTE, SHORT or LONG is required"
++ " x "
++ " x ImageHeight "
++ ") has no value at index "
++ ") is missing"
++ ") value "
++ ", expected "
++ ", next starts at v"
++ ", only "
++ ", only 32 is supported"
++ ", which holds only "
++ "-bit target type"
++ "-byte header: "
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Cartesian/function_objects.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Compact_container.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Constrained_Delaunay_triangulation_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_face_base_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_plus_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Convex_hull_2/ch_akl_toussaint_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Convex_hull_2/ch_graham_andrew_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/HalfedgeDS_list.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Handle.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/In_place_list.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Line_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Ray_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Segment_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_2/Line_2_Line_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_2/Segment_2_Segment_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_3/internal/Segment_3_Triangle_3_do_intersect.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Intersections_3/internal/Triangle_3_Triangle_3_do_intersect.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Interval_nt.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Kernel/function_objects.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Lazy.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Lazy_exact_nt.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Min_quadrilateral_traits_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Parabola_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Parabola_segment_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Partition_2/Partition_vertex_map.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Partition_2/Rotation_tree_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Partition_2/Rotation_tree_2_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Partition_2/Vertex_visibility_graph_2_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Partition_2/partition_optimal_convex_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polygon_2/Polygon_2_algorithms_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polygon_2/Polygon_2_simplicity.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/orient_polygon_soup.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/polygon_soup_to_polygon_mesh.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/self_intersections.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polyhedron_incremental_builder_3.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Polyline_simplification_2/simplify.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_parallel_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_same_points_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_same_segments_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Arrangement_type_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Basic_predicates_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Compare_x_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Compare_y_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Construct_storage_site_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Constructions_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Finite_edge_interior_conflict_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Infinite_edge_interior_conflict_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Oriented_side_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Oriented_side_of_bisector_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Segment_Delaunay_graph_2_impl.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Vertex_conflict_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Voronoi_vertex_sqrt_field_new_C2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_simple_site_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_simple_storage_site_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_site_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_storage_site_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_storage_site_with_info_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/TDS_2/internal/edge_list.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Time_stamper.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_2/internal/Triangulation_line_face_circulator_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_data_structure_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_circulators_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_face_base_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_iterators_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Triangulation_utils_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/Uncertain.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/boost/graph/Euler_operations.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/boost/graph/helpers.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/circulator.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/iterator.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/leda_rational.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/min_quadrilateral_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/partition_is_valid_2.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/CGAL/predicates/kernel_ftC3.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/complex_adaptor.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/cpp_bin_float.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/cpp_bin_float/io.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int/divide.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int/misc.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/detail/functions/trig.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/detail/number_base.hpp"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/boost/multiprecision/integer.hpp"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/algorithm/AxisCompressionDecoder.hpp"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/algorithm/AxisCompressionEncoder.hpp"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/algorithm/SpatialPredicates.cpp"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/misc/BinaryConverters.hpp"
++ "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/terra/algorithm/MeshCompression.cpp"
++ "; "
++ "ACF "
++ "BitsPerSample"
++ "Compression"
++ "GCL TriangleMeshDecoder: triangle count "
++ "GCL TriangleMeshDecoder: vertex count "
++ "GCL payload is shorter than its "
++ "GCL run declared "
++ "GeoAsciiParams"
++ "GeoDoubleParams"
++ "GeoKeyDirectory"
++ "GeoPixelScale"
++ "GeoTIFFReader: "
++ "GeoTIFFReader: BitsPerSample(258) holds "
++ "GeoTIFFReader: GeoKeyDirectory declares "
++ "GeoTIFFReader: GeoKeyDirectory must hold at least 4 SHORT values, got "
++ "GeoTIFFReader: RowsPerStrip(278) is 0, which describes no strip at all"
++ "GeoTIFFReader: a "
++ "GeoTIFFReader: cannot determine the size of file: "
++ "GeoTIFFReader: cannot open file: "
++ "GeoTIFFReader: empty raster: ImageWidth "
++ "GeoTIFFReader: geo key references "
++ "GeoTIFFReader: null input"
++ "GeoTIFFReader: raster dimensions "
++ "GeoTIFFReader: raster needs "
++ "GeoTIFFReader: read "
++ "GeoTIFFReader: required TIFF tag "
++ "GeoTIFFReader: strip "
++ "GeoTIFFReader: strips cover "
++ "GeoTIFFReader: tag "
++ "GeoTIFFReader: the tie point and pixel scale give a degenerate bounding box, extent "
++ "GeoTIFFReader: the tie point and pixel scale give an extent too large to address a "
++ "GeoTIFFReader: tiled GeoTIFF is not supported (TileWidth(322) is present); only strip layouts are read"
++ "GeoTIFFReader: unsupported "
++ "GeoTIFFReader: unsupported BitsPerSample(258) value "
++ "GeoTiePoints"
++ "ImageHeight"
++ "ImageWidth"
++ "IndexedGeometry::add()"
++ "IndexedGeometry::build()"
++ "IndexedGeometry::distance()"
++ "IndexedGeometry::get_de9im()"
++ "IndexedGeometry::intersects()"
++ "Mesh edges intersect each other - mesh is not 2.5D"
++ "PlanarConfiguration"
++ "RowsPerStrip"
++ "SampleFormat"
++ "SamplesPerPixel"
++ "StripByteCounts"
++ "StripOffsets"
++ "TIFF directory"
++ "TIFF directory entry"
++ "TIFF header"
++ "TriangulatedTerrain::compute_segment_edge_intersection(shallow)"
++ "Truncated bytestream: "
++ "Truncated bytestream: ACF header is empty"
++ "Truncated bytestream: ACF header needs 3 bytes, found "
++ "Truncated bytestream: declared payload of "
++ "Truncated bytestream: payload declares "
++ "Truncated bytestream: varint continues past the end of the input"
++ "Unsupported number of tie points values (expected 6 DOUBLEs): "
++ "Unsupported pixel scale values (expect at least 2 DOUBLEs): "
++ "Unsupported pixel scale values (expect finite and positive): "
++ "Unsupported tie points values (expect a finite origin): "
++ "Varint is longer than its "
++ "Varint value does not fit its "
++ "WKBReader: truncated hex WKB, need "
++ "X"
++ "XY"
++ "Y"
++ "Z"
++ "[IndexedGeometry] Unknown geometry type"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: degenerate_hull_cycle"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: euler_mismatch"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: hull_cycle_incomplete"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: hull_cycle_misses_hull"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: hull_cycle_not_closed"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: hull_cycle_out_of_order"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: mirror_edge_mismatch"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: overlapping_faces"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: unresolved_adjacency"
++ "[TriangulatedTerrain::assemble_from_mesh] Fallback: void_polygon_self_intersects"
++ "data of strip "
++ "value of tag "
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Cartesian/function_objects.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Compact_container.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Constrained_Delaunay_triangulation_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_face_base_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Constrained_triangulation_plus_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Convex_hull_2/ch_akl_toussaint_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Convex_hull_2/ch_graham_andrew_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/HalfedgeDS_list.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Handle.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/In_place_list.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Line_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Ray_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_2/Iso_rectangle_2_Segment_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_2/Line_2_Line_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_2/Segment_2_Segment_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_3/internal/Segment_3_Triangle_3_do_intersect.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Intersections_3/internal/Triangle_3_Triangle_3_do_intersect.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Interval_nt.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Kernel/function_objects.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Lazy.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Lazy_exact_nt.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Min_quadrilateral_traits_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Parabola_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Parabola_segment_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Partition_2/Partition_vertex_map.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Partition_2/Rotation_tree_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Partition_2/Rotation_tree_2_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Partition_2/Vertex_visibility_graph_2_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Partition_2/partition_optimal_convex_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polygon_2/Polygon_2_algorithms_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polygon_2/Polygon_2_simplicity.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/orient_polygon_soup.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/polygon_soup_to_polygon_mesh.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polygon_mesh_processing/self_intersections.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polyhedron_incremental_builder_3.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Polyline_simplification_2/simplify.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_parallel_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_same_points_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Are_same_segments_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Arrangement_type_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Basic_predicates_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Compare_x_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Compare_y_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Construct_storage_site_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Constructions_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Finite_edge_interior_conflict_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Infinite_edge_interior_conflict_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Oriented_side_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Oriented_side_of_bisector_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Segment_Delaunay_graph_2_impl.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Vertex_conflict_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_2/Voronoi_vertex_sqrt_field_new_C2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_simple_site_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_simple_storage_site_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_site_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_storage_site_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Segment_Delaunay_graph_storage_site_with_info_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/TDS_2/internal/edge_list.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Time_stamper.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_2/internal/Triangulation_line_face_circulator_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_data_structure_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_circulators_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_face_base_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_ds_iterators_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Triangulation_utils_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/Uncertain.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/boost/graph/Euler_operations.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/boost/graph/helpers.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/circulator.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/iterator.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/leda_rational.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/min_quadrilateral_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/partition_is_valid_2.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/CGAL/predicates/kernel_ftC3.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/complex_adaptor.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/cpp_bin_float.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/cpp_bin_float/io.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int/divide.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/cpp_int/misc.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/detail/functions/trig.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/detail/number_base.hpp"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/boost/multiprecision/integer.hpp"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/predicates/GetDE9IM.hpp"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/predicates/Intersects.cpp"
+- "/Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Sources/AxisGeometry/src/axis/predicates/PointGeometryIntersects.cpp"
+- "SpatialPredicates::covered_by"
+- "SpatialPredicates::disjoint"
+- "SpatialPredicates::intersects(bb,bb)"
+- "SpatialPredicates::intersects(bb,g)"
+- "SpatialPredicates::intersects(bb,l)"
+- "SpatialPredicates::intersects(g,bb)"
+- "SpatialPredicates::intersects(l,bb)"
+- "The GetDE9IM spatial predicate on geometries with mixed dimension is not supported."
+- "Truncated bytestream"
+- "Unsupported number of tie points values (expected 6): "
+```

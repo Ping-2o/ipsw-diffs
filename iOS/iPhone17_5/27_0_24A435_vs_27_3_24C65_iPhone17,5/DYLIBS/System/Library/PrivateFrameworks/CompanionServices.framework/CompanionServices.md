@@ -1,0 +1,611 @@
+## CompanionServices
+
+> `/System/Library/PrivateFrameworks/CompanionServices.framework/CompanionServices`
+
+```diff
+
+-524.0.56.0.0
+-  __TEXT.__text: 0x5a188
+-  __TEXT.__objc_methlist: 0x16e4
+-  __TEXT.__const: 0x88b8
++524.21.1.0.0
++  __TEXT.__text: 0x4a4c8
++  __TEXT.__objc_methlist: 0x1bbc
++  __TEXT.__const: 0x7cb0
+   __TEXT.__dlopen_cstrs: 0x63
+-  __TEXT.__swift5_typeref: 0x19e3
+-  __TEXT.__cstring: 0x247f
+-  __TEXT.__constg_swiftt: 0x1300
+-  __TEXT.__swift5_reflstr: 0x9d5
+-  __TEXT.__swift5_fieldmd: 0x1458
+-  __TEXT.__swift5_proto: 0x7a0
+-  __TEXT.__swift5_types: 0x210
+-  __TEXT.__oslogstring: 0x8ed
+-  __TEXT.__swift5_builtin: 0x50
+-  __TEXT.__swift5_mpenum: 0x2c
+-  __TEXT.__swift5_assocty: 0x198
+-  __TEXT.__swift5_capture: 0x2c0
+-  __TEXT.__swift_as_entry: 0x74
+-  __TEXT.__swift_as_ret: 0x9c
+-  __TEXT.__swift_as_cont: 0x150
+-  __TEXT.__gcc_except_tab: 0x168
+-  __TEXT.__unwind_info: 0x1d20
+-  __TEXT.__eh_frame: 0x2928
++  __TEXT.__swift5_typeref: 0x173d
++  __TEXT.__cstring: 0x25c7
++  __TEXT.__constg_swiftt: 0xff0
++  __TEXT.__swift5_reflstr: 0x8bb
++  __TEXT.__swift5_fieldmd: 0x11d4
++  __TEXT.__swift5_builtin: 0x8c
++  __TEXT.__swift5_assocty: 0x1b0
++  __TEXT.__swift5_proto: 0x6c0
++  __TEXT.__swift5_types: 0x1c0
++  __TEXT.__oslogstring: 0x5d1
++  __TEXT.__swift5_mpenum: 0x3c
++  __TEXT.__swift5_capture: 0x188
++  __TEXT.__swift_as_entry: 0x44
++  __TEXT.__swift_as_ret: 0x48
++  __TEXT.__swift_as_cont: 0x60
++  __TEXT.__gcc_except_tab: 0x1a4
++  __TEXT.__unwind_info: 0x1898
++  __TEXT.__eh_frame: 0x1668
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x538
+-  __DATA_CONST.__objc_classlist: 0x148
+-  __DATA_CONST.__objc_protolist: 0x68
++  __DATA_CONST.__const: 0x510
++  __DATA_CONST.__objc_classlist: 0x168
++  __DATA_CONST.__objc_protolist: 0x70
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xa20
++  __DATA_CONST.__objc_selrefs: 0xb48
+   __DATA_CONST.__objc_protorefs: 0x38
+-  __DATA_CONST.__objc_superrefs: 0x100
+-  __DATA_CONST.__got: 0x4d8
+-  __AUTH_CONST.__const: 0x4458
+-  __AUTH_CONST.__cfstring: 0x14c0
+-  __AUTH_CONST.__objc_const: 0x3738
+-  __AUTH_CONST.__auth_got: 0xb50
+-  __AUTH.__objc_data: 0xcd0
+-  __AUTH.__data: 0x9e0
+-  __DATA.__objc_ivar: 0x178
+-  __DATA.__data: 0x1b40
+-  __DATA.__bss: 0xf5d0
+-  __DATA.__common: 0x28
++  __DATA_CONST.__objc_superrefs: 0x130
++  __DATA_CONST.__got: 0x4a0
++  __AUTH_CONST.__const: 0x3780
++  __AUTH_CONST.__cfstring: 0x1780
++  __AUTH_CONST.__objc_const: 0x3f60
++  __AUTH_CONST.__auth_got: 0xac0
++  __AUTH.__objc_data: 0xe10
++  __AUTH.__data: 0x810
++  __DATA.__objc_ivar: 0x1c8
++  __DATA.__data: 0x1890
++  __DATA.__bss: 0xd9d0
++  __DATA.__common: 0x18
+   - /System/Library/Frameworks/Accounts.framework/Accounts
+   - /System/Library/Frameworks/AuthenticationServices.framework/AuthenticationServices
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+   - /System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils
+   - /System/Library/PrivateFrameworks/CoreUtilsSwift.framework/CoreUtilsSwift
++  - /System/Library/PrivateFrameworks/FeatureFlags.framework/FeatureFlags
+   - /System/Library/PrivateFrameworks/Nexus.framework/Nexus
+-  - /System/Library/PrivateFrameworks/Rapport.framework/Rapport
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+   - /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+   - /System/Library/PrivateFrameworks/UserManagement.framework/UserManagement
++  - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 2581
+-  Symbols:   2002
+-  CStrings:  399
++  Functions: 2326
++  Symbols:   2095
++  CStrings:  406
+ 
+Symbols:
++ +[CPSMetrics sendRequesterSessionCompletedEventWithUseCase:result:deviceModel:]
++ +[CPSPhotosAppConfiguration defaultConfiguration]
++ +[CPSPhotosAppConfiguration supportsSecureCoding]
++ +[CPSPhotosAssetCollection supportsSecureCoding]
++ +[CPSPhotosConfigurationRequest supportsSecureCoding]
++ +[CPSPhotosConfigurationResponse supportsSecureCoding]
++ +[CPSPhotosMemoriesSlideshowsConfiguration activityConfiguration]
++ +[CPSPhotosMemoriesSlideshowsConfiguration collectionsConfigurationWithAssetCollections:]
++ +[CPSPhotosMemoriesSlideshowsConfiguration dailyMemoriesConfiguration]
++ +[CPSPhotosMemoriesSlideshowsConfiguration defaultConfiguration]
++ +[CPSPhotosMemoriesSlideshowsConfiguration favoriteMemoriesConfiguration]
++ +[CPSPhotosMemoriesSlideshowsConfiguration supportsSecureCoding]
++ +[CPSPhotosPortraitsConfiguration defaultConfiguration]
++ +[CPSPhotosPortraitsConfiguration supportsSecureCoding]
++ -[CPSPhotosAppConfiguration albumsTabEnabled]
++ -[CPSPhotosAppConfiguration configurationType]
++ -[CPSPhotosAppConfiguration copyWithZone:]
++ -[CPSPhotosAppConfiguration description]
++ -[CPSPhotosAppConfiguration encodeWithCoder:]
++ -[CPSPhotosAppConfiguration initWithCoder:]
++ -[CPSPhotosAppConfiguration init]
++ -[CPSPhotosAppConfiguration libraryTabEnabled]
++ -[CPSPhotosAppConfiguration memoriesTabEnabled]
++ -[CPSPhotosAppConfiguration setAlbumsTabEnabled:]
++ -[CPSPhotosAppConfiguration setLibraryTabEnabled:]
++ -[CPSPhotosAppConfiguration setMemoriesTabEnabled:]
++ -[CPSPhotosAppConfiguration setSharedAlbumsTabEnabled:]
++ -[CPSPhotosAppConfiguration setSharedLibraryFilter:]
++ -[CPSPhotosAppConfiguration sharedAlbumsTabEnabled]
++ -[CPSPhotosAppConfiguration sharedLibraryFilter]
++ -[CPSPhotosAssetCollection .cxx_destruct]
++ -[CPSPhotosAssetCollection cloudIdentifier]
++ -[CPSPhotosAssetCollection copyWithZone:]
++ -[CPSPhotosAssetCollection description]
++ -[CPSPhotosAssetCollection encodeWithCoder:]
++ -[CPSPhotosAssetCollection initWithCloudIdentifier:localizedTitle:sharedCollection:]
++ -[CPSPhotosAssetCollection initWithCoder:]
++ -[CPSPhotosAssetCollection isSharedCollection]
++ -[CPSPhotosAssetCollection localizedTitle]
++ -[CPSPhotosConfigurationRequest .cxx_destruct]
++ -[CPSPhotosConfigurationRequest authType]
++ -[CPSPhotosConfigurationRequest configuration]
++ -[CPSPhotosConfigurationRequest description]
++ -[CPSPhotosConfigurationRequest encodeWithCoder:]
++ -[CPSPhotosConfigurationRequest initWithAppConfiguration:]
++ -[CPSPhotosConfigurationRequest initWithCoder:]
++ -[CPSPhotosConfigurationRequest initWithConfiguration:]
++ -[CPSPhotosConfigurationResponse .cxx_destruct]
++ -[CPSPhotosConfigurationResponse appConfiguration]
++ -[CPSPhotosConfigurationResponse configuration]
++ -[CPSPhotosConfigurationResponse encodeWithCoder:]
++ -[CPSPhotosConfigurationResponse initWithCoder:]
++ -[CPSPhotosConfigurationResponse initWithConfiguration:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration .cxx_destruct]
++ -[CPSPhotosMemoriesSlideshowsConfiguration assetCollections]
++ -[CPSPhotosMemoriesSlideshowsConfiguration configurationType]
++ -[CPSPhotosMemoriesSlideshowsConfiguration copyWithZone:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration description]
++ -[CPSPhotosMemoriesSlideshowsConfiguration encodeWithCoder:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration initWithActivity]
++ -[CPSPhotosMemoriesSlideshowsConfiguration initWithAssetCollections:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration initWithCoder:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration initWithDailyMemories]
++ -[CPSPhotosMemoriesSlideshowsConfiguration initWithFavoriteMemories]
++ -[CPSPhotosMemoriesSlideshowsConfiguration setSharedLibraryFilter:]
++ -[CPSPhotosMemoriesSlideshowsConfiguration sharedLibraryFilter]
++ -[CPSPhotosMemoriesSlideshowsConfiguration type]
++ -[CPSPhotosPortraitsConfiguration .cxx_destruct]
++ -[CPSPhotosPortraitsConfiguration assetCollections]
++ -[CPSPhotosPortraitsConfiguration configurationType]
++ -[CPSPhotosPortraitsConfiguration copyWithZone:]
++ -[CPSPhotosPortraitsConfiguration description]
++ -[CPSPhotosPortraitsConfiguration encodeWithCoder:]
++ -[CPSPhotosPortraitsConfiguration initWithAllCollections]
++ -[CPSPhotosPortraitsConfiguration initWithAssetCollections:]
++ -[CPSPhotosPortraitsConfiguration initWithCoder:]
++ -[CPSPhotosPortraitsConfiguration initWithSmartCategories:personIdentifiers:]
++ -[CPSPhotosPortraitsConfiguration personIdentifiers]
++ -[CPSPhotosPortraitsConfiguration setSharedLibraryFilter:]
++ -[CPSPhotosPortraitsConfiguration sharedLibraryFilter]
++ -[CPSPhotosPortraitsConfiguration smartCategories]
++ -[CPSPhotosPortraitsConfiguration type]
++ -[CPSViewServicePresentationContext photosConfigurationRequest]
++ -[CPSViewServicePresentationContext setPhotosConfigurationRequest:]
++ -[CPSWatchAlertPresentationContext deviceSymbolName]
++ -[CPSWatchAlertPresentationContext setDeviceSymbolName:]
++ GCC_except_table180
++ GCC_except_table189
++ GCC_except_table192
++ GCC_except_table309
++ GCC_except_table310
++ GCC_except_table312
++ GCC_except_table314
++ GCC_except_table316
++ GCC_except_table321
++ GCC_except_table323
++ GCC_except_table325
++ GCC_except_table326
++ GCC_except_table332
++ GCC_except_table489
++ _CPSAllowedClassesForPhotosConfiguration
++ _CUPrintNSObjectOneLine
++ _MobileGestalt_get_current_device
++ _MobileGestalt_get_pearlIDCapability
++ _OBJC_CLASS_$_CPSPhotosAppConfiguration
++ _OBJC_CLASS_$_CPSPhotosAssetCollection
++ _OBJC_CLASS_$_CPSPhotosConfigurationRequest
++ _OBJC_CLASS_$_CPSPhotosConfigurationResponse
++ _OBJC_CLASS_$_CPSPhotosMemoriesSlideshowsConfiguration
++ _OBJC_CLASS_$_CPSPhotosPortraitsConfiguration
++ _OBJC_IVAR_$_CPSPhotosAppConfiguration._albumsTabEnabled
++ _OBJC_IVAR_$_CPSPhotosAppConfiguration._libraryTabEnabled
++ _OBJC_IVAR_$_CPSPhotosAppConfiguration._memoriesTabEnabled
++ _OBJC_IVAR_$_CPSPhotosAppConfiguration._sharedAlbumsTabEnabled
++ _OBJC_IVAR_$_CPSPhotosAppConfiguration._sharedLibraryFilter
++ _OBJC_IVAR_$_CPSPhotosAssetCollection._cloudIdentifier
++ _OBJC_IVAR_$_CPSPhotosAssetCollection._localizedTitle
++ _OBJC_IVAR_$_CPSPhotosAssetCollection._sharedCollection
++ _OBJC_IVAR_$_CPSPhotosConfigurationRequest._configuration
++ _OBJC_IVAR_$_CPSPhotosConfigurationResponse._configuration
++ _OBJC_IVAR_$_CPSPhotosMemoriesSlideshowsConfiguration._assetCollections
++ _OBJC_IVAR_$_CPSPhotosMemoriesSlideshowsConfiguration._sharedLibraryFilter
++ _OBJC_IVAR_$_CPSPhotosMemoriesSlideshowsConfiguration._type
++ _OBJC_IVAR_$_CPSPhotosPortraitsConfiguration._assetCollections
++ _OBJC_IVAR_$_CPSPhotosPortraitsConfiguration._personIdentifiers
++ _OBJC_IVAR_$_CPSPhotosPortraitsConfiguration._sharedLibraryFilter
++ _OBJC_IVAR_$_CPSPhotosPortraitsConfiguration._smartCategories
++ _OBJC_IVAR_$_CPSPhotosPortraitsConfiguration._type
++ _OBJC_IVAR_$_CPSViewServicePresentationContext._photosConfigurationRequest
++ _OBJC_IVAR_$_CPSWatchAlertPresentationContext._deviceSymbolName
++ _OBJC_METACLASS_$_CPSPhotosAppConfiguration
++ _OBJC_METACLASS_$_CPSPhotosAssetCollection
++ _OBJC_METACLASS_$_CPSPhotosConfigurationRequest
++ _OBJC_METACLASS_$_CPSPhotosConfigurationResponse
++ _OBJC_METACLASS_$_CPSPhotosMemoriesSlideshowsConfiguration
++ _OBJC_METACLASS_$_CPSPhotosPortraitsConfiguration
++ __OBJC_$_CLASS_METHODS_CPSPhotosAppConfiguration
++ __OBJC_$_CLASS_METHODS_CPSPhotosAssetCollection
++ __OBJC_$_CLASS_METHODS_CPSPhotosConfigurationRequest
++ __OBJC_$_CLASS_METHODS_CPSPhotosConfigurationResponse
++ __OBJC_$_CLASS_METHODS_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_$_CLASS_METHODS_CPSPhotosPortraitsConfiguration
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosAppConfiguration
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosAssetCollection
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosConfigurationRequest
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosConfigurationResponse
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_$_CLASS_PROP_LIST_CPSPhotosPortraitsConfiguration
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosAppConfiguration
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosAssetCollection
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosConfigurationRequest
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosConfigurationResponse
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_$_INSTANCE_METHODS_CPSPhotosPortraitsConfiguration
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosAppConfiguration
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosAssetCollection
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosConfigurationRequest
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosConfigurationResponse
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_$_INSTANCE_VARIABLES_CPSPhotosPortraitsConfiguration
++ __OBJC_$_PROP_LIST_CPSPhotosAppConfiguration
++ __OBJC_$_PROP_LIST_CPSPhotosAssetCollection
++ __OBJC_$_PROP_LIST_CPSPhotosConfiguration
++ __OBJC_$_PROP_LIST_CPSPhotosConfigurationRequest
++ __OBJC_$_PROP_LIST_CPSPhotosConfigurationResponse
++ __OBJC_$_PROP_LIST_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_$_PROP_LIST_CPSPhotosPortraitsConfiguration
++ __OBJC_$_PROTOCOL_CLASS_METHODS_CPSPhotosConfiguration
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_CPSPhotosConfiguration
++ __OBJC_$_PROTOCOL_METHOD_TYPES_CPSPhotosConfiguration
++ __OBJC_$_PROTOCOL_REFS_CPSPhotosConfiguration
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosAppConfiguration
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosAssetCollection
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosConfigurationRequest
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosConfigurationResponse
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_CLASS_PROTOCOLS_$_CPSPhotosPortraitsConfiguration
++ __OBJC_CLASS_RO_$_CPSPhotosAppConfiguration
++ __OBJC_CLASS_RO_$_CPSPhotosAssetCollection
++ __OBJC_CLASS_RO_$_CPSPhotosConfigurationRequest
++ __OBJC_CLASS_RO_$_CPSPhotosConfigurationResponse
++ __OBJC_CLASS_RO_$_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_CLASS_RO_$_CPSPhotosPortraitsConfiguration
++ __OBJC_LABEL_PROTOCOL_$_CPSPhotosConfiguration
++ __OBJC_METACLASS_RO_$_CPSPhotosAppConfiguration
++ __OBJC_METACLASS_RO_$_CPSPhotosAssetCollection
++ __OBJC_METACLASS_RO_$_CPSPhotosConfigurationRequest
++ __OBJC_METACLASS_RO_$_CPSPhotosConfigurationResponse
++ __OBJC_METACLASS_RO_$_CPSPhotosMemoriesSlideshowsConfiguration
++ __OBJC_METACLASS_RO_$_CPSPhotosPortraitsConfiguration
++ __OBJC_PROTOCOL_$_CPSPhotosConfiguration
++ ___79+[CPSMetrics sendRequesterSessionCompletedEventWithUseCase:result:deviceModel:]_block_invoke
++ ___block_descriptor_48_e8_32n11_8_8_s0_t8w8_e26_"NSMutableDictionary"8?0l
++ ___block_descriptor_56_e8_32n12_8_8_s0_t8w16_e26_"NSMutableDictionary"8?0l
++ ___block_descriptor_56_e8_32s40s_e26_"NSMutableDictionary"8?0ls32l8s40l8
++ ___copy_helper_block_e8_32n12_8_8_s0_t8w16
++ ___swift_closure_destructor.4Tm
++ ___swift_memcpy41_8
++ ___swift_memcpy49_8
++ ___swift_memcpy64_8
++ _associated conformance 17CompanionServices11CPSFeaturesOSHAASQ
++ _associated conformance 17CompanionServices17CPSResponderEventO22UserAcceptedCodingKeys024_AF761B2C339857E34143EA5J7F8D3A48LLOSHAASQ
++ _associated conformance 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOSHAASQ
++ _associated conformance 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOSHAASQ
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOSHAASQ
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0H3KeyAAs23CustomStringConvertible
++ _associated conformance 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLOs0H3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5L7F8D3A48LLOSHAASQ
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5L7F8D3A48LLOs0I3KeyAAs23CustomStringConvertible
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5L7F8D3A48LLOs0I3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5N7F8D3A48LLOSHAASQ
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5N7F8D3A48LLOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5N7F8D3A48LLOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance So14CPSDeviceFlagsVs10SetAlgebraSCSQ
++ _associated conformance So14CPSDeviceFlagsVs10SetAlgebraSCs25ExpressibleByArrayLiteral
++ _associated conformance So14CPSDeviceFlagsVs9OptionSetSCSY
++ _associated conformance So14CPSDeviceFlagsVs9OptionSetSCs0D7Algebra
++ _get_enum_tag_for_layout_string 17CompanionServices19CPSRequesterSessionC10DeviceInfoVSg
++ _memcmp
++ _swift_arrayInitWithCopy
++ _swift_getForeignTypeMetadata
++ _symbolic $ss10SetAlgebraP
++ _symbolic $ss25ExpressibleByArrayLiteralP
++ _symbolic $ss9OptionSetP
++ _symbolic Su
++ _symbolic _____ 17CompanionServices11CPSFeaturesO
++ _symbolic _____ 17CompanionServices19CPSRequesterSessionC10DeviceInfoV
++ _symbolic _____ 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____ 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____ 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____ 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV
++ _symbolic _____ 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5L7F8D3A48LLO
++ _symbolic _____ 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5N7F8D3A48LLO
++ _symbolic _____ So14CPSDeviceFlagsV
++ _symbolic _____Sg 17CompanionServices12CPSXPCClientC5EventO
++ _symbolic _____Sg 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV
++ _symbolic _____Sg6device_t 17CompanionServices19CPSRequesterSessionC10DeviceInfoV
++ _symbolic ______AAt 17CompanionServices12CPSXPCClientC5EventO
++ _symbolic ______AAt 17CompanionServices19CPSRequesterSessionC5EventO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5O7F8D3A48LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5Q7F8D3A48LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices19CPSRequesterSessionC10DeviceInfoV10CodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices19CPSRequesterSessionC5EventO18ResponseCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices19CPSRequesterSessionC5EventO20DeviceInfoCodingKeys33_EC1E759CEC55312AFA64EB267AF5B88BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV10CodingKeys024_AF761B2C339857E34143EA5O7F8D3A48LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices32CPSRequesterUseCaseConfigurationV6TargetO33PersonaUniqueIdentifierCodingKeys024_AF761B2C339857E34143EA5Q7F8D3A48LLO
++ _type_layout_string 17CompanionServices19CPSRequesterSessionC10DeviceInfoV
++ _type_layout_string 17CompanionServices32CPSRequesterUseCaseConfigurationV13StorePurchaseV
++ _type_layout_string So14CPSDeviceFlagsV
+- GCC_except_table224
+- GCC_except_table225
+- GCC_except_table227
+- GCC_except_table229
+- GCC_except_table231
+- GCC_except_table236
+- GCC_except_table238
+- GCC_except_table240
+- GCC_except_table241
+- GCC_except_table247
+- GCC_except_table402
+- _AnalyticsSendEventLazy
+- _OBJC_CLASS_$_RPCompanionLinkClient
+- _OBJC_CLASS_$_RPCompanionLinkDevice
+- _RPOptionTimeoutSeconds
+- __DATA__TtC17CompanionServices18CPSRemoteLLMClient
+- __DATA__TtC17CompanionServices23CPSLanguageModelSession
+- __IVARS__TtC17CompanionServices18CPSRemoteLLMClient
+- __IVARS__TtC17CompanionServices23CPSLanguageModelSession
+- __METACLASS_DATA__TtC17CompanionServices18CPSRemoteLLMClient
+- __METACLASS_DATA__TtC17CompanionServices23CPSLanguageModelSession
+- ___block_descriptor_40_e26_"NSMutableDictionary"8?0l
+- ___block_descriptor_48_e26_"NSMutableDictionary"8?0l
+- ___swift_allocate_boxed_opaque_existential_0
+- ___swift_closure_destructor.12Tm
+- ___swift_closure_destructor.33Tm
+- ___swift_closure_destructor.3Tm
+- ___swift_exist.box.addr_destructor
+- ___swift_memcpy24_8
+- ___swift_memcpy56_8
+- ___swift_project_boxed_opaque_existential_1Tm
+- _associated conformance 17CompanionServices19CPSRemoteLLMFeatureOSHAASQ
+- _associated conformance 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLOSHAASQ
+- _associated conformance 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLOs9CodingKeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLOs9CodingKeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices23CPSRemoteLLMInfoRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices23CPSRemoteLLMInfoRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSAuthenticationTokenTypeOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0G3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0G3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0G3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0G3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs9CodingKeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs9CodingKeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0J3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0J3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0F3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOSHAASQ
+- _associated conformance 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _get_enum_tag_for_layout_string 10Foundation4DataVSg
+- _get_enum_tag_for_layout_string 17CompanionServices26CPSRemoteLLMRequestMessageO
+- _objc_release_x10
+- _swift_allocBox
+- _swift_deletedMethodError
+- _swift_release_n
+- _swift_retain_n
+- _swift_task_deinitOnExecutor
+- _symbolic SDyS2SG
+- _symbolic SDyS2SGSg
+- _symbolic Say_____G 17CompanionServices19CPSRemoteLLMFeatureO
+- _symbolic ScCy___________pG 17CompanionServices24CPSRemoteLLMInfoResponseV s5ErrorP
+- _symbolic ScCy___________pG 17CompanionServices27CPSRemoteLLMPerformResponseV s5ErrorP
+- _symbolic ScCy___________pG 17CompanionServices30CPSRemoteLLMExecuteURLResponseV s5ErrorP
+- _symbolic ScCy___________pG 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV s5ErrorP
+- _symbolic ScCyyt______pG s5ErrorP
+- _symbolic Si
+- _symbolic SiSg
+- _symbolic So21RPCompanionLinkClientCSg
+- _symbolic _____ 10Foundation11JSONDecoderC
+- _symbolic _____ 10Foundation11JSONEncoderC
+- _symbolic _____ 17CompanionServices18CPSRemoteLLMClientC
+- _symbolic _____ 17CompanionServices19CPSRemoteLLMFeatureO
+- _symbolic _____ 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLO
+- _symbolic _____ 17CompanionServices21CPSRemoteLLMConstantsO
+- _symbolic _____ 17CompanionServices23CPSLanguageModelSessionC
+- _symbolic _____ 17CompanionServices23CPSRemoteLLMInfoRequestV
+- _symbolic _____ 17CompanionServices23CPSRemoteLLMInfoRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices24CPSRemoteLLMInfoResponseV
+- _symbolic _____ 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSAuthenticationTokenTypeO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMPerformRequestV
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices27CPSRemoteLLMPerformResponseV
+- _symbolic _____ 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices29CPSRemoteLLMExecuteURLRequestV
+- _symbolic _____ 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices30CPSRemoteLLMExecuteURLResponseV
+- _symbolic _____ 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV
+- _symbolic _____ 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV
+- _symbolic _____ 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____ 17CompanionServices38CPSRemoteLLMServerTypeCUEnvironmentKey33_61528A5D0D321F74134505DC01D25A67LLV
+- _symbolic _____Sg 10Foundation4DataV
+- _symbolic _____Sg 17CompanionServices18CPSRemoteLLMClientC
+- _symbolic ___________t 17CompanionServices32CPSRequesterUseCaseConfigurationV0dE0O AA012CPSResponderdeF0V
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedDecodingContainerV 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices19CPSXPCClientRequestO19RemoteLLMCodingKeys33_B6A1DD21E1F3359F58D7F2F153D5C663LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices23CPSRemoteLLMInfoRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices24CPSRemoteLLMInfoResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMPerformRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO14InfoCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO17PerformCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO20ExecuteURLCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices26CPSRemoteLLMRequestMessageO30GetAppleConnectTokenCodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices27CPSRemoteLLMPerformResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices29CPSRemoteLLMExecuteURLRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices30CPSRemoteLLMExecuteURLResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y_____G s22KeyedEncodingContainerV 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV10CodingKeys33_61528A5D0D321F74134505DC01D25A67LLO
+- _symbolic _____y__________G s18_DictionaryStorageC 17CompanionServices32CPSRequesterUseCaseConfigurationV0fG0O AC012CPSResponderfgH0V
+- _symbolic _____y___________pGIeghn_ s6ResultOsRi_zRi0_zrlE 17CompanionServices30CPSRemoteLLMExecuteURLResponseV s5ErrorP
+- _symbolic _____y___________pGIeghn_ s6ResultOsRi_zRi0_zrlE 17CompanionServices37CPSRemoteLLMAppleConnectTokenResponseV s5ErrorP
+- _type_layout_string 17CompanionServices24CPSRemoteLLMInfoResponseV
+- _type_layout_string 17CompanionServices26CPSRemoteLLMPerformRequestV
+- _type_layout_string 17CompanionServices26CPSRemoteLLMRequestMessageO
+- _type_layout_string 17CompanionServices29CPSRemoteLLMExecuteURLRequestV
+- _type_layout_string 17CompanionServices30CPSRemoteLLMExecuteURLResponseV
+- _type_layout_string 17CompanionServices36CPSRemoteLLMAppleConnectTokenRequestV
+CStrings:
++ "2"
++ "CloudSync"
++ "PERSONAL_CONTENT_RMV_BODY"
++ "PERSONAL_CONTENT_RMV_MESSAGE"
++ "PERSONAL_CONTENT_RMV_TITLE"
++ "PhotosConfiguration"
++ "STORE_PURCHASE_BODY"
++ "STORE_PURCHASE_PROFILE_NAME_BODY"
++ "STORE_PURCHASE_TITLE"
++ "Send event: %{public}@, payload=%{public}@"
++ "albumsTabEnabled"
++ "assetCollections"
++ "cloudIdentifier"
++ "com.apple.appletv.comp-auth.requester.completed"
++ "configuration"
++ "configurationType"
++ "denied"
++ "deviceSymbolName"
++ "libraryTabEnabled"
++ "localizedTitle"
++ "mac"
++ "memoriesTabEnabled"
++ "person.badge.waveform.fill"
++ "personIdentifiers"
++ "personaUniqueIdentifier"
++ "personaUniqueIdentifier: "
++ "photosConfigurationRequest"
++ "purchaseRequest="
++ "purchaseRequestData"
++ "recognizeMyVoice="
++ "sharedAlbumsTabEnabled"
++ "sharedCollection"
++ "sharedLibraryFilter"
++ "smartCategories"
++ "storePurchase"
++ "type"
++ "useCase"
++ "userAccepted: device={"
++ "watch"
+- "### executeURLRequest failed: try=%ld, url=%s, error=%@"
+- "### getAppleConnectToken failed: try=%ld, error=%@"
+- "### rapport client start failed: error=%@"
+- "### rapport session client start failed: error=%@"
+- "CompanionServices/CPSRemoteLLMClient.swift"
+- "Device has no deviceID"
+- "No error, no response"
+- "No target device ID"
+- "Send event: %{public}@"
+- "Server not found"
+- "_createCheckedThrowingContinuation(_:)"
+- "_rapportSend(request:deviceID:rapportClient:)"
+- "appleConnectToken"
+- "customURLExecution"
+- "executeURLRequest: try=%ld, url=%s"
+- "foundationModelsLLM"
+- "getAppleConnectToken"
+- "getAppleConnectToken: try=%ld"
+- "interlinkedLLM"
+- "rapport client disconnected"
+- "rapport client interrupted"
+- "rapport client invalidated"
+- "rapport client start"
+- "rapport info request: deviceID=%s"
+- "rapport info response: deviceID=%s, supportedFeatures=%s"
+- "rapport send request: deviceID=%s"
+- "rapport session client disconnected: deviceID=%s"
+- "rapport session client interrupted: deviceID=%s"
+- "rapport session client invalidated: deviceID=%s"
+- "rapport session client start: deviceID=%s"
+- "recognize-my-voice-icon"
+- "supportedFeatures"
+```

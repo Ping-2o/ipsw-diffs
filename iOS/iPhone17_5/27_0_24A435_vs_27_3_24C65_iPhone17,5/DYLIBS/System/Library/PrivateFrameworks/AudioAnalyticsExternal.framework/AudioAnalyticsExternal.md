@@ -1,0 +1,342 @@
+## AudioAnalyticsExternal
+
+> `/System/Library/PrivateFrameworks/AudioAnalyticsExternal.framework/AudioAnalyticsExternal`
+
+```diff
+
+-300.0.0.0.0
+-  __TEXT.__text: 0x6c230
++300.304.0.0.0
++  __TEXT.__text: 0x85c8c
+   __TEXT.__objc_methlist: 0x14
+-  __TEXT.__const: 0x3308
+-  __TEXT.__cstring: 0x194a
+-  __TEXT.__swift5_typeref: 0xe66
+-  __TEXT.__constg_swiftt: 0x143c
+-  __TEXT.__swift5_reflstr: 0x1c2a
+-  __TEXT.__swift5_fieldmd: 0x1914
+-  __TEXT.__swift5_builtin: 0xa0
+-  __TEXT.__swift5_assocty: 0xd8
+-  __TEXT.__oslogstring: 0x2b7e
+-  __TEXT.__swift5_capture: 0x1e0
+-  __TEXT.__swift5_proto: 0x184
+-  __TEXT.__swift5_types: 0x130
+-  __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__swift5_types2: 0xc
+-  __TEXT.__swift5_protos: 0x8
+-  __TEXT.__unwind_info: 0x1020
+-  __TEXT.__eh_frame: 0xe48
++  __TEXT.__const: 0x41e8
++  __TEXT.__cstring: 0x1d8a
++  __TEXT.__swift5_typeref: 0x13ec
++  __TEXT.__constg_swiftt: 0x1798
++  __TEXT.__swift5_reflstr: 0x234a
++  __TEXT.__swift5_fieldmd: 0x20fc
++  __TEXT.__swift5_builtin: 0xb4
++  __TEXT.__swift5_assocty: 0x1c8
++  __TEXT.__oslogstring: 0x2eae
++  __TEXT.__swift5_capture: 0x250
++  __TEXT.__swift5_proto: 0x234
++  __TEXT.__swift5_types: 0x178
++  __TEXT.__swift5_mpenum: 0x10
++  __TEXT.__swift5_types2: 0x20
++  __TEXT.__swift5_protos: 0x14
++  __TEXT.__swift_as_entry: 0xc
++  __TEXT.__swift_as_ret: 0xc
++  __TEXT.__swift_as_cont: 0x10
++  __TEXT.__unwind_info: 0x14d8
++  __TEXT.__eh_frame: 0x1338
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x170
+-  __DATA_CONST.__objc_classlist: 0xe0
++  __DATA_CONST.__const: 0x178
++  __DATA_CONST.__objc_classlist: 0xf8
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x210
+-  __DATA_CONST.__got: 0x570
+-  __AUTH_CONST.__const: 0x2208
+-  __AUTH_CONST.__objc_const: 0x2178
+-  __AUTH_CONST.__auth_got: 0x12a0
+-  __AUTH.__objc_data: 0x1e0
+-  __AUTH.__data: 0x4f8
+-  __DATA.__data: 0x370
+-  __DATA.__bss: 0xc60
+-  __DATA.__common: 0x68
+-  __DATA_DIRTY.__objc_data: 0x5f0
+-  __DATA_DIRTY.__data: 0x26c0
+-  __DATA_DIRTY.__bss: 0x2180
++  __DATA_CONST.__objc_selrefs: 0x218
++  __DATA_CONST.__got: 0x758
++  __AUTH_CONST.__const: 0x3454
++  __AUTH_CONST.__objc_const: 0x2328
++  __AUTH_CONST.__auth_got: 0x1438
++  __AUTH.__objc_data: 0x230
++  __AUTH.__data: 0x780
++  __DATA.__data: 0x610
++  __DATA.__bss: 0x1870
++  __DATA.__common: 0x88
++  __DATA_DIRTY.__objc_data: 0x690
++  __DATA_DIRTY.__data: 0x2a68
++  __DATA_DIRTY.__bss: 0x2a00
+   __DATA_DIRTY.__common: 0x1c8
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/CoreServices.framework/CoreServices
+
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+   - /System/Library/PrivateFrameworks/DiagnosticRequest.framework/DiagnosticRequest
+   - /System/Library/PrivateFrameworks/HID.framework/HID
++  - /System/Library/PrivateFrameworks/IntelligencePlatformLibrary.framework/IntelligencePlatformLibrary
+   - /System/Library/PrivateFrameworks/MediaExperience.framework/MediaExperience
+   - /System/Library/PrivateFrameworks/PowerLog.framework/PowerLog
+   - /System/Library/PrivateFrameworks/RTCReporting.framework/RTCReporting
+
+   - /usr/lib/swift/libswiftSystem.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
++  - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 1460
+-  Symbols:   758
+-  CStrings:  366
++  Functions: 1879
++  Symbols:   898
++  CStrings:  431
+ 
+Symbols:
++ __DATA__TtC22AudioAnalyticsExternal20UserActivityObserver
++ __DATA__TtC22AudioAnalyticsExternal22BehavioralVolumeWorker
++ __DATA__TtC22AudioAnalyticsExternal26AlertAcknowledgementWorker
++ __DATA__TtC22AudioAnalyticsExternal31IsolatedAudioRequestFailureCase
++ __IVARS__TtC22AudioAnalyticsExternal20UserActivityObserver
++ __IVARS__TtC22AudioAnalyticsExternal22BehavioralVolumeWorker
++ __IVARS__TtC22AudioAnalyticsExternal26AlertAcknowledgementWorker
++ __IVARS__TtC22AudioAnalyticsExternal31IsolatedAudioRequestFailureCase
++ __METACLASS_DATA__TtC22AudioAnalyticsExternal20UserActivityObserver
++ __METACLASS_DATA__TtC22AudioAnalyticsExternal22BehavioralVolumeWorker
++ __METACLASS_DATA__TtC22AudioAnalyticsExternal26AlertAcknowledgementWorker
++ __METACLASS_DATA__TtC22AudioAnalyticsExternal31IsolatedAudioRequestFailureCase
++ ___exp10
++ ___swift_async_cont_functlets
++ ___swift_async_entry_functlets
++ ___swift_async_ret_functlets
++ ___swift_memcpy18_8
++ ___swift_memcpy24_8
++ ___swift_memcpy72_8
++ ___swift_mutable_project_boxed_opaque_existential_1
++ _associated conformance 22AudioAnalyticsExternal12DisplayStateOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal12UserActivityV6SourceOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal12UserActivityV6SourceOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 22AudioAnalyticsExternal14AlarmHealthKey33_873B3386D84C490C95523F8AF5345809LLO0aB4Base06StringF6DomainAASH
++ _associated conformance 22AudioAnalyticsExternal14AlarmHealthKey33_873B3386D84C490C95523F8AF5345809LLO0aB4Base06StringF6DomainAASY
++ _associated conformance 22AudioAnalyticsExternal14AlarmHealthKey33_873B3386D84C490C95523F8AF5345809LLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base06StringF6DomainAASH
++ _associated conformance 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base06StringF6DomainAASY
++ _associated conformance 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base15StringKeyDomainAASH
++ _associated conformance 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base15StringKeyDomainAASY
++ _associated conformance 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO0aB4Base06StringF6DomainAASH
++ _associated conformance 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO0aB4Base06StringF6DomainAASY
++ _associated conformance 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal20SessionSummaryWorkerC0dE4KeysO0aB4Base15StringKeyDomainAASH
++ _associated conformance 22AudioAnalyticsExternal20SessionSummaryWorkerC0dE4KeysO0aB4Base15StringKeyDomainAASY
++ _associated conformance 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC0aB4Base15ExtendsStopWaitAaD0F8Protocol
++ _associated conformance 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO0aB4Base06StringH6DomainAASH
++ _associated conformance 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO0aB4Base06StringH6DomainAASY
++ _associated conformance 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_873B3386D84C490C95523F8AF5345809LLO0aB4Base15StringKeyDomainAASH
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_873B3386D84C490C95523F8AF5345809LLO0aB4Base15StringKeyDomainAASY
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_873B3386D84C490C95523F8AF5345809LLOSHAASQ
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base15StringKeyDomainAASH
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_A86B13A0A7DA2492DD88DA3800278958LLO0aB4Base15StringKeyDomainAASY
++ _associated conformance 22AudioAnalyticsExternal8RTAIDKey33_A86B13A0A7DA2492DD88DA3800278958LLOSHAASQ
++ _flat unique 27IntelligencePlatformLibrary6Source_px6StreamAaBPRts_XP
++ _log10
++ _swift_getEnumCaseMultiPayload
++ _swift_initEnumMetadataMultiPayload
++ _swift_makeBoxUnique
++ _swift_release_x9
++ _swift_storeEnumTagMultiPayload
++ _swift_task_alloc
++ _swift_task_create
++ _swift_task_dealloc
++ _swift_task_switch
++ _symbolic $s22AudioAnalyticsExternal13DisplaySourceP
++ _symbolic $s22AudioAnalyticsExternal15UserInputSourceP
++ _symbolic $s22AudioAnalyticsExternal24AlertPresentationTrackerP
++ _symbolic 6Stream_____Qyd__ 27IntelligencePlatformLibrary6SourceP
++ _symbolic SDy__________G 18AudioAnalyticsBase10SimpleTypeO 0aB8External4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic Say_____G 22AudioAnalyticsExternal12UserActivityV
++ _symbolic Say_____G 22AudioAnalyticsExternal12UserActivityV6SourceO
++ _symbolic Say______pG 22AudioAnalyticsExternal13DisplaySourceP
++ _symbolic Say______pG 22AudioAnalyticsExternal15UserInputSourceP
++ _symbolic ScA_pSg
++ _symbolic ScPSg
++ _symbolic ScSy_____G 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic ScSy_____G 22AudioAnalyticsExternal12UserActivityV
++ _symbolic Sd9startTime_Sd04stopB0_____Sg19displayStateAtStartt 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic Sd9startTime______Sg19displayStateAtStartt 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic _____ 10Foundation4DateV
++ _symbolic _____ 10Foundation4UUIDV
++ _symbolic _____ 18AudioAnalyticsBase10SimpleTypeO
++ _symbolic _____ 22AudioAnalyticsExternal08IsolatedA18RequestFailureCaseC
++ _symbolic _____ 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic _____ 22AudioAnalyticsExternal12UserActivityV
++ _symbolic _____ 22AudioAnalyticsExternal12UserActivityV6SourceO
++ _symbolic _____ 22AudioAnalyticsExternal14AlarmHealthKey33_873B3386D84C490C95523F8AF5345809LLO
++ _symbolic _____ 22AudioAnalyticsExternal14PowerLogWorkerC8RMSStateV
++ _symbolic _____ 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____ 22AudioAnalyticsExternal15BiomeEventDraft33_452D042F6CB3D08941DC8FA6DDCC4FB4LLV
++ _symbolic _____ 22AudioAnalyticsExternal15BiomeEventState33_452D042F6CB3D08941DC8FA6DDCC4FB4LLO
++ _symbolic _____ 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____ 22AudioAnalyticsExternal17AlertPresentationV
++ _symbolic _____ 22AudioAnalyticsExternal17HapticVibeTrackerV
++ _symbolic _____ 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO
++ _symbolic _____ 22AudioAnalyticsExternal19AlertSessionTrackerV
++ _symbolic _____ 22AudioAnalyticsExternal20UserActivityObserverC
++ _symbolic _____ 22AudioAnalyticsExternal20UserActivityObserverC5State33_15F55B0F5FD7C91BF8260C9946779EC9LLV
++ _symbolic _____ 22AudioAnalyticsExternal22BehavioralVolumeWorkerC
++ _symbolic _____ 22AudioAnalyticsExternal22PendingBiomeEventDraft33_452D042F6CB3D08941DC8FA6DDCC4FB4LLV
++ _symbolic _____ 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC
++ _symbolic _____ 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO
++ _symbolic _____ 22AudioAnalyticsExternal4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic _____ 22AudioAnalyticsExternal4Vibe33_E6037757833244C455029B007595C7B9LLV5PhaseO
++ _symbolic _____ 22AudioAnalyticsExternal8RTAIDKey33_873B3386D84C490C95523F8AF5345809LLO
++ _symbolic _____ 22AudioAnalyticsExternal8RTAIDKey33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____3key______5valuet 18AudioAnalyticsBase10SimpleTypeO 0aB8External4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic _____Sg 10Foundation6LocaleV
++ _symbolic _____Sg 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic _____Sg 22AudioAnalyticsExternal17AlertPresentationV
++ _symbolic _____Sg 22AudioAnalyticsExternal4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic _____Sg 27IntelligencePlatformLibrary11AppCategoryO
++ _symbolic _____Sg 27IntelligencePlatformLibrary9AudioPortO
++ _symbolic _____SgXw 22AudioAnalyticsExternal20UserActivityObserverC
++ _symbolic _____SgXwz_Xx 22AudioAnalyticsExternal20UserActivityObserverC
++ _symbolic _____Sg_ABt 27IntelligencePlatformLibrary11AppCategoryO
++ _symbolic _____Sg_ABt 27IntelligencePlatformLibrary9AudioPortO
++ _symbolic __________Xj l27IntelligencePlatformLibrary6Source_px6StreamRts_XPXGMq AA0C0O7StreamsO6DeviceO5AudioO16BehavioralVolumeO
++ _symbolic ___________t 18AudioAnalyticsBase10SimpleTypeO 0aB8External4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic ___________t 18AudioAnalyticsBase4KeysO AA10SimpleTypeO
++ _symbolic ___________t 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO 0aB4Base10SimpleTypeO
++ _symbolic ___________t 22AudioAnalyticsExternal20SessionSummaryWorkerC0dE4KeysO 0aB4Base10SimpleTypeO
++ _symbolic ___________t 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO 0aB4Base10SimpleTypeO
++ _symbolic ______p 22AudioAnalyticsExternal13DisplaySourceP
++ _symbolic ______p 22AudioAnalyticsExternal15UserInputSourceP
++ _symbolic ______pSg 22AudioAnalyticsExternal24AlertPresentationTrackerP
++ _symbolic ______ypt 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic ______ypt 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____y_____G 15Synchronization5MutexVAARi_zrlE 22AudioAnalyticsExternal20UserActivityObserverC5State33_15F55B0F5FD7C91BF8260C9946779EC9LLV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 22AudioAnalyticsExternal12UserActivityV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 22AudioAnalyticsExternal17AlertPresentationV
++ _symbolic _____y______G ScS8IteratorV 22AudioAnalyticsExternal12DisplayStateO
++ _symbolic _____y______G ScS8IteratorV 22AudioAnalyticsExternal12UserActivityV
++ _symbolic _____y__________G 18AudioAnalyticsBase10DomainViewV 0aB8External15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO AA10SimpleTypeO
++ _symbolic _____y__________G 18AudioAnalyticsBase10DomainViewV 0aB8External20SessionSummaryWorkerC0gH4KeysO AA10SimpleTypeO
++ _symbolic _____y__________G 18AudioAnalyticsBase10DomainViewV 0aB8External8RTAIDKey33_873B3386D84C490C95523F8AF5345809LLO AA10SimpleTypeO
++ _symbolic _____y__________G 18AudioAnalyticsBase10DomainViewV 0aB8External8RTAIDKey33_A86B13A0A7DA2492DD88DA3800278958LLO AA10SimpleTypeO
++ _symbolic _____y__________G s18_DictionaryStorageC 18AudioAnalyticsBase10SimpleTypeO 0cD8External4Vibe33_E6037757833244C455029B007595C7B9LLV
++ _symbolic _____y__________G s18_DictionaryStorageC 18AudioAnalyticsBase4KeysO AC10SimpleTypeO
++ _symbolic _____y__________G s18_DictionaryStorageC 22AudioAnalyticsExternal14AlarmHealthKey33_873B3386D84C490C95523F8AF5345809LLO 0cD4Base10SimpleTypeO
++ _symbolic _____y__________G s18_DictionaryStorageC 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO 0cD4Base10SimpleTypeO
++ _symbolic _____y__________G s18_DictionaryStorageC 22AudioAnalyticsExternal20SessionSummaryWorkerC0fG4KeysO 0cD4Base10SimpleTypeO
++ _symbolic _____y__________G s18_DictionaryStorageC 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO 0cD4Base10SimpleTypeO
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 18AudioAnalyticsBase4KeysO AC10SimpleTypeO
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 22AudioAnalyticsExternal17SpatialSummaryKey33_F938E5D591B8E146ACF802DE131157B5LLO 0dE4Base10SimpleTypeO
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 22AudioAnalyticsExternal20SessionSummaryWorkerC0gH4KeysO 0dE4Base10SimpleTypeO
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 22AudioAnalyticsExternal26AlertAcknowledgementWorkerC10SummaryKey33_0E32475E7F1797D391E18214F55558BELLO 0dE4Base10SimpleTypeO
++ _symbolic _____y______yptG s23_ContiguousArrayStorageC 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____y______yptG s23_ContiguousArrayStorageC 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____y_____ypG s18_DictionaryStorageC 22AudioAnalyticsExternal14RMSPowerLogKey33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic _____y_____ypG s18_DictionaryStorageC 22AudioAnalyticsExternal15PowerLogStrings33_A86B13A0A7DA2492DD88DA3800278958LLO
++ _symbolic qd__
++ _symbolic ytIeAgHr_
++ _type_layout_string 22AudioAnalyticsExternal12UserActivityV
++ _type_layout_string 22AudioAnalyticsExternal17HapticVibeTrackerV
+- __DATA__TtCC22AudioAnalyticsExternal14PowerLogWorker8RMSState
+- __IVARS__TtCC22AudioAnalyticsExternal14PowerLogWorker8RMSState
+- __METACLASS_DATA__TtCC22AudioAnalyticsExternal14PowerLogWorker8RMSState
+- ___swift_destroy_boxed_opaque_existential_0Tm
+- _swift_retain_x9
+- _symbolic SDySSSaySSGG
+- _symbolic _____ 22AudioAnalyticsExternal14PowerLogWorkerC8RMSStateC
+- _symbolic _____Sg So10PLClientIDV
+- _symbolic _____ySSSaySSGG s18_DictionaryStorageC
+CStrings:
++ "\nAn isolated audio request failure on your "
++ ", currentVolume="
++ ", isolatedAudioIssueEnabled="
++ ", predictedVolume="
++ ", primaryAppCategory="
++ ", secondaryAppCategory="
++ "Acknowledgement summary dropped. { reporterID=%lld }"
++ "Active_Clients"
++ "ApplicationName"
++ "BehavioralVolumeWorker worker disabled by the `%s` default. On internal builds, toggle `Settings > Internal Settings > Audio > Advanced > Enable Volume Predictions` to re-enable data collection."
++ "EngineOnTime"
++ "EngineState"
++ "Failed to parse AudioPort from string. { portString=%s }"
++ "Failed to retrieve BehavioralVolume Biome stream. { err=%s }"
++ "Ineligible service type reached presentation tracking. { serviceType=%{private}s }"
++ "Invalid vibe transition. { phase=%s, type=%hu }"
++ "No unreported presentations at stop. { reporterID=%lld }"
++ "Not tracking acknowledgement. { reporterID=%lld, serviceType=%{private}s }"
++ "Recorded user activity. { source=%{private}s }"
++ "Sending biome event with actual volume after 10 seconds. { reporterID=%lld, event=(%s) }"
++ "Skipping sending RMS information, session does not have enough messages. { duration=%ld, timerInterval=%ld, reporterID=%lld }"
++ "StartTime"
++ "Status"
++ "TimestampEnd"
++ "Vibe ID reused while in flight, replacing it."
++ "] Isolated Audio Request Failure Detected: "
++ "active"
++ "active_count"
++ "alarm_issues"
++ "alarms_peak"
++ "alarms_rms"
++ "alert_ack_seconds"
++ "alert_ack_seconds_since_stop"
++ "alert_ack_source"
++ "alert_ack_window_seconds"
++ "alert_acknowledged"
++ "always_on"
++ "an isolated audio request failure was detected"
++ "audible"
++ "button_press"
++ "crown_rotation"
++ "dimmed"
++ "display_state_at_start"
++ "enable_volume_prediction"
++ "isolated_audio_issue_enable"
++ "linwood_enabled"
++ "maxRms"
++ "minRms"
++ "node"
++ "num_messages"
++ "off"
++ "overload_count"
++ "peak"
++ "pid"
++ "quiet"
++ "reason"
++ "report_type"
++ "reporterID"
++ "rms"
++ "rtaid_client"
++ "screen_touch"
++ "silence"
++ "siri_orchestration_mode"
++ "spatialFixedSeconds"
++ "spatialOffSeconds"
++ "spatialTrackedSeconds"
++ "thermal_state"
++ "wrist_raise"
+- "CA_Session_Summary_Event"
+- "Failed to send Haptics message, PLClientID is nil { reporterID=%lld }"
+- "Skipping sending RMS information, session does not have enough messages. (%ld < %ld { reporterID=%lld }"
+```

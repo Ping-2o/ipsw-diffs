@@ -1,0 +1,277 @@
+## Highlights
+
+> `/System/Library/PrivateFrameworks/Highlights.framework/Highlights`
+
+```diff
+
+-7027.0.72.2.7
+-  __TEXT.__text: 0x2189dc
++7027.2.19.2.6
++  __TEXT.__text: 0x222d50
+   __TEXT.__objc_methlist: 0xc34
+-  __TEXT.__const: 0x24fa4
+-  __TEXT.__constg_swiftt: 0xb798
+-  __TEXT.__swift5_typeref: 0x6938
++  __TEXT.__const: 0x25064
++  __TEXT.__constg_swiftt: 0xb7f0
++  __TEXT.__swift5_typeref: 0x69f8
+   __TEXT.__swift5_builtin: 0x1e0
+-  __TEXT.__swift5_reflstr: 0x5f32
+-  __TEXT.__swift5_fieldmd: 0xa5b8
+-  __TEXT.__swift5_assocty: 0x42b8
+-  __TEXT.__cstring: 0x19054
+-  __TEXT.__swift5_proto: 0x2634
+-  __TEXT.__swift5_types: 0xce0
+-  __TEXT.__oslogstring: 0x81df
+-  __TEXT.__swift5_capture: 0x1170
++  __TEXT.__swift5_reflstr: 0x5ff2
++  __TEXT.__swift5_fieldmd: 0xa674
++  __TEXT.__swift5_assocty: 0x4308
++  __TEXT.__swift5_proto: 0x262c
++  __TEXT.__swift5_types: 0xce8
++  __TEXT.__oslogstring: 0x834f
++  __TEXT.__cstring: 0x19b76
++  __TEXT.__swift5_capture: 0x1148
+   __TEXT.__swift5_protos: 0xe8
+   __TEXT.__swift5_mpenum: 0x44
+   __TEXT.__swift_as_entry: 0x18
+-  __TEXT.__swift_as_ret: 0x8
+-  __TEXT.__swift_as_cont: 0x10
+-  __TEXT.__unwind_info: 0x70f8
+-  __TEXT.__eh_frame: 0x44e0
++  __TEXT.__swift_as_ret: 0x18
++  __TEXT.__swift_as_cont: 0x18
++  __TEXT.__unwind_info: 0x7290
++  __TEXT.__eh_frame: 0x4610
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+   __DATA_CONST.__const: 0x118
+-  __DATA_CONST.__objc_classlist: 0x3b8
++  __DATA_CONST.__objc_classlist: 0x3c8
+   __DATA_CONST.__objc_catlist2: 0x18
+   __DATA_CONST.__objc_protolist: 0x48
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0xea0
++  __DATA_CONST.__objc_selrefs: 0xe68
+   __DATA_CONST.__objc_protorefs: 0x30
+   __DATA_CONST.__got: 0x0
+-  __AUTH_CONST.__const: 0x2a8de
+-  __AUTH_CONST.__objc_const: 0x8900
+-  __AUTH_CONST.__auth_got: 0x24f8
+-  __AUTH.__objc_data: 0x1218
+-  __AUTH.__data: 0x1588
+-  __DATA.__data: 0x3858
+-  __DATA.__objc_stublist: 0xe0
+-  __DATA.__bss: 0x38570
+-  __DATA.__common: 0x128
+-  __DATA_DIRTY.__objc_data: 0x4558
+-  __DATA_DIRTY.__data: 0x9848
+-  __DATA_DIRTY.__bss: 0xde00
+-  __DATA_DIRTY.__common: 0x500
++  __AUTH_CONST.__const: 0x2a7f0
++  __AUTH_CONST.__objc_const: 0x8b98
++  __AUTH_CONST.__auth_got: 0x2840
++  __AUTH.__objc_data: 0x12c8
++  __AUTH.__data: 0x15c8
++  __DATA.__data: 0x3a30
++  __DATA.__objc_stublist: 0xe8
++  __DATA.__bss: 0x386f0
++  __DATA.__common: 0x180
++  __DATA_DIRTY.__objc_data: 0x45f0
++  __DATA_DIRTY.__data: 0x99a0
++  __DATA_DIRTY.__bss: 0xdb80
++  __DATA_DIRTY.__common: 0x540
+   - /System/Library/Frameworks/Charts.framework/Charts
+   - /System/Library/Frameworks/Combine.framework/Combine
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+
+   - /System/Library/Frameworks/UIKit.framework/UIKit
+   - /System/Library/Frameworks/_LocationEssentials.framework/_LocationEssentials
+   - /System/Library/PrivateFrameworks/FeatureFlags.framework/FeatureFlags
++  - /System/Library/PrivateFrameworks/HealthAppServices.framework/HealthAppServices
++  - /System/Library/PrivateFrameworks/HealthDomains.framework/HealthDomains
+   - /System/Library/PrivateFrameworks/HealthExperience.framework/HealthExperience
+   - /System/Library/PrivateFrameworks/HealthExperienceUI.framework/HealthExperienceUI
+   - /System/Library/PrivateFrameworks/HealthFeatures.framework/HealthFeatures
+   - /System/Library/PrivateFrameworks/HealthFoundationUI.framework/HealthFoundationUI
+   - /System/Library/PrivateFrameworks/HealthKitAdditions.framework/HealthKitAdditions
++  - /System/Library/PrivateFrameworks/HealthKitOrchestrationAdditions.framework/HealthKitOrchestrationAdditions
++  - /System/Library/PrivateFrameworks/HealthOrchestration.framework/HealthOrchestration
+   - /System/Library/PrivateFrameworks/HealthPlatform.framework/HealthPlatform
+   - /System/Library/PrivateFrameworks/HealthPlatformCore.framework/HealthPlatformCore
+   - /System/Library/PrivateFrameworks/HealthPlatformFoundation.framework/HealthPlatformFoundation
++  - /System/Library/PrivateFrameworks/HealthPluginHost.framework/HealthPluginHost
+   - /System/Library/PrivateFrameworks/HealthToolbox.framework/HealthToolbox
+   - /System/Library/PrivateFrameworks/HealthUI.framework/HealthUI
+   - /System/Library/PrivateFrameworks/HealthUtilities.framework/HealthUtilities
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 11873
+-  Symbols:   3985
+-  CStrings:  2134
++  Functions: 11983
++  Symbols:   4012
++  CStrings:  2187
+ 
+Symbols:
++ _OBJC_CLASS_$__TtC10Highlights29SleepDaySummaryQueryOperation
++ _OBJC_METACLASS_$__TtC10Highlights29SleepDaySummaryQueryOperation
++ __DATA__TtC10Highlights25DashboardInsightsExecutor
++ __DATA__TtC10Highlights29SleepDaySummaryQueryOperation
++ __DATA__TtCC10Highlights25DashboardInsightsExecutor7Planner
++ __INSTANCE_METHODS__TtC10Highlights29SleepDaySummaryQueryOperation
++ __IVARS__TtC10Highlights25DashboardInsightsExecutor
++ __IVARS__TtC10Highlights29HighlightHealthPluginDelegate
++ __IVARS__TtC10Highlights29SleepDaySummaryQueryOperation
++ __IVARS__TtCC10Highlights25DashboardInsightsExecutor7Planner
++ __METACLASS_DATA__TtC10Highlights25DashboardInsightsExecutor
++ __METACLASS_DATA__TtC10Highlights29SleepDaySummaryQueryOperation
++ __METACLASS_DATA__TtCC10Highlights25DashboardInsightsExecutor7Planner
++ _associated conformance 10Highlights17DeltaRowViewModelV19HealthVisualization20DisplayTypeProvidingAA0F11AppServices06ObjectI12Identifiable
++ _associated conformance 10Highlights19HighlightSearchItemV19HealthVisualization20DisplayTypeProvidingAA0E11AppServices06ObjectH12Identifiable
++ _associated conformance 10Highlights19SevenDayViewContextV19HealthVisualization20DisplayTypeProvidingAA0F11AppServices06ObjectI12Identifiable
++ _associated conformance 10Highlights20HighlightCacheObjectV19HealthVisualization20DisplayTypeProvidingAA0E11AppServices0dH12Identifiable
++ _associated conformance 10Highlights21ComparisonViewContextV19HealthVisualization20DisplayTypeProvidingAA0E11AppServices06ObjectH12Identifiable
++ _associated conformance 10Highlights25DashboardInsightsExecutorC14HealthPlatform0b11ItemCopyingD0AA0E13Orchestration0D0
++ _associated conformance 10Highlights25DashboardInsightsExecutorC19HealthOrchestration05AsyncD0AaD0D0
++ _associated conformance 10Highlights25DashboardInsightsExecutorC19HealthOrchestration0D0AA7PlannerAdEP_AdF
++ _associated conformance 10Highlights25DashboardInsightsExecutorC7PlannerC14HealthPlatform0f6PluginE0AA0F13OrchestrationAD
++ _associated conformance 10Highlights25DashboardInsightsExecutorC7PlannerC19HealthOrchestrationAdA8WorkPlanAfDP_AfG
++ _associated conformance 10Highlights25DashboardInsightsExecutorC9TimeScope33_108AA34C81799D954BB45A498E83DF5ELLOSHAASQ
++ _associated conformance 10Highlights31ConsistencySummaryConfigurationV19HealthVisualization20DisplayTypeProvidingAA0E11AppServices06ObjectH12Identifiable
++ _associated conformance 10Highlights31ConsistencySummaryConfigurationV19HealthVisualization24QuantityTypeIdentifiableAA0E11AppServices06ObjecthI0
++ _associated conformance 10Highlights32HighlightCacheObjectDeltaWrapperV19HealthVisualization20DisplayTypeProvidingAA0G11AppServices0dJ12Identifiable
++ _associated conformance 10Highlights38HighlightCacheObjectAverageLineWrapperV19HealthVisualization20DisplayTypeProvidingAA0H11AppServices0dK12Identifiable
++ _associated conformance 10Highlights38HighlightCacheObjectAverageLineWrapperV19HealthVisualization24QuantityTypeIdentifiableAA0H11AppServices0dkL0
++ _associated conformance 10Highlights39HighlightCacheObjectEventDisplayWrapperV19HealthVisualization0F13TypeProvidingAA0H11AppServices0dJ12Identifiable
++ _associated conformance 10Highlights39HighlightCacheObjectWorkoutRouteWrapperV19HealthVisualization20DisplayTypeProvidingAA0H11AppServices0dK12Identifiable
++ _associated conformance 10Highlights40HighlightCacheObjectLargestCountsWrapperV19HealthVisualization20DisplayTypeProvidingAA0H11AppServices0dK12Identifiable
++ _associated conformance 10Highlights41HighlightCacheObjectSleepHeartRateWrapperV19HealthVisualization20DisplayTypeProvidingAA0I11AppServices0dL12Identifiable
++ _associated conformance 10Highlights41HighlightCacheObjectWorkoutSummaryWrapperV19HealthVisualization20DisplayTypeProvidingAA0H11AppServices0dK12Identifiable
++ _associated conformance 10Highlights43HighlightCacheObjectWorkoutHeartRateWrapperV19HealthVisualization20DisplayTypeProvidingAA0I11AppServices0dL12Identifiable
++ _associated conformance 10Highlights44HighlightCacheObjectHeartRateRecoveryWrapperV19HealthVisualization20DisplayTypeProvidingAA0I11AppServices0dL12Identifiable
++ _associated conformance 10Highlights48HighlightCacheObjectTimeBasedDistributionWrapperV19HealthVisualization20DisplayTypeProvidingAA0I11AppServices0dL12Identifiable
++ _associated conformance So12HKObjectTypeC19HealthVisualization07DisplayB9Providing10Highlights0C11AppServices06ObjectB12Identifiable
++ _symbolic $s19HealthOrchestration7PlannerP
++ _symbolic $s19HealthOrchestration8ExecutorP
++ _symbolic SNy_____G 9HealthKit8SleepDayV
++ _symbolic So7HKQueryCSg
++ _symbolic _____ 10Highlights25DashboardInsightsExecutorC
++ _symbolic _____ 10Highlights25DashboardInsightsExecutorC7PlannerC
++ _symbolic _____ 10Highlights25DashboardInsightsExecutorC9TimeScope33_108AA34C81799D954BB45A498E83DF5ELLO
++ _symbolic _____ 10Highlights29SleepDaySummaryQueryOperationC
++ _symbolic _____ 14HealthPlatform30ArbitrationRegistrationManagerC
++ _symbolic _____ 17HealthAppServices10BucketSizeO
++ _symbolic _____ 17HealthAppServices16StatisticsOptionO
++ _symbolic _____ 17HealthAppServices18StatisticsIntervalO
++ _symbolic _____ 19HealthOrchestration14InputSignalSetV
++ _symbolic _____ 19HealthOrchestration18ExecutorIdentifierV
++ _symbolic _____ 9HealthKit15SleepDaySummaryV
++ _symbolic _____ 9HealthKit15SleepDaySummaryV18QueryConfigurationV
++ _symbolic _____Sg 13SleepHealthUI0A11StagesModelV
++ _symbolic _____Sg 9HealthKit8SleepDayV
++ _symbolic _____SgXw 10Highlights29SleepDaySummaryQueryOperationC
++ _symbolic ______p 14HealthPlatform0aB20OrchestrationContextP
++ _symbolic _____ySbG 19HealthOrchestration20CurrentValueWorkPlanV
++ _symbolic _____y_____ySay_____G______pGG 14HealthPlatform6AtomicC s6ResultOsRi_zRi0_zrlE 0A3Kit15SleepDaySummaryV s5ErrorP
++ _symbolic yt
+- _OBJC_CLASS_$_HBXFitnessManager
+- _OBJC_CLASS_$_HKDisplayCategory
+- _associated conformance 10Highlights17DeltaRowViewModelV19HealthVisualization20DisplayTypeProvidingAaD06ObjectI12Identifiable
+- _associated conformance 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0V10CodingKeys33_0733A616DE6D44C4092277E4F0D8ECD6LLOSHAASQ
+- _associated conformance 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0V10CodingKeys33_0733A616DE6D44C4092277E4F0D8ECD6LLOs0H3KeyAAs23CustomStringConvertible
+- _associated conformance 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0V10CodingKeys33_0733A616DE6D44C4092277E4F0D8ECD6LLOs0H3KeyAAs28CustomDebugStringConvertible
+- _associated conformance 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0VSHAASQ
+- _associated conformance 10Highlights19FetchedDisplayCacheV0C0O27SleepStageSummaryCodingKeys33_0733A616DE6D44C4092277E4F0D8ECD6LLOSHAASQ
+- _associated conformance 10Highlights19HighlightSearchItemV19HealthVisualization20DisplayTypeProvidingAaD06ObjectH12Identifiable
+- _associated conformance 10Highlights19SevenDayViewContextV19HealthVisualization20DisplayTypeProvidingAaD06ObjectI12Identifiable
+- _associated conformance 10Highlights20HighlightCacheObjectV19HealthVisualization20DisplayTypeProvidingAaD0dH12Identifiable
+- _associated conformance 10Highlights21ComparisonViewContextV19HealthVisualization20DisplayTypeProvidingAaD06ObjectH12Identifiable
+- _associated conformance 10Highlights31ConsistencySummaryConfigurationV19HealthVisualization20DisplayTypeProvidingAaD06ObjectH12Identifiable
+- _associated conformance 10Highlights31ConsistencySummaryConfigurationV19HealthVisualization24QuantityTypeIdentifiableAaD06ObjecthI0
+- _associated conformance 10Highlights32HighlightCacheObjectDeltaWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dJ12Identifiable
+- _associated conformance 10Highlights38HighlightCacheObjectAverageLineWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dK12Identifiable
+- _associated conformance 10Highlights38HighlightCacheObjectAverageLineWrapperV19HealthVisualization24QuantityTypeIdentifiableAaD0dkL0
+- _associated conformance 10Highlights39HighlightCacheObjectEventDisplayWrapperV19HealthVisualization0F13TypeProvidingAaD0dJ12Identifiable
+- _associated conformance 10Highlights39HighlightCacheObjectWorkoutRouteWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dK12Identifiable
+- _associated conformance 10Highlights40HighlightCacheObjectLargestCountsWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dK12Identifiable
+- _associated conformance 10Highlights41HighlightCacheObjectSleepHeartRateWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dL12Identifiable
+- _associated conformance 10Highlights41HighlightCacheObjectWorkoutSummaryWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dK12Identifiable
+- _associated conformance 10Highlights43HighlightCacheObjectWorkoutHeartRateWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dL12Identifiable
+- _associated conformance 10Highlights44HighlightCacheObjectHeartRateRecoveryWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dL12Identifiable
+- _associated conformance 10Highlights48HighlightCacheObjectTimeBasedDistributionWrapperV19HealthVisualization20DisplayTypeProvidingAaD0dL12Identifiable
+- _associated conformance So12HKObjectTypeC19HealthVisualization07DisplayB9Providing10HighlightsAC06ObjectB12Identifiable
+- _swift_release_x12
+- _symbolic _____ 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0V
+- _symbolic _____ 10Highlights19FetchedDisplayCacheV017SleepStageSummaryD0V10CodingKeys33_0733A616DE6D44C4092277E4F0D8ECD6LLO
+- _symbolic _____ 13SleepHealthUI0A11StagesModelV
+- _symbolic _____ 19HealthVisualization10BucketSizeO
+- _symbolic _____ 19HealthVisualization16StatisticsOptionO
+- _symbolic _____ 19HealthVisualization18StatisticsIntervalO
+- _symbolic _____ySo17HKSleepDaySummaryCG 9HealthKit10CodableBoxV
+CStrings:
++ "AFibBurdenDistributionOperation:makeHistogramQuery"
++ "DashboardInsights"
++ "H:|-(horizontalMargin)-[label]-(horizontalMargin)-|"
++ "HeartRateRecoveryReadingsQueryOperation:query"
++ "Highlights.AFibBurdenDistributions"
++ "Highlights.AverageLineProgress.Suffix-HKQuantityTypeIdentifierActiveEnergyBurned"
++ "Highlights.AverageLineProgress.Suffix-HKQuantityTypeIdentifierAppleExerciseTime"
++ "Highlights.AverageLineProgress.Suffix-HKQuantityTypeIdentifierDistanceWalkingRunning"
++ "Highlights.AverageLineProgress.Suffix-HKQuantityTypeIdentifierPushCount"
++ "Highlights.AverageLineProgress.Suffix-HKQuantityTypeIdentifierStepCount"
++ "Highlights.Comparison.Suffix-HKCategoryTypeIdentifierAppleStandHour"
++ "Highlights.Comparison.Suffix-HKCategoryTypeIdentifierSleepAnalysis"
++ "Highlights.Comparison.Suffix-HKQuantityTypeIdentifierActiveEnergyBurned"
++ "Highlights.Comparison.Suffix-HKQuantityTypeIdentifierAppleExerciseTime"
++ "Highlights.Comparison.Suffix-HKQuantityTypeIdentifierDistanceWalkingRunning"
++ "Highlights.Comparison.Suffix-HKQuantityTypeIdentifierPushCount"
++ "Highlights.Comparison.Suffix-HKQuantityTypeIdentifierStepCount"
++ "Highlights.ConsistencySummary.Subflavor-CurrentFitnessWeek"
++ "Highlights.ConsistencySummary.Subflavor-TwentyEightDay.Suffix-HKCorrelationTypeIdentifierBloodPressure"
++ "Highlights.ConsistencySummary.Subflavor-TwentyEightDay.Suffix-HKWorkoutTypeIdentifier"
++ "Highlights.Event.Subflavor-LastSleep"
++ "Highlights.Event.Subflavor-LastSleep.Suffix-QuantityDistribution_HKQuantityTypeIdentifierRespiratoryRate"
++ "Highlights.Event.Subflavor-LastWorkout"
++ "Highlights.RecoveryHeartRate"
++ "Highlights.SevenDay.Suffix-HKCategoryTypeIdentifierAppleStandHour"
++ "Highlights.SevenDay.Suffix-HKCategoryTypeIdentifierSleepAnalysis"
++ "Highlights.SevenDay.Suffix-HKQuantityTypeIdentifierActiveEnergyBurned"
++ "Highlights.SevenDay.Suffix-HKQuantityTypeIdentifierAppleExerciseTime"
++ "Highlights.SevenDay.Suffix-HKQuantityTypeIdentifierDistanceWalkingRunning"
++ "Highlights.SevenDay.Suffix-HKQuantityTypeIdentifierPushCount"
++ "Highlights.SevenDay.Suffix-HKQuantityTypeIdentifierStepCount"
++ "Highlights.SevenDay.Suffix-HKWorkoutTypeIdentifier"
++ "Highlights.SleepDaySummaryQueryOperation"
++ "Highlights.SleepHeartRate"
++ "Highlights.WorkoutHeartRate"
++ "Highlights.WorkoutRoute"
++ "Highlights.WorkoutSummary"
++ "SleepDaySummaryQueryOperation failed"
++ "StateOfMindConsistencyOperation:makeQuery"
++ "StateOfMindDomainSummaryOperation:makeQuery"
++ "StateOfMindValenceSummaryOperation:makeQuery"
++ "V:|[label]-(labelToRuleSpacing)-[rule(==ruleHeight)]-(ruleToContentSpacing)-[content]-(verticalMargin)-|"
++ "[%s] Cannot create executors without a HealthPlatformOrchestrationContext"
++ "[%s] Cannot create executors without a health store"
++ "[%s] Converted %ld/%ld insight feed items to arbitratable items"
++ "[%s] Dashboard production is off; clearing dashboard insights instead of submitting"
++ "[%s] No executors necessary for non-primary profile type"
++ "com.apple.Health"
++ "com.apple.health.Highlights"
++ "com.apple.health.HighlightsPlugin"
++ "contentKindRawValue == %@"
++ "dashboard-insights"
++ "horizontalMargin"
++ "prefix page "
++ "session duration "
++ "sleepDaySummary"
+- "H:|-(margin)-[label]-(margin)-|"
+- "Unable to wrap cache object in event extensions."
+- "V:|[label]-(labelToRuleSpacing)-[rule(==ruleHeight)]-(ruleToContentSpacing)-[content]-(margin)-|"
+```

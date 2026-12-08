@@ -1,0 +1,2035 @@
+## HealthUI
+
+> `/System/Library/PrivateFrameworks/HealthUI.framework/HealthUI`
+
+```diff
+
+-7027.0.72.2.7
+-  __TEXT.__text: 0x471fa0
+-  __TEXT.__objc_methlist: 0x3bafc
+-  __TEXT.__const: 0x9054
+-  __TEXT.__gcc_except_tab: 0x23d4
+-  __TEXT.__cstring: 0x23f4f
+-  __TEXT.__oslogstring: 0x76a5
++7027.2.19.2.6
++  __TEXT.__text: 0x516acc
++  __TEXT.__objc_methlist: 0x3c900
++  __TEXT.__cstring: 0x2bbf3
++  __TEXT.__const: 0xbe14
++  __TEXT.__gcc_except_tab: 0x23f8
++  __TEXT.__oslogstring: 0x7a15
+   __TEXT.__ustring: 0x56
+   __TEXT.__dlopen_cstrs: 0x367
+-  __TEXT.__constg_swiftt: 0x533c
+-  __TEXT.__swift5_typeref: 0x360e
+-  __TEXT.__swift5_builtin: 0x2f8
+-  __TEXT.__swift5_reflstr: 0x3436
+-  __TEXT.__swift5_fieldmd: 0x3304
+-  __TEXT.__swift5_assocty: 0x7e8
+-  __TEXT.__swift5_proto: 0x3bc
+-  __TEXT.__swift5_types: 0x424
+-  __TEXT.__swift5_capture: 0x15d4
+-  __TEXT.__swift5_protos: 0x6c
+-  __TEXT.__swift_as_entry: 0x98
+-  __TEXT.__swift_as_ret: 0x88
+-  __TEXT.__swift_as_cont: 0x158
+-  __TEXT.__swift5_mpenum: 0x38
+-  __TEXT.__unwind_info: 0xf7d8
+-  __TEXT.__eh_frame: 0x3510
++  __TEXT.__constg_swiftt: 0x67c0
++  __TEXT.__swift5_typeref: 0x4800
++  __TEXT.__swift5_reflstr: 0x3e90
++  __TEXT.__swift5_fieldmd: 0x40ac
++  __TEXT.__swift5_builtin: 0x370
++  __TEXT.__swift5_mpenum: 0x40
++  __TEXT.__swift5_assocty: 0xa88
++  __TEXT.__swift5_proto: 0x560
++  __TEXT.__swift5_types: 0x54c
++  __TEXT.__swift5_capture: 0x1f40
++  __TEXT.__swift5_protos: 0x70
++  __TEXT.__swift_as_entry: 0x108
++  __TEXT.__swift_as_ret: 0xf4
++  __TEXT.__swift_as_cont: 0x244
++  __TEXT.__unwind_info: 0x11228
++  __TEXT.__eh_frame: 0x4d64
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x79e8
+-  __DATA_CONST.__objc_classlist: 0x2218
+-  __DATA_CONST.__objc_catlist: 0x2a8
+-  __DATA_CONST.__objc_protolist: 0x6d0
++  __DATA_CONST.__const: 0x7c58
++  __DATA_CONST.__objc_classlist: 0x22d0
++  __DATA_CONST.__objc_catlist: 0x2b8
++  __DATA_CONST.__objc_protolist: 0x6f0
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x18c40
+-  __DATA_CONST.__objc_protorefs: 0x190
+-  __DATA_CONST.__objc_superrefs: 0x1898
+-  __DATA_CONST.__objc_arraydata: 0x2098
+-  __DATA_CONST.__got: 0x39a8
+-  __AUTH_CONST.__const: 0x9238
+-  __AUTH_CONST.__cfstring: 0x1ec20
+-  __AUTH_CONST.__objc_const: 0x66f60
+-  __AUTH_CONST.__objc_intobj: 0x2a00
+-  __AUTH_CONST.__objc_doubleobj: 0x350
+-  __AUTH_CONST.__objc_arrayobj: 0xf78
++  __DATA_CONST.__objc_selrefs: 0x19000
++  __DATA_CONST.__objc_protorefs: 0x198
++  __DATA_CONST.__objc_superrefs: 0x18b0
++  __DATA_CONST.__objc_arraydata: 0x2160
++  __DATA_CONST.__got: 0x5008
++  __AUTH_CONST.__const: 0xba70
++  __AUTH_CONST.__cfstring: 0x1fa80
++  __AUTH_CONST.__objc_const: 0x68928
++  __AUTH_CONST.__objc_intobj: 0x2b80
++  __AUTH_CONST.__objc_doubleobj: 0x340
++  __AUTH_CONST.__objc_arrayobj: 0xf48
+   __AUTH_CONST.__objc_dictobj: 0xc8
+-  __AUTH_CONST.__auth_got: 0x32c0
+-  __AUTH.__objc_data: 0x19058
+-  __AUTH.__data: 0x2810
+-  __DATA.__objc_ivar: 0x40ac
+-  __DATA.__data: 0x8538
+-  __DATA.__bss: 0x72d0
+-  __DATA.__common: 0x2a8
++  __AUTH_CONST.__auth_got: 0x48e0
++  __AUTH.__objc_data: 0x1a1f8
++  __AUTH.__data: 0x3400
++  __DATA.__objc_ivar: 0x4100
++  __DATA.__data: 0x9fd8
++  __DATA.__bss: 0xa7b8
++  __DATA.__common: 0x340
+   __DATA_DIRTY.__objc_data: 0x1680
+   __DATA_DIRTY.__bss: 0x58
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+   - /System/Library/Frameworks/Accounts.framework/Accounts
++  - /System/Library/Frameworks/Charts.framework/Charts
+   - /System/Library/Frameworks/ClockKit.framework/ClockKit
+   - /System/Library/Frameworks/Combine.framework/Combine
+   - /System/Library/Frameworks/Contacts.framework/Contacts
+
+   - /System/Library/PrivateFrameworks/HealthBalance.framework/HealthBalance
+   - /System/Library/PrivateFrameworks/HealthCharts.framework/HealthCharts
+   - /System/Library/PrivateFrameworks/HealthChartsCore.framework/HealthChartsCore
++  - /System/Library/PrivateFrameworks/HealthContent.framework/HealthContent
++  - /System/Library/PrivateFrameworks/HealthContentUI.framework/HealthContentUI
+   - /System/Library/PrivateFrameworks/HealthDomains.framework/HealthDomains
+   - /System/Library/PrivateFrameworks/HealthDomainsUI.framework/HealthDomainsUI
+   - /System/Library/PrivateFrameworks/HealthFoundationUI.framework/HealthFoundationUI
+
+   - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
++  - /usr/lib/swift/libswiftAVFoundation.dylib
+   - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 26784
+-  Symbols:   35914
+-  CStrings:  5401
++  Functions: 29216
++  Symbols:   36529
++  CStrings:  6101
+ 
+Symbols:
++ +[HKBloodPressureClassificationUtilities _locStringForCategory:key:]
++ +[HKBloodPressureClassificationUtilities _locStringForGuidelines:key:]
++ +[HKDisplayCategory systemImageName:fallback:]
++ +[HKOverlayContextUtilities selectedMetricColorsForDisplayType:]
++ +[HKOverlayRoomSleepViewController _preferredBandIndexForPreferredOverlay:]
++ +[HKOverlayRoomSleepViewController _selectsRangesForPreferredOverlay:]
++ +[HKPersonHeightFormatter usesImperialUnitsForLocale:]
++ +[HKSettingsAuthorizationFactory authorizationTypeDetailViewControllerWithTypeName:type:source:healthStore:onDidSave:]
++ +[HKSleepComparisonDaySeries isDaySeries]
++ +[HKSleepDurationSeries isDaySeries]
++ +[HKSleepPeriodSeries isDaySeries]
++ +[HKSleepStageDaySeries isDaySeries]
++ +[HKUIMetricColors metabolismColors]
++ +[UIColor(HKAdditions) hk_bilateralLeftSideColor]
++ +[UIColor(HKAdditions) hk_healthReportKeyColor]
++ -[HKAngleDisplayTypeValueFormatter attributedStringFromValue:displayType:unit:unitController:valueFont:unitFont:formatForChart:unitFormatString:]
++ -[HKAngleDisplayTypeValueFormatter stringFromValue:displayType:unit:unitController:]
++ -[HKAxisLabelStyle minimumScaleFactor]
++ -[HKAxisLabelStyle setMinimumScaleFactor:]
++ -[HKBilateralQuantitySample(HKDataMetadataDetailSection) _hk_formattedValueTextForQuantity:unit:displayType:unitController:]
++ -[HKBilateralQuantitySample(HKDataMetadataDetailSection) addDetailValuesToSection:]
++ -[HKBloodGlucosePercentInRangeDataSource shouldPurgeCachedResultsForUnitPreferenceChangeToTypes:]
++ -[HKCalendarScrollViewController _cellForDate:]
++ -[HKCalendarScrollViewController _setSelectedDate:]
++ -[HKCalendarScrollViewController _updateSelectedCell]
++ -[HKChartCache purgeCachedResults]
++ -[HKChartDataCacheController _identifiersForLogging:]
++ -[HKChartDataCacheController _purgeAllCaches]
++ -[HKChartDataCacheController _purgeCaches:]
++ -[HKChartDataCacheController _purgeCaches:affectedByUnitPreferenceChangeToTypes:]
++ -[HKChartDataCacheController _uniqueInteractiveChartsCaches]
++ -[HKChartDataCacheController _unitPreferencesDidChange:]
++ -[HKChartDataCacheController customChartCacheForDisplayType:key:creatingWith:]
++ -[HKChartDataCacheController dealloc]
++ -[HKCodableSleepingSampleAggregate dataSources]
++ -[HKCodableSleepingSampleAggregate hasDataSources]
++ -[HKCodableSleepingSampleAggregate setDataSources:]
++ -[HKCodableSleepingSampleAggregate setHasDataSources:]
++ -[HKCodableSleepingSampleBaselineComparison baselineAggregatesContainingGen4DataCount]
++ -[HKCodableSleepingSampleBaselineComparison hasBaselineAggregatesContainingGen4DataCount]
++ -[HKCodableSleepingSampleBaselineComparison setBaselineAggregatesContainingGen4DataCount:]
++ -[HKCodableSleepingSampleBaselineComparison setHasBaselineAggregatesContainingGen4DataCount:]
++ -[HKCodableSummaryBilateralQuantityValue .cxx_destruct]
++ -[HKCodableSummaryBilateralQuantityValue copyTo:]
++ -[HKCodableSummaryBilateralQuantityValue copyWithZone:]
++ -[HKCodableSummaryBilateralQuantityValue dateData]
++ -[HKCodableSummaryBilateralQuantityValue description]
++ -[HKCodableSummaryBilateralQuantityValue dictionaryRepresentation]
++ -[HKCodableSummaryBilateralQuantityValue hasDateData]
++ -[HKCodableSummaryBilateralQuantityValue hasLeftValue]
++ -[HKCodableSummaryBilateralQuantityValue hasRightValue]
++ -[HKCodableSummaryBilateralQuantityValue hash]
++ -[HKCodableSummaryBilateralQuantityValue isEqual:]
++ -[HKCodableSummaryBilateralQuantityValue leftValue]
++ -[HKCodableSummaryBilateralQuantityValue mergeFrom:]
++ -[HKCodableSummaryBilateralQuantityValue readFrom:]
++ -[HKCodableSummaryBilateralQuantityValue rightValue]
++ -[HKCodableSummaryBilateralQuantityValue setDateData:]
++ -[HKCodableSummaryBilateralQuantityValue setHasDateData:]
++ -[HKCodableSummaryBilateralQuantityValue setLeftValue:]
++ -[HKCodableSummaryBilateralQuantityValue setRightValue:]
++ -[HKCodableSummaryBilateralQuantityValue writeTo:]
++ -[HKCodableSummaryDaytimeVitalsValue algorithmVersionRawValue]
++ -[HKCodableSummaryDaytimeVitalsValue hasAlgorithmVersionRawValue]
++ -[HKCodableSummaryDaytimeVitalsValue setAlgorithmVersionRawValue:]
++ -[HKCodableSummaryDaytimeVitalsValue setHasAlgorithmVersionRawValue:]
++ -[HKDataMetadataSquatCompensationSection .cxx_destruct]
++ -[HKDataMetadataSquatCompensationSection _localizedStringForCompensation:]
++ -[HKDataMetadataSquatCompensationSection cellForIndex:tableView:]
++ -[HKDataMetadataSquatCompensationSection enabledCompensations]
++ -[HKDataMetadataSquatCompensationSection initWithSample:]
++ -[HKDataMetadataSquatCompensationSection numberOfRowsInSection]
++ -[HKDataMetadataSquatCompensationSection sectionTitle]
++ -[HKDataMetadataSquatCompensationSection selectCellForIndex:navigationController:animated:]
++ -[HKDataMetadataSquatCompensationSection setEnabledCompensations:]
++ -[HKDataMetadataWorkoutActivitySection activities]
++ -[HKDataMetadataWorkoutActivitySection setActivities:]
++ -[HKDemographicsInformationWrapper referenceSexObject]
++ -[HKDemographicsInformationWrapper setReferenceSexObject:]
++ -[HKDisplayType(DerivedProperties) keyColorCategoryIdentifier]
++ -[HKDisplayTypeSectionedContextView _cancelScrollToSelection]
++ -[HKDisplayTypeSectionedContextView _scrollToSelectionIfNeeded]
++ -[HKDisplayTypeSectionedContextView scrollViewWillBeginDragging:]
++ -[HKGraphView _refreshStickySelection]
++ -[HKGraphView invalidateSeriesMappedData]
++ -[HKHealthChartFactory _resolvedTimeScopeForTypeIdentifier:displayDateInterval:preferredTimeScope:]
++ -[HKHealthChartFactory interactiveChartForTypeIdentifier:preferredOverlay:preferredTimeScope:chartOptions:displayDateInterval:restorationUserActivity:chartSummaryTrendModel:]
++ -[HKInsulinDataSource shouldPurgeCachedResultsForUnitPreferenceChangeToTypes:]
++ -[HKInteractiveChartAnnotationView columnSpacingOverride]
++ -[HKInteractiveChartAnnotationView setColumnSpacingOverride:]
++ -[HKInteractiveChartOverlayPredicate cacheIdentity]
++ -[HKInteractiveChartOverlayPredicate initWithPredicate:name:cacheIdentity:]
++ -[HKInteractiveChartOverlayViewController _makeDistributionChartCacheForStyle:namedPredicate:]
++ -[HKInteractiveChartOverlayViewController minimumCategoricalDataAreaHeight]
++ -[HKInteractiveChartOverlayViewController setMinimumCategoricalDataAreaHeight:]
++ -[HKInteractiveChartViewController _defaultAxisRangeIncludeToday:timeScope:]
++ -[HKInteractiveChartViewController _presentInitialLollipopIfReady]
++ -[HKInteractiveChartViewController dateCacheDidUpdate:onNotification:]
++ -[HKInteractiveChartViewController initialLollipopSelectionPending]
++ -[HKInteractiveChartViewController lollipopColumnSpacing]
++ -[HKInteractiveChartViewController minimumLollipopHeight]
++ -[HKInteractiveChartViewController setInitialLollipopSelectionPending:]
++ -[HKLollipopController _selectionHasChanged:]
++ -[HKLollipopController lastSelectionUserInfo]
++ -[HKLollipopController setLastSelectionUserInfo:]
++ -[HKManualEntryValidationController absoluteRangeForQuantityType:]
++ -[HKManualEntryValidationController absoluteRangeForWorkoutMetric:]
++ -[HKManualEntryValidationController confirmationRangeForQuantityType:]
++ -[HKManualEntryValidationController confirmationRangeForWorkoutMetric:]
++ -[HKManualEntryValidationController validateWorkoutQuantity:forMetric:]
++ -[HKOverheadSquatSample(HKMetadataDetail) hk_additionalMetadataSectionsWithHealthStore:displayTypeController:unitController:subsampleDelegate:]
++ -[HKOverlayRoomAudioViewController _cacheIdentityForDevices:name:]
++ -[HKOverlayRoomCardioFitnessViewController _cardioFitnessCacheKeyWithApplicationItems:representativeDisplayType:]
++ -[HKOverlayRoomSleepViewController _preferredBandSectionForApplicationItems:]
++ -[HKOverlayRoomSleepViewController _prefersAmountsChart]
++ -[HKOverlayRoomSleepViewController _rangePillsOverDisplayType:applicationItems:]
++ -[HKOverlayRoomSleepViewController preferredOverlay]
++ -[HKOverlayRoomSleepViewController setPreferredOverlay:]
++ -[HKOverlayRoomTrendContext representativeBaseDisplayType]
++ -[HKOverlayRoomViewController _arrangementViewLayoutAxis]
++ -[HKOverlayRoomViewController _configureArrangementView]
++ -[HKOverlayRoomViewController _isArrangementLayout]
++ -[HKOverlayRoomViewController _setupArrangementView]
++ -[HKOverlayRoomViewController _shouldUseCompactFiltersPopoverLayout]
++ -[HKOverlayRoomViewController _shouldUseCompactNavBar]
++ -[HKOverlayRoomViewController arrangementHelper]
++ -[HKOverlayRoomViewController arrangementViewChartContainer]
++ -[HKOverlayRoomViewController arrangementViewOverlayContainer]
++ -[HKOverlayRoomViewController setArrangementHelper:]
++ -[HKOverlayRoomViewController setArrangementViewChartContainer:]
++ -[HKOverlayRoomViewController setArrangementViewOverlayContainer:]
++ -[HKPopulationNormsAbstractViewModel didCompleteLatestSampleLookup]
++ -[HKPopulationNormsAbstractViewModel setDidCompleteLatestSampleLookup:]
++ -[HKPopulationNormsChartViewController _updateGraphContent]
++ -[HKPopulationNormsChartViewController _widthDesignationDidChangeWithTraitEnvironment:previousTraitCollection:]
++ -[HKPopulationNormsChartViewController viewDidLoad]
++ -[HKPopulationNormsChartViewController viewIsAppearing:]
++ -[HKPopulationNormsGraphView(HKPopulationNormsGraphDisplaying) updateCaptionWithClassificationTitle:]
++ -[HKPopulationNormsGraphView(HKPopulationNormsGraphDisplaying) updateCaptionWithCohortBiologicalSex:]
++ -[HKQuantityDistributionDataSource shouldPurgeCachedResultsForUnitPreferenceChangeToTypes:]
++ -[HKQuantityType(ManualEntryValidation) absoluteRangeForManualEntry]
++ -[HKQuantityType(ManualEntryValidation) confirmationRangeForManualEntry]
++ -[HKRemoteCardioFitnessDataSource shouldPurgeCachedResultsForUnitPreferenceChangeToTypes:]
++ -[HKRouteView setToggleMapTypeBarButtonItem:]
++ -[HKRouteView toggleMapTypeBarButtonItem]
++ -[HKSourceAuthorizationController _hasAnyTimeBoundedReadingGrant]
++ -[HKSourceAuthorizationController offersTimeBoundedOptionsForType:]
++ -[HKSourceAuthorizationController offersTimeBoundedOptions]
++ -[_HKAnnotationColumnLayout columnSpacingOverride]
++ -[_HKAnnotationColumnLayout setColumnSpacingOverride:]
++ -[_HKCustomCacheDisplayTypeTuple initWithCustomCache:displayType:key:]
++ -[_HKCustomCacheDisplayTypeTuple key]
++ -[_HKDataEntryAccessoryToolbar intrinsicContentSize]
++ -[_HKFloorNumberFormatter _snappedNumber:]
++ -[_HKFloorNumberFormatter stringForObjectValue:]
++ -[_HKFloorNumberFormatter stringFromNumber:]
++ -[_HKInteractiveChartDistributionStyleKey initWithDistributionStyle:timeScope:predicateName:unitString:]
++ -[_HKInteractiveChartDistributionStyleKey setUnitString:]
++ -[_HKInteractiveChartDistributionStyleKey unitString]
++ -[_HKOutsideTapWindowCallbacks gestureRecognizer:shouldReceiveTouch:]
++ GCC_except_table112
++ GCC_except_table134
++ GCC_except_table149
++ GCC_except_table160
++ GCC_except_table170
++ GCC_except_table179
++ GCC_except_table185
++ GCC_except_table191
++ GCC_except_table193
++ GCC_except_table202
++ GCC_except_table213
++ GCC_except_table222
++ GCC_except_table229
++ GCC_except_table24
++ GCC_except_table35
++ GCC_except_table45
++ GCC_except_table59
++ GCC_except_table67
++ GCC_except_table71
++ GCC_except_table91
++ _CGContextStrokeEllipseInRect
++ _HKBilateralQuantityTypeIdentifierAnkleDorsiflexion
++ _HKBilateralQuantityTypeIdentifierElbowFlexion
++ _HKBilateralQuantityTypeIdentifierHipFlexionKneeExtension
++ _HKBilateralQuantityTypeIdentifierHipFlexionKneeFlexion
++ _HKBilateralQuantityTypeIdentifierKneeFlexion
++ _HKBilateralQuantityTypeIdentifierShoulderFlexion
++ _HKBilateralQuantityTypeIdentifierSingleLegStanceTime
++ _HKCodableSummaryBilateralQuantityValueReadFrom
++ _HKDisplayTypeIdentifierAnkleDorsiflexionMake
++ _HKDisplayTypeIdentifierElbowFlexionMake
++ _HKDisplayTypeIdentifierEthnicityMake
++ _HKDisplayTypeIdentifierFiveTimesSitToStandTimeMake
++ _HKDisplayTypeIdentifierHipCircumferenceMake
++ _HKDisplayTypeIdentifierHipFlexionKneeExtensionMake
++ _HKDisplayTypeIdentifierHipFlexionKneeFlexionMake
++ _HKDisplayTypeIdentifierKneeBasedPushUpCountMake
++ _HKDisplayTypeIdentifierKneeFlexionMake
++ _HKDisplayTypeIdentifierMedicalHistoryAllergyRecordMake
++ _HKDisplayTypeIdentifierMedicalHistoryHealthConcernRecordMake
++ _HKDisplayTypeIdentifierMedicalHistoryImmunizationRecordMake
++ _HKDisplayTypeIdentifierMedicalHistoryLabResultRecordMake
++ _HKDisplayTypeIdentifierMedicalHistoryProcedureRecordMake
++ _HKDisplayTypeIdentifierMedicalHistoryQuantitativeLabResultRecordMake
++ _HKDisplayTypeIdentifierOverheadSquatMake
++ _HKDisplayTypeIdentifierPlankTimeMake
++ _HKDisplayTypeIdentifierReferenceSexMake
++ _HKDisplayTypeIdentifierShoulderFlexionMake
++ _HKDisplayTypeIdentifierSingleLegStanceTimeMake
++ _HKDisplayTypeIdentifierStandardPushUpCountMake
++ _HKDisplayTypeIdentifierSurveyResponseMake
++ _HKMetadataKeyAverageSpeed
++ _HKMetadataKeyMaximumSpeed
++ _HKQuantityTypeIdentifierBodyMass
++ _HKQuantityTypeIdentifierPushCount
++ _HKUIAcaciaLocalizedString
++ _HKUIAdjustedChartValue
++ _HKUIEucalyptusLocalizedString
++ _HKValueSnappedToDisplayPrecision
++ _NSLocaleMeasurementSystem
++ _NSLocaleMeasurementSystemMetric
++ _OBJC_CLASS_$_HKAngleDisplayTypeValueFormatter
++ _OBJC_CLASS_$_HKBilateralQuantitySample
++ _OBJC_CLASS_$_HKBilateralQuantityType
++ _OBJC_CLASS_$_HKCardioFitnessPopulationNormsSwiftChartView
++ _OBJC_CLASS_$_HKClassificationRangeBands
++ _OBJC_CLASS_$_HKClassificationRangeOverlayRoomViewController
++ _OBJC_CLASS_$_HKCodableSummaryBilateralQuantityValue
++ _OBJC_CLASS_$_HKDataMetadataSquatCompensationSection
++ _OBJC_CLASS_$_HKHealthFactSampleType
++ _OBJC_CLASS_$_HKOverheadSquatSample
++ _OBJC_CLASS_$_HKOverlayRoomArrangementHelper
++ _OBJC_CLASS_$_NSOrderedSet
++ _OBJC_CLASS_$_NSUnitMass
++ _OBJC_CLASS_$_UINavigationBar
++ _OBJC_CLASS_$__HKDataEntryAccessoryToolbar
++ _OBJC_CLASS_$__HKFloorNumberFormatter
++ _OBJC_CLASS_$__TtC8HealthUI24CategoryLevelChartSeries
++ _OBJC_CLASS_$__TtC8HealthUI27BilateralQuantityCoordinate
++ _OBJC_CLASS_$__TtC8HealthUI27BilateralQuantityLineSeries
++ _OBJC_CLASS_$__TtC8HealthUI30HKRestExerciseDetailController
++ _OBJC_CLASS_$__TtC8HealthUI30HKStrengthSetActionsController
++ _OBJC_CLASS_$__TtC8HealthUI31CategoryLevelChartDataFormatter
++ _OBJC_CLASS_$__TtC8HealthUI33ClassificationRangeOverlayContext
++ _OBJC_CLASS_$__TtC8HealthUI34HKStrengthExerciseDetailController
++ _OBJC_CLASS_$__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ _OBJC_CLASS_$__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ _OBJC_CLASS_$__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ _OBJC_CLASS_$__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ _OBJC_IVAR_$_HKAxisLabelStyle._minimumScaleFactor
++ _OBJC_IVAR_$_HKCalendarScrollViewController._selectedDate
++ _OBJC_IVAR_$_HKChartCache._purgeGeneration
++ _OBJC_IVAR_$_HKChartDataCacheController._memoryPressureSource
++ _OBJC_IVAR_$_HKCodableSleepingSampleAggregate._dataSources
++ _OBJC_IVAR_$_HKCodableSleepingSampleBaselineComparison._baselineAggregatesContainingGen4DataCount
++ _OBJC_IVAR_$_HKCodableSummaryBilateralQuantityValue._dateData
++ _OBJC_IVAR_$_HKCodableSummaryBilateralQuantityValue._has
++ _OBJC_IVAR_$_HKCodableSummaryBilateralQuantityValue._leftValue
++ _OBJC_IVAR_$_HKCodableSummaryBilateralQuantityValue._rightValue
++ _OBJC_IVAR_$_HKCodableSummaryDaytimeVitalsValue._algorithmVersionRawValue
++ _OBJC_IVAR_$_HKDataMetadataSquatCompensationSection._enabledCompensations
++ _OBJC_IVAR_$_HKDataMetadataWorkoutActivitySection._activities
++ _OBJC_IVAR_$_HKDateCache._followsCurrentCalendar
++ _OBJC_IVAR_$_HKDemographicsInformationWrapper._referenceSexObject
++ _OBJC_IVAR_$_HKDisplayTypeSectionedContextView._needsScrollToSelection
++ _OBJC_IVAR_$_HKDisplayTypeSectionedContextView._selectionScrollPosition
++ _OBJC_IVAR_$_HKInteractiveChartOverlayPredicate._cacheIdentity
++ _OBJC_IVAR_$_HKInteractiveChartOverlayViewController._minimumCategoricalDataAreaHeight
++ _OBJC_IVAR_$_HKInteractiveChartViewController._currentValueViewDidUpdate
++ _OBJC_IVAR_$_HKInteractiveChartViewController._initialLollipopSelectionPending
++ _OBJC_IVAR_$_HKLollipopController._lastSelectionUserInfo
++ _OBJC_IVAR_$_HKOverlayRoomSleepViewController._preferredOverlay
++ _OBJC_IVAR_$_HKOverlayRoomTrendContext._representativeBaseDisplayType
++ _OBJC_IVAR_$_HKOverlayRoomViewController._arrangementHelper
++ _OBJC_IVAR_$_HKOverlayRoomViewController._arrangementViewChartContainer
++ _OBJC_IVAR_$_HKOverlayRoomViewController._arrangementViewOverlayContainer
++ _OBJC_IVAR_$_HKPopulationNormsAbstractViewModel._didCompleteLatestSampleLookup
++ _OBJC_IVAR_$_HKRouteView._toggleMapTypeBarButtonItem
++ _OBJC_IVAR_$__HKAnnotationColumnLayout._columnSpacingOverride
++ _OBJC_IVAR_$__HKCustomCacheDisplayTypeTuple._key
++ _OBJC_IVAR_$__HKInteractiveChartDistributionStyleKey._unitString
++ _OBJC_METACLASS_$_HKAngleDisplayTypeValueFormatter
++ _OBJC_METACLASS_$_HKCardioFitnessPopulationNormsSwiftChartView
++ _OBJC_METACLASS_$_HKClassificationRangeBands
++ _OBJC_METACLASS_$_HKClassificationRangeOverlayRoomViewController
++ _OBJC_METACLASS_$_HKCodableSummaryBilateralQuantityValue
++ _OBJC_METACLASS_$_HKDataMetadataSquatCompensationSection
++ _OBJC_METACLASS_$_HKOverlayRoomArrangementHelper
++ _OBJC_METACLASS_$_NSNumberFormatter
++ _OBJC_METACLASS_$_UIToolbar
++ _OBJC_METACLASS_$__HKDataEntryAccessoryToolbar
++ _OBJC_METACLASS_$__HKFloorNumberFormatter
++ _OBJC_METACLASS_$__TtC8HealthUI24CategoryLevelChartSeries
++ _OBJC_METACLASS_$__TtC8HealthUI27BilateralQuantityCoordinate
++ _OBJC_METACLASS_$__TtC8HealthUI27BilateralQuantityLineSeries
++ _OBJC_METACLASS_$__TtC8HealthUI30HKRestExerciseDetailController
++ _OBJC_METACLASS_$__TtC8HealthUI30HKStrengthSetActionsController
++ _OBJC_METACLASS_$__TtC8HealthUI31CategoryLevelChartDataFormatter
++ _OBJC_METACLASS_$__TtC8HealthUI33ClassificationRangeOverlayContext
++ _OBJC_METACLASS_$__TtC8HealthUI34HKStrengthExerciseDetailController
++ _OBJC_METACLASS_$__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ _OBJC_METACLASS_$__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ _OBJC_METACLASS_$__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ _OBJC_METACLASS_$__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ _OBJC_METACLASS_$__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ _OBJC_METACLASS_$__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ _OBJC_METACLASS_$__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ _OBJC_METACLASS_$__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ _OBJC_METACLASS_$__TtC8HealthUIP33_4A8F31D9C5BB5ADAAA51560B96AFC58E18PreambleHeaderView
++ _UIAccessibilityTraitHeader
++ __CLASS_METHODS_HKClassificationRangeBands
++ __CLASS_METHODS_HKClassificationRangeOverlayRoomViewController
++ __CLASS_METHODS_HKOverlayRoomArrangementHelper
++ __CLASS_METHODS__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __CLASS_METHODS__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __CLASS_PROPERTIES_HKClassificationRangeBands
++ __CLASS_PROPERTIES_HKOverlayRoomArrangementHelper
++ __DATA_HKCardioFitnessPopulationNormsSwiftChartView
++ __DATA_HKClassificationRangeBands
++ __DATA_HKClassificationRangeOverlayRoomViewController
++ __DATA_HKOverlayRoomArrangementHelper
++ __DATA__TtC8HealthUI24CategoryLevelChartSeries
++ __DATA__TtC8HealthUI27BilateralQuantityCoordinate
++ __DATA__TtC8HealthUI27BilateralQuantityLineSeries
++ __DATA__TtC8HealthUI30HKRestExerciseDetailController
++ __DATA__TtC8HealthUI30HKStrengthSetActionsController
++ __DATA__TtC8HealthUI31CategoryLevelChartDataFormatter
++ __DATA__TtC8HealthUI33ClassificationRangeOverlayContext
++ __DATA__TtC8HealthUI34HKStrengthExerciseDetailController
++ __DATA__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ __DATA__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __DATA__TtC8HealthUI38CardioFitnessPopulationNormsChartModel
++ __DATA__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __DATA__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ __DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ __DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ __DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ __DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ __DATA__TtC8HealthUIP33_4A8F31D9C5BB5ADAAA51560B96AFC58E18PreambleHeaderView
++ __DATA__TtC8HealthUIP33_FEB454278A766A3D3D706A674BFBB82C27_HKSplitArrangementProvider
++ __HKAxisLabelWidthWithFont
++ __HKChronologicalLocationRuns
++ __INSTANCE_METHODS_HKCardioFitnessPopulationNormsSwiftChartView
++ __INSTANCE_METHODS_HKClassificationRangeBands
++ __INSTANCE_METHODS_HKClassificationRangeOverlayRoomViewController
++ __INSTANCE_METHODS_HKOverlayRoomArrangementHelper
++ __INSTANCE_METHODS__TtC8HealthUI24CategoryLevelChartSeries
++ __INSTANCE_METHODS__TtC8HealthUI27BilateralQuantityCoordinate
++ __INSTANCE_METHODS__TtC8HealthUI27BilateralQuantityLineSeries
++ __INSTANCE_METHODS__TtC8HealthUI30HKRestExerciseDetailController
++ __INSTANCE_METHODS__TtC8HealthUI30HKStrengthSetActionsController
++ __INSTANCE_METHODS__TtC8HealthUI31CategoryLevelChartDataFormatter
++ __INSTANCE_METHODS__TtC8HealthUI33ClassificationRangeOverlayContext
++ __INSTANCE_METHODS__TtC8HealthUI34HKStrengthExerciseDetailController
++ __INSTANCE_METHODS__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ __INSTANCE_METHODS__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __INSTANCE_METHODS__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __INSTANCE_METHODS__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ __INSTANCE_METHODS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ __INSTANCE_METHODS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ __INSTANCE_METHODS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ __INSTANCE_METHODS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ __INSTANCE_METHODS__TtC8HealthUIP33_4A8F31D9C5BB5ADAAA51560B96AFC58E18PreambleHeaderView
++ __IVARS_HKCardioFitnessPopulationNormsSwiftChartView
++ __IVARS_HKClassificationRangeOverlayRoomViewController
++ __IVARS_HKOverlayRoomArrangementHelper
++ __IVARS__TtC8HealthUI27BilateralQuantityCoordinate
++ __IVARS__TtC8HealthUI30HKRestExerciseDetailController
++ __IVARS__TtC8HealthUI30HKStrengthSetActionsController
++ __IVARS__TtC8HealthUI31CategoryLevelChartDataFormatter
++ __IVARS__TtC8HealthUI33ClassificationRangeOverlayContext
++ __IVARS__TtC8HealthUI34HKStrengthExerciseDetailController
++ __IVARS__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ __IVARS__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __IVARS__TtC8HealthUI38CardioFitnessPopulationNormsChartModel
++ __IVARS__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __IVARS__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ __IVARS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ __IVARS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ __IVARS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ __IVARS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ __IVARS__TtC8HealthUIP33_4A8F31D9C5BB5ADAAA51560B96AFC58E18PreambleHeaderView
++ __IVARS__TtC8HealthUIP33_FEB454278A766A3D3D706A674BFBB82C27_HKSplitArrangementProvider
++ __METACLASS_DATA_HKCardioFitnessPopulationNormsSwiftChartView
++ __METACLASS_DATA_HKClassificationRangeBands
++ __METACLASS_DATA_HKClassificationRangeOverlayRoomViewController
++ __METACLASS_DATA_HKOverlayRoomArrangementHelper
++ __METACLASS_DATA__TtC8HealthUI24CategoryLevelChartSeries
++ __METACLASS_DATA__TtC8HealthUI27BilateralQuantityCoordinate
++ __METACLASS_DATA__TtC8HealthUI27BilateralQuantityLineSeries
++ __METACLASS_DATA__TtC8HealthUI30HKRestExerciseDetailController
++ __METACLASS_DATA__TtC8HealthUI30HKStrengthSetActionsController
++ __METACLASS_DATA__TtC8HealthUI31CategoryLevelChartDataFormatter
++ __METACLASS_DATA__TtC8HealthUI33ClassificationRangeOverlayContext
++ __METACLASS_DATA__TtC8HealthUI34HKStrengthExerciseDetailController
++ __METACLASS_DATA__TtC8HealthUI35BilateralQuantityChartDataFormatter
++ __METACLASS_DATA__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __METACLASS_DATA__TtC8HealthUI38CardioFitnessPopulationNormsChartModel
++ __METACLASS_DATA__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __METACLASS_DATA__TtC8HealthUI43CategoryLevelChartLoadingRoomViewController
++ __METACLASS_DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ __METACLASS_DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ __METACLASS_DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ __METACLASS_DATA__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ __METACLASS_DATA__TtC8HealthUIP33_4A8F31D9C5BB5ADAAA51560B96AFC58E18PreambleHeaderView
++ __METACLASS_DATA__TtC8HealthUIP33_FEB454278A766A3D3D706A674BFBB82C27_HKSplitArrangementProvider
++ __ManualEntryRange
++ __OBJC_$_CATEGORY_HKBilateralQuantitySample_$_HKDataMetadataDetailSection
++ __OBJC_$_CATEGORY_HKOverheadSquatSample_$_HKMetadataDetail
++ __OBJC_$_CATEGORY_INSTANCE_METHODS_HKBilateralQuantitySample_$_HKDataMetadataDetailSection
++ __OBJC_$_CATEGORY_INSTANCE_METHODS_HKOverheadSquatSample_$_HKMetadataDetail
++ __OBJC_$_CLASS_METHODS_HKSleepDurationSeries
++ __OBJC_$_INSTANCE_METHODS_HKAngleDisplayTypeValueFormatter
++ __OBJC_$_INSTANCE_METHODS_HKCodableSummaryBilateralQuantityValue
++ __OBJC_$_INSTANCE_METHODS_HKDataMetadataSquatCompensationSection
++ __OBJC_$_INSTANCE_METHODS_HKPopulationNormsGraphView(HKPopulationNormsGraphDisplaying)
++ __OBJC_$_INSTANCE_METHODS__HKDataEntryAccessoryToolbar
++ __OBJC_$_INSTANCE_METHODS__HKFloorNumberFormatter
++ __OBJC_$_INSTANCE_VARIABLES_HKCodableSummaryBilateralQuantityValue
++ __OBJC_$_INSTANCE_VARIABLES_HKDataMetadataSquatCompensationSection
++ __OBJC_$_PROP_LIST_HKCodableSummaryBilateralQuantityValue
++ __OBJC_$_PROP_LIST_HKDataMetadataSquatCompensationSection
++ __OBJC_$_PROP_LIST_HKSleepChartCacheIdentifying
++ __OBJC_$_PROP_LIST_UIMutableTraits
++ __OBJC_$_PROTOCOL_CLASS_METHODS_HKSleepSeries
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_HKPopulationNormsGraphDisplaying
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_HKSleepChartCacheIdentifying
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_HKChartCacheDataSource
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_UIMutableTraits
++ __OBJC_$_PROTOCOL_METHOD_TYPES_HKPopulationNormsGraphDisplaying
++ __OBJC_$_PROTOCOL_METHOD_TYPES_HKSleepChartCacheIdentifying
++ __OBJC_$_PROTOCOL_METHOD_TYPES_HKSleepSeries
++ __OBJC_$_PROTOCOL_METHOD_TYPES_UIMutableTraits
++ __OBJC_$_PROTOCOL_REFS_HKPopulationNormsGraphDisplaying
++ __OBJC_$_PROTOCOL_REFS_HKSleepChartCacheIdentifying
++ __OBJC_$_PROTOCOL_REFS_HKSleepSeries
++ __OBJC_$_PROTOCOL_REFS_UIMutableTraits
++ __OBJC_CLASS_PROTOCOLS_$_HKCodableSummaryBilateralQuantityValue
++ __OBJC_CLASS_PROTOCOLS_$_HKPopulationNormsGraphView(HKPopulationNormsGraphDisplaying)
++ __OBJC_CLASS_PROTOCOLS_$_HKSleepChartDataSource
++ __OBJC_CLASS_PROTOCOLS_$_HKSleepDurationSeries
++ __OBJC_CLASS_PROTOCOLS_$_HKSleepPeriodSeries
++ __OBJC_CLASS_RO_$_HKAngleDisplayTypeValueFormatter
++ __OBJC_CLASS_RO_$_HKCodableSummaryBilateralQuantityValue
++ __OBJC_CLASS_RO_$_HKDataMetadataSquatCompensationSection
++ __OBJC_CLASS_RO_$__HKDataEntryAccessoryToolbar
++ __OBJC_CLASS_RO_$__HKFloorNumberFormatter
++ __OBJC_LABEL_PROTOCOL_$_HKPopulationNormsGraphDisplaying
++ __OBJC_LABEL_PROTOCOL_$_HKSleepChartCacheIdentifying
++ __OBJC_LABEL_PROTOCOL_$_HKSleepSeries
++ __OBJC_LABEL_PROTOCOL_$_UIMutableTraits
++ __OBJC_METACLASS_RO_$_HKAngleDisplayTypeValueFormatter
++ __OBJC_METACLASS_RO_$_HKCodableSummaryBilateralQuantityValue
++ __OBJC_METACLASS_RO_$_HKDataMetadataSquatCompensationSection
++ __OBJC_METACLASS_RO_$__HKDataEntryAccessoryToolbar
++ __OBJC_METACLASS_RO_$__HKFloorNumberFormatter
++ __OBJC_PROTOCOL_$_HKPopulationNormsGraphDisplaying
++ __OBJC_PROTOCOL_$_HKSleepChartCacheIdentifying
++ __OBJC_PROTOCOL_$_HKSleepSeries
++ __OBJC_PROTOCOL_$_UIMutableTraits
++ __OBJC_PROTOCOL_REFERENCE_$_HKSleepSeries
++ __PROPERTIES_HKCardioFitnessPopulationNormsSwiftChartView
++ __PROPERTIES_HKOverlayRoomArrangementHelper
++ __PROPERTIES__TtC8HealthUI27BilateralQuantityCoordinate
++ __PROTOCOLS_HKCardioFitnessPopulationNormsSwiftChartView
++ __PROTOCOLS_HKClassificationRangeOverlayRoomViewController
++ __PROTOCOLS__TtC8HealthUI27BilateralQuantityCoordinate
++ __PROTOCOLS__TtC8HealthUI36HKDataMetadataStrengthSummarySection
++ __PROTOCOLS__TtC8HealthUI38HKDataMetadataStrengthExercisesSection
++ __PROTOCOLS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7320HKStrengthSetSection
++ __PROTOCOLS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7325HKStrengthTargetedSection
++ __PROTOCOLS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthActionRestSection
++ __PROTOCOLS__TtC8HealthUIP33_32EA51C15671B79DFEAC9AFC1BA57C7327HKStrengthLabelValueSection
++ __PROTOCOL_HKPopulationNormsGraphDisplaying
++ __PROTOCOL_INSTANCE_METHODS_HKPopulationNormsGraphDisplaying
++ __PROTOCOL_METHOD_TYPES_HKPopulationNormsGraphDisplaying
++ __PROTOCOL_PROTOCOLS_HKPopulationNormsGraphDisplaying
++ __UIEnhancedLandscapeBarEnabled
++ ___100-[HKOverlayRoomSleepViewController _installUpdateObserversForGoalsAndSchedulesWithApplicationItems:]_block_invoke
++ ___104-[HKDataMetadataWorkoutActivitySection initWithSample:displayTypeController:unitController:healthStore:]_block_invoke
++ ___46+[HKDisplayCategory systemImageName:fallback:]_block_invoke
++ ___56-[HKChartDataCacheController _unitPreferencesDidChange:]_block_invoke
++ ___80-[HKOverlayRoomSleepViewController _rangePillsOverDisplayType:applicationItems:]_block_invoke
++ ___82-[HKChartDataCacheController initWithHealthStore:unitController:updateController:]_block_invoke
++ ___83-[HKOverlayRoomCardioFitnessViewController primaryDisplayTypeWithApplicationItems:]_block_invoke
++ ___94-[HKInteractiveChartOverlayViewController _makeDistributionChartCacheForStyle:namedPredicate:]_block_invoke
++ ___95-[HKInteractiveChartOverlayViewController _overlayChartCacheForDataSource:templateDisplayType:]_block_invoke
++ ___block_descriptor_145_e8_32s40s48s56s64s72s80s88r_e43_v32?0"NSString"8"NSValue"16"NSNumber"24ls32l8s40l8s48l8s56l8s64l8s72l8s80l8r88l8
++ ___block_descriptor_32_e34_"NSNumber"16?0"<HKChartPoint>"8l
++ ___block_descriptor_32_e44_B24?0"HKWorkoutActivity"8"NSDictionary"16l
++ ___block_descriptor_40_e8_32bs_e19_"HKChartCache"8?0ls32l8
++ ___block_descriptor_40_e8_32s_e19_"HKChartCache"8?0ls32l8
++ ___block_descriptor_41_e8_32w_e18_"NSString"16?0q8lw32l8
++ ___block_descriptor_48_e8_32s40bs_e30_v24?0"HKSample"8"NSError"16ls32l8s40l8
++ ___block_descriptor_48_e8_32s40s_e19_"HKChartCache"8?0ls32l8s40l8
++ ___block_descriptor_56_e8_32s40s_e19_"HKChartCache"8?0ls32l8s40l8
++ ___block_descriptor_64_e8_32s40s48w_e51_v32?0"HKChartCacheFetchOperation"816"NSError"24lw48l8s32l8s40l8
++ ___block_descriptor_88_e8_32s40s48s56s64s72w_e5_v8?0lw72l8s32l8s40l8s48l8s56l8s64l8
++ ___isPlatformVersionAtLeast
++ ___swift_allocate_boxed_opaque_existential_0Tm
++ ___swift_closure_destructor.115Tm
++ ___swift_closure_destructor.15Tm
++ ___swift_closure_destructor.42Tm
++ ___swift_closure_destructor.68Tm
++ ___swift_closure_destructor.75Tm
++ ___swift_exist.box.addr_destructor
++ ___swift_memcpy200_8
++ ___swift_memcpy33_8
++ ___swift_memcpy73_8
++ __availability_version_check
++ __dispatch_source_type_memorypressure
++ __initializeAvailabilityCheck
++ __swift_FORCE_LOAD_$_swiftAVFoundation
++ __swift_FORCE_LOAD_$_swiftAVFoundation_$_HealthUI
++ _associated conformance 8HealthUI018CategoryLevelChartD0VSHAASQ
++ _associated conformance 8HealthUI13BilateralSideOSHAASQ
++ _associated conformance 8HealthUI13OverlayHeaderV05SwiftB04ViewAA4BodyAdEP_AdE
++ _associated conformance 8HealthUI15PageControlDotsV05SwiftB04ViewAA4BodyAdEP_AdE
++ _associated conformance 8HealthUI16VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLV05SwiftB012ViewModifierAA4BodyAeFP_AE0N0
++ _associated conformance 8HealthUI17DomainOverlayViewV05SwiftB00E0AA4BodyAdEP_AdE
++ _associated conformance 8HealthUI18ImpressionModifier33_A0B0436B7581B9EB2ABF63C97C473BC2LLV05SwiftB004ViewD0AA4BodyAeFP_AE0O0
++ _associated conformance 8HealthUI18OverlayLayoutStyleOSHAASQ
++ _associated conformance 8HealthUI18UnitNamesPreloadedV8Identity33_DCC8D35A33AADEF36D172380CBAA3DB7LLVyx_GSHAASQ
++ _associated conformance 8HealthUI18UnitNamesPreloadedVyxG05SwiftB04ViewAA4BodyAeFP_AeF
++ _associated conformance 8HealthUI20AnalyticsRecorderKeyV05SwiftB0025UITraitBridgedEnvironmentE0AaD0iE0
++ _associated conformance 8HealthUI20OverlayCardContainerVyxG05SwiftB04ViewAA4BodyAeFP_AeF
++ _associated conformance 8HealthUI21AnalyticsActionFieldsVSHAASQ
++ _associated conformance 8HealthUI21AnalyticsFieldContextVSHAASQ
++ _associated conformance 8HealthUI21AnimatedBandIndicator33_2103E804C3B60DA84F365359EA34D697LLV05SwiftB04ViewAA4BodyAeFP_AeF
++ _associated conformance 8HealthUI23CategoryLevelChartEntryVSHAASQ
++ _associated conformance 8HealthUI24AnalyticsFieldContextKeyV05SwiftB0025UITraitBridgedEnvironmentF0AaD0jF0
++ _associated conformance 8HealthUI25CardioFitnessNormsCaptionV05SwiftB04ViewAA4BodyAdEP_AdE
++ _associated conformance 8HealthUI25ClassificationOverlayViewV05SwiftB00E0AA4BodyAdEP_AdE
++ _associated conformance 8HealthUI25ClassificationOverlayViewV0D4TypeOSHAASQ
++ _associated conformance 8HealthUI25ClassificationOverlayViewV17ContributingValueVs12IdentifiableAA2IDsAFP_SH
++ _associated conformance 8HealthUI26CardioFitnessAgeThresholdsVs12IdentifiableAA2IDsADP_SH
++ _associated conformance 8HealthUI27HKTraitPresentationWidthKeyV05SwiftB0025UITraitBridgedEnvironmentF0AaD0jF0
++ _associated conformance 8HealthUI31AnalyticsImpressionableModifier33_A0B9FB5D5C5B5F35EB5395474A067A73LLV05SwiftB004ViewE0AA4BodyAeFP_AE0Q0
++ _associated conformance 8HealthUI37CardioFitnessPopulationNormsChartViewV05SwiftB00H0AA4BodyAdEP_AdE
++ _associated conformance 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3RowOSHAASQ
++ _associated conformance 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3RowOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 8HealthUI42BalanceOverlaySectionContainerSegmentIndexOSHAASQ
++ _associated conformance So12UIFontWeightaSHSCSQ
++ _associated conformance So12UIFontWeightas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So12UIFontWeightas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So24UIFontDescriptorTraitKeyaSHSCSQ
++ _associated conformance So24UIFontDescriptorTraitKeyas20_SwiftNewtypeWrapperSCSY
++ _associated conformance So24UIFontDescriptorTraitKeyas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _associated conformance So33HKBilateralQuantityTypeIdentifieraSHSCSQ
++ _associated conformance So33HKBilateralQuantityTypeIdentifieras20_SwiftNewtypeWrapperSCSY
++ _associated conformance So33HKBilateralQuantityTypeIdentifieras20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
++ _compatibilityInitializeAvailabilityCheck
++ _dispatch_once_f
++ _dispatch_resume
++ _dispatch_source_cancel
++ _dispatch_source_create
++ _dispatch_source_set_event_handler
++ _fclose
++ _flat unique So15UIMutableTraits_p
++ _flat unique So29HKDataMetadataSectionProtocol_p
++ _fopen
++ _fread
++ _fseek
++ _ftell
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy06HealthB018AnalyticsRecording_pSg_G
++ _get_enum_tag_for_layout_string 7SwiftUI11EnvironmentV7ContentOy06HealthB021AnalyticsFieldContextV_G
++ _get_enum_tag_for_layout_string 8HealthUI18AnalyticsRecording_pSg
++ _get_enum_tag_for_layout_string 8HealthUI20HKStrengthSetSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _get_enum_tag_for_layout_string 8HealthUI21AnalyticsActionFieldsVSg
++ _get_enum_tag_for_layout_string 8HealthUI24CategoryLevelChartSource_pSg
++ _get_enum_tag_for_layout_string 8HealthUI25BalanceDayStateCoordinateC0F4TypeO
++ _get_enum_tag_for_layout_string 8HealthUI27HKStrengthActionRestSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _get_underlying_type_ref 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOQr
++ _get_underlying_witness 7SwiftUI4ViewPAAEAcAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOqd__AaBHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyAA014_ViewModifier_D0Vy06HealthB0023AnalyticsImpressionableF033_A0B9FB5D5C5B5F35EB5395474A067A73LLVGAF010ImpressionF001_j10B0436B7581K18EB2ABF63C97C473BC2LLVGAA0E0HPAjaOHPyHC_AmA0eF0HPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE16onGeometryChange3for2of6actionQrqd__m_qd__AA0G5ProxyVcyqd___qd__tctSQRd__lFQOyACyAA01_e9Modifier_D0Vy06HealthB0010ImpressionM033_A0B0436B7581B9EB2ABF63C97C473BC2LLVGAN16VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLVG_So6CGRectVAXSQ12CoreGraphicsyHCg0_Qo_AA08_OverlayM0VyACyACyAA06_ShapeE0VyAA22ContainerRelativeShapeVAA5ColorVGAA14_OpacityEffectVGAA017_AllowsHitTestingM0VGSgGGAaDHPqd0__AaDHD4_AZHO_A15_AA0eM0HPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyACyACyAA6HStackVyAA7ForEachVySnySiGSiACyACyAA6ZStackVyAA05TupleD0VyACyACyAA7CapsuleVAA12_FrameLayoutVGAA24_ForegroundStyleModifierVyAA5ColorVGG_ACyACyAwA13_OffsetEffectVGA0_GSgQPGGAA05_ClipY0VyATGGAA08_PaddingS0VGGGAA010_AnimationV0VySiGGA19_ySdSgGG_Qo_AA0i10AttachmentV0VGAaDHPqd__AaDHD2_A25_HO_A27_AA0eV0HPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAeAE15sensoryFeedback_7trigger9conditionQrAA07SensoryM0V_qd__Sbqd___qd__tctSQRd__lFQOyAeAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyACyAE6ChartsE12chartOverlay9alignment7contentQrAA9AlignmentV_qd__AR10ChartProxyVctAaDRd__lFQOyAeRE0V10YAxisLabel8positionAT7spacingAUQrAR18AnnotationPositionV_AWSg12CoreGraphics7CGFloatVSgqd__yXEtAaDRd__lFQOyAeRE0V10XAxisLabelA_ATA0_AUQrA2__A3_A7_qd__yXEtAaDRd__lFQOyAeRE0V5YAxisAUQrqd__yXE_tAR04AxisD0Rd__lFQOyAeRE0V5XAxisAUQrqd__yXE_tARA10_Rd__lFQOyAeRE0V10XSelection5valueQrAA7BindingVyqd__SgG_tAR9PlottableRd__lFQOyAeRE0V6YScale6domain4typeQrqd___AR9ScaleTypeVSgtAR11ScaleDomainRd__lFQOyAeRE0V6XScaleA20_A21_Qrqd___A24_tARA25_Rd__lFQOyAR5ChartVyAA05TupleD0VyAA7ForEachVySnySiGSiA32_ySay06HealthB026CardioFitnessAgeThresholdsVGSiAR05ChartD0PARE0F6HiddenyQrSbFQOyA39_ARE15foregroundStyleyQrqd__AA10ShapeStyleRd__lFQOyAR8AreaMarkV_AA5ColorVQo__Qo_GG_A32_ySaySiGSiA39_AREA40_yQrSbFQOyA39_ARE9lineStyleyQrAA11StrokeStyleVFQOyA39_AREA41_yQrqd__AAA42_Rd__lFQOyAR8RuleMarkV_A46_Qo__Qo__Qo_GA32_yA51_SiA32_yA37_SiA39_AREA40_yQrSbFQOyA39_AREA52_yQrA54_FQOyA39_AREA41_yQrqd__AAA42_Rd__lFQOyAR8LineMarkV_A46_Qo__Qo__Qo_GGAR12BuilderTupleVyA39_AREA40_yQrSbFQOyA39_ARE10annotationA_ATA0_18overflowResolutionAUQrA2__AWA7_AR28AnnotationOverflowResolutionVqd__yXEtAaDRd__lFQOyA39_AREA52_yQrA54_FQOyA39_AREA41_yQrqd__AAA42_Rd__lFQOyA39_ARE6offset1x1yQrA6__A6_tFQOyA56__Qo__A46_Qo__Qo__ACyAA06_ShapeE0VyAA9RectangleVA46_GAA12_FrameLayoutVGQo__Qo__A39_AREA40_yQrSbFQOyA39_AREA70_A_ATA0_A71_AUQrA2__AWA7_A73_qd__yXEtAaDRd__lFQOyA79__ACyA34_25CardioFitnessNormsCaptionVAA20_TransactionModifierVGQo__Qo_QPGSgQPGG_SNySiGQo__SNySdGQo__SiQo__AR9AxisMarksVyA69_yAR8AxisMarkPAREA41_yQrqd__AAA42_Rd__lFQOyAR8AxisTickV_A46_Qo_Sg_AR14AxisValueLabelVyAA4TextVSgGQPGGQo__A107_yA119_GQo__A117_Qo__A117_Qo__ACyACyAA14GeometryReaderVyACyACyAA6ZStackVyA34_21AnimatedBandIndicator33_2103E804C3B60DA84F365359EA34D697LLVSgGA86_GAA05_MaskZ6EffectVyACyACyA83_A86_GAA13_OffsetEffectVGGGSgGAA25_AllowsHitTestingModifierVGAA0I18AttachmentModifierVGQo_AA14_PaddingLayoutVG_SiSgQo__A157_Qo__Qo_A151_GAaDHPqd__AaDHD2_A160_HO_A151_AA0E8ModifierHPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyAA4ViewPAAE4boldyQrSbFQOyACyAA0E8ThatFitsVyAA05TupleD0VyAA6HStackVyAJyACyAA5ImageVAA30_EnvironmentKeyWritingModifierVyAN5ScaleOGG_AA4TextVQPGG_AA6VStackVyAWGQPGGAPyAA4FontVSgGG_Qo_AA016_ForegroundStyleO0VyAA5ColorVGGAaDHPqd__AaDHD2_A7_HO_A12_AA0eO0HPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyACyAA6ZStackVyAA05TupleD0VyACyAA10_ShapeViewVyAA7CapsuleVAA5ColorVGAA12_FrameLayoutVG_AQSgQPGGAA09_PositionL0VGAA18_AnimationModifierVySiGGAA0H0HPAwAA0_HPAtAA0_HPyHC_AvA0hO0HPyHCHC_AzAA1_HPyHCHC
++ _get_witness_table 7SwiftUI15ModifiedContentVyACyACyACyAA6VStackVyAA05TupleD0VyAA4TextV_ACyACyAA6HStackVyAGyAI_AIQPGGAA30_EnvironmentKeyWritingModifierVySiSgGGAOy12CoreGraphics7CGFloatVGGSgAIQPGGAOyAA0G9AlignmentOGGAA14_PaddingLayoutVGA4_GAA026_InsettableBackgroundShapeL0VyAA5ColorVAA16RoundedRectangleVGGAA4ViewHPA6_AAA15_HPA5_AAA15_HPA2_AAA15_HPAzAA15_HPyHC_A1_AA0yL0HPyHCHC_A4_AAA16_HPyHCHC_A4_AAA16_HPyHCHC_A13_AAA16_HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzAaBRd__r__lqd0__AaBHD3_AaBPAAE15fullScreenCover11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_AMyqd__AA01_op7WritingR0VySbGGQo_HO
++ _get_witness_table 7SwiftUI4ViewRzAaBRd__r__lqd0__AaBHD3_AaBPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_AMyqd__AA01_mn7WritingP0VySbGGQo_HO
++ _get_witness_table 7SwiftUI4ViewRzAaBRd__r__lqd0__AaBHD3_AaBPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_AMyqd__AA01_mn7WritingP0VySbGGQo_HOTm
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyADyxAA30_EnvironmentKeyWritingModifierVy06HealthB018AnalyticsRecording_pSgGGAFyAG0K12FieldContextVGGAaBHPAkaBHPxAaBHD1__AjA0cI0HPyHCHC_AnaPHPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx06HealthB016VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLVGAaBHPxAaBHD1__AhA0C8ModifierHPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx06HealthB018ImpressionModifier33_A0B0436B7581B9EB2ABF63C97C473BC2LLVGAaBHPxAaBHD1__AhA0cH0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyx06HealthB031AnalyticsImpressionableModifier33_A0B9FB5D5C5B5F35EB5395474A067A73LLVGAaBHPxAaBHD1__AhA0cI0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVy06HealthB018OverlayLayoutStyleOGGAaBHPxAaBHD1__AjA0cI0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA30_EnvironmentKeyWritingModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVy06HealthB021AnalyticsFieldContextVGGAaBHPxAaBHD1__AjA0cI0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHC
++ _get_witness_table 7SwiftUI4ViewRzlAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGGAaBHPxAaBHD1__AgA0cI0HPyHCHCTm
++ _get_witness_table 7SwiftUI4ViewRzlAA19_ConditionalContentVyAA08ModifiedE0VyAFyAFyAA6VStackVyxGAA14_PaddingLayoutVGAA010_FlexFrameI0VGAA34_InsettableBackgroundShapeModifierVyAA0M5StyleVAA16RoundedRectangleVGGAFyAFyAA14GeometryReaderVyAaBPAAE16scrollIndicators_4axesQrAA25ScrollIndicatorVisibilityV_AA4AxisO3SetVtFQOyAzAE0U14BounceBehavior_A0_QrAA0X14BounceBehaviorV_A6_tFQOyAA0xC0VyAFyAFyAoKGAKGG_Qo__Qo_GANGAA01_mpO0VyASGGGAaBHPAwaBHPAoaBHPAlaBHPAiaBHPyHC_AkA0cO0HPyHCHC_AnAA24_HPyHCHC_AvAA24_HPyHCHC_A22_AaBHPA18_AaBHPA17_AaBHPyHC_AnAA24_HPyHCHC_A21_AAA24_HPyHCHCHC
++ _get_witness_table 7SwiftUI4ViewRzlqd__AaBHD2_AaBPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQOyAA6IDViewVyx06HealthB018UnitNamesPreloadedV8Identity33_DCC8D35A33AADEF36D172380CBAA3DB7LLVyx_GG_Qo_HO
++ _get_witness_table 7SwiftUI4ViewRzs12IdentifiableRd__AaBRd_0_r_0_lqd0__AaBHD4_AaBPAAE15fullScreenCover4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__ctsACRd__AaBRd_0_r0_lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_qd__AOyqd_0_AA01_op7WritingR0VySbGGQo_HO
++ _get_witness_table 7SwiftUI4ViewRzs12IdentifiableRd__AaBRd_0_r_0_lqd0__AaBHD4_AaBPAAE5sheet4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__ctsACRd__AaBRd_0_r0_lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_qd__AOyqd_0_AA01_mn7WritingP0VySbGGQo_HO
++ _get_witness_table 7SwiftUI4ViewRzs12IdentifiableRd__AaBRd_0_r_0_lqd0__AaBHD4_AaBPAAE5sheet4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__ctsACRd__AaBRd_0_r0_lFQOyAA15ModifiedContentVyxAA32_EnvironmentKeyTransformModifierVySbGG_qd__AOyqd_0_AA01_mn7WritingP0VySbGGQo_HOTm
++ _get_witness_table 8HealthUI20OverlayCardContainerVy05SwiftB012TupleContentVyAA0C6HeaderV_AD08ModifiedH0VyAJyAD4TextVAD16_FixedSizeLayoutVGAD08_PaddingN0VGSgQPGGAD4ViewHPyHC
++ _get_witness_table 8HealthUI20OverlayCardContainerVy05SwiftB019_ConditionalContentVyAFyAD05TupleH0VyAA0C6HeaderV_AD08ModifiedH0VyAD4TextVAD14_PaddingLayoutVGALyALy0a7DomainsB026ClassificationLevelDiagramVyAR0pqR5EntryVGAD32_EnvironmentKeyTransformModifierVySbGGAPGAQSgQPGAHyAJ_ALyAD12ViewThatFitsVyAHyAD6HStackVyAHyAN_ANSgQPGG_AD6VStackVyA8_GQPGGAPGA0_A1_QPGGAFyAHyAJ_AqLyA7_APGA1_QPGAHyAJ_A15_A0_ALyALyA4_yAHyA11_yAD7ForEachVySaySi6offset_AA0pcX0V17ContributingValueV7elementtGSSAHyAD7DividerVSg_AFyALyALyA11_yAHyAN_ANQPGGAPGAPGALyALyA6_yAHyAN_AD6SpacerVANQPGGAPGAPGGQPGGG_A45_QPGGAD01_tu7WritingW0VyAD4FontVSgGGAPGA1_QPGGGGAD0X0HPyHC
++ _get_witness_table 9HealthKit21SleepAverageProvidingRzlAA0C10DaySummaryV7MetricsVAaBHPyHC
++ _get_witness_table qd0__7SwiftUI4ViewHD3_AaBPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQOyAcAE0d16ScrollVisibilityE09threshold_QrSd_ySbctFQOyAA15ModifiedContentVyAJyAA01_c9Modifier_L0Vy06HealthB00I6Reader33_7BC0B851F0F68B11155960A0596C4CC1LLVGAA017_AppearanceActionM0VGASG_Qo__SbQo_HO
++ _get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVyAA12TupleContentVyAA08ModifiedL0VyAMyAMyAMyAA6ZStackVyAKyAMyAA06_ShapeC0VyAA6CircleVAA5ColorVGAA12_FrameLayoutVG_AA012_ConditionalL0VyAMyAMyAMyAA5ImageVAA012_AspectRatioS0VGAXGAA24_ForegroundStyleModifierVyAUGGSgAMyAMyAMyAcAE13symbolVariantyQrAA14SymbolVariantsVFQOyA1__Qo_AA022_EnvironmentKeyWritingZ0VyAA19SymbolRenderingModeVSgGGA8_GA16_yAA4FontVSgGGSgGQPGGAA0g10AttachmentZ0VGAXGAA08_PaddingS0VGA37_G_AMyAMyAMyAMyAMyAcAE4boldyQrSbFQOyAMyAA4TextVA16_yA42_4CaseOSgGG_Qo_A26_GA8_GA16_yAA13TextAlignmentOGGA37_GAXGQPGG_Qo_HO
++ _initializeAvailabilityCheck
++ _keypath_get_selector_startDate
++ _malloc
++ _rewind
++ _sscanf
++ _swift_asyncLet_begin
++ _swift_asyncLet_finish
++ _swift_asyncLet_get
++ _swift_getFunctionTypeMetadata1
++ _swift_release_x12
++ _symbolic $s7SwiftUI12ViewModifierP
++ _symbolic $s8HealthUI18AnalyticsRecordingP
++ _symbolic $s8HealthUI24CategoryLevelChartSourceP
++ _symbolic $s8HealthUI26SleepChartPointConfiguringP
++ _symbolic $s8HealthUI32HKPopulationNormsGraphDisplayingP
++ _symbolic 5Level______5Scale_____QZ 13HealthDomains14ClassificationP AA0C5LevelP
++ _symbolic SDyS2iG
++ _symbolic SDySo7NSValueCSaySo8NSNumberCGGSg
++ _symbolic SDy__________G 13HealthBalance016VitalsDaySummaryD5StateO 0A2UI0bdF6SeriesC13drawPillStyle011_A9F9BC7B55L20D8E7317635B9EC49B775LL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform7context23seriesRenderingDelegateySo07HKGraphhV14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo25HKSeriesRenderingDelegate_ptF14HighlightPathsL_V
++ _symbolic SDy__________G 13HealthBalance26VitalsMetricEvaluationTypeO 0A2UI0B6SeriesC21drawDistributionStyle33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate08selectedD0ySo07HKGraphhV14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphH22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAD0c27InteractiveChartsSelectabledF0OSgtF5PathsL_V
++ _symbolic SDy__________Gz_Xx 13HealthBalance016VitalsDaySummaryD5StateO 0A2UI0bdF6SeriesC13drawPillStyle011_A9F9BC7B55L20D8E7317635B9EC49B775LL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform7context23seriesRenderingDelegateySo07HKGraphhV14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo25HKSeriesRenderingDelegate_ptF14HighlightPathsL_V
++ _symbolic SDy__________Gz_Xx 13HealthBalance26VitalsMetricEvaluationTypeO 0A2UI0B6SeriesC21drawDistributionStyle33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate08selectedD0ySo07HKGraphhV14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphH22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAD0c27InteractiveChartsSelectabledF0OSgtF5PathsL_V
++ _symbolic SS4text_t
++ _symbolic SaySay_____GG 8HealthUI30HKStrengthSetActionsControllerC3RowV
++ _symbolic SaySo12HKSampleTypeCG
++ _symbolic Say_____G 13HealthDomains23ContributingLabQuantityV
++ _symbolic Say_____G 8HealthUI018CategoryLevelChartD0V
++ _symbolic Say_____G 8HealthUI20HKStrengthSetSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _symbolic Say_____G 8HealthUI23HKStrengthLabelValueRow33_32EA51C15671B79DFEAC9AFC1BA57C73LLV
++ _symbolic Say_____G 8HealthUI25BalanceDayStateCoordinateC0dE5PointV
++ _symbolic Say_____G 8HealthUI25ClassificationOverlayViewV17ContributingValueV
++ _symbolic Say_____G 8HealthUI26CardioFitnessAgeThresholdsV
++ _symbolic Say_____G 8HealthUI27BilateralQuantityCoordinateC
++ _symbolic Say_____G 8HealthUI27HKStrengthActionRestSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _symbolic Say_____G 8HealthUI30HKRestExerciseDetailControllerC3RowV
++ _symbolic Say_____G 8HealthUI36HKDataMetadataStrengthSummarySectionC3RowV
++ _symbolic Say_____G 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3RowO
++ _symbolic Say_____G 9HealthKit21HKWorkoutActivityUnitO
++ _symbolic Say_____GSg 8HealthUI24ClassificationRangeLevelV
++ _symbolic Say_____Gz_Xx 8HealthUI27BilateralQuantityCoordinateC
++ _symbolic Say______pG So29HKDataMetadataSectionProtocolP
++ _symbolic SbSo10HKQuantityCc
++ _symbolic SdSg
++ _symbolic SdSg______pcSg So12HKChartPointP
++ _symbolic Si6offset______7elementt 8HealthUI25ClassificationOverlayViewV17ContributingValueV
++ _symbolic Si__________y_____Sg______y_____yAFy_____yABy______AHQPGG_____GAKGAFyAFy_____yAByAH______AHQPGGAKGAKGGQPGIegynr_ 8HealthUI25ClassificationOverlayViewV17ContributingValueV 05SwiftB012TupleContentV AF7DividerV AF012_ConditionalJ0V AF08ModifiedJ0V AF6VStackV AF4TextV AF14_PaddingLayoutV AF6HStackV AF6SpacerV
++ _symbolic So10HKQuantityC______Sg5levelt 13HealthDomains21ClassificationLevelIDV
++ _symbolic So13HKHealthStoreC______pIeghgr_ 8HealthUI24CategoryLevelChartSourceP
++ _symbolic So13HKHealthStoreC______pIeghnr_ 8HealthUI24CategoryLevelChartSourceP
++ _symbolic So13HKHealthStoreC______pSgIeghnr_ 8HealthUI24CategoryLevelChartSourceP
++ _symbolic So23UIActivityIndicatorViewC
++ _symbolic So25HKBilateralQuantitySampleC
++ _symbolic So26HKUnitPreferenceControllerCSg
++ _symbolic So31HKLevelCategoryTimePeriodSeriesC
++ _symbolic So41HKOverlayRoomFactorAndTrendViewControllerC
++ _symbolic So8NSNumberC
++ _symbolic _____ 10Foundation4UUIDV
++ _symbolic _____ 13HealthBalance32OvernightVitalsExperienceVersionO
++ _symbolic _____ 13HealthDomains17AnyClassificationV
++ _symbolic _____ 13HealthDomains17MeasureIdentifierV
++ _symbolic _____ 13HealthDomains20ContributingQuantityV
++ _symbolic _____ 13HealthDomains23ContributingLabQuantityV
++ _symbolic _____ 13HealthDomains25ContributingQuantityRangeV
++ _symbolic _____ 13HealthDomains26DomainClassificationResultV
++ _symbolic _____ 6Charts10ChartProxyV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV06HealthB0E16__Key_isOccluded33_6B63039C9E2DC2317045855EA4541EDDLLV
++ _symbolic _____ 7SwiftUI17EnvironmentValuesV06HealthB0E24__Key_overlayLayoutStyle33_9388C60F6EF972A1FC6E2042E3963EE8LLV
++ _symbolic _____ 8HealthUI018CategoryLevelChartD0V
++ _symbolic _____ 8HealthUI13BalanceSeriesC21drawDistributionStyle33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate14selectedMetricySo07HKGraphdR14CoordinateListC_So6CGRectVSo011HKGraphZoomwX0CSo08CGAffineZ0VSo12CGContextRefaSo07HKGraphD22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAA43VitalsInteractiveChartsSelectableMetricTypeOSgtF5PathsL_V
++ _symbolic _____ 8HealthUI13BilateralSideO
++ _symbolic _____ 8HealthUI13OverlayHeaderV
++ _symbolic _____ 8HealthUI15ImpressionDebugO
++ _symbolic _____ 8HealthUI15PageControlDotsV
++ _symbolic _____ 8HealthUI16BloodPressureRow33_D22E6D7F9D34E171B2C9834281B61299LLV
++ _symbolic _____ 8HealthUI16VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLV
++ _symbolic _____ 8HealthUI17DomainOverlayViewV
++ _symbolic _____ 8HealthUI18ImpressionModifier33_A0B0436B7581B9EB2ABF63C97C473BC2LLV
++ _symbolic _____ 8HealthUI18OverlayLayoutStyleO
++ _symbolic _____ 8HealthUI18PreambleHeaderView33_4A8F31D9C5BB5ADAAA51560B96AFC58ELLC
++ _symbolic _____ 8HealthUI18UnitNamesPreloadedV
++ _symbolic _____ 8HealthUI18UnitNamesPreloadedV8Identity33_DCC8D35A33AADEF36D172380CBAA3DB7LLV
++ _symbolic _____ 8HealthUI20AnalyticsRecorderKeyV
++ _symbolic _____ 8HealthUI20BandIndicatorSegment33_2103E804C3B60DA84F365359EA34D697LLV
++ _symbolic _____ 8HealthUI20HKStrengthSetSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC
++ _symbolic _____ 8HealthUI20HKStrengthSetSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _symbolic _____ 8HealthUI20OverlayCardContainerV
++ _symbolic _____ 8HealthUI21AnalyticsActionFieldsV
++ _symbolic _____ 8HealthUI21AnalyticsFieldContextV
++ _symbolic _____ 8HealthUI21AnimatedBandIndicator33_2103E804C3B60DA84F365359EA34D697LLV
++ _symbolic _____ 8HealthUI21BalanceDayStateSeriesC13drawPillStyle011_A9F9BC7B55J20D8E7317635B9EC49B775LL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform7context23seriesRenderingDelegateySo07HKGraphfT14CoordinateListC_So6CGRectVSo011HKGraphZoomyZ0CSo17CGAffineTransformVSo12CGContextRefaSo25HKSeriesRenderingDelegate_ptF14HighlightPathsL_V
++ _symbolic _____ 8HealthUI23CategoryLevelChartEntryV
++ _symbolic _____ 8HealthUI23HKStrengthLabelValueRow33_32EA51C15671B79DFEAC9AFC1BA57C73LLV
++ _symbolic _____ 8HealthUI24AnalyticsFieldContextKeyV
++ _symbolic _____ 8HealthUI24AnalyticsHostEnvironmentV
++ _symbolic _____ 8HealthUI24CategoryLevelChartSeriesC
++ _symbolic _____ 8HealthUI24ClassificationRangeBandsO
++ _symbolic _____ 8HealthUI24ClassificationRangeLevelV
++ _symbolic _____ 8HealthUI24HKTraitAnalyticsRecorderV
++ _symbolic _____ 8HealthUI25CardioFitnessNormsCaptionV
++ _symbolic _____ 8HealthUI25ClassificationOverlayViewV
++ _symbolic _____ 8HealthUI25ClassificationOverlayViewV0D4TypeO
++ _symbolic _____ 8HealthUI25ClassificationOverlayViewV17ContributingValueV
++ _symbolic _____ 8HealthUI25ClassificationOverlayViewV18ContributingDetail33_D22E6D7F9D34E171B2C9834281B61299LLO
++ _symbolic _____ 8HealthUI25HKStrengthTargetedSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC
++ _symbolic _____ 8HealthUI26CardioFitnessAgeThresholdsV
++ _symbolic _____ 8HealthUI26HKClassificationRangeBandsC
++ _symbolic _____ 8HealthUI27BilateralQuantityAggregatorV
++ _symbolic _____ 8HealthUI27BilateralQuantityCoordinateC
++ _symbolic _____ 8HealthUI27BilateralQuantityLineSeriesC
++ _symbolic _____ 8HealthUI27HKStrengthActionRestSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC
++ _symbolic _____ 8HealthUI27HKStrengthActionRestSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _symbolic _____ 8HealthUI27HKStrengthLabelValueSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC
++ _symbolic _____ 8HealthUI27HKTraitPresentationWidthKeyV
++ _symbolic _____ 8HealthUI27_HKSplitArrangementProvider33_FEB454278A766A3D3D706A674BFBB82CLLC
++ _symbolic _____ 8HealthUI28HKTraitAnalyticsFieldContextV
++ _symbolic _____ 8HealthUI29BilateralQuantityDataProviderV
++ _symbolic _____ 8HealthUI30CategoryLevelChartDataProviderV
++ _symbolic _____ 8HealthUI30ClassificationLevelChartSourceV
++ _symbolic _____ 8HealthUI30HKRestExerciseDetailControllerC
++ _symbolic _____ 8HealthUI30HKRestExerciseDetailControllerC3RowV
++ _symbolic _____ 8HealthUI30HKStrengthSetActionsControllerC
++ _symbolic _____ 8HealthUI30HKStrengthSetActionsControllerC3RowV
++ _symbolic _____ 8HealthUI31AnalyticsImpressionableModifier33_A0B9FB5D5C5B5F35EB5395474A067A73LLV
++ _symbolic _____ 8HealthUI31CategoryLevelChartConfigurationV
++ _symbolic _____ 8HealthUI31CategoryLevelChartDataFormatterC
++ _symbolic _____ 8HealthUI32CategoryLevelChartSourceRegistryO
++ _symbolic _____ 8HealthUI33ClassificationRangeOverlayContextC
++ _symbolic _____ 8HealthUI34HKStrengthExerciseDetailControllerC
++ _symbolic _____ 8HealthUI35BilateralQuantityChartConfigurationV
++ _symbolic _____ 8HealthUI35BilateralQuantityChartDataFormatterC
++ _symbolic _____ 8HealthUI35ClassificationRangePreferredOverlayO
++ _symbolic _____ 8HealthUI36HKDataMetadataStrengthSummarySectionC
++ _symbolic _____ 8HealthUI36HKDataMetadataStrengthSummarySectionC3RowV
++ _symbolic _____ 8HealthUI37CardioFitnessPopulationNormsChartViewV
++ _symbolic _____ 8HealthUI38CardioFitnessPopulationNormsChartModelC
++ _symbolic _____ 8HealthUI38HKDataMetadataStrengthExercisesSectionC
++ _symbolic _____ 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3RowO
++ _symbolic _____ 8HealthUI42BalanceOverlaySectionContainerSegmentIndexO
++ _symbolic _____ 8HealthUI42VitalsInteractiveChartsChartContextBuilderV
++ _symbolic _____ 8HealthUI43CategoryLevelChartLoadingRoomViewControllerC
++ _symbolic _____ 8HealthUI44ClassificationRangeOverlayRoomViewControllerC
++ _symbolic _____ 8HealthUI44HKCardioFitnessPopulationNormsSwiftChartViewC
++ _symbolic _____ 8HealthUI47HKSettingsAuthorizationTypeDetailViewControllerC3RowO
++ _symbolic _____ 9HealthKit15SleepDaySummaryV7MetricsV
++ _symbolic _____ 9HealthKit21HKWorkoutRestExerciseV
++ _symbolic _____ 9HealthKit25HKWorkoutStrengthExerciseV
++ _symbolic _____ 9HealthKit28HKWorkoutStrengthTrainingSetV
++ _symbolic _____ So12UIFontWeighta
++ _symbolic _____ So15HKBiologicalSexV
++ _symbolic _____ So24UIFontDescriptorTraitKeya
++ _symbolic _____ So33HKBilateralQuantityTypeIdentifiera
++ _symbolic _____ So6UIAxisV
++ _symbolic _____Sg 12CoreGraphics7CGFloatV
++ _symbolic _____Sg 7SwiftUI19SymbolRenderingModeV
++ _symbolic _____Sg 7SwiftUI4AxisO
++ _symbolic _____Sg 8HealthUI21AnalyticsActionFieldsV
++ _symbolic _____Sg 8HealthUI23HKStrengthLabelValueRow33_32EA51C15671B79DFEAC9AFC1BA57C73LLV
++ _symbolic _____Sg 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3RowO
++ _symbolic _____Sg 8HealthUI42BalanceOverlaySectionContainerSegmentIndexO
++ _symbolic _____Sg s8DurationV
++ _symbolic _____SgXw 8HealthUI43CategoryLevelChartLoadingRoomViewControllerC
++ _symbolic _____SgXwz_Xx 8HealthUI43CategoryLevelChartLoadingRoomViewControllerC
++ _symbolic ______p 13HealthDomains7MeasureP
++ _symbolic ______p 8HealthUI24CategoryLevelChartSourceP
++ _symbolic ______p 8HealthUI36InteractiveChartRepresentableMeasureP
++ _symbolic ______pIgg_ So15UIMutableTraitsP
++ _symbolic ______pSdSgIegnr_ So12HKChartPointP
++ _symbolic ______pSg 8HealthUI18AnalyticsRecordingP
++ _symbolic ______pSg 8HealthUI24CategoryLevelChartSourceP
++ _symbolic ______pSgSo13HKHealthStoreCYbc 8HealthUI24CategoryLevelChartSourceP
++ _symbolic ______pSo8NSNumberCSgIeggo_ So12HKChartPointP
++ _symbolic ______pSo8NSNumberCSgIegnr_ So12HKChartPointP
++ _symbolic ______pSo8NSNumberCSgIeyBya_ So12HKChartPointP
++ _symbolic _____yAAyAAyAAy_____y_____y______AAyAAy_____yACyAD_ADQPGG_____ySiSgGGAHy_____GGSgADQPGGAHy_____GG_____GAUG_____y__________GG 7SwiftUI15ModifiedContentV AA6VStackV AA05TupleD0V AA4TextV AA6HStackV AA30_EnvironmentKeyWritingModifierV 12CoreGraphics7CGFloatV AA0G9AlignmentO AA14_PaddingLayoutV AA026_InsettableBackgroundShapeL0V AA5ColorV AA16RoundedRectangleV
++ _symbolic _____yAAy_____y_____yAAy_____y__________G_____G_AISgQPGG_____G_____ySiGG 7SwiftUI15ModifiedContentV AA6ZStackV AA05TupleD0V AA10_ShapeViewV AA7CapsuleV AA5ColorV AA12_FrameLayoutV AA09_PositionL0V AA18_AnimationModifierV
++ _symbolic _____yAAyx_____y______pSgGGABy_____GG 7SwiftUI15ModifiedContentV AA30_EnvironmentKeyWritingModifierV 06HealthB018AnalyticsRecordingP AF0J12FieldContextV
++ _symbolic _____ySbG 7SwiftUI10AppStorageV
++ _symbolic _____yScTyyt_____GSgG 7SwiftUI9LazyStateV s5NeverO
++ _symbolic _____ySiG 7SwiftUI9LazyStateV
++ _symbolic _____ySiSgG 7SwiftUI9LazyStateV
++ _symbolic _____y_____G 12HealthCharts24ClassificationChartScaleO 0A7Domains013SleepDurationE0O09AvailableE0V
++ _symbolic _____y_____G 12HealthCharts24ClassificationChartScaleO 0A7Domains016RestingHeartRateE0V
++ _symbolic _____y_____G 12HealthCharts24ClassificationChartScaleO 0A7Domains07QualityE0V
++ _symbolic _____y_____G 13HealthDomains18ClassificationTypeV AA16StressAssessmentV
++ _symbolic _____y_____G 13HealthDomains18ClassificationTypeV AA23MentalOutlookAssessmentV
++ _symbolic _____y_____G 5UIKit21_UIArrangementView_v0C AA08_UISplitc12Arrangement_D0V
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 06HealthB018OverlayLayoutStyleO
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 06HealthB021AnalyticsFieldContextV
++ _symbolic _____y_____G 7SwiftUI11EnvironmentV 12CoreGraphics7CGFloatV
++ _symbolic _____y_____G 7SwiftUI9LazyStateV 10Foundation4UUIDV
++ _symbolic _____y_____GXDXMT 8HealthUI29MeasureClassificationObserverC 0A7Domains16StressAssessmentV
++ _symbolic _____y_____GXDXMT 8HealthUI29MeasureClassificationObserverC 0A7Domains23MentalOutlookAssessmentV
++ _symbolic _____y_____SgG 15Synchronization5MutexVAARi_zrlE So31HKGraphSeriesDataPointPathRangea
++ _symbolic _____y_____SgG 7SwiftUI11EnvironmentV AA4AxisO
++ _symbolic _____y___________pGIeghn_ s6ResultOsRi_zRi0_zrlE 16HealthChartsCore0bC4DataV s5ErrorP
++ _symbolic _____y______pSgG 7SwiftUI11EnvironmentV 06HealthB018AnalyticsRecordingP
++ _symbolic _____y_____yAAyAAy_____y_____ySnySiGSiAAyAAy_____y_____yAAyAAy__________G_____y_____GG_AAyAAyAI_____GALGSgQPGG_____yAGGG_____GGG_____ySiGGA_ySdSgGG_Qo______G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6HStackV AA7ForEachV AA6ZStackV AA05TupleD0V AA7CapsuleV AA12_FrameLayoutV AA24_ForegroundStyleModifierV AA5ColorV AA13_OffsetEffectV AA05_ClipY0V AA08_PaddingS0V AA010_AnimationV0V AA0i10AttachmentV0V
++ _symbolic _____y_____yAAy_____y_____G_____G______AGSQ12CoreGraphicsyHCg0_Qo______yAAyAAy_____y__________G_____G_____GSgGG 7SwiftUI15ModifiedContentV AA4ViewPAAE16onGeometryChange3for2of6actionQrqd__m_qd__AA0G5ProxyVcyqd___qd__tctSQRd__lFQO AA01_e9Modifier_D0V 06HealthB0010ImpressionM033_A0B0436B7581B9EB2ABF63C97C473BC2LLV AN16VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLV So6CGRectV AA08_OverlayM0V AA06_ShapeE0V AA22ContainerRelativeShapeV AA5ColorV AA14_OpacityEffectV AA017_AllowsHitTestingM0V
++ _symbolic _____y_____yAAy_____y_____y_____yACyAAy__________y_____GG______QPGG______yAKGQPGGAFy_____SgGG_Qo______y_____GG 7SwiftUI15ModifiedContentV AA4ViewPAAE4boldyQrSbFQO AA0E8ThatFitsV AA05TupleD0V AA6HStackV AA5ImageV AA30_EnvironmentKeyWritingModifierV AN5ScaleO AA4TextV AA6VStackV AA4FontV AA016_ForegroundStyleO0V AA5ColorV
++ _symbolic _____y_____yAByABy_____yxG_____G_____G_____y__________GGAByABy_____y_____y_____y_____yAByAByAhEGAEGG_Qo__Qo_GAGG_____yAJGGG 7SwiftUI19_ConditionalContentV AA08ModifiedD0V AA6VStackV AA14_PaddingLayoutV AA010_FlexFrameH0V AA34_InsettableBackgroundShapeModifierV AA0L5StyleV AA16RoundedRectangleV AA14GeometryReaderV AA4ViewPAAE16scrollIndicators_4axesQrAA25ScrollIndicatorVisibilityV_AA4AxisO3SetVtFQO AuAE0U14BounceBehavior_AWQrAA0X14BounceBehaviorV_A1_tFQO AA0xT0V AA01_loN0V
++ _symbolic _____y_____yABy_____y___________y__________GAEyAEy_____y_____G_____ySbGGAGGAHSgQPGACyAD_AEy_____yACy_____yACyAF_AFSgQPGG______yAUGQPGGAGGAoPQPGGAByACyAD_AhEyAtGGAPQPGACyAD_A_AoEyAEyARyACyAWy_____ySaySi6offset______7elementtGSSACy_____Sg_AByAEyAEyAWyACyAF_AFQPGGAGGAGGAEyAEyASyACyAF______AFQPGGAGGAGGGQPGGG_A23_QPGG_____y_____SgGGAGGAPQPGGGG 8HealthUI20OverlayCardContainerV 05SwiftB019_ConditionalContentV AD05TupleH0V AA0C6HeaderV AD08ModifiedH0V AD4TextV AD14_PaddingLayoutV 0a7DomainsB026ClassificationLevelDiagramV AQ0pqR5EntryV AD32_EnvironmentKeyTransformModifierV AD12ViewThatFitsV AD6HStackV AD6VStackV AD7ForEachV AA0pcX0V17ContributingValueV AD7DividerV AD6SpacerV AD01_tu7WritingW0V AD4FontV
++ _symbolic _____y_____y_____G_____G 7SwiftUI15ModifiedContentV AA014_ViewModifier_D0V 06HealthB0023AnalyticsImpressionableF033_A0B9FB5D5C5B5F35EB5395474A067A73LLV AF010ImpressionF001_j10B0436B7581K18EB2ABF63C97C473BC2LLV
++ _symbolic _____y_____y___________yADy__________G_____GSgQPGG 8HealthUI20OverlayCardContainerV 05SwiftB012TupleContentV AA0C6HeaderV AD08ModifiedH0V AD4TextV AD16_FixedSizeLayoutV AD08_PaddingN0V
++ _symbolic _____y_____y_____yAAy_____y_____G_____GAEG_Qo__SbQo_ 7SwiftUI4ViewPAAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AcAE0d16ScrollVisibilityE09threshold_QrSd_ySbctFQO AA15ModifiedContentV AA01_c9Modifier_L0V 06HealthB00I6Reader33_7BC0B851F0F68B11155960A0596C4CC1LLV AA017_AppearanceActionM0V
++ _symbolic _____y_____y_____y_____yAAy_____y_____y_____y_____y_____y_____y_____y_____y_____y_____y_____ySnySiGSiADySay_____GSi_____y_____y___________Qo__Qo_GG_ADySaySiGSi_____y_____y_____y______AIQo__Qo__Qo_GADyANSiADyAGSi_____y_____y_____y______AIQo__Qo__Qo_GG_____y_____y_____y_____y_____y_____yAO_Qo__AIQo__Qo__AAy_____y_____AIG_____GQo__Qo_______y_____yA1__AAy__________GQo__Qo_QPGSgQPGG_SNySiGQo__SNySdGQo__SiQo_______yAZy_____y______AIQo_Sg______y_____SgGQPGGQo__A23_yA30_GQo__A28_Qo__A28_Qo__AAyAAy_____yAAyAAy_____y_____SgGA5_G_____yAAyAAyA3_A5_G_____GGGSgG_____G_____GQo______G_SiSgQo__A59_Qo__Qo_A54_G 7SwiftUI15ModifiedContentV AA4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AeAE15sensoryFeedback_7trigger9conditionQrAA07SensoryM0V_qd__Sbqd___qd__tctSQRd__lFQO AeAE8onChange2of7initial_Qrqd___Sbyqd___qd__tctSQRd__lFQO AE6ChartsE12chartOverlay9alignment7contentQrAA9AlignmentV_qd__AR10ChartProxyVctAaDRd__lFQO AeRE0V10YAxisLabel8positionAT7spacingAUQrAR18AnnotationPositionV_AWSg12CoreGraphics7CGFloatVSgqd__yXEtAaDRd__lFQO AeRE0V10XAxisLabelA_ATA0_AUQrA2__A3_A7_qd__yXEtAaDRd__lFQO AeRE0V5YAxisAUQrqd__yXE_tAR04AxisD0Rd__lFQO AeRE0V5XAxisAUQrqd__yXE_tARA10_Rd__lFQO AeRE0V10XSelection5valueQrAA7BindingVyqd__SgG_tAR9PlottableRd__lFQO AeRE0V6YScale6domain4typeQrqd___AR9ScaleTypeVSgtAR11ScaleDomainRd__lFQO AeRE0V6XScaleA20_A21_Qrqd___A24_tARA25_Rd__lFQO AR5ChartV AA05TupleD0V AA7ForEachV 06HealthB026CardioFitnessAgeThresholdsV AR05ChartD0PARE0F6HiddenyQrSbFQO A37_ARE15foregroundStyleyQrqd__AA10ShapeStyleRd__lFQO AR8AreaMarkV AA5ColorV A37_AREA38_yQrSbFQO A37_ARE9lineStyleyQrAA11StrokeStyleVFQO A37_AREA39_yQrqd__AAA40_Rd__lFQO AR8RuleMarkV A37_AREA38_yQrSbFQO A37_AREA45_yQrA47_FQO A37_AREA39_yQrqd__AAA40_Rd__lFQO AR8LineMarkV AR12BuilderTupleV A37_AREA38_yQrSbFQO A37_ARE10annotationA_ATA0_18overflowResolutionAUQrA2__AWA7_AR28AnnotationOverflowResolutionVqd__yXEtAaDRd__lFQO A37_AREA45_yQrA47_FQO A37_AREA39_yQrqd__AAA40_Rd__lFQO A37_ARE6offset1x1yQrA6__A6_tFQO AA06_ShapeE0V AA9RectangleV AA12_FrameLayoutV A37_AREA38_yQrSbFQO A37_AREA54_A_ATA0_A55_AUQrA2__AWA7_A57_qd__yXEtAaDRd__lFQO A33_25CardioFitnessNormsCaptionV AA20_TransactionModifierV AR9AxisMarksV AR8AxisMarkPAREA39_yQrqd__AAA40_Rd__lFQO AR8AxisTickV AR14AxisValueLabelV AA4TextV AA14GeometryReaderV AA6ZStackV A33_21AnimatedBandIndicator33_2103E804C3B60DA84F365359EA34D697LLV AA05_MaskZ6EffectV AA13_OffsetEffectV AA25_AllowsHitTestingModifierV AA0I18AttachmentModifierV AA14_PaddingLayoutV
++ _symbolic _____y_____y_____y_____yACyACyACy_____yAByACy_____y__________G_____G______yACyACyACy__________GAIG_____yAGGGSgACyACyACy_____yAL_Qo______y_____SgGGAQGAUy_____SgGGSgGQPGG_____GAIG_____GA10_G_ACyACyACyACyACy_____yACy_____AUy_____SgGG_Qo_A1_GAQGAUy_____GGA10_GAIGQPGG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA12TupleContentV AA08ModifiedL0V AA6ZStackV AA06_ShapeC0V AA6CircleV AA5ColorV AA12_FrameLayoutV AA012_ConditionalL0V AA5ImageV AA012_AspectRatioS0V AA24_ForegroundStyleModifierV AcAE13symbolVariantyQrAA14SymbolVariantsVFQO AA022_EnvironmentKeyWritingZ0V AA19SymbolRenderingModeV AA4FontV AA0g10AttachmentZ0V AA08_PaddingS0V AcAE4boldyQrSbFQO AA4TextV A19_4CaseO AA13TextAlignmentO
++ _symbolic _____y_____yx_____ySbGG_AAyqd_______ySbGGQo_ 7SwiftUI4ViewPAAE15fullScreenCover11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA15ModifiedContentV AA32_EnvironmentKeyTransformModifierV AA01_op7WritingR0V
++ _symbolic _____y_____yx_____ySbGG_AAyqd_______ySbGGQo_ 7SwiftUI4ViewPAAE5sheet11isPresented9onDismiss7contentQrAA7BindingVySbG_yycSgqd__yctAaBRd__lFQO AA15ModifiedContentV AA32_EnvironmentKeyTransformModifierV AA01_mn7WritingP0V
++ _symbolic _____y_____yx_____ySbGG_qd__AAyqd_0______ySbGGQo_ 7SwiftUI4ViewPAAE15fullScreenCover4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AaBRd_0_r0_lFQO AA15ModifiedContentV AA32_EnvironmentKeyTransformModifierV AA01_op7WritingR0V
++ _symbolic _____y_____yx_____ySbGG_qd__AAyqd_0______ySbGGQo_ 7SwiftUI4ViewPAAE5sheet4item9onDismiss7contentQrAA7BindingVyqd__SgG_yycSgqd_0_qd__cts12IdentifiableRd__AaBRd_0_r0_lFQO AA15ModifiedContentV AA32_EnvironmentKeyTransformModifierV AA01_mn7WritingP0V
++ _symbolic _____y_____yx_____yx_GG_Qo_ 7SwiftUI4ViewPAAE4task4name8priority4file4line_QrSSSg_ScPSSSiyyYaYAcntFQO AA6IDViewV 06HealthB018UnitNamesPreloadedV8Identity33_DCC8D35A33AADEF36D172380CBAA3DB7LLV
++ _symbolic _____yxG 8HealthUI18UnitNamesPreloadedV
++ _symbolic _____yxG 8HealthUI20OverlayCardContainerV
++ _symbolic _____yxG 8HealthUI29MeasureClassificationObserverC
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 06HealthB016VisibilityReader33_7BC0B851F0F68B11155960A0596C4CC1LLV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 06HealthB018ImpressionModifier33_A0B0436B7581B9EB2ABF63C97C473BC2LLV
++ _symbolic _____yx_____G 7SwiftUI15ModifiedContentV 06HealthB031AnalyticsImpressionableModifier33_A0B9FB5D5C5B5F35EB5395474A067A73LLV
++ _symbolic _____yx_____ySbGG 7SwiftUI15ModifiedContentV AA30_EnvironmentKeyWritingModifierV
++ _symbolic _____yx_____ySbGG 7SwiftUI15ModifiedContentV AA32_EnvironmentKeyTransformModifierV
++ _symbolic _____yx_____y_____GG 7SwiftUI15ModifiedContentV AA30_EnvironmentKeyWritingModifierV 06HealthB018OverlayLayoutStyleO
++ _symbolic _____yx_____y_____GG 7SwiftUI15ModifiedContentV AA32_EnvironmentKeyTransformModifierV 06HealthB021AnalyticsFieldContextV
++ _symbolic qd0__
++ _symbolic qd_0_
++ _symbolic qd__Iegr_
++ _symbolic qd__qd_0_Iegnr_
++ _symbolic ySbc
++ _symbolic yyYbScMYcc
++ _systemImageName:fallback:.onceToken
++ _systemImageName:fallback:.resolvedNames
++ _type_layout_string 8HealthUI018CategoryLevelChartD0V
++ _type_layout_string 8HealthUI13BalanceSeriesC21drawDistributionStyle33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate14selectedMetricySo07HKGraphdR14CoordinateListC_So6CGRectVSo011HKGraphZoomwX0CSo08CGAffineZ0VSo12CGContextRefaSo07HKGraphD22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAA43VitalsInteractiveChartsSelectableMetricTypeOSgtF5PathsL_V
++ _type_layout_string 8HealthUI13OverlayHeaderV
++ _type_layout_string 8HealthUI20BandIndicatorSegment33_2103E804C3B60DA84F365359EA34D697LLV
++ _type_layout_string 8HealthUI20HKStrengthSetSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _type_layout_string 8HealthUI21AnalyticsActionFieldsV
++ _type_layout_string 8HealthUI21AnalyticsFieldContextV
++ _type_layout_string 8HealthUI21AnimatedBandIndicator33_2103E804C3B60DA84F365359EA34D697LLV
++ _type_layout_string 8HealthUI21BalanceDayStateSeriesC13drawPillStyle011_A9F9BC7B55J20D8E7317635B9EC49B775LL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform7context23seriesRenderingDelegateySo07HKGraphfT14CoordinateListC_So6CGRectVSo011HKGraphZoomyZ0CSo17CGAffineTransformVSo12CGContextRefaSo25HKSeriesRenderingDelegate_ptF14HighlightPathsL_V
++ _type_layout_string 8HealthUI24AnalyticsHostEnvironmentV
++ _type_layout_string 8HealthUI25BalanceDayStateCoordinateC0F4TypeO
++ _type_layout_string 8HealthUI25CardioFitnessNormsCaptionV
++ _type_layout_string 8HealthUI25ClassificationOverlayViewV17ContributingValueV
++ _type_layout_string 8HealthUI26CardioFitnessAgeThresholdsV
++ _type_layout_string 8HealthUI27HKStrengthActionRestSection33_32EA51C15671B79DFEAC9AFC1BA57C73LLC3RowO
++ _type_layout_string 8HealthUI30CategoryLevelChartDataProviderV
++ _type_layout_string 8HealthUI30HKRestExerciseDetailControllerC3RowV
++ _type_layout_string 8HealthUI31AnalyticsImpressionableModifier33_A0B9FB5D5C5B5F35EB5395474A067A73LLV
++ _type_layout_string 8HealthUI31CategoryLevelChartConfigurationV
++ _type_layout_string 8HealthUI35BilateralQuantityChartConfigurationV
++ _type_layout_string 8HealthUI36HKDataMetadataStrengthSummarySectionC3RowV
++ _type_layout_string So12UIFontWeighta
++ _type_layout_string So6UIAxisV
+- +[HKExternalImageProvider _sharedProvider]
+- +[HKExternalImageProvider imageReferenceForKind:]
+- +[HKHeightDesignationProvider heightDesignationFromViewHeight:]
+- +[HKInteractiveChartOverlaySleepViewController _shouldAdjustTimezones]
+- +[HKInteractiveChartOverlaySleepViewController _shouldUseDefaultAlignmentForDayComparison]
+- +[HKInteractiveChartOverlaySleepViewController _shouldUseUpdatedComparisonCharts]
+- +[HKInteractiveChartOverlaySleepViewController _shouldUseUpdatedQuery]
+- +[HKOverlayRoomSleepViewController _useUpdatedSleepComparisonCharts]
+- +[HKSettingsAuthorizationFactory authorizationTypeDetailViewControllerWithTypeName:type:sourceAuthorizationController:healthStore:onDidSave:]
+- +[HKSleepComparisonDayAxis _shouldUseUpdatedQuery]
+- +[HKSleepComparisonDayAxis normalizesToSleepInterval]
+- +[HKSleepComparisonDayChartPoint _shouldNormalizeToSleepInterval]
+- +[HKSleepComparisonDayChartPoint _shouldUseUpdatedQuery]
+- +[HKSleepComparisonDaySeries _shouldUseUpdatedQuery]
+- +[HKSleepComparisonDaySeries normalizesSeriesData]
+- +[HKSleepDayAxis normalizesToSleepInterval]
+- +[HKSleepPeriodChartPoint _shouldAdjustTimezones]
+- +[HKSleepPeriodChartPoint _shouldClampToSleepDayBoundary]
+- +[HKSleepPeriodChartPoint _shouldUseUpdatedQuery]
+- +[HKSleepStageChartPoint _shouldClampToSleepDayBoundary]
+- +[HKSleepStageChartPoint _shouldUseUpdatedQuery]
+- +[HKSleepStageDayAxis normalizesToSleepInterval]
+- +[HKSleepStageDayChartPoint _shouldAdjustTimezones]
+- +[HKSleepStageDaySeries normalizesSeriesData]
+- +[HKSleepUtilities _shouldSetAxisBounds]
+- +[HKWidthDesignationProvider widthDesignationFromViewWidth:]
+- +[_HKSleepComparisonContext _useUpdatedSleepComparisonCharts]
+- -[HKCDADocumentDetailViewController supportedInterfaceOrientations]
+- -[HKCDADocumentReportViewController supportedInterfaceOrientations]
+- -[HKChartDataCacheController _removeCustomCachesForDisplayTypeIdentifier:]
+- -[HKChartDataCacheController addCustomChartCache:forDisplayType:]
+- -[HKChartDataCacheController removeCachesForDisplayTypeIdentifier:]
+- -[HKCodableSleepingSampleAggregate containsVEData]
+- -[HKCodableSleepingSampleAggregate hasContainsVEData]
+- -[HKCodableSleepingSampleAggregate setContainsVEData:]
+- -[HKCodableSleepingSampleAggregate setHasContainsVEData:]
+- -[HKCodableSleepingSampleBaselineComparison baselineContainsVEData]
+- -[HKCodableSleepingSampleBaselineComparison hasBaselineContainsVEData]
+- -[HKCodableSleepingSampleBaselineComparison setBaselineContainsVEData:]
+- -[HKCodableSleepingSampleBaselineComparison setHasBaselineContainsVEData:]
+- -[HKCodableSummaryDaytimeVitalsValue context]
+- -[HKCodableSummaryDaytimeVitalsValue hasContext]
+- -[HKCodableSummaryDaytimeVitalsValue setContext:]
+- -[HKCodableSummaryDaytimeVitalsValueContext copyTo:]
+- -[HKCodableSummaryDaytimeVitalsValueContext copyWithZone:]
+- -[HKCodableSummaryDaytimeVitalsValueContext description]
+- -[HKCodableSummaryDaytimeVitalsValueContext dictionaryRepresentation]
+- -[HKCodableSummaryDaytimeVitalsValueContext hasIsExerciseCessationSignalActive]
+- -[HKCodableSummaryDaytimeVitalsValueContext hash]
+- -[HKCodableSummaryDaytimeVitalsValueContext isEqual:]
+- -[HKCodableSummaryDaytimeVitalsValueContext isExerciseCessationSignalActive]
+- -[HKCodableSummaryDaytimeVitalsValueContext mergeFrom:]
+- -[HKCodableSummaryDaytimeVitalsValueContext readFrom:]
+- -[HKCodableSummaryDaytimeVitalsValueContext setHasIsExerciseCessationSignalActive:]
+- -[HKCodableSummaryDaytimeVitalsValueContext setIsExerciseCessationSignalActive:]
+- -[HKCodableSummaryDaytimeVitalsValueContext writeTo:]
+- -[HKEmergencyCardNameAndPictureTableItem navigationControllerSupportedInterfaceOrientations:]
+- -[HKExternalImageReference .cxx_destruct]
+- -[HKExternalImageReference bundle]
+- -[HKExternalImageReference initWithName:bundle:]
+- -[HKExternalImageReference name]
+- -[HKHealthChartFactory _resolvedTimeScopeForTypeIdentifier:displayDateInterval:]
+- -[HKHealthChartFactory interactiveChartForTypeIdentifier:preferredOverlay:chartOptions:displayDateInterval:restorationUserActivity:chartSummaryTrendModel:]
+- -[HKInteractiveChartOverlayPredicate initWithPredicate:name:]
+- -[HKInteractiveChartOverlaySleepViewController _isSleepSeries:]
+- -[HKInteractiveChartOverlaySleepViewController defaultAlignmentForTimeScope:]
+- -[HKInteractiveChartOverlayViewController unitPreferencesWillUpdate:]
+- -[HKInteractiveChartViewController _defaultAxisRangeIncludeToday:]
+- -[HKInteractiveChartViewController unitPreferencesWillUpdate:]
+- -[HKLargePlainTextViewController supportedInterfaceOrientations]
+- -[HKLollipopController _selectionHasMoved:]
+- -[HKManualEntryValidationController validateWorkoutDistance:]
+- -[HKManualEntryValidationController validateWorkoutEnergyBurned:]
+- -[HKMedicalIDViewController supportedInterfaceOrientations]
+- -[HKNavigationController navigationControllerSupportedInterfaceOrientations:]
+- -[HKOnboardingManager navigationControllerSupportedInterfaceOrientations:]
+- -[HKOrganDonationRegisterViewController supportedInterfaceOrientations]
+- -[HKOverlayRoomTrendContext categoryIdentifier]
+- -[HKPopulationNormsAbstractViewModel sampleQueryQueue]
+- -[HKPopulationNormsAbstractViewModel setUserHasDataPointAvailable:]
+- -[HKPopulationNormsAbstractViewModel userHasDataPointAvailable]
+- -[HKRouteView setToggleMapTypeButton:]
+- -[HKRouteView toggleMapTypeButton]
+- -[HKTableViewController supportedInterfaceOrientations]
+- -[HKTitledBuddyViewController supportedInterfaceOrientations]
+- -[HKViewController supportedInterfaceOrientations]
+- -[HKWorkoutRouteViewController supportedInterfaceOrientations]
+- -[HKWorkoutRouteViewController viewWillLayoutSubviews]
+- -[_HKCustomCacheDisplayTypeTuple initWithCustomCache:displayType:]
+- -[_HKInteractiveChartDistributionStyleKey initWithDistributionStyle:timeScope:predicateName:]
+- GCC_except_table105
+- GCC_except_table128
+- GCC_except_table13
+- GCC_except_table143
+- GCC_except_table148
+- GCC_except_table169
+- GCC_except_table178
+- GCC_except_table183
+- GCC_except_table190
+- GCC_except_table192
+- GCC_except_table201
+- GCC_except_table221
+- GCC_except_table227
+- GCC_except_table28
+- GCC_except_table34
+- GCC_except_table40
+- GCC_except_table46
+- GCC_except_table58
+- GCC_except_table62
+- GCC_except_table70
+- GCC_except_table76
+- GCC_except_table89
+- _HKCodableSummaryDaytimeVitalsValueContextReadFrom
+- _OBJC_CLASS_$_HKCodableSummaryDaytimeVitalsValueContext
+- _OBJC_CLASS_$_HKExternalImageProvider
+- _OBJC_CLASS_$_HKExternalImageReference
+- _OBJC_CLASS_$__HKTaskCompletionCounter
+- _OBJC_IVAR_$_HKCodableSleepingSampleAggregate._containsVEData
+- _OBJC_IVAR_$_HKCodableSleepingSampleBaselineComparison._baselineContainsVEData
+- _OBJC_IVAR_$_HKCodableSummaryDaytimeVitalsValue._context
+- _OBJC_IVAR_$_HKCodableSummaryDaytimeVitalsValueContext._has
+- _OBJC_IVAR_$_HKCodableSummaryDaytimeVitalsValueContext._isExerciseCessationSignalActive
+- _OBJC_IVAR_$_HKExternalImageReference._bundle
+- _OBJC_IVAR_$_HKExternalImageReference._name
+- _OBJC_IVAR_$_HKOverlayRoomTrendContext._categoryIdentifier
+- _OBJC_IVAR_$_HKPopulationNormsAbstractViewModel._sampleQueryQueue
+- _OBJC_IVAR_$_HKPopulationNormsAbstractViewModel._userHasDataPointAvailable
+- _OBJC_IVAR_$_HKRouteView._toggleMapTypeButton
+- _OBJC_METACLASS_$_HKCodableSummaryDaytimeVitalsValueContext
+- _OBJC_METACLASS_$_HKExternalImageProvider
+- _OBJC_METACLASS_$_HKExternalImageReference
+- _OBJC_METACLASS_$_HKHeightDesignationProvider
+- _OBJC_METACLASS_$_HKWidthDesignationProvider
+- __INSTANCE_METHODS__TtC8HealthUI33IndicatorClassificationCoordinate
+- __INSTANCE_METHODS__TtC8HealthUI37IndicatorClassificationOverlayContext
+- __INSTANCE_METHODS__TtC8HealthUI38IndicatorMostRecentLevelOverlayContext
+- __INSTANCE_METHODS__TtC8HealthUI41IndicatorClassificationChartDataFormatter
+- __IVARS__TtC8HealthUI33IndicatorClassificationCoordinate
+- __IVARS__TtC8HealthUI37IndicatorClassificationOverlayContext
+- __IVARS__TtC8HealthUI38IndicatorMostRecentLevelOverlayContext
+- __IVARS__TtC8HealthUI41IndicatorClassificationChartDataFormatter
+- __OBJC_$_CLASS_METHODS_HKExternalImageProvider
+- __OBJC_$_CLASS_METHODS_HKHeightDesignationProvider
+- __OBJC_$_CLASS_METHODS_HKInteractiveChartOverlaySleepViewController
+- __OBJC_$_CLASS_METHODS_HKSleepComparisonDayAxis
+- __OBJC_$_CLASS_METHODS_HKSleepDayAxis
+- __OBJC_$_CLASS_METHODS_HKSleepStageDayAxis
+- __OBJC_$_CLASS_METHODS_HKWidthDesignationProvider
+- __OBJC_$_CLASS_METHODS__HKSleepComparisonContext
+- __OBJC_$_INSTANCE_METHODS_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_$_INSTANCE_METHODS_HKExternalImageReference
+- __OBJC_$_INSTANCE_METHODS_HKPopulationNormsGraphView
+- __OBJC_$_INSTANCE_VARIABLES_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_$_INSTANCE_VARIABLES_HKExternalImageReference
+- __OBJC_$_PROP_LIST_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_$_PROP_LIST_HKExternalImageReference
+- __OBJC_$_PROP_LIST_HKPopulationNormsGraphView
+- __OBJC_$_PROTOCOL_CLASS_METHODS_HKSleepDayNormalizableSeries
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_HealthAssetBundleImageProviding
+- __OBJC_$_PROTOCOL_METHOD_TYPES_HKSleepDayNormalizableSeries
+- __OBJC_$_PROTOCOL_METHOD_TYPES_HealthAssetBundleImageProviding
+- __OBJC_$_PROTOCOL_REFS_HealthAssetBundleImageProviding
+- __OBJC_CLASS_PROTOCOLS_$_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_CLASS_RO_$_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_CLASS_RO_$_HKExternalImageProvider
+- __OBJC_CLASS_RO_$_HKExternalImageReference
+- __OBJC_CLASS_RO_$_HKHeightDesignationProvider
+- __OBJC_CLASS_RO_$_HKWidthDesignationProvider
+- __OBJC_LABEL_PROTOCOL_$_HKSleepDayNormalizableSeries
+- __OBJC_LABEL_PROTOCOL_$_HealthAssetBundleImageProviding
+- __OBJC_METACLASS_RO_$_HKCodableSummaryDaytimeVitalsValueContext
+- __OBJC_METACLASS_RO_$_HKExternalImageProvider
+- __OBJC_METACLASS_RO_$_HKExternalImageReference
+- __OBJC_METACLASS_RO_$_HKHeightDesignationProvider
+- __OBJC_METACLASS_RO_$_HKWidthDesignationProvider
+- __OBJC_PROTOCOL_$_HKSleepDayNormalizableSeries
+- __OBJC_PROTOCOL_$_HealthAssetBundleImageProviding
+- __OBJC_PROTOCOL_REFERENCE_$_HKSleepDayNormalizableSeries
+- __OBJC_PROTOCOL_REFERENCE_$_HealthAssetBundleImageProviding
+- __PROPERTIES__TtC8HealthUI33IndicatorClassificationCoordinate
+- __PROTOCOLS__TtC8HealthUI33IndicatorClassificationCoordinate
+- ___42+[HKExternalImageProvider _sharedProvider]_block_invoke
+- ___59-[HKPopulationNormsAbstractViewModel userLatestSampleValue]_block_invoke
+- ___63-[HKInteractiveChartOverlaySleepViewController _isSleepSeries:]_block_invoke
+- ___69-[HKInteractiveChartOverlayViewController unitPreferencesWillUpdate:]_block_invoke
+- ___69-[HKInteractiveChartOverlayViewController unitPreferencesWillUpdate:]_block_invoke_2
+- ___80-[HKPopulationNormsAbstractViewModel prepareUserCharacteristicCacheWithHandler:]_block_invoke_2
+- ___DaytimeMetrics_isAvailable
+- ___VitalsEnhancements_isAvailable
+- ___block_descriptor_137_e8_32s40s48s56s64s72s80r_e43_v32?0"NSString"8"NSValue"16"NSNumber"24ls32l8s40l8s48l8s56l8s64l8s72l8r80l8
+- ___block_descriptor_32_e22_B16?0"HKChartCache"8l
+- ___block_descriptor_32_e39_v32?0"NSString"8"HKChartCache"16^B24l
+- ___block_descriptor_32_e70_v32?0"_HKInteractiveChartDistributionStyleKey"8"HKChartCache"16^B24l
+- ___block_descriptor_40_e8_32s_e22_B16?0"HKChartCache"8ls32l8
+- ___block_descriptor_40_e8_32s_e8_B16?0#8ls32l8
+- ___block_descriptor_41_e8_32s_e18_"NSString"16?0q8ls32l8
+- ___block_descriptor_48_e8_32s40s_e30_v24?0"HKSample"8"NSError"16ls32l8s40l8
+- ___block_descriptor_56_e8_32s40s48w_e51_v32?0"HKChartCacheFetchOperation"816"NSError"24lw48l8s32l8s40l8
+- ___swift_closure_destructor.113Tm
+- ___swift_closure_destructor.14Tm
+- ___swift_closure_destructor.66Tm
+- ___swift_closure_destructor.73Tm
+- __sharedProvider.onceToken
+- __sharedProvider.provider
+- _associated conformance 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3Row33_9BE20E9F5759C0A877E43F07F0B85A10LLOSHAASQ
+- _associated conformance 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3Row33_9BE20E9F5759C0A877E43F07F0B85A10LLOs12CaseIterableAA8AllCasessAGP_Sl
+- _associated conformance 8HealthUI47HKSettingsAuthorizationTypeDetailViewControllerC3Row028_F3C021AC8A66450D0B9C3955705J3CEALLOSHAASQ
+- _associated conformance 8HealthUI47HKSettingsAuthorizationTypeDetailViewControllerC3Row028_F3C021AC8A66450D0B9C3955705J3CEALLOs12CaseIterableAA8AllCasessAGP_Sl
+- _associated conformance So18HKWidthDesignationVSL8HealthUISQ
+- _associated conformance So19HKHeightDesignationVSL8HealthUISQ
+- _flat unique 8HealthUI46IndicatorMostRecentLevelOverlayContextDelegate_px0F0AaBPRts_XP
+- _get_witness_table qd__7SwiftUI4ViewHD2_AaBPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQOyAA6VStackVyAA12TupleContentVyAA08ModifiedL0VyAMyAMyAMyAA6ZStackVyAKyAMyAA06_ShapeC0VyAA6CircleVAA5ColorVGAA12_FrameLayoutVG_AA012_ConditionalL0VyAMyAMyAMyAA5ImageVAA012_AspectRatioS0VGAXGAA24_ForegroundStyleModifierVyAUGGSgAMyAMyA1_A8_GAA022_EnvironmentKeyWritingZ0VyAA4FontVSgGGSgGQPGGAA0g10AttachmentZ0VGAXGAA08_PaddingS0VGA28_G_AMyAMyAMyAMyAMyAcAE4boldyQrSbFQOyAMyAA4TextVA13_yA33_4CaseOSgGG_Qo_A17_GA8_GA13_yAA13TextAlignmentOGGA28_GAXGQPGG_Qo_HO
+- _symbolic $s8HealthUI28IndicatorClassificationValueP
+- _symbolic $s8HealthUI46IndicatorMostRecentLevelOverlayContextDelegateP
+- _symbolic 5Level_____Qyd__ 8HealthUI46IndicatorMostRecentLevelOverlayContextDelegateP
+- _symbolic 5Level_____Qz 8HealthUI46IndicatorMostRecentLevelOverlayContextDelegateP
+- _symbolic 5Level______5Scale_____QZ 8HealthUI46IndicatorMostRecentLevelOverlayContextDelegateP 0A7Domains014ClassificationF0P
+- _symbolic 5Scale_____Qz 13HealthDomains19ClassificationLevelP
+- _symbolic SDy__________G 13HealthBalance26VitalsMetricEvaluationTypeO 0A2UI0B6SeriesC32drawDistributionStyleWithChanges33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate08selectedD0ySo07HKGraphhX14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphH22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAD0c27InteractiveChartsSelectabledF0OSgtF5PathsL_V
+- _symbolic SDy__________Gz_Xx 13HealthBalance26VitalsMetricEvaluationTypeO 0A2UI0B6SeriesC32drawDistributionStyleWithChanges33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate08selectedD0ySo07HKGraphhX14CoordinateListC_So6CGRectVSo29HKGraphZoomLevelConfigurationCSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphH22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAD0c27InteractiveChartsSelectabledF0OSgtF5PathsL_V
+- _symbolic Say_____G 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3Row33_9BE20E9F5759C0A877E43F07F0B85A10LLO
+- _symbolic Say_____G 8HealthUI47HKSettingsAuthorizationTypeDetailViewControllerC3Row028_F3C021AC8A66450D0B9C3955705J3CEALLO
+- _symbolic _____ 13HealthDomains20ClassificationStatusO
+- _symbolic _____ 8HealthUI13BalanceSeriesC32drawDistributionStyleWithChanges33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate14selectedMetricySo07HKGraphdT14CoordinateListC_So6CGRectVSo011HKGraphZoomyZ0CSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphD22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAA43VitalsInteractiveChartsSelectableMetricTypeOSgtF5PathsL_V
+- _symbolic _____ 8HealthUI26OverlayClassificationLevelV
+- _symbolic _____ 8HealthUI33IndicatorClassificationCoordinateC
+- _symbolic _____ 8HealthUI37IndicatorClassificationOverlayContextC
+- _symbolic _____ 8HealthUI38IndicatorMostRecentLevelOverlayContextC
+- _symbolic _____ 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3Row33_9BE20E9F5759C0A877E43F07F0B85A10LLO
+- _symbolic _____ 8HealthUI41IndicatorClassificationChartDataFormatterC
+- _symbolic _____ 8HealthUI47HKSettingsAuthorizationTypeDetailViewControllerC3Row028_F3C021AC8A66450D0B9C3955705J3CEALLO
+- _symbolic _____Sg 8HealthUI25BalanceDayStateCoordinateC0dE5PointV
+- _symbolic _____Sg 8HealthUI40HKAuthorizationTimeBoundedViewControllerC3Row33_9BE20E9F5759C0A877E43F07F0B85A10LLO
+- _symbolic _____xXjSgXw l8HealthUI46IndicatorMostRecentLevelOverlayContextDelegate_px0F0Rts_XPXG
+- _symbolic _____y5Scale_____QzG 12HealthCharts24ClassificationChartScaleO 0A7Domains0C5LevelP
+- _symbolic _____y_____y_____y_____yACyACyACy_____yAByACy_____y__________G_____G______yACyACyACy__________GAIG_____yAGGGSgACyACyAlQG_____y_____SgGGSgGQPGG_____GAIG_____GA5_G_ACyACyACyACyACy_____yACy_____AUy_____SgGG_Qo_AXGAQGAUy_____GGA5_GAIGQPGG_Qo_ 7SwiftUI4ViewPAAE20accessibilityElement8childrenQrAA26AccessibilityChildBehaviorV_tFQO AA6VStackV AA12TupleContentV AA08ModifiedL0V AA6ZStackV AA06_ShapeC0V AA6CircleV AA5ColorV AA12_FrameLayoutV AA012_ConditionalL0V AA5ImageV AA012_AspectRatioS0V AA24_ForegroundStyleModifierV AA022_EnvironmentKeyWritingZ0V AA4FontV AA0g10AttachmentZ0V AA08_PaddingS0V AcAE4boldyQrSbFQO AA4TextV A14_4CaseO AA13TextAlignmentO
+- _symbolic _____yxG 12HealthCharts24ClassificationChartScaleO
+- _type_layout_string 8HealthUI13BalanceSeriesC32drawDistributionStyleWithChanges33_E62A3A859E1953CD5B02CC62EDA065DELL20withBlockCoordinates8axisRect22zoomLevelConfiguration14pointTransform13renderContext22secondaryRenderContext23seriesRenderingDelegate14selectedMetricySo07HKGraphdT14CoordinateListC_So6CGRectVSo011HKGraphZoomyZ0CSo17CGAffineTransformVSo12CGContextRefaSo07HKGraphD22SecondaryRenderContextCSo25HKSeriesRenderingDelegate_pAA43VitalsInteractiveChartsSelectableMetricTypeOSgtF5PathsL_V
+- _type_layout_string 8HealthUI30StandardDateDataEntryValidatorV
+- _type_layout_string So27HKLevelOverlaySeriesOptionsV
+CStrings:
++ " level "
++ "%@/%@/%@/%@"
++ "%@|%@"
++ "%d.%d.%d"
++ "%s failed to check for manually entered records: %@"
++ "%s will open deep link to view all health records"
++ "/System/Library/CoreServices/SystemVersion.plist"
++ "@\"HKChartCache\"8@?0"
++ "@\"NSNumber\"16@?0@\"<HKChartPoint>\"8"
++ "ACCOUNTS_LIST_%@_MANUALLY_ENTERED_ONLY_INTRO"
++ "ACCOUNTS_LIST_ALL_HEALTH_RECORDS_TEXT"
++ "ADD_TO_PINNED"
++ "ANGLE_QUANTITY_TYPE_DISPLAY_FORMAT %@ %@"
++ "ANGLE_QUANTITY_VALUE_FORMAT_STRING"
++ "ANKLE_DORSIFLEXION"
++ "According to the International Federation of Gynecology and Obstetrics (FIGO)."
++ "AnalyticsFieldContext"
++ "Averaged reading in a video overlay, such as Avg: 121/79 mmHg. The argument is the formatted reading."
++ "B24@?0@\"HKWorkoutActivity\"8@\"NSDictionary\"16"
++ "BILATERAL_LEFT_SIDE"
++ "BILATERAL_RIGHT_SIDE"
++ "BilateralQuantityDataProvider:querySamples"
++ "CARDIO_FITNESS_NORMS_CAPTION_BELOW"
++ "CARDIO_FITNESS_NORMS_CAPTION_COHORT_AGE"
++ "CARDIO_FITNESS_NORMS_CAPTION_COHORT_AGE_FEMALE"
++ "CARDIO_FITNESS_NORMS_CAPTION_COHORT_AGE_MALE"
++ "CFDataCreateWithBytesNoCopy"
++ "CFDictionaryGetValue"
++ "CFGetTypeID"
++ "CFPropertyListCreateFromXMLData"
++ "CFPropertyListCreateWithData"
++ "CFRelease"
++ "CFStringCreateWithCStringNoCopy"
++ "CFStringGetCString"
++ "CFStringGetTypeID"
++ "CHL"
++ "CLASSIFICATION_RANGES_SECTION_TITLE"
++ "COMPENSATIONS_TITLE"
++ "Cannot convert a chart point from %{public}@ to the chart's unit %{public}@, dropping the value"
++ "ChartCache: critical memory pressure; purged %lu caches"
++ "ChartCache: unit preferences changed for %{public}@; purged %lu of %lu caches"
++ "ChartCache: unit preferences changed without naming any types; purged all %lu caches"
++ "ClassificationOverlayView"
++ "DEGREES_ANGLE"
++ "ELBOW_FLEXION"
++ "EQUIPMENT_BARBELL"
++ "EQUIPMENT_BAR_EZ_CURL"
++ "EQUIPMENT_BAR_PULL_UP"
++ "EQUIPMENT_BODYWEIGHT"
++ "EQUIPMENT_CABLE_PULLEY"
++ "EQUIPMENT_CHAIR_CAPTAINS"
++ "EQUIPMENT_CHAIR_ROMAN"
++ "EQUIPMENT_DUMBBELLS"
++ "EQUIPMENT_KETTLEBELL"
++ "EQUIPMENT_LANDMINE"
++ "EQUIPMENT_PAD_HIP"
++ "EQUIPMENT_RACK_SQUAT"
++ "EQUIPMENT_RESISTANCE_BAND"
++ "EQUIPMENT_SELECTORIZED_MACHINE"
++ "EQUIPMENT_SUSPENSION_TRAINER"
++ "ETHNICITY"
++ "EXERCISE_NAME_TITLE_SUBTITLE_FORMAT"
++ "EXERCISE_TYPE_ARM_CIRCLE"
++ "EXERCISE_TYPE_ARM_CIRCLE_HAMSTRING_STRETCH"
++ "EXERCISE_TYPE_ARM_CIRCLE_HAMSTRING_STRETCH_SUBTITLE"
++ "EXERCISE_TYPE_ARM_SWING_ROTATIONAL"
++ "EXERCISE_TYPE_BACK_EXTENSION"
++ "EXERCISE_TYPE_BACK_EXTENSION_ARM_PULL"
++ "EXERCISE_TYPE_BACK_EXTENSION_NARROW_ARM"
++ "EXERCISE_TYPE_BACK_EXTENSION_NARROW_ARM_SUBTITLE"
++ "EXERCISE_TYPE_BACK_EXTENSION_SIDE_ARM"
++ "EXERCISE_TYPE_BACK_EXTENSION_SIDE_ARM_SUBTITLE"
++ "EXERCISE_TYPE_BACK_EXTENSION_WIDE_ARM"
++ "EXERCISE_TYPE_BACK_EXTENSION_WIDE_ARM_SUBTITLE"
++ "EXERCISE_TYPE_BEAST"
++ "EXERCISE_TYPE_BEAST_KICKBACK_ALTERNATING"
++ "EXERCISE_TYPE_BEAST_KICKBACK_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BEAST_REACH_ALTERNATING"
++ "EXERCISE_TYPE_BEAST_REACH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BEAST_ROW_NARROW_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_BEAST_ROW_NARROW_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BEAST_SHOULDER_TAP_ALTERNATING"
++ "EXERCISE_TYPE_BEAST_SHOULDER_TAP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BICYCLE_CRUNCH_ALTERNATING"
++ "EXERCISE_TYPE_BICYCLE_CRUNCH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BIRD_DOG_ALTERNATING"
++ "EXERCISE_TYPE_BIRD_DOG_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_BRIDGE"
++ "EXERCISE_TYPE_BRIDGE_SINGLE_SIDE"
++ "EXERCISE_TYPE_BRIDGE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CAT_COW_STANDING"
++ "EXERCISE_TYPE_CHEST_STRETCH_BACK_STRETCH"
++ "EXERCISE_TYPE_CHEST_STRETCH_HUG"
++ "EXERCISE_TYPE_CHOP_ROTATIONAL_SINGLE_SIDE"
++ "EXERCISE_TYPE_CHOP_ROTATIONAL_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CHOP_SPLIT_STANCE_SINGLE_SIDE"
++ "EXERCISE_TYPE_CHOP_SPLIT_STANCE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CLEAN"
++ "EXERCISE_TYPE_CLEAN_HANG_POWER"
++ "EXERCISE_TYPE_CLEAN_HANG_POWER_SINGLE_SIDE"
++ "EXERCISE_TYPE_CLEAN_HANG_POWER_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CLEAN_POWER"
++ "EXERCISE_TYPE_CLEAN_POWER_SINGLE_SIDE"
++ "EXERCISE_TYPE_CLEAN_POWER_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CLEAN_SINGLE_SIDE"
++ "EXERCISE_TYPE_CLEAN_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CROSS_COUNTRY_SKIER"
++ "EXERCISE_TYPE_CRUNCH"
++ "EXERCISE_TYPE_CRUNCH_KNEELING"
++ "EXERCISE_TYPE_CRUNCH_REVERSE"
++ "EXERCISE_TYPE_CURL_BICEPS"
++ "EXERCISE_TYPE_CURL_BICEPS_ALTERNATING"
++ "EXERCISE_TYPE_CURL_BICEPS_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_CURL_BICEPS_CROSS_BODY_ALTERNATING"
++ "EXERCISE_TYPE_CURL_BICEPS_CROSS_BODY_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_CURL_BICEPS_ROTATING"
++ "EXERCISE_TYPE_CURL_BICEPS_ROTATING_ALTERNATING"
++ "EXERCISE_TYPE_CURL_BICEPS_ROTATING_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_CURL_CONCENTRATION_SEATED_SINGLE_SIDE"
++ "EXERCISE_TYPE_CURL_CONCENTRATION_SEATED_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_CURL_HAMMER"
++ "EXERCISE_TYPE_CURL_HAMMER_ALTERNATING"
++ "EXERCISE_TYPE_CURL_HAMMER_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_CURL_HIGH"
++ "EXERCISE_TYPE_DEADLIFT"
++ "EXERCISE_TYPE_DEADLIFT_SUMO"
++ "EXERCISE_TYPE_DEAD_BUG_ALTERNATING"
++ "EXERCISE_TYPE_DEAD_BUG_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_DEAD_BUG_HOLD"
++ "EXERCISE_TYPE_FLY_CHEST"
++ "EXERCISE_TYPE_FLY_CHEST_ALTERNATING"
++ "EXERCISE_TYPE_FLY_CHEST_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_FLY_CHEST_DECLINE"
++ "EXERCISE_TYPE_FLY_CHEST_DECLINE_ALTERNATING"
++ "EXERCISE_TYPE_FLY_CHEST_DECLINE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_FLY_CHEST_INCLINE"
++ "EXERCISE_TYPE_FLY_CHEST_INCLINE_ALTERNATING"
++ "EXERCISE_TYPE_FLY_CHEST_INCLINE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_FLY_REVERSE"
++ "EXERCISE_TYPE_FLY_REVERSE_ALTERNATING"
++ "EXERCISE_TYPE_FLY_REVERSE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_FLY_REVERSE_SINGLE_SIDE"
++ "EXERCISE_TYPE_FLY_REVERSE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HALO_ALTERNATING"
++ "EXERCISE_TYPE_HALO_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_HEAD_CIRCLE_ALTERNATING"
++ "EXERCISE_TYPE_HEAD_CIRCLE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_HIGH_KNEE_ARM_DRIVE"
++ "EXERCISE_TYPE_HIGH_KNEE_ARM_DRIVE_SUBTITLE"
++ "EXERCISE_TYPE_HIP_ABDUCTION"
++ "EXERCISE_TYPE_HIP_ABDUCTION_SINGLE_SIDE"
++ "EXERCISE_TYPE_HIP_ABDUCTION_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HIP_ADDUCTION"
++ "EXERCISE_TYPE_HIP_ADDUCTION_SINGLE_SIDE"
++ "EXERCISE_TYPE_HIP_ADDUCTION_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HIP_HINGE"
++ "EXERCISE_TYPE_HIP_HINGE_ARM_SWING"
++ "EXERCISE_TYPE_HIP_HINGE_FLY_SERIES"
++ "EXERCISE_TYPE_HIP_HINGE_REVERSE_FLY"
++ "EXERCISE_TYPE_HIP_HINGE_ROW_NARROW_GRIP"
++ "EXERCISE_TYPE_HIP_HINGE_ROW_NARROW_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_HIP_HINGE_ROW_NARROW_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HIP_HINGE_ROW_NARROW_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_HIP_HINGE_SINGLE_SIDE"
++ "EXERCISE_TYPE_HIP_HINGE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HIP_HINGE_SQUAT_REACH"
++ "EXERCISE_TYPE_HIP_HINGE_SUMO"
++ "EXERCISE_TYPE_HIP_OPENER_ALTERNATING"
++ "EXERCISE_TYPE_HIP_OPENER_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_HIP_THRUST"
++ "EXERCISE_TYPE_HIP_THRUST_SINGLE_SIDE"
++ "EXERCISE_TYPE_HIP_THRUST_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_HOLLOW_HOLD"
++ "EXERCISE_TYPE_HOP_HIGH_KNEE"
++ "EXERCISE_TYPE_JACKKNIFE"
++ "EXERCISE_TYPE_JACKKNIFE_BENT_KNEE"
++ "EXERCISE_TYPE_JACKKNIFE_BENT_KNEE_SUBTITLE"
++ "EXERCISE_TYPE_JACKKNIFE_SUBTITLE"
++ "EXERCISE_TYPE_JUMPING_JACK"
++ "EXERCISE_TYPE_JUMP_ROPE"
++ "EXERCISE_TYPE_KICKBACK_GLUTE"
++ "EXERCISE_TYPE_KNEE_HUG_ALTERNATING"
++ "EXERCISE_TYPE_KNEE_HUG_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LAT_PULLDOWN"
++ "EXERCISE_TYPE_LAT_PULLDOWN_SINGLE_SIDE"
++ "EXERCISE_TYPE_LAT_PULLDOWN_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LAT_PULLDOWN_WIDE_GRIP"
++ "EXERCISE_TYPE_LAT_PULLDOWN_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_LEG_CURL"
++ "EXERCISE_TYPE_LEG_CURL_SINGLE_SIDE"
++ "EXERCISE_TYPE_LEG_CURL_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LEG_EXTENSION"
++ "EXERCISE_TYPE_LEG_EXTENSION_SINGLE_SIDE"
++ "EXERCISE_TYPE_LEG_EXTENSION_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LEG_LIFT"
++ "EXERCISE_TYPE_LEG_PRESS"
++ "EXERCISE_TYPE_LIFT_ROTATIONAL_SINGLE_SIDE"
++ "EXERCISE_TYPE_LIFT_ROTATIONAL_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LIFT_SPLIT_STANCE_SINGLE_SIDE"
++ "EXERCISE_TYPE_LIFT_SPLIT_STANCE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_CURTSY_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_CURTSY_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_FORWARD_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_FORWARD_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_REVERSE_CHEST_STRETCH_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_REVERSE_CHEST_STRETCH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ROTATIONAL_SINGLE_SIDE"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ROTATIONAL_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ROTATION_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_REVERSE_ROTATION_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_SIDE_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_SIDE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_SIDE_CHEST_STRETCH_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_SIDE_CHEST_STRETCH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_LUNGE_TRANSVERSE_ALTERNATING"
++ "EXERCISE_TYPE_LUNGE_TRANSVERSE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_MOUNTAIN_CLIMBER"
++ "EXERCISE_TYPE_MOUNTAIN_CLIMBER_CROSS_BODY"
++ "EXERCISE_TYPE_MOUNTAIN_CLIMBER_WIDE"
++ "EXERCISE_TYPE_PLANK"
++ "EXERCISE_TYPE_PLANK_BEAST_SQUAT"
++ "EXERCISE_TYPE_PLANK_DOWN_DOG"
++ "EXERCISE_TYPE_PLANK_FOREARM"
++ "EXERCISE_TYPE_PLANK_FOREARM_BODY_SAW"
++ "EXERCISE_TYPE_PLANK_FOREARM_HIP_DIP_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_FOREARM_HIP_DIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_FOREARM_KNEE"
++ "EXERCISE_TYPE_PLANK_FOREARM_PLANK_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_FOREARM_PLANK_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_FOREARM_REACH_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_FOREARM_REACH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_FOREARM_ROTATIONAL_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_FOREARM_ROTATIONAL_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_FOREARM_SIDE"
++ "EXERCISE_TYPE_PLANK_FOREARM_SIDE_HIP_DIP"
++ "EXERCISE_TYPE_PLANK_FOREARM_SIDE_KNEE"
++ "EXERCISE_TYPE_PLANK_FOREARM_SIDE_ROTATIONAL_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_FOREARM_SIDE_ROTATIONAL_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_PIKE"
++ "EXERCISE_TYPE_PLANK_PULL_THROUGH_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_PULL_THROUGH_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_REVERSE"
++ "EXERCISE_TYPE_PLANK_ROW_NARROW_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_ROW_NARROW_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_SHOULDER_TAP_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_SHOULDER_TAP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PLANK_SIDE"
++ "EXERCISE_TYPE_PLANK_SIDE_KNEE"
++ "EXERCISE_TYPE_PLANK_TUCK"
++ "EXERCISE_TYPE_PLANK_WALK_OUT_SIDE_PLANK_ALTERNATING"
++ "EXERCISE_TYPE_PLANK_WALK_OUT_SIDE_PLANK_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_CHEST"
++ "EXERCISE_TYPE_PRESS_CHEST_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_CHEST_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_CHEST_DECLINE"
++ "EXERCISE_TYPE_PRESS_CHEST_DECLINE_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_CHEST_DECLINE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_CHEST_INCLINE"
++ "EXERCISE_TYPE_PRESS_CHEST_INCLINE_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_CHEST_INCLINE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_CHEST_SEATED"
++ "EXERCISE_TYPE_PRESS_CHEST_STANDING"
++ "EXERCISE_TYPE_PRESS_CHEST_STANDING_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_CHEST_STANDING_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_CORE"
++ "EXERCISE_TYPE_PRESS_CORE_SPLIT_STANCE"
++ "EXERCISE_TYPE_PRESS_PUSH"
++ "EXERCISE_TYPE_PRESS_PUSH_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_PUSH_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ROTATE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ROTATE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ROTATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ROTATING_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_ROTATING_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_ROTATE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_ROTATE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SEATED_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PRESS_SHOULDER_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_PULL_FACE"
++ "EXERCISE_TYPE_PULL_HIGH"
++ "EXERCISE_TYPE_PULL_HIGH_SINGLE_SIDE"
++ "EXERCISE_TYPE_PULL_HIGH_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_PULL_OVER"
++ "EXERCISE_TYPE_PULL_POWER"
++ "EXERCISE_TYPE_PULL_THROUGH"
++ "EXERCISE_TYPE_PULL_UP"
++ "EXERCISE_TYPE_PULL_UP_CHIN"
++ "EXERCISE_TYPE_PULL_UP_WIDE_GRIP"
++ "EXERCISE_TYPE_PULL_UP_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_PUNCH_ROTATIONAL_ALTERNATING"
++ "EXERCISE_TYPE_PUNCH_ROTATIONAL_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PUSHUP"
++ "EXERCISE_TYPE_PUSHUP_KNEE"
++ "EXERCISE_TYPE_PUSHUP_KNEE_TRICEPS"
++ "EXERCISE_TYPE_PUSHUP_KNEE_WIDE"
++ "EXERCISE_TYPE_PUSHUP_KNEE_WIDE_SUBTITLE"
++ "EXERCISE_TYPE_PUSHUP_ROW_ALTERNATING"
++ "EXERCISE_TYPE_PUSHUP_ROW_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PUSHUP_STAGGERED_ALTERNATING"
++ "EXERCISE_TYPE_PUSHUP_STAGGERED_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_PUSHUP_TRICEPS"
++ "EXERCISE_TYPE_PUSHUP_WIDE"
++ "EXERCISE_TYPE_PUSHUP_WIDE_SUBTITLE"
++ "EXERCISE_TYPE_RAISE_CALF"
++ "EXERCISE_TYPE_RAISE_FRONT"
++ "EXERCISE_TYPE_RAISE_FRONT_ALTERNATING"
++ "EXERCISE_TYPE_RAISE_FRONT_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_RAISE_FRONT_SINGLE_SIDE"
++ "EXERCISE_TYPE_RAISE_FRONT_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_RAISE_LEG_HANGING"
++ "EXERCISE_TYPE_RAISE_SIDE"
++ "EXERCISE_TYPE_RAISE_SIDE_ALTERNATING"
++ "EXERCISE_TYPE_RAISE_SIDE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_RAISE_SIDE_SEATED"
++ "EXERCISE_TYPE_RAISE_SIDE_SINGLE_SIDE"
++ "EXERCISE_TYPE_RAISE_SIDE_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROTATION_EXTERNAL_SIDE_LYING"
++ "EXERCISE_TYPE_ROTATION_EXTERNAL_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROTATION_EXTERNAL_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_NARROW_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP_ALTERNATING"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_BENT_OVER_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_HIGH_WIDE_GRIP"
++ "EXERCISE_TYPE_ROW_HIGH_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_LOW_NARROW_GRIP"
++ "EXERCISE_TYPE_ROW_LOW_NARROW_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROW_LOW_NARROW_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_LOW_NARROW_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_SEATED_NARROW_GRIP"
++ "EXERCISE_TYPE_ROW_SEATED_NARROW_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROW_SEATED_NARROW_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_SEATED_NARROW_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_SEATED_WIDE_GRIP"
++ "EXERCISE_TYPE_ROW_SEATED_WIDE_GRIP_SINGLE_SIDE"
++ "EXERCISE_TYPE_ROW_SEATED_WIDE_GRIP_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_ROW_SEATED_WIDE_GRIP_SUBTITLE"
++ "EXERCISE_TYPE_ROW_UPRIGHT"
++ "EXERCISE_TYPE_SCISSOR_KICK_ALTERNATING"
++ "EXERCISE_TYPE_SCISSOR_KICK_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SHRUG_SHOULDER_ROLL"
++ "EXERCISE_TYPE_SIDE_BEND_ALTERNATING"
++ "EXERCISE_TYPE_SIDE_BEND_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SIDE_SHUFFLE"
++ "EXERCISE_TYPE_SIT_UP"
++ "EXERCISE_TYPE_SIT_UP_ROTATIONAL_ALTERNATING"
++ "EXERCISE_TYPE_SIT_UP_ROTATIONAL_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SIT_UP_TWIST_V"
++ "EXERCISE_TYPE_SKATER"
++ "EXERCISE_TYPE_SNATCH_HANG_POWER"
++ "EXERCISE_TYPE_SNATCH_HANG_POWER_SINGLE_SIDE"
++ "EXERCISE_TYPE_SNATCH_HANG_POWER_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_SQUAT"
++ "EXERCISE_TYPE_SQUAT_ARM_CIRCLE"
++ "EXERCISE_TYPE_SQUAT_BACK"
++ "EXERCISE_TYPE_SQUAT_FRONT"
++ "EXERCISE_TYPE_SQUAT_GOBLET"
++ "EXERCISE_TYPE_SQUAT_HINGE"
++ "EXERCISE_TYPE_SQUAT_JUMP"
++ "EXERCISE_TYPE_SQUAT_SHOULDER_PRESS"
++ "EXERCISE_TYPE_SQUAT_SHOULDER_PRESS_SINGLE_SIDE"
++ "EXERCISE_TYPE_SQUAT_SHOULDER_PRESS_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_SQUAT_SIDE_ALTERNATING"
++ "EXERCISE_TYPE_SQUAT_SIDE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SQUAT_SPLIT"
++ "EXERCISE_TYPE_SQUAT_SPLIT_REAR_FOOT_ELEVATED"
++ "EXERCISE_TYPE_SQUAT_SPLIT_SHOULDER_PRESS"
++ "EXERCISE_TYPE_SQUAT_SPLIT_SHOULDER_PRESS_SINGLE_ARM"
++ "EXERCISE_TYPE_SQUAT_SPLIT_SHOULDER_PRESS_SINGLE_ARM_SUBTITLE"
++ "EXERCISE_TYPE_SQUAT_SUMO"
++ "EXERCISE_TYPE_SQUAT_SUMO_GOBLET"
++ "EXERCISE_TYPE_SQUAT_TRANSVERSE_ALTERNATING"
++ "EXERCISE_TYPE_SQUAT_TRANSVERSE_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_STEP_UP"
++ "EXERCISE_TYPE_STRETCH_QUAD"
++ "EXERCISE_TYPE_STRETCH_QUAD_SUBTITLE"
++ "EXERCISE_TYPE_STRETCH_TOTAL_BODY_KNEELING_ALTERNATING"
++ "EXERCISE_TYPE_STRETCH_TOTAL_BODY_KNEELING_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SWIMMER_ALTERNATING"
++ "EXERCISE_TYPE_SWIMMER_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_SWING"
++ "EXERCISE_TYPE_SWING_ALTERNATING"
++ "EXERCISE_TYPE_SWING_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_TABLE_TOP_REVERSE"
++ "EXERCISE_TYPE_TORSO_ROTATION_ALTERNATING"
++ "EXERCISE_TYPE_TORSO_ROTATION_ALTERNATING_SUBTITLE"
++ "EXERCISE_TYPE_TRICEPS_DIP"
++ "EXERCISE_TYPE_TRICEPS_EXTENSION"
++ "EXERCISE_TYPE_TRICEPS_EXTENSION_LYING_DOWN"
++ "EXERCISE_TYPE_TRICEPS_EXTENSION_OVERHEAD"
++ "EXERCISE_TYPE_TRICEPS_KICKBACK"
++ "EXERCISE_TYPE_TUCK_CRUNCH"
++ "EXERCISE_TYPE_WEIGHTED_CARRY"
++ "EXERCISE_TYPE_WEIGHTED_CARRY_SINGLE_SIDE"
++ "EXERCISE_TYPE_WEIGHTED_CARRY_SINGLE_SIDE_SUBTITLE"
++ "EXERCISE_TYPE_WINDMILL_SINGLE_SIDE"
++ "EXERCISE_TYPE_WINDMILL_SINGLE_SIDE_SUBTITLE"
++ "Error getting reference sex: %@"
++ "FIVE_TIMES_SIT_TO_STAND_TIME"
++ "Functional Range"
++ "HIP_CIRCUMFERENCE"
++ "HIP_FLEXION_KNEE_EXTENSION"
++ "HIP_FLEXION_KNEE_FLEXION"
++ "HKActivitySummaryDataProvider:_hourlyActivityDataForStartDate"
++ "HKActivitySummaryDataProvider:_queriesForTimeScope"
++ "HKActivitySummaryDataProvider:_setupActivitySummaryChangeObserver"
++ "HKAudioExposureDevicesDataSource:createQuery"
++ "HKAudiogramChartViewController:queryForAudiograms"
++ "HKBilateralQuantityTypeIdentifierAnkleDorsiflexion"
++ "HKBilateralQuantityTypeIdentifierElbowFlexion"
++ "HKBilateralQuantityTypeIdentifierHipFlexionKneeExtension"
++ "HKBilateralQuantityTypeIdentifierHipFlexionKneeFlexion"
++ "HKBilateralQuantityTypeIdentifierKneeFlexion"
++ "HKBilateralQuantityTypeIdentifierShoulderFlexion"
++ "HKBilateralQuantityTypeIdentifierSingleLegStanceTime"
++ "HKChartDataCacheController.m"
++ "HKChartDataCacheController: a keyed cache lookup needs a key"
++ "HKCountCurrentValueDataProvider:_countAllSamples:%@"
++ "HKCountCurrentValueDataProvider:_countFromDate:%@"
++ "HKCumulativeSumCurrentValueDataProvider:_sumFromDate:%@"
++ "HKDataMetadataOxygenSaturationSection:queryForData"
++ "HKDataMetadataSampleExtensions:fetchDetailedReportWithHealthStore"
++ "HKDataMetadataStrengthExercisesSectionCell"
++ "HKDataMetadataStrengthSummarySectionCell"
++ "HKDataMetadataSubsampleSection:_exertionFixedValuesDisplayTypeController"
++ "HKDataMetadataSubsampleSection:average:%@"
++ "HKDataMetadataSubsampleSection:countStandHour:%@"
++ "HKDataMetadataSubsampleSection:maximum:%@"
++ "HKDataMetadataSubsampleSection:range:%@"
++ "HKDataMetadataSubsampleSection:singleValue:%@"
++ "HKDataMetadataSubsampleSection:sum:%@"
++ "HKDataTypeOverheadSquat"
++ "HKDisplayCategoryIdentifierMetabolism"
++ "HKDisplayType+DataSources:_singleValueUserInfoBlockWithUnitController"
++ "HKDisplayTypeIdentifierAnkleDorsiflexion"
++ "HKDisplayTypeIdentifierElbowFlexion"
++ "HKDisplayTypeIdentifierEthnicity"
++ "HKDisplayTypeIdentifierFiveTimesSitToStandTime"
++ "HKDisplayTypeIdentifierHipCircumference"
++ "HKDisplayTypeIdentifierHipFlexionKneeExtension"
++ "HKDisplayTypeIdentifierHipFlexionKneeFlexion"
++ "HKDisplayTypeIdentifierKneeBasedPushUpCount"
++ "HKDisplayTypeIdentifierKneeFlexion"
++ "HKDisplayTypeIdentifierMedicalHistoryAllergyRecord"
++ "HKDisplayTypeIdentifierMedicalHistoryHealthConcernRecord"
++ "HKDisplayTypeIdentifierMedicalHistoryImmunizationRecord"
++ "HKDisplayTypeIdentifierMedicalHistoryLabResultRecord"
++ "HKDisplayTypeIdentifierMedicalHistoryProcedureRecord"
++ "HKDisplayTypeIdentifierMedicalHistoryQuantitativeLabResultRecord"
++ "HKDisplayTypeIdentifierOverheadSquat"
++ "HKDisplayTypeIdentifierPlankTime"
++ "HKDisplayTypeIdentifierReferenceSex"
++ "HKDisplayTypeIdentifierShoulderFlexion"
++ "HKDisplayTypeIdentifierSingleLegStanceTime"
++ "HKDisplayTypeIdentifierStandardPushUpCount"
++ "HKDisplayTypeIdentifierSurveyResponse"
++ "HKDocumentPickerViewController:tableView"
++ "HKHealthStore+HKUIAdditions:_queryForMostRecentAudioExposureQuantityOfType"
++ "HKHeartbeatSequenceListMetadataSection:_startAssociatedSequenceQueryForEvent"
++ "HKHistogramChartDataSource:_query:%@"
++ "HKInteractiveChartsMonthViewController:calendarScrollViewController"
++ "HKLocationFetcher:_requeryRoutesForWorkout"
++ "HKLocationFetcher:_workoutRoutesQueryForWorkout"
++ "HKLocationFetcher:fetchLocationsFromWorkout"
++ "HKMostRecentTimePeriodCurrentValueDataProvider:_totalDurationFromDate"
++ "HKOverlayRoomCardioFitnessViewController:_updateContextItemWithSampleCountForDateInterval"
++ "HKQuantitySeriesDataProvider:queryForSubsamples"
++ "HKQuantityTypeIdentifierFiveTimesSitToStandTime"
++ "HKQuantityTypeIdentifierHipCircumference"
++ "HKQuantityTypeIdentifierKneeBasedPushUpCount"
++ "HKQuantityTypeIdentifierPlankTime"
++ "HKQuantityTypeIdentifierStandardPushUpCount"
++ "HKRestExerciseDetailCell"
++ "HKSampleTypeUpdateController:anchored:%@"
++ "HKSampleTypeUpdateController:observer:%@"
++ "HKSelectedRangeDataTypeBilateralLeft"
++ "HKSelectedRangeDataTypeBilateralRight"
++ "HKSelectedRangeStatisticsTypeCompensations"
++ "HKSettingsAuthorizationTypeDetailViewController:queryAllDayDates"
++ "HKSettingsAuthorizationTypeDetailViewController:queryEarliestSampleDate"
++ "HKSingleAudiogramChartViewController:queryForAudiogram"
++ "HKStrengthActionRestSectionCell"
++ "HKStrengthLabelValueSectionCell"
++ "HKStrengthSetActionsCell"
++ "HKStrengthSetSectionCell"
++ "HKStrengthTargetedSectionCell"
++ "HKWorkoutRouteTableViewController:loadRoute"
++ "HKWorkoutRouteViewController:_internalDebuggingOnly_fetchUnsmoothedRoutesFromDatabase"
++ "HealthReport.Impression.DebugOverlay"
++ "HealthUI-Localizable-Assessments"
++ "HealthUI-Localizable-BloodPressureJournal-CHL"
++ "HealthUI-Localizable-Categories"
++ "HealthUI-Localizable-Classifications"
++ "HealthUI-Localizable-StrengthTraining"
++ "HealthUI.BilateralQuantityChartDataFormatter"
++ "HealthUI.BilateralQuantityCoordinate"
++ "HealthUI.BilateralQuantityLineSeries"
++ "HealthUI.CategoryLevelChartDataFormatter"
++ "HealthUI.CategoryLevelChartSeries"
++ "HealthUI.HKCardioFitnessPopulationNormsSwiftChartView"
++ "HealthUI.HKDataMetadataStrengthExercisesSection"
++ "HealthUI.HKDataMetadataStrengthSummarySection"
++ "HealthUI.HKOverlayRoomArrangementHelper"
++ "HealthUI.HKRestExerciseDetailController"
++ "HealthUI.HKStrengthActionRestSection"
++ "HealthUI.HKStrengthExerciseDetailController"
++ "HealthUI.HKStrengthLabelValueSection"
++ "HealthUI.HKStrengthSetActionsController"
++ "HealthUI.HKStrengthSetSection"
++ "HealthUI.HKStrengthTargetedSection"
++ "HealthUI/AnalyticsFieldContext.swift"
++ "HealthUI/CardioFitnessNormsCaption.swift"
++ "HealthUI/CardioFitnessPopulationNormsChartModel.swift"
++ "HealthUI/CardioFitnessPopulationNormsChartView.swift"
++ "HealthUI/CategoryLevelChartLoadingRoomViewController.swift"
++ "HealthUI/ClassificationOverlayView+Assessment.swift"
++ "HealthUI/ClassificationOverlayView.swift"
++ "HealthUI/ClassificationRangeBands.swift"
++ "HealthUI/ClassificationRangeOverlayContext.swift"
++ "HealthUI/ClassificationRangeOverlayRoomViewController.swift"
++ "HealthUI/DomainOverlayView.swift"
++ "HealthUI/HKCardioFitnessPopulationNormsSwiftChartView.swift"
++ "HealthUI/HKClassificationRangeBands.swift"
++ "HealthUI/HKDataMetadataStrengthExercisesSection.swift"
++ "HealthUI/HKDataMetadataStrengthSummarySection.swift"
++ "HealthUI/HKOverlayRoomArrangementHelper.swift"
++ "HealthUI/HKStrengthTrainingExerciseDetailController.swift"
++ "HealthUI/Impression.swift"
++ "HealthUI/Occlusion.swift"
++ "HealthUI/OverlayCardContainer.swift"
++ "HealthUI/OverlayHeader.swift"
++ "HealthUI/PageControlDots.swift"
++ "HealthUI/UnitNamesPreloaded.swift"
++ "HealthUI/Visibility.swift"
++ "KNEE_BASED_PUSH_UP_COUNT"
++ "KNEE_FLEXION"
++ "LOCATION_TYPE_INDOOR"
++ "LOCATION_TYPE_OUTDOOR"
++ "Localizable-Assessments"
++ "METABOLISM"
++ "MUSCLE_GROUP_ADDUCTORS"
++ "MUSCLE_GROUP_BACK"
++ "MUSCLE_GROUP_BICEPS"
++ "MUSCLE_GROUP_CALVES"
++ "MUSCLE_GROUP_CHEST"
++ "MUSCLE_GROUP_CORE"
++ "MUSCLE_GROUP_GLUTES"
++ "MUSCLE_GROUP_HAMSTRINGS"
++ "MUSCLE_GROUP_QUADRICEPS"
++ "MUSCLE_GROUP_SHOULDERS"
++ "MUSCLE_GROUP_TRICEPS"
++ "OTHER_COMPENSATION"
++ "OVERHEAD_SQUAT"
++ "OVERHEAD_SQUAT_ARM_DROP"
++ "OVERHEAD_SQUAT_FORWARD_TRUNK_LEAN"
++ "OVERHEAD_SQUAT_HIP_SHIFT"
++ "OVERHEAD_SQUAT_KNEES_INWARD"
++ "OVERHEAD_SQUAT_KNEES_OUTWARD"
++ "OVERHEAD_SQUAT_SHALLOW_DEPTH"
++ "OVERLAY_TRENDS_SEGMENT_TITLE"
++ "Optional<AnalyticsRecording>"
++ "OverlayLayoutStyle"
++ "PLANK_TIME"
++ "PUSH_UP_COUNT"
++ "Pregnancy can have an impact on this part of your health."
++ "ProductVersion"
++ "REFERENCE_SEX"
++ "REMOVE_FROM_PINNED"
++ "RESEARCH_AUTH_HISTORY_BODY"
++ "RESEARCH_AUTH_HISTORY_TITLE_%@"
++ "REST_DETAILS_SECTION"
++ "REST_DETAIL_TITLE"
++ "REST_LOCATION_TYPE_LABEL"
++ "REST_TITLE_ACTIVE"
++ "REST_TITLE_GENERIC"
++ "REST_TITLE_PASSIVE"
++ "REST_TYPE_ACTIVE"
++ "REST_TYPE_PASSIVE"
++ "Range of motion result in a video overlay row, for a full range of motion."
++ "Range of motion result in a video overlay row, for a functional range of motion."
++ "Range of motion result in a video overlay row, for a limited range of motion."
++ "SHOULDER_FLEXION"
++ "SIDE_LEFT_AND_RIGHT"
++ "SINGLE_LEG_STANCE_TIME"
++ "STANDARD_PUSH_UP_COUNT"
++ "STRENGTH_EQUIPMENT"
++ "STRENGTH_EQUIPMENT_USED"
++ "STRENGTH_EXERCISES_TITLE"
++ "STRENGTH_EXERCISE_METADATA_SECTION"
++ "STRENGTH_EXERCISE_TARGETED_SECTION"
++ "STRENGTH_EXERCISE_TYPES"
++ "STRENGTH_LOCATION_TYPE_LABEL"
++ "STRENGTH_METADATA_FALSE"
++ "STRENGTH_METADATA_TRUE"
++ "STRENGTH_MUSCLE_GROUPS"
++ "STRENGTH_REPS_AND_WEIGHT_%ld_%@"
++ "STRENGTH_REPS_COUNT_%ld"
++ "STRENGTH_SET_DURATION_LABEL"
++ "STRENGTH_SET_NUMBER_%ld"
++ "STRENGTH_TOTAL_REPS"
++ "STRENGTH_TOTAL_SETS"
++ "STRENGTH_TOTAL_WEIGHT_LIFTED"
++ "STRENGTH_TRAINING_SUMMARY_TITLE"
++ "SURVEY_RESPONSE"
++ "Sleep duration chosen in a survey, shown in a video overlay. hrs abbreviates hours."
++ "Sleep duration range chosen in a survey, shown in a video overlay. hrs abbreviates hours."
++ "SleepScoreChartDataQueryProvider+Mock:makeQuery"
++ "VITALS_DAY_STATE_AXIS_IMPROVED"
++ "VITALS_DAY_STATE_AXIS_NOTABLY_OFF"
++ "VITALS_DAY_STATE_AXIS_SLIGHTLY_OFF"
++ "VITALS_DAY_STATE_AXIS_TYPICAL"
++ "VITALS_MOST_FREQUENT_STATE_OVERNIGHT_AND_DAYTIME_HEADER"
++ "VITALS_OVERNIGHT_AND_DAYTIME_HEADER"
++ "Video overlay row title for the left ear's hearing result."
++ "Video overlay row title for the lowest to highest diastolic reading, such as 75–115 mmHg."
++ "Video overlay row title for the lowest to highest systolic reading, such as 113–200 mmHg."
++ "Video overlay row title for the right ear's hearing result."
++ "Video overlay title summarizing the user's Hearing results, rated Excellent."
++ "Video overlay title summarizing the user's Hearing results, rated Fair."
++ "Video overlay title summarizing the user's Hearing results, rated Good."
++ "Video overlay title summarizing the user's Hearing results, rated Needs Attention."
++ "Video overlay title summarizing the user's Heart results, rated Excellent."
++ "Video overlay title summarizing the user's Heart results, rated Fair."
++ "Video overlay title summarizing the user's Heart results, rated Good."
++ "Video overlay title summarizing the user's Heart results, rated Needs Attention."
++ "Video overlay title summarizing the user's Mental Wellbeing results, rated Excellent."
++ "Video overlay title summarizing the user's Mental Wellbeing results, rated Fair."
++ "Video overlay title summarizing the user's Mental Wellbeing results, rated Good."
++ "Video overlay title summarizing the user's Mental Wellbeing results, rated Needs Attention."
++ "Video overlay title summarizing the user's Metabolic Health results, rated Excellent."
++ "Video overlay title summarizing the user's Metabolic Health results, rated Fair."
++ "Video overlay title summarizing the user's Metabolic Health results, rated Good."
++ "Video overlay title summarizing the user's Metabolic Health results, rated Needs Attention."
++ "Video overlay title summarizing the user's Movement results, rated Excellent."
++ "Video overlay title summarizing the user's Movement results, rated Fair."
++ "Video overlay title summarizing the user's Movement results, rated Good."
++ "Video overlay title summarizing the user's Movement results, rated Needs Attention."
++ "Video overlay title summarizing the user's Nutrition results, rated Excellent."
++ "Video overlay title summarizing the user's Nutrition results, rated Fair."
++ "Video overlay title summarizing the user's Nutrition results, rated Good."
++ "Video overlay title summarizing the user's Nutrition results, rated Needs Attention."
++ "Video overlay title summarizing the user's Sleep results, rated Excellent."
++ "Video overlay title summarizing the user's Sleep results, rated Fair."
++ "Video overlay title summarizing the user's Sleep results, rated Good."
++ "Video overlay title summarizing the user's Sleep results, rated Needs Attention."
++ "WATTS_NUMBERLESS_UNIT"
++ "WOIntervalStepAdvancementReason"
++ "WOIntervalStepDistacnceGoalAchievedDate"
++ "WOIntervalStepDistacnceGoalAchievedDuration"
++ "WOIntervalStepIterationIdentity"
++ "WOIntervalStepKeyPath"
++ "WOIntervalStepSuccessful"
++ "Your Hearing Results Are Excellent"
++ "Your Hearing Results Are Fair"
++ "Your Hearing Results Are Good"
++ "Your Hearing Results Need Attention"
++ "Your Heart Results Are Excellent"
++ "Your Heart Results Are Fair"
++ "Your Heart Results Are Good"
++ "Your Heart Results Need Attention"
++ "Your Mental Wellbeing Results Are Excellent"
++ "Your Mental Wellbeing Results Are Fair"
++ "Your Mental Wellbeing Results Are Good"
++ "Your Mental Wellbeing Results Need Attention"
++ "Your Metabolic Health Results Are Excellent"
++ "Your Metabolic Health Results Are Fair"
++ "Your Metabolic Health Results Are Good"
++ "Your Metabolic Health Results Need Attention"
++ "Your Movement Results Are Excellent"
++ "Your Movement Results Are Fair"
++ "Your Movement Results Are Good"
++ "Your Movement Results Need Attention"
++ "Your Nutrition Results Are Excellent"
++ "Your Nutrition Results Are Fair"
++ "Your Nutrition Results Are Good"
++ "Your Nutrition Results Need Attention"
++ "Your Sleep Results Are Excellent"
++ "Your Sleep Results Are Fair"
++ "Your Sleep Results Are Good"
++ "Your Sleep Results Need Attention"
++ "[%{public}s] %{public}s has a value line but resolves to a layout without one; add it to measureTypeMapping"
++ "[%{public}s] Level %{public}s is not on the charted scale; dropping the result"
++ "[%{public}s] No band for recorded value %{public}ld; dropping the entry"
++ "[%{public}s] No category level source for %s; the chart has no data to draw"
++ "[%{public}s] Resting heart rate classification carries no quantity; the overlay's value line will be empty"
++ "[%{public}s] no metric pill for initial metric: %{public}s"
++ "[Analytics] %{public}s has no %{public}s in scope"
++ "[Analytics] no recorder in scope; dropping %{public}s"
++ "[Analytics] recording %{public}s/%{public}s tab=%{public}s section=%{public}s subSection=%{public}s contentId=%{public}s"
++ "baselineAggregatesContainingGen4DataCount"
++ "circlebadge.fill"
++ "cycle_tracking_category_color"
++ "dataSources"
++ "deg"
++ "figure.leadinghalf.dotted"
++ "figure.roll"
++ "globe.americas.fill"
++ "healthUI.classificationLevelChart"
++ "healthUI.classificationLevelChart.changes"
++ "healthUI.classificationLevelChart.latestEntryDate"
++ "id quantities "
++ "id value "
++ "kCFAllocatorNull"
++ "label value "
++ "leftValue"
++ "lowAirPressure"
++ "lungs.and.heart.fill"
++ "map.fill"
++ "overheadSquatCompensationCell"
++ "percentInRange"
++ "r"
++ "rightSensitivity"
++ "rightValue"
++ "stateOfMindDomain-"
++ "stateOfMindReflectiveInterval-"
++ "title metrics "
++ "x-apple-health://ViewHealthRecords?src="
++ "\xc1"
+- "\"Health\""
+- "\"VitalsEnhancementsChangeBands\""
+- "/System/Library/Health/ImageBundles/HealthAssetBundle.bundle"
+- "Activity-map-view"
+- "Activity-satellite-view"
+- "B16@?0#8"
+- "B16@?0@\"HKChartCache\"8"
+- "BALANCE_LEVELS_SEGMENT"
+- "DaytimeMetrics"
+- "HEART_RATE_VARIABILITY"
+- "HKExternalImageProvider: failed to load %{public}@: %{public}@"
+- "HKExternalImageProvider: principal class %{public}@ does not conform to HealthAssetBundleImageProviding"
+- "HealthUI-Localizable-HAV3-Categories"
+- "HealthUI.IndicatorClassificationChartDataFormatter"
+- "HealthUI.IndicatorClassificationCoordinate"
+- "HealthUI/BalanceChartFormatter.swift"
+- "HealthUI/BalanceSeries.swift"
+- "HealthUI/IndicatorClassificationOverlayContext.swift"
+- "HealthUI/IndicatorMostRecentLevelOverlayContext.swift"
+- "HealthUI/SleepingSampleDataType+Balance.swift"
+- "HealthUI/VitalsInteractiveChartsSelectableMetricType.swift"
+- "MostRecentClassification"
+- "PIN_TO_BROWSE"
+- "PIN_TO_SUMMARY"
+- "ROTATIONS_PER_MINUTE_NUMBERLESS_UNIT"
+- "The user denied authorization."
+- "UNPIN_FROM_BROWSE"
+- "UNPIN_FROM_SUMMARY"
+- "Unavailable enum case found."
+- "VitalsEnhancements"
+- "[%{public}@]: View with Height outside defined Height: (%{public}f)"
+- "[%{public}@]: View with width outside defined width: (%{public}f)"
+- "[%{public}s] Cannot create state of mind for unknown preferred overlay: %ld"
+- "balance-daytime-non-positive-change-primary"
+- "balance-daytime-outlier-primary"
+- "balance-daytime-positive-change-primary"
+- "balance-daytime-typical-primary"
+- "balance-non-positive-change-secondary"
+- "balance-outlier-secondary"
+- "balance-positive-change-secondary"
+- "balance-positive-outlier-secondary"
+- "balance-typical-secondary"
+- "baselineContainsVEData"
+- "containsVEData"
+- "figure"
+- "isExerciseCessationSignalActive"
+- "v32@?0@\"NSString\"8@\"HKChartCache\"16^B24"
+- "v32@?0@\"_HKInteractiveChartDistributionStyleKey\"8@\"HKChartCache\"16^B24"
+```

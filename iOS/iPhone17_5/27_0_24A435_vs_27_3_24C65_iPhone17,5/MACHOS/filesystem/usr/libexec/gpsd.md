@@ -1,0 +1,271 @@
+## gpsd
+
+> `/usr/libexec/gpsd`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__init_offsets`
+- `__TEXT.__objc_methlist`
+- `__TEXT.__swift5_entry`
+- `__TEXT.__constg_swiftt`
+- `__TEXT.__swift5_typeref`
+- `__TEXT.__swift5_types`
+- `__TEXT.__swift5_capture`
+- `__TEXT.__swift5_proto`
+- `__TEXT.__swift5_protos`
+- `__TEXT.__eh_frame`
+- `__DATA_CONST.__const`
+- `__DATA_CONST.__cfstring`
+- `__DATA_CONST.__objc_intobj`
+- `__DATA_CONST.__auth_ptr`
+- `__DATA.__objc_const`
+- `__DATA.__objc_selrefs`
+- `__DATA.__objc_data`
+- `__DATA.__data`
+
+```diff
+
+-365.0.9.0.1
+-  __TEXT.__text: 0x177f64
+-  __TEXT.__auth_stubs: 0x20c0
++369.0.1.0.0
++  __TEXT.__text: 0x17936c
++  __TEXT.__auth_stubs: 0x20b0
+   __TEXT.__objc_stubs: 0x860
+   __TEXT.__init_offsets: 0x30
+   __TEXT.__objc_methlist: 0x1b4
+-  __TEXT.__gcc_except_tab: 0x9074
+-  __TEXT.__const: 0xf390
++  __TEXT.__gcc_except_tab: 0x909c
++  __TEXT.__const: 0xf3b0
+   __TEXT.__swift5_entry: 0x8
+   __TEXT.__constg_swiftt: 0x6a4
+   __TEXT.__swift5_typeref: 0x2f1
+   __TEXT.__swift5_reflstr: 0x11c
+   __TEXT.__swift5_fieldmd: 0x29c
+   __TEXT.__swift5_builtin: 0x28
+-  __TEXT.__oslogstring: 0x12153
++  __TEXT.__oslogstring: 0x12162
+   __TEXT.__swift5_types: 0x54
+   __TEXT.__objc_classname: 0x28b
+   __TEXT.__objc_methname: 0x822
+   __TEXT.__swift5_capture: 0x188
+-  __TEXT.__cstring: 0xa830
++  __TEXT.__cstring: 0xa8a0
+   __TEXT.__swift5_proto: 0x10
+   __TEXT.__swift5_protos: 0xc
+   __TEXT.__objc_methtype: 0x16c
+-  __TEXT.__unwind_info: 0x8518
++  __TEXT.__unwind_info: 0x8578
+   __TEXT.__eh_frame: 0xbd8
+   __DATA_CONST.__const: 0x103d8
+   __DATA_CONST.__cfstring: 0x1240
+
+   __DATA_CONST.__objc_protorefs: 0x18
+   __DATA_CONST.__objc_intobj: 0x108
+   __DATA_CONST.__objc_doubleobj: 0x20
+-  __DATA_CONST.__auth_got: 0x1078
+-  __DATA_CONST.__got: 0x348
++  __DATA_CONST.__auth_got: 0x1070
++  __DATA_CONST.__got: 0x350
+   __DATA_CONST.__auth_ptr: 0xe0
+   __DATA.__objc_const: 0xd28
+   __DATA.__objc_selrefs: 0x2d0
+   __DATA.__objc_data: 0x1f0
+   __DATA.__data: 0xc50
+-  __DATA.__common: 0x9f560
++  __DATA.__common: 0x9eae0
+   __DATA.__bss: 0x3b8
+   - /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswiftos.dylib
+-  Functions: 10145
+-  Symbols:   15578
+-  CStrings:  2569
++  Functions: 10172
++  Symbols:   15600
++  CStrings:  2572
+ 
+Symbols:
++ /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/CoreGPS/install/Symbols/BuiltProducts/libGPSDaemon.a(GpsdClientManager-e713831a9cab4e7ea70a611b0bea0521.o)
++ GCC_except_table1006
++ GCC_except_table1027
++ GCC_except_table1048
++ GCC_except_table1069
++ GCC_except_table1090
++ GCC_except_table1111
++ GCC_except_table1132
++ GCC_except_table1153
++ GCC_except_table1174
++ GCC_except_table1195
++ GCC_except_table1197
++ GCC_except_table141
++ GCC_except_table270
++ GCC_except_table291
++ GCC_except_table312
++ GCC_except_table333
++ GCC_except_table354
++ GCC_except_table375
++ GCC_except_table396
++ GCC_except_table417
++ GCC_except_table438
++ GCC_except_table459
++ GCC_except_table480
++ GCC_except_table501
++ GCC_except_table522
++ GCC_except_table543
++ GCC_except_table585
++ GCC_except_table587
++ GCC_except_table606
++ GCC_except_table627
++ GCC_except_table648
++ GCC_except_table669
++ GCC_except_table711
++ GCC_except_table732
++ GCC_except_table734
++ GCC_except_table753
++ GCC_except_table774
++ GCC_except_table795
++ GCC_except_table816
++ GCC_except_table826
++ GCC_except_table838
++ GCC_except_table840
++ GCC_except_table859
++ GCC_except_table880
++ GCC_except_table901
++ GCC_except_table922
++ GCC_except_table964
++ GCC_except_table985
++ _$s9Tightbeam0A15DecoderProtocolPAARi_zrlE16decodeArrayCount2ofs6UInt64Vqd__m_tlF
++ _$ss5UInt8VN
++ __ZN11NmeaLogging13NmeaExtractor4feedEPKhm
++ __ZN12ProtobufUtil7convert14cpbGpsTimeInfoERKN3CLP8LogEntry11PrivateData11GpsTimeInfoERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData11GpsTimeInfoEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert16cpbNavicTimeInfoERKN3CLP8LogEntry11PrivateData13NavicTimeInfoERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData13NavicTimeInfoEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert17cpbBeidouTimeInfoERKN3CLP8LogEntry11PrivateData14BeidouTimeInfoERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData14BeidouTimeInfoEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert18cpbGalileoTimeInfoERKN3CLP8LogEntry11PrivateData15GalileoTimeInfoERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData15GalileoTimeInfoEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert18cpbGlonassTimeInfoERKN3CLP8LogEntry11PrivateData15GlonassTimeInfoERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData15GlonassTimeInfoEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert18cpbPolynomialOrbitERKN3CLP8LogEntry11PrivateData15PolynomialOrbitERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData15PolynomialOrbitEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert21cpbReceiverClockModelERKN3CLP8LogEntry11PrivateData18ReceiverClockModelERN4cCLP8LogEntry11PrivateData18ReceiverClockModelERNSt3__16vectorIhNSC_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert21cpbReceiverClockModelERKN4cCLP8LogEntry11PrivateData18ReceiverClockModelERNSt3__16vectorIhNS7_9allocatorIhEEEERN3CLP8LogEntry11PrivateData18ReceiverClockModelE
++ __ZN12ProtobufUtil7convert21cpbTimeConversionInfoERKN3CLP8LogEntry11PrivateData18TimeConversionInfoERN4cCLP8LogEntry11PrivateData18TimeConversionInfoERNSt3__16vectorIhNSC_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert21cpbTimeConversionInfoERKN4cCLP8LogEntry11PrivateData18TimeConversionInfoERNSt3__16vectorIhNS7_9allocatorIhEEEERN3CLP8LogEntry11PrivateData18TimeConversionInfoE
++ __ZN12ProtobufUtil7convert23cpbMeasurementExtensionERKN3CLP8LogEntry11PrivateData20MeasurementExtensionERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData20MeasurementExtensionEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert27cpbKlobucharModelParametersERKN3CLP8LogEntry11PrivateData24KlobucharModelParametersERN6cproto4gnss9toptionalIN4cCLP8LogEntry11PrivateData24KlobucharModelParametersEEERNSt3__16vectorIhNSG_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert31cpbOtaEphemerisCrossCheckToFileEN3CLP8LogEntry11PrivateData28OtaEphemerisCrossCheckToFileE
++ __ZN12ProtobufUtil7convert31cpbOtaEphemerisCrossCheckToFileEN4gnss28OtaEphemerisCrossCheckToFileE
++ __ZN12ProtobufUtil7convert8cpbClockERKN3CLP8LogEntry11PrivateData5ClockERN4cCLP8LogEntry11PrivateData5ClockERNSt3__16vectorIhNSC_9allocatorIhEEEE
++ __ZN12ProtobufUtil7convert8cpbClockERKN4cCLP8LogEntry11PrivateData5ClockERNSt3__16vectorIhNS7_9allocatorIhEEEERN3CLP8LogEntry11PrivateData5ClockE
++ __ZN3CLP8LogEntry11PrivateData17SvBandCorrections45kIonosphericReplacedByExternalToolFieldNumberE
++ __ZN3CLP8LogEntry11PrivateData36OtaEphemerisCrossCheckToFile_IsValidEi
++ __ZN3CLP8LogEntry11PrivateData6SvInfo40kOtaEphemerisCrossCheckToFileFieldNumberE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss13ReceiverClockERNS1_5ClockERNSt3__16vectorIhNS8_9allocatorIhEEEE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss18ReceiverClockModelERNS1_18ReceiverClockModelERNSt3__16vectorIhNS8_9allocatorIhEEEE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss18TimeConversionInfoERNS1_18TimeConversionInfoERNSt3__16vectorIhNS8_9allocatorIhEEEE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_18ReceiverClockModelERKNSt3__16vectorIhNS5_9allocatorIhEEEERN4gnss18ReceiverClockModelE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_18TimeConversionInfoERKNSt3__16vectorIhNS5_9allocatorIhEEEERN4gnss18TimeConversionInfoE
++ __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_5ClockERKNSt3__16vectorIhNS5_9allocatorIhEEEERN4gnss13ReceiverClockE
++ __ZN4gnss20MeasurementExtensionD2Ev
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData11GpsTimeInfoEN4gnss11GpsTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData11GpsTimeInfoEN4gnss11GpsTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERT1_
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData13NavicTimeInfoEN4gnss13NavicTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData14BeidouTimeInfoEN4gnss14BeidouTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData15GalileoTimeInfoEN4gnss15GalileoTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4cCLP8LogEntry11PrivateData15GlonassTimeInfoEN4gnss15GlonassTimeInfoEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4gnss11GpsTimeInfoEN4cCLP8LogEntry11PrivateData11GpsTimeInfoEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4gnss13NavicTimeInfoEN4cCLP8LogEntry11PrivateData13NavicTimeInfoEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4gnss14BeidouTimeInfoEN4cCLP8LogEntry11PrivateData14BeidouTimeInfoEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4gnss15GalileoTimeInfoEN4cCLP8LogEntry11PrivateData15GalileoTimeInfoEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EN4gnss15GlonassTimeInfoEN4cCLP8LogEntry11PrivateData15GlonassTimeInfoEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb0EffEEbRKNSt3__18optionalIT0_EERNS0_9toptionalIT1_EERNS2_6vectorIhNS2_9allocatorIhEEEE
++ __ZN6cproto4gnss11cpbOptionalILb1EN4cCLP8LogEntry11PrivateData15PolynomialOrbitEN4gnss15PolynomialOrbitEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERNSD_10unique_ptrIT1_NSD_14default_deleteISL_EEEE
++ __ZN6cproto4gnss11cpbOptionalILb1EN4cCLP8LogEntry11PrivateData15PolynomialOrbitEN4gnss15PolynomialOrbitEEEbRKNS0_9toptionalIT0_EERKNSt3__16vectorIhNSD_9allocatorIhEEEERT1_
++ __ZN6cproto4gnss11cpbOptionalILb1EN4gnss15PolynomialOrbitEN4cCLP8LogEntry11PrivateData15PolynomialOrbitEEEbRKT0_RNS0_9toptionalIT1_EERNSt3__16vectorIhNSF_9allocatorIhEEEE
+- /Library/Caches/com.apple.xbs/<UUID>/TemporaryDirectory.<TMP>/Binaries/CoreGPS/install/Symbols/BuiltProducts/libGPSDaemon.a(GpsdClientManager-801c24cfe646fc8b93d2f14fcc3a8608.o)
+- GCC_except_table1004
+- GCC_except_table1025
+- GCC_except_table1046
+- GCC_except_table1067
+- GCC_except_table1088
+- GCC_except_table1109
+- GCC_except_table1130
+- GCC_except_table1151
+- GCC_except_table1172
+- GCC_except_table1193
+- GCC_except_table1196
+- GCC_except_table121
+- GCC_except_table131
+- GCC_except_table135
+- GCC_except_table142
+- GCC_except_table205
+- GCC_except_table268
+- GCC_except_table289
+- GCC_except_table310
+- GCC_except_table331
+- GCC_except_table352
+- GCC_except_table373
+- GCC_except_table394
+- GCC_except_table415
+- GCC_except_table436
+- GCC_except_table478
+- GCC_except_table499
+- GCC_except_table520
+- GCC_except_table541
+- GCC_except_table562
+- GCC_except_table583
+- GCC_except_table586
+- GCC_except_table604
+- GCC_except_table625
+- GCC_except_table646
+- GCC_except_table667
+- GCC_except_table688
+- GCC_except_table709
+- GCC_except_table73
+- GCC_except_table730
+- GCC_except_table733
+- GCC_except_table75
+- GCC_except_table751
+- GCC_except_table772
+- GCC_except_table793
+- GCC_except_table814
+- GCC_except_table825
+- GCC_except_table836
+- GCC_except_table839
+- GCC_except_table857
+- GCC_except_table878
+- GCC_except_table899
+- GCC_except_table920
+- GCC_except_table941
+- GCC_except_table983
+- _$s9Tightbeam0A7DecoderV6decode2ass6UInt64VAGm_tF
+- __ZN11NmeaLogging13NmeaExtractor4feedERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE
+- __ZN12ProtobufUtil7convert21cpbReceiverClockModelERKN3CLP8LogEntry11PrivateData18ReceiverClockModelERN4cCLP8LogEntry11PrivateData18ReceiverClockModelE
+- __ZN12ProtobufUtil7convert21cpbReceiverClockModelERKN4cCLP8LogEntry11PrivateData18ReceiverClockModelERN3CLP8LogEntry11PrivateData18ReceiverClockModelE
+- __ZN12ProtobufUtil7convert21cpbTimeConversionInfoERKN3CLP8LogEntry11PrivateData18TimeConversionInfoERN4cCLP8LogEntry11PrivateData18TimeConversionInfoE
+- __ZN12ProtobufUtil7convert21cpbTimeConversionInfoERKN4cCLP8LogEntry11PrivateData18TimeConversionInfoERN3CLP8LogEntry11PrivateData18TimeConversionInfoE
+- __ZN12ProtobufUtil7convert8cpbClockERKN3CLP8LogEntry11PrivateData5ClockERN4cCLP8LogEntry11PrivateData5ClockE
+- __ZN12ProtobufUtil7convert8cpbClockERKN4cCLP8LogEntry11PrivateData5ClockERN3CLP8LogEntry11PrivateData5ClockE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss13ReceiverClockERNS1_5ClockE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss18ReceiverClockModelERNS1_18ReceiverClockModelE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKN4gnss18TimeConversionInfoERNS1_18TimeConversionInfoE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_18ReceiverClockModelERN4gnss18ReceiverClockModelE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_18TimeConversionInfoERN4gnss18TimeConversionInfoE
+- __ZN4cCLP8LogEntry11PrivateData6cpbHalERKNS1_5ClockERN4gnss13ReceiverClockE
+- __ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4findEcm
+CStrings:
++ "#gpio,setResetHigh"
++ "#version,CoreGPS-369.0.1,machContSec,%{public}.3f,BuildTime,{Nov 17 2026,20:41:23}"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/local/include/google/protobuf/repeated_field.h"
++ "20:41:21"
++ "20:43:51"
++ "::CLP::LogEntry::PrivateData::OtaEphemerisCrossCheckToFile_IsValid(value)"
++ "Nov 17 2026"
++ "set_ota_ephemeris_cross_check_to_file"
+- "#version,CoreGPS-365.0.9.0.1,machContSec,%{public}.3f,BuildTime,{Aug 13 2026,21:42:35}"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.0.Internal.sdk/usr/local/include/google/protobuf/repeated_field.h"
+- "21:42:30"
+- "21:46:23"
+- "Aug 13 2026"
+```

@@ -1,0 +1,12 @@
+## PhotosTCCNotificationExtension
+
+> `/System/Library/ExtensionKit/Extensions/PhotosTCCNotificationExtension.appex/PhotosTCCNotificationExtension`
+
+```diff
+
+-912.0.235.0.0
++922.0.105.0.0
+   __TEXT.__text: 0x1094
+   __TEXT.__auth_stubs: 0x220
+   __TEXT.__objc_stubs: 0x540
+```

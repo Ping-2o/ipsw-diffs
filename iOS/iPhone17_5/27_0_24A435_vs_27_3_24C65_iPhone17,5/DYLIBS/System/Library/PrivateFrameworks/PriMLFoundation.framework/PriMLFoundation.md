@@ -1,0 +1,133 @@
+## PriMLFoundation
+
+> `/System/Library/PrivateFrameworks/PriMLFoundation.framework/PriMLFoundation`
+
+```diff
+
+-42.0.0.0.0
+-  __TEXT.__text: 0x75834
++54.0.0.0.0
++  __TEXT.__text: 0x79028
+   __TEXT.__objc_methlist: 0x104
+-  __TEXT.__const: 0x3ea8
+-  __TEXT.__cstring: 0x882
+-  __TEXT.__swift5_typeref: 0xfde
+-  __TEXT.__swift5_fieldmd: 0x14b4
+-  __TEXT.__constg_swiftt: 0x12d8
+-  __TEXT.__swift5_reflstr: 0x11e1
+-  __TEXT.__oslogstring: 0x1ccd
++  __TEXT.__const: 0x3ff0
++  __TEXT.__cstring: 0x8f2
++  __TEXT.__swift5_typeref: 0x104c
++  __TEXT.__swift5_fieldmd: 0x1534
++  __TEXT.__constg_swiftt: 0x1318
++  __TEXT.__swift5_reflstr: 0x1251
++  __TEXT.__oslogstring: 0x1e4d
+   __TEXT.__swift5_builtin: 0x50
+   __TEXT.__swift5_assocty: 0x1e0
+   __TEXT.__swift5_protos: 0x4c
+-  __TEXT.__swift5_proto: 0x248
+-  __TEXT.__swift5_types: 0x148
+-  __TEXT.__swift_as_entry: 0x12c
+-  __TEXT.__swift_as_ret: 0x140
+-  __TEXT.__swift_as_cont: 0x294
+-  __TEXT.__swift5_capture: 0x27c
++  __TEXT.__swift5_proto: 0x24c
++  __TEXT.__swift5_types: 0x150
++  __TEXT.__swift_as_entry: 0x138
++  __TEXT.__swift_as_ret: 0x14c
++  __TEXT.__swift_as_cont: 0x2a0
++  __TEXT.__swift5_capture: 0x25c
+   __TEXT.__swift5_mpenum: 0x18
+-  __TEXT.__unwind_info: 0x19f0
+-  __TEXT.__eh_frame: 0x3a20
++  __TEXT.__unwind_info: 0x1a68
++  __TEXT.__eh_frame: 0x3b30
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+
+   __DATA_CONST.__objc_classlist: 0x118
+   __DATA_CONST.__objc_protolist: 0x20
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x278
++  __DATA_CONST.__objc_selrefs: 0x280
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__got: 0x0
+-  __AUTH_CONST.__const: 0x28f8
+-  __AUTH_CONST.__objc_const: 0x2468
+-  __AUTH_CONST.__auth_got: 0xce0
++  __AUTH_CONST.__const: 0x2998
++  __AUTH_CONST.__objc_const: 0x2488
++  __AUTH_CONST.__auth_got: 0xe48
+   __AUTH.__objc_data: 0x50
+   __AUTH.__data: 0x1258
+-  __DATA.__data: 0x968
+-  __DATA.__bss: 0x3590
++  __DATA.__data: 0x9b8
++  __DATA.__bss: 0x3610
+   __DATA.__common: 0x8
+   __DATA_DIRTY.__objc_data: 0x50
+-  __DATA_DIRTY.__data: 0xcc8
++  __DATA_DIRTY.__data: 0xcd0
+   __DATA_DIRTY.__common: 0x8
+   __DATA_DIRTY.__bss: 0x180
+   - /System/Library/Frameworks/Accelerate.framework/Accelerate
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 2025
+-  Symbols:   698
+-  CStrings:  199
++  Functions: 2067
++  Symbols:   723
++  CStrings:  212
+ 
+Symbols:
++ _AnalyticsSendEventLazy
++ _OBJC_CLASS_$_NSObject
++ __Block_copy
++ __Block_release
++ __NSConcreteStackBlock
++ ___swift_memcpy88_8
++ _block_copy_helper
++ _block_descriptor
++ _block_destroy_helper
++ _objc_autoreleaseReturnValue
++ _objc_retain_x27
++ _swift_retain_x2
++ _symbolic _____ 15PriMLFoundation17MorpheusTelemetryO
++ _symbolic _____ 15PriMLFoundation17MorpheusTelemetryO10ErrorTraceV
++ _symbolic _____Sg 15PriMLFoundation17MorpheusTelemetryO10ErrorTraceV
++ _symbolic _____Sg 8Morpheus12CrashCaptureC
++ _symbolic _____Sg 8Morpheus18TracebackCollectorC
++ _symbolic _____Sg s6MirrorV12DisplayStyleO
++ _symbolic _____Sg_ABt s6MirrorV12DisplayStyleO
++ _symbolic ______p s20TextOutputStreamableP
++ _symbolic ______p s23CustomStringConvertibleP
++ _symbolic ______p s28CustomDebugStringConvertibleP
++ _symbolic ______p______t s9CodingKeyP s13DecodingErrorO7ContextV
++ _symbolic ypXmT______t s13DecodingErrorO7ContextV
++ _type_layout_string 15PriMLFoundation17MorpheusTelemetryO10ErrorTraceV
+CStrings:
++ "Context: %s"
++ "Couldn't decode %s from recipe: %@"
++ "Data corrupted"
++ "Missing key '%s' in recipe"
++ "MorpheusUncleanTermination"
++ "Recipe for PFL/ETL task %s is missing `collectionIdPrefix`; falling back to plugin.useCase."
++ "Type mismatch for type '%s'"
++ "Unknown decoding error: %@"
++ "Value not found for type '%s'"
++ "[LocalTaskDownloader] Failed to scan attachment folder at %s: %@"
++ "[LocalTaskDownloader] Failed to scan attachment folder: %s"
++ "[PluginTaskSource] Skipping fetched task record %s: status %s, plugin %s, task type %s"
++ "com.apple.priml.Morpheus.ErrorTrace"
++ "skip_donation"
++ "taskParameters"
++ "transpilerVersion"
+- "Recipe for PFL/ETL task %s is missing `collectionIdPrefix`; falling back to plugin[:useCase]."
+- "[LocalTaskDownloader] Failed to scan attachment folder: %@"
+- "task_parameters"
+```

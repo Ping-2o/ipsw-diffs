@@ -1,0 +1,1831 @@
+## MusicLibrary
+
+> `/System/Library/PrivateFrameworks/MusicLibrary.framework/MusicLibrary`
+
+```diff
+
+-4026.100.84.0.0
+-  __TEXT.__text: 0x3b4ee0
+-  __TEXT.__objc_methlist: 0xe714
+-  __TEXT.__const: 0x25d54
+-  __TEXT.__dlopen_cstrs: 0x2d1
+-  __TEXT.__gcc_except_tab: 0x14594
+-  __TEXT.__cstring: 0x74e6f
+-  __TEXT.__oslogstring: 0x1d6d0
++4026.310.1.0.0
++  __TEXT.__text: 0x3b8eb0
++  __TEXT.__objc_methlist: 0xe834
++  __TEXT.__const: 0x25d64
++  __TEXT.__dlopen_cstrs: 0x3f9
++  __TEXT.__gcc_except_tab: 0x1496c
++  __TEXT.__cstring: 0x75d09
++  __TEXT.__oslogstring: 0x1e26a
+   __TEXT.__ustring: 0x210
+-  __TEXT.__unwind_info: 0x72e0
++  __TEXT.__unwind_info: 0x73a0
+   __TEXT.__eh_frame: 0x50
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x9dd8
+-  __DATA_CONST.__objc_classlist: 0x708
++  __DATA_CONST.__const: 0x9ed0
++  __DATA_CONST.__objc_classlist: 0x718
+   __DATA_CONST.__objc_catlist: 0x50
+   __DATA_CONST.__objc_protolist: 0xa8
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__weak_got: 0x18
+-  __DATA_CONST.__objc_selrefs: 0x7008
++  __DATA_CONST.__objc_selrefs: 0x70b8
+   __DATA_CONST.__objc_protorefs: 0x30
+-  __DATA_CONST.__objc_superrefs: 0x520
+-  __DATA_CONST.__objc_arraydata: 0x1420
+-  __DATA_CONST.__got: 0xb38
++  __DATA_CONST.__objc_superrefs: 0x528
++  __DATA_CONST.__objc_arraydata: 0x1430
++  __DATA_CONST.__got: 0xb40
+   __AUTH_CONST.__const: 0x19420
+-  __AUTH_CONST.__cfstring: 0x287a0
+-  __AUTH_CONST.__objc_const: 0x159f0
++  __AUTH_CONST.__cfstring: 0x28a40
++  __AUTH_CONST.__objc_const: 0x15c28
+   __AUTH_CONST.__weak_auth_got: 0x20
+-  __AUTH_CONST.__objc_arrayobj: 0x22c8
+-  __AUTH_CONST.__objc_intobj: 0x2130
++  __AUTH_CONST.__objc_arrayobj: 0x22e0
++  __AUTH_CONST.__objc_intobj: 0x2148
+   __AUTH_CONST.__objc_dictobj: 0xf0
+   __AUTH_CONST.__objc_doubleobj: 0x20
+   __AUTH_CONST.__auth_got: 0xff0
+-  __AUTH.__objc_data: 0x19f0
+-  __AUTH.__data: 0x118
+-  __DATA.__objc_ivar: 0xf2c
+-  __DATA.__data: 0x1708
+-  __DATA.__bss: 0xe40
++  __DATA.__objc_ivar: 0xf40
++  __DATA.__data: 0xf18
++  __DATA.__bss: 0xeb0
+   __DATA.__common: 0xb20
+-  __DATA_DIRTY.__objc_data: 0x2c60
+-  __DATA_DIRTY.__data: 0x80
++  __DATA_DIRTY.__objc_data: 0x46f0
++  __DATA_DIRTY.__data: 0x988
+   __DATA_DIRTY.__bss: 0x10e0
+   __DATA_DIRTY.__common: 0x38
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libsqlite3.dylib
+   - /usr/lib/libz.1.dylib
+-  Functions: 8470
+-  Symbols:   14718
+-  CStrings:  7533
++  Functions: 8515
++  Symbols:   14789
++  CStrings:  7596
+ 
+Symbols:
++ -[ML3DAAPImportOperation _importDAAPPayloadFromFile:entityType:isDeferredItemUpdate:]
++ -[ML3DAAPImportOperation _preprocessDAAPPayloadFromFile:entityType:isDeferredItemUpdate:]
++ -[ML3DatabaseImport albumCloudChannelID]
++ -[ML3DatabaseImport initWithLibraryPath:trackData:albumCloudChannel:]
++ -[ML3DatabaseImport initWithLibraryPath:trackData:playlistData:albumArtistData:albumData:libraryPinsData:albumCloudChannelID:isDeferredItemUpdateImport:clientIdentity:]
++ -[ML3DatabaseImport isDeferredItemUpdateImport]
++ -[ML3MutableDatabaseImport setAlbumCloudChannelID:]
++ -[ML3MutableDatabaseImport setIsDeferredItemUpdateImport:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation .cxx_destruct]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _accountIdentifierForLibrary:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _createDonationItemForPlaylistWithPersistentID:library:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _execute:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _performFullIndexOfLibrary:toRevision:withDonation:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _performIncrementalIndexOfLibrary:fromRevision:toRevision:withDonation:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _platformSupportsSiriSharedPlaylistIndexing]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation _removeDonationsForAccountIdentifiers:withDonation:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperation type]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState .cxx_destruct]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState allDonationRevisions]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState dictionaryRepresentation]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState initWithDictionaryRepresentation:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState lastDonationRevisionForAccountIdentifier:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState setLastDonationRevision:forAccountIdentifier:]
++ -[ML3UpdateSiriSharedPlaylistIndexOperationState validityValue]
++ GCC_except_table100
++ GCC_except_table101
++ GCC_except_table1032
++ GCC_except_table1037
++ GCC_except_table1045
++ GCC_except_table1046
++ GCC_except_table105
++ GCC_except_table1053
++ GCC_except_table1054
++ GCC_except_table1055
++ GCC_except_table106
++ GCC_except_table1062
++ GCC_except_table1063
++ GCC_except_table1064
++ GCC_except_table107
++ GCC_except_table1080
++ GCC_except_table1084
++ GCC_except_table1088
++ GCC_except_table1090
++ GCC_except_table1100
++ GCC_except_table1107
++ GCC_except_table1109
++ GCC_except_table1116
++ GCC_except_table1118
++ GCC_except_table112
++ GCC_except_table1137
++ GCC_except_table1148
++ GCC_except_table1163
++ GCC_except_table117
++ GCC_except_table1171
++ GCC_except_table1178
++ GCC_except_table118
++ GCC_except_table1192
++ GCC_except_table1199
++ GCC_except_table1201
++ GCC_except_table1206
++ GCC_except_table1213
++ GCC_except_table127
++ GCC_except_table1294
++ GCC_except_table131
++ GCC_except_table1322
++ GCC_except_table137
++ GCC_except_table1375
++ GCC_except_table138
++ GCC_except_table1396
++ GCC_except_table142
++ GCC_except_table1434
++ GCC_except_table146
++ GCC_except_table147
++ GCC_except_table151
++ GCC_except_table152
++ GCC_except_table1520
++ GCC_except_table1527
++ GCC_except_table1542
++ GCC_except_table1552
++ GCC_except_table156
++ GCC_except_table1567
++ GCC_except_table1571
++ GCC_except_table1578
++ GCC_except_table1583
++ GCC_except_table1604
++ GCC_except_table1606
++ GCC_except_table1608
++ GCC_except_table161
++ GCC_except_table1626
++ GCC_except_table1628
++ GCC_except_table1636
++ GCC_except_table1639
++ GCC_except_table1643
++ GCC_except_table165
++ GCC_except_table1663
++ GCC_except_table1668
++ GCC_except_table167
++ GCC_except_table1672
++ GCC_except_table1681
++ GCC_except_table169
++ GCC_except_table1691
++ GCC_except_table1714
++ GCC_except_table1729
++ GCC_except_table1731
++ GCC_except_table1733
++ GCC_except_table1757
++ GCC_except_table1760
++ GCC_except_table1763
++ GCC_except_table1766
++ GCC_except_table1768
++ GCC_except_table1794
++ GCC_except_table1796
++ GCC_except_table1798
++ GCC_except_table1804
++ GCC_except_table1806
++ GCC_except_table1815
++ GCC_except_table1817
++ GCC_except_table1818
++ GCC_except_table1819
++ GCC_except_table1821
++ GCC_except_table1830
++ GCC_except_table1862
++ GCC_except_table1867
++ GCC_except_table1877
++ GCC_except_table1882
++ GCC_except_table1898
++ GCC_except_table1945
++ GCC_except_table1947
++ GCC_except_table1967
++ GCC_except_table1971
++ GCC_except_table1979
++ GCC_except_table1983
++ GCC_except_table1993
++ GCC_except_table1994
++ GCC_except_table2009
++ GCC_except_table2018
++ GCC_except_table2020
++ GCC_except_table2054
++ GCC_except_table2090
++ GCC_except_table2091
++ GCC_except_table2092
++ GCC_except_table2093
++ GCC_except_table2121
++ GCC_except_table2122
++ GCC_except_table2123
++ GCC_except_table2124
++ GCC_except_table2125
++ GCC_except_table2126
++ GCC_except_table2127
++ GCC_except_table2136
++ GCC_except_table2138
++ GCC_except_table2150
++ GCC_except_table2151
++ GCC_except_table2152
++ GCC_except_table2160
++ GCC_except_table2161
++ GCC_except_table2162
++ GCC_except_table2172
++ GCC_except_table2173
++ GCC_except_table2174
++ GCC_except_table2177
++ GCC_except_table2178
++ GCC_except_table2182
++ GCC_except_table2186
++ GCC_except_table2195
++ GCC_except_table2196
++ GCC_except_table2197
++ GCC_except_table2198
++ GCC_except_table2201
++ GCC_except_table2219
++ GCC_except_table2231
++ GCC_except_table2251
++ GCC_except_table2253
++ GCC_except_table2259
++ GCC_except_table2261
++ GCC_except_table2262
++ GCC_except_table2267
++ GCC_except_table2290
++ GCC_except_table2292
++ GCC_except_table2294
++ GCC_except_table2307
++ GCC_except_table2314
++ GCC_except_table2315
++ GCC_except_table2317
++ GCC_except_table2318
++ GCC_except_table2319
++ GCC_except_table2320
++ GCC_except_table2321
++ GCC_except_table2322
++ GCC_except_table2323
++ GCC_except_table2324
++ GCC_except_table2325
++ GCC_except_table2326
++ GCC_except_table2327
++ GCC_except_table2334
++ GCC_except_table2335
++ GCC_except_table2337
++ GCC_except_table2338
++ GCC_except_table2344
++ GCC_except_table2348
++ GCC_except_table2349
++ GCC_except_table2350
++ GCC_except_table2366
++ GCC_except_table2374
++ GCC_except_table2377
++ GCC_except_table2378
++ GCC_except_table2379
++ GCC_except_table2380
++ GCC_except_table2381
++ GCC_except_table2383
++ GCC_except_table2384
++ GCC_except_table2390
++ GCC_except_table2391
++ GCC_except_table2524
++ GCC_except_table2546
++ GCC_except_table2550
++ GCC_except_table2609
++ GCC_except_table2625
++ GCC_except_table2638
++ GCC_except_table2643
++ GCC_except_table2655
++ GCC_except_table2669
++ GCC_except_table2671
++ GCC_except_table2675
++ GCC_except_table2677
++ GCC_except_table2682
++ GCC_except_table2686
++ GCC_except_table2690
++ GCC_except_table2696
++ GCC_except_table2702
++ GCC_except_table2703
++ GCC_except_table2704
++ GCC_except_table2926
++ GCC_except_table2975
++ GCC_except_table2978
++ GCC_except_table2983
++ GCC_except_table3006
++ GCC_except_table3046
++ GCC_except_table3050
++ GCC_except_table3053
++ GCC_except_table3062
++ GCC_except_table3069
++ GCC_except_table3071
++ GCC_except_table3073
++ GCC_except_table3076
++ GCC_except_table3079
++ GCC_except_table3095
++ GCC_except_table3115
++ GCC_except_table3118
++ GCC_except_table3128
++ GCC_except_table3130
++ GCC_except_table3131
++ GCC_except_table3139
++ GCC_except_table3194
++ GCC_except_table3221
++ GCC_except_table3222
++ GCC_except_table3223
++ GCC_except_table3224
++ GCC_except_table3230
++ GCC_except_table3231
++ GCC_except_table3237
++ GCC_except_table3238
++ GCC_except_table3239
++ GCC_except_table3241
++ GCC_except_table3242
++ GCC_except_table3243
++ GCC_except_table3251
++ GCC_except_table3252
++ GCC_except_table3278
++ GCC_except_table3285
++ GCC_except_table3294
++ GCC_except_table3297
++ GCC_except_table3300
++ GCC_except_table3304
++ GCC_except_table3317
++ GCC_except_table3318
++ GCC_except_table3319
++ GCC_except_table3321
++ GCC_except_table3328
++ GCC_except_table3329
++ GCC_except_table3339
++ GCC_except_table3341
++ GCC_except_table3344
++ GCC_except_table3348
++ GCC_except_table3390
++ GCC_except_table3395
++ GCC_except_table3447
++ GCC_except_table3461
++ GCC_except_table3463
++ GCC_except_table3468
++ GCC_except_table3469
++ GCC_except_table3470
++ GCC_except_table3471
++ GCC_except_table3474
++ GCC_except_table3476
++ GCC_except_table3477
++ GCC_except_table3480
++ GCC_except_table3481
++ GCC_except_table3482
++ GCC_except_table3483
++ GCC_except_table3493
++ GCC_except_table3494
++ GCC_except_table3495
++ GCC_except_table3496
++ GCC_except_table3504
++ GCC_except_table3505
++ GCC_except_table3513
++ GCC_except_table3517
++ GCC_except_table3522
++ GCC_except_table3525
++ GCC_except_table3526
++ GCC_except_table3527
++ GCC_except_table3528
++ GCC_except_table3529
++ GCC_except_table3530
++ GCC_except_table3535
++ GCC_except_table3536
++ GCC_except_table3538
++ GCC_except_table3539
++ GCC_except_table3540
++ GCC_except_table3554
++ GCC_except_table3579
++ GCC_except_table3615
++ GCC_except_table3915
++ GCC_except_table3925
++ GCC_except_table3927
++ GCC_except_table393
++ GCC_except_table394
++ GCC_except_table3950
++ GCC_except_table3952
++ GCC_except_table3962
++ GCC_except_table402
++ GCC_except_table403
++ GCC_except_table404
++ GCC_except_table411
++ GCC_except_table412
++ GCC_except_table4121
++ GCC_except_table413
++ GCC_except_table4130
++ GCC_except_table4133
++ GCC_except_table4145
++ GCC_except_table4148
++ GCC_except_table4149
++ GCC_except_table4150
++ GCC_except_table4155
++ GCC_except_table4163
++ GCC_except_table4174
++ GCC_except_table4198
++ GCC_except_table420
++ GCC_except_table4203
++ GCC_except_table4206
++ GCC_except_table4209
++ GCC_except_table421
++ GCC_except_table4213
++ GCC_except_table4217
++ GCC_except_table422
++ GCC_except_table4221
++ GCC_except_table4224
++ GCC_except_table4227
++ GCC_except_table4306
++ GCC_except_table4309
++ GCC_except_table434
++ GCC_except_table435
++ GCC_except_table436
++ GCC_except_table44
++ GCC_except_table441
++ GCC_except_table4424
++ GCC_except_table4426
++ GCC_except_table4428
++ GCC_except_table4430
++ GCC_except_table4433
++ GCC_except_table4439
++ GCC_except_table4444
++ GCC_except_table4448
++ GCC_except_table4467
++ GCC_except_table4469
++ GCC_except_table451
++ GCC_except_table453
++ GCC_except_table4651
++ GCC_except_table4658
++ GCC_except_table466
++ GCC_except_table4665
++ GCC_except_table4666
++ GCC_except_table4667
++ GCC_except_table4673
++ GCC_except_table472
++ GCC_except_table4740
++ GCC_except_table4741
++ GCC_except_table4743
++ GCC_except_table4746
++ GCC_except_table4752
++ GCC_except_table4755
++ GCC_except_table4768
++ GCC_except_table4771
++ GCC_except_table4775
++ GCC_except_table4780
++ GCC_except_table4794
++ GCC_except_table4795
++ GCC_except_table4796
++ GCC_except_table48
++ GCC_except_table4901
++ GCC_except_table4904
++ GCC_except_table4909
++ GCC_except_table4912
++ GCC_except_table4930
++ GCC_except_table4931
++ GCC_except_table4932
++ GCC_except_table4933
++ GCC_except_table5049
++ GCC_except_table5051
++ GCC_except_table5055
++ GCC_except_table5057
++ GCC_except_table5059
++ GCC_except_table5060
++ GCC_except_table5061
++ GCC_except_table507
++ GCC_except_table508
++ GCC_except_table5153
++ GCC_except_table5161
++ GCC_except_table5165
++ GCC_except_table517
++ GCC_except_table518
++ GCC_except_table5184
++ GCC_except_table5187
++ GCC_except_table5189
++ GCC_except_table5192
++ GCC_except_table5193
++ GCC_except_table5194
++ GCC_except_table5196
++ GCC_except_table5197
++ GCC_except_table5198
++ GCC_except_table5204
++ GCC_except_table5209
++ GCC_except_table5211
++ GCC_except_table5212
++ GCC_except_table5213
++ GCC_except_table5214
++ GCC_except_table5215
++ GCC_except_table5217
++ GCC_except_table5218
++ GCC_except_table5219
++ GCC_except_table5228
++ GCC_except_table5233
++ GCC_except_table5240
++ GCC_except_table5287
++ GCC_except_table5289
++ GCC_except_table5291
++ GCC_except_table5293
++ GCC_except_table5296
++ GCC_except_table5298
++ GCC_except_table5301
++ GCC_except_table5303
++ GCC_except_table5307
++ GCC_except_table5309
++ GCC_except_table5321
++ GCC_except_table5328
++ GCC_except_table5344
++ GCC_except_table5349
++ GCC_except_table5354
++ GCC_except_table5363
++ GCC_except_table5364
++ GCC_except_table5365
++ GCC_except_table5367
++ GCC_except_table5372
++ GCC_except_table5378
++ GCC_except_table5445
++ GCC_except_table5448
++ GCC_except_table5451
++ GCC_except_table5452
++ GCC_except_table5454
++ GCC_except_table5456
++ GCC_except_table5458
++ GCC_except_table5459
++ GCC_except_table5549
++ GCC_except_table5554
++ GCC_except_table5555
++ GCC_except_table5556
++ GCC_except_table5570
++ GCC_except_table5571
++ GCC_except_table5573
++ GCC_except_table5577
++ GCC_except_table5584
++ GCC_except_table5586
++ GCC_except_table5588
++ GCC_except_table5589
++ GCC_except_table559
++ GCC_except_table5590
++ GCC_except_table5591
++ GCC_except_table5595
++ GCC_except_table5596
++ GCC_except_table560
++ GCC_except_table5610
++ GCC_except_table564
++ GCC_except_table5646
++ GCC_except_table5655
++ GCC_except_table5660
++ GCC_except_table568
++ GCC_except_table569
++ GCC_except_table570
++ GCC_except_table5755
++ GCC_except_table576
++ GCC_except_table5773
++ GCC_except_table5779
++ GCC_except_table5791
++ GCC_except_table5797
++ GCC_except_table5798
++ GCC_except_table5799
++ GCC_except_table580
++ GCC_except_table5805
++ GCC_except_table5806
++ GCC_except_table5812
++ GCC_except_table5818
++ GCC_except_table5823
++ GCC_except_table5824
++ GCC_except_table5832
++ GCC_except_table5839
++ GCC_except_table584
++ GCC_except_table5845
++ GCC_except_table5848
++ GCC_except_table5874
++ GCC_except_table5902
++ GCC_except_table5910
++ GCC_except_table592
++ GCC_except_table5923
++ GCC_except_table5931
++ GCC_except_table5959
++ GCC_except_table6006
++ GCC_except_table601
++ GCC_except_table6024
++ GCC_except_table6042
++ GCC_except_table6045
++ GCC_except_table6056
++ GCC_except_table6058
++ GCC_except_table608
++ GCC_except_table6085
++ GCC_except_table6086
++ GCC_except_table6087
++ GCC_except_table6092
++ GCC_except_table6093
++ GCC_except_table610
++ GCC_except_table6122
++ GCC_except_table6134
++ GCC_except_table6135
++ GCC_except_table6137
++ GCC_except_table6138
++ GCC_except_table6139
++ GCC_except_table614
++ GCC_except_table6140
++ GCC_except_table6141
++ GCC_except_table6142
++ GCC_except_table6143
++ GCC_except_table6145
++ GCC_except_table6147
++ GCC_except_table6149
++ GCC_except_table6152
++ GCC_except_table6154
++ GCC_except_table6155
++ GCC_except_table6201
++ GCC_except_table623
++ GCC_except_table624
++ GCC_except_table6249
++ GCC_except_table6275
++ GCC_except_table6276
++ GCC_except_table6282
++ GCC_except_table6288
++ GCC_except_table6289
++ GCC_except_table6303
++ GCC_except_table6306
++ GCC_except_table6307
++ GCC_except_table6308
++ GCC_except_table6309
++ GCC_except_table631
++ GCC_except_table6310
++ GCC_except_table6317
++ GCC_except_table6318
++ GCC_except_table6322
++ GCC_except_table6323
++ GCC_except_table6324
++ GCC_except_table6325
++ GCC_except_table6328
++ GCC_except_table6329
++ GCC_except_table6331
++ GCC_except_table6332
++ GCC_except_table6333
++ GCC_except_table6334
++ GCC_except_table6336
++ GCC_except_table6337
++ GCC_except_table6338
++ GCC_except_table6339
++ GCC_except_table6349
++ GCC_except_table6350
++ GCC_except_table6353
++ GCC_except_table636
++ GCC_except_table6380
++ GCC_except_table6390
++ GCC_except_table6392
++ GCC_except_table6397
++ GCC_except_table640
++ GCC_except_table6421
++ GCC_except_table6424
++ GCC_except_table6446
++ GCC_except_table6447
++ GCC_except_table647
++ GCC_except_table6496
++ GCC_except_table6508
++ GCC_except_table651
++ GCC_except_table6510
++ GCC_except_table6511
++ GCC_except_table6512
++ GCC_except_table6521
++ GCC_except_table6523
++ GCC_except_table6525
++ GCC_except_table6527
++ GCC_except_table6528
++ GCC_except_table6530
++ GCC_except_table6531
++ GCC_except_table6533
++ GCC_except_table6535
++ GCC_except_table6536
++ GCC_except_table6545
++ GCC_except_table6547
++ GCC_except_table6551
++ GCC_except_table6556
++ GCC_except_table656
++ GCC_except_table6572
++ GCC_except_table6575
++ GCC_except_table6576
++ GCC_except_table6577
++ GCC_except_table6578
++ GCC_except_table6580
++ GCC_except_table6584
++ GCC_except_table6591
++ GCC_except_table6592
++ GCC_except_table6593
++ GCC_except_table6606
++ GCC_except_table6607
++ GCC_except_table6608
++ GCC_except_table6612
++ GCC_except_table6626
++ GCC_except_table6627
++ GCC_except_table663
++ GCC_except_table6636
++ GCC_except_table6637
++ GCC_except_table664
++ GCC_except_table6640
++ GCC_except_table6641
++ GCC_except_table6642
++ GCC_except_table6643
++ GCC_except_table6649
++ GCC_except_table665
++ GCC_except_table6652
++ GCC_except_table6653
++ GCC_except_table6654
++ GCC_except_table6658
++ GCC_except_table6660
++ GCC_except_table6662
++ GCC_except_table6663
++ GCC_except_table6664
++ GCC_except_table6673
++ GCC_except_table6674
++ GCC_except_table6677
++ GCC_except_table6696
++ GCC_except_table6706
++ GCC_except_table6707
++ GCC_except_table6714
++ GCC_except_table6719
++ GCC_except_table6723
++ GCC_except_table673
++ GCC_except_table6737
++ GCC_except_table6739
++ GCC_except_table674
++ GCC_except_table6740
++ GCC_except_table6741
++ GCC_except_table6749
++ GCC_except_table6751
++ GCC_except_table6754
++ GCC_except_table6755
++ GCC_except_table6756
++ GCC_except_table6757
++ GCC_except_table6759
++ GCC_except_table6760
++ GCC_except_table6761
++ GCC_except_table6763
++ GCC_except_table6764
++ GCC_except_table6765
++ GCC_except_table6772
++ GCC_except_table6791
++ GCC_except_table6806
++ GCC_except_table6807
++ GCC_except_table6808
++ GCC_except_table6810
++ GCC_except_table6812
++ GCC_except_table6814
++ GCC_except_table6816
++ GCC_except_table6818
++ GCC_except_table6820
++ GCC_except_table6822
++ GCC_except_table6824
++ GCC_except_table6826
++ GCC_except_table6828
++ GCC_except_table6829
++ GCC_except_table684
++ GCC_except_table691
++ GCC_except_table6960
++ GCC_except_table6965
++ GCC_except_table6975
++ GCC_except_table6976
++ GCC_except_table6977
++ GCC_except_table6980
++ GCC_except_table6981
++ GCC_except_table6983
++ GCC_except_table6998
++ GCC_except_table6999
++ GCC_except_table7000
++ GCC_except_table7011
++ GCC_except_table7012
++ GCC_except_table7051
++ GCC_except_table7062
++ GCC_except_table7063
++ GCC_except_table7064
++ GCC_except_table7065
++ GCC_except_table7077
++ GCC_except_table7084
++ GCC_except_table7086
++ GCC_except_table7097
++ GCC_except_table7098
++ GCC_except_table7099
++ GCC_except_table7100
++ GCC_except_table7101
++ GCC_except_table7102
++ GCC_except_table7103
++ GCC_except_table7104
++ GCC_except_table7105
++ GCC_except_table7106
++ GCC_except_table7111
++ GCC_except_table7112
++ GCC_except_table7118
++ GCC_except_table7119
++ GCC_except_table7120
++ GCC_except_table7121
++ GCC_except_table7123
++ GCC_except_table7127
++ GCC_except_table7128
++ GCC_except_table7130
++ GCC_except_table7134
++ GCC_except_table7176
++ GCC_except_table7177
++ GCC_except_table7199
++ GCC_except_table7208
++ GCC_except_table7215
++ GCC_except_table7239
++ GCC_except_table7262
++ GCC_except_table7263
++ GCC_except_table7264
++ GCC_except_table7287
++ GCC_except_table7292
++ GCC_except_table7295
++ GCC_except_table7319
++ GCC_except_table7339
++ GCC_except_table7418
++ GCC_except_table746
++ GCC_except_table7465
++ GCC_except_table747
++ GCC_except_table748
++ GCC_except_table7481
++ GCC_except_table755
++ GCC_except_table756
++ GCC_except_table757
++ GCC_except_table763
++ GCC_except_table765
++ GCC_except_table7672
++ GCC_except_table771
++ GCC_except_table772
++ GCC_except_table7741
++ GCC_except_table7748
++ GCC_except_table7754
++ GCC_except_table776
++ GCC_except_table7760
++ GCC_except_table7761
++ GCC_except_table7762
++ GCC_except_table7777
++ GCC_except_table7781
++ GCC_except_table780
++ GCC_except_table781
++ GCC_except_table7827
++ GCC_except_table7833
++ GCC_except_table7837
++ GCC_except_table785
++ GCC_except_table787
++ GCC_except_table798
++ GCC_except_table811
++ GCC_except_table8144
++ GCC_except_table8145
++ GCC_except_table8146
++ GCC_except_table8152
++ GCC_except_table8154
++ GCC_except_table8155
++ GCC_except_table8158
++ GCC_except_table818
++ GCC_except_table824
++ GCC_except_table830
++ GCC_except_table836
++ GCC_except_table842
++ GCC_except_table848
++ GCC_except_table85
++ GCC_except_table886
++ GCC_except_table92
++ GCC_except_table950
++ GCC_except_table952
++ GCC_except_table958
++ GCC_except_table981
++ GCC_except_table985
++ GCC_except_table993
++ GCC_except_table997
++ _ML3AlbumPropertyHasAllTracks
++ _ML3MigrationFunction2400060to2410000
++ _ML3MigrationFunction2410000to2410010
++ _ML3MigrationFunction2410010to2420000
++ _ML3TrackPropertyStoreVisualTraits
++ _OBJC_CLASS_$_ML3UpdateSiriSharedPlaylistIndexOperation
++ _OBJC_CLASS_$_ML3UpdateSiriSharedPlaylistIndexOperationState
++ _OBJC_IVAR_$_ML3DatabaseImport._albumCloudChannelID
++ _OBJC_IVAR_$_ML3DatabaseImport._isDeferredItemUpdateImport
++ _OBJC_IVAR_$_ML3MediaLibraryWriter._activeSiriSharedPlaylistIndexOperation
++ _OBJC_IVAR_$_ML3UpdateSiriSharedPlaylistIndexOperation._accountIdentifierForLibraryUUID
++ _OBJC_IVAR_$_ML3UpdateSiriSharedPlaylistIndexOperationState._indexStateDictionary
++ _OBJC_METACLASS_$_ML3UpdateSiriSharedPlaylistIndexOperation
++ _OBJC_METACLASS_$_ML3UpdateSiriSharedPlaylistIndexOperationState
++ _PlatformSupportsSharedPlaylistIndexing
++ __OBJC_$_INSTANCE_METHODS_ML3UpdateSiriSharedPlaylistIndexOperation
++ __OBJC_$_INSTANCE_METHODS_ML3UpdateSiriSharedPlaylistIndexOperationState
++ __OBJC_$_INSTANCE_VARIABLES_ML3UpdateSiriSharedPlaylistIndexOperation
++ __OBJC_$_INSTANCE_VARIABLES_ML3UpdateSiriSharedPlaylistIndexOperationState
++ __OBJC_$_PROP_LIST_ML3UpdateSiriSharedPlaylistIndexOperationState
++ __OBJC_CLASS_RO_$_ML3UpdateSiriSharedPlaylistIndexOperation
++ __OBJC_CLASS_RO_$_ML3UpdateSiriSharedPlaylistIndexOperationState
++ __OBJC_METACLASS_RO_$_ML3UpdateSiriSharedPlaylistIndexOperation
++ __OBJC_METACLASS_RO_$_ML3UpdateSiriSharedPlaylistIndexOperationState
++ __ZN16ML3ImportSessionC1EP15ML3MusicLibraryP21ML3DatabaseConnectionibb
++ __ZN18DAAPParserDelegateC2EP22ML3DAAPImportOperationNSt3__110shared_ptrIN6ML3CPP6ParserEEE32ML3DAAPImportOperationEntityTypebb
++ __ZNSt3__112__hash_tableINS_17__hash_value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_10shared_ptrI13ML3ArtistDataEEEENS_22__unordered_map_hasherIS7_NS_4pairIKS7_SA_EENS_4hashIS7_EENS_8equal_toIS7_EEEENS_21__unordered_map_equalIS7_SF_SJ_SH_EENS5_ISF_EEE14__erase_uniqueIS7_EEmRKT_
++ __ZNSt3__19allocatorI18DAAPParserDelegateE9constructB9fqe220106IS1_JRU8__strongKP22ML3DAAPImportOperationRNS_10shared_ptrIN6ML3CPP6ParserEEER32ML3DAAPImportOperationEntityTypebRbEEEvPT_DpOT0_
++ ___116-[ML3UpdateSiriSharedPlaylistIndexOperation _performIncrementalIndexOfLibrary:fromRevision:toRevision:withDonation:]_block_invoke
++ ___54-[ML3UpdateSiriSharedPlaylistIndexOperation _execute:]_block_invoke
++ ___91-[ML3MusicLibrary generateArtworkForRelativePath:sizes:qualityOfService:completionHandler:]_block_invoke_3
++ ___96-[ML3UpdateSiriSharedPlaylistIndexOperation _performFullIndexOfLibrary:toRevision:withDonation:]_block_invoke
++ ___block_descriptor_72_e8_32s40s48s56r_e24_v48?0q8q16i24i28q32^B40ls32l8s40l8r56l8s48l8
++ ___block_descriptor_88_e8_32s40s48s56s64bs_e5_v8?0ls32l8s40l8s48l8s64l8s56l8
++ ___block_descriptor_88_e8_32s40s48s56s64s72r_e35_v24?0"CCSetDonation"8"NSError"16lr72l8s32l8s40l8s48l8s56l8s64l8
++ ___getAFIsLinwoodDeviceSymbolLoc_block_invoke
++ ___getCCItemFieldPredicateClass_block_invoke
++ ___getCCMediaSharedPlaylistContentClass_block_invoke
++ ___getCCMediaSharedPlaylistMetaContentClass_block_invoke
++ ___getCCSetDescriptorClass_block_invoke
++ _getAFIsLinwoodDeviceSymbolLoc.ptr
++ _getCCItemFieldPredicateClass.softClass
++ _getCCMediaSharedPlaylistContentClass.softClass
++ _getCCMediaSharedPlaylistMetaContentClass.softClass
++ _getCCSetDescriptorClass.softClass
+- -[ML3DAAPImportOperation _importDAAPPayloadFromFile:entityType:]
+- -[ML3DAAPImportOperation _preprocessDAAPPayloadFromFile:entityType:]
+- GCC_except_table102
+- GCC_except_table1029
+- GCC_except_table103
+- GCC_except_table1034
+- GCC_except_table1039
+- GCC_except_table104
+- GCC_except_table1043
+- GCC_except_table1049
+- GCC_except_table1050
+- GCC_except_table1051
+- GCC_except_table1058
+- GCC_except_table1059
+- GCC_except_table1060
+- GCC_except_table1077
+- GCC_except_table1081
+- GCC_except_table1085
+- GCC_except_table1087
+- GCC_except_table109
+- GCC_except_table1097
+- GCC_except_table1104
+- GCC_except_table1106
+- GCC_except_table1113
+- GCC_except_table1115
+- GCC_except_table1131
+- GCC_except_table114
+- GCC_except_table1142
+- GCC_except_table115
+- GCC_except_table1157
+- GCC_except_table1159
+- GCC_except_table1172
+- GCC_except_table1186
+- GCC_except_table1193
+- GCC_except_table1195
+- GCC_except_table1200
+- GCC_except_table1207
+- GCC_except_table124
+- GCC_except_table125
+- GCC_except_table1288
+- GCC_except_table129
+- GCC_except_table1316
+- GCC_except_table133
+- GCC_except_table134
+- GCC_except_table1369
+- GCC_except_table1390
+- GCC_except_table140
+- GCC_except_table1428
+- GCC_except_table144
+- GCC_except_table148
+- GCC_except_table149
+- GCC_except_table1514
+- GCC_except_table1521
+- GCC_except_table153
+- GCC_except_table1530
+- GCC_except_table1546
+- GCC_except_table1561
+- GCC_except_table1565
+- GCC_except_table1572
+- GCC_except_table1577
+- GCC_except_table158
+- GCC_except_table159
+- GCC_except_table1598
+- GCC_except_table1600
+- GCC_except_table1602
+- GCC_except_table1612
+- GCC_except_table1614
+- GCC_except_table1616
+- GCC_except_table163
+- GCC_except_table1633
+- GCC_except_table1637
+- GCC_except_table164
+- GCC_except_table1657
+- GCC_except_table1662
+- GCC_except_table1666
+- GCC_except_table1675
+- GCC_except_table1685
+- GCC_except_table1707
+- GCC_except_table1722
+- GCC_except_table1724
+- GCC_except_table1726
+- GCC_except_table1746
+- GCC_except_table1750
+- GCC_except_table1756
+- GCC_except_table1759
+- GCC_except_table1761
+- GCC_except_table1782
+- GCC_except_table1784
+- GCC_except_table1787
+- GCC_except_table1797
+- GCC_except_table1799
+- GCC_except_table1801
+- GCC_except_table1810
+- GCC_except_table1811
+- GCC_except_table1812
+- GCC_except_table1814
+- GCC_except_table1823
+- GCC_except_table1855
+- GCC_except_table1860
+- GCC_except_table1868
+- GCC_except_table1870
+- GCC_except_table1884
+- GCC_except_table1931
+- GCC_except_table1940
+- GCC_except_table1960
+- GCC_except_table1964
+- GCC_except_table1972
+- GCC_except_table1976
+- GCC_except_table1986
+- GCC_except_table1987
+- GCC_except_table2002
+- GCC_except_table2011
+- GCC_except_table2013
+- GCC_except_table2047
+- GCC_except_table2077
+- GCC_except_table2083
+- GCC_except_table2085
+- GCC_except_table2086
+- GCC_except_table2100
+- GCC_except_table2111
+- GCC_except_table2112
+- GCC_except_table2113
+- GCC_except_table2115
+- GCC_except_table2116
+- GCC_except_table2117
+- GCC_except_table2129
+- GCC_except_table2130
+- GCC_except_table2131
+- GCC_except_table2139
+- GCC_except_table2140
+- GCC_except_table2143
+- GCC_except_table2145
+- GCC_except_table2155
+- GCC_except_table2157
+- GCC_except_table2163
+- GCC_except_table2165
+- GCC_except_table2166
+- GCC_except_table2167
+- GCC_except_table2168
+- GCC_except_table2169
+- GCC_except_table2179
+- GCC_except_table2184
+- GCC_except_table2188
+- GCC_except_table2189
+- GCC_except_table2194
+- GCC_except_table2212
+- GCC_except_table2213
+- GCC_except_table2214
+- GCC_except_table2216
+- GCC_except_table2220
+- GCC_except_table2221
+- GCC_except_table2222
+- GCC_except_table2224
+- GCC_except_table2226
+- GCC_except_table2227
+- GCC_except_table2229
+- GCC_except_table2239
+- GCC_except_table2242
+- GCC_except_table2244
+- GCC_except_table2245
+- GCC_except_table2246
+- GCC_except_table2247
+- GCC_except_table2256
+- GCC_except_table2268
+- GCC_except_table2269
+- GCC_except_table2273
+- GCC_except_table2276
+- GCC_except_table2279
+- GCC_except_table2281
+- GCC_except_table2286
+- GCC_except_table2287
+- GCC_except_table2289
+- GCC_except_table2297
+- GCC_except_table2299
+- GCC_except_table2300
+- GCC_except_table2305
+- GCC_except_table2310
+- GCC_except_table2312
+- GCC_except_table2328
+- GCC_except_table2345
+- GCC_except_table2346
+- GCC_except_table2352
+- GCC_except_table2353
+- GCC_except_table2486
+- GCC_except_table2508
+- GCC_except_table2512
+- GCC_except_table2571
+- GCC_except_table2587
+- GCC_except_table2600
+- GCC_except_table2605
+- GCC_except_table2610
+- GCC_except_table2617
+- GCC_except_table2620
+- GCC_except_table2631
+- GCC_except_table2633
+- GCC_except_table2637
+- GCC_except_table2639
+- GCC_except_table2644
+- GCC_except_table2652
+- GCC_except_table2664
+- GCC_except_table2665
+- GCC_except_table2666
+- GCC_except_table2888
+- GCC_except_table2937
+- GCC_except_table2940
+- GCC_except_table2945
+- GCC_except_table2968
+- GCC_except_table2997
+- GCC_except_table3008
+- GCC_except_table3012
+- GCC_except_table3015
+- GCC_except_table3024
+- GCC_except_table3031
+- GCC_except_table3033
+- GCC_except_table3038
+- GCC_except_table3041
+- GCC_except_table3057
+- GCC_except_table3077
+- GCC_except_table3080
+- GCC_except_table3090
+- GCC_except_table3092
+- GCC_except_table3093
+- GCC_except_table3101
+- GCC_except_table3156
+- GCC_except_table3163
+- GCC_except_table3166
+- GCC_except_table3183
+- GCC_except_table3184
+- GCC_except_table3185
+- GCC_except_table3186
+- GCC_except_table3192
+- GCC_except_table3193
+- GCC_except_table3199
+- GCC_except_table3200
+- GCC_except_table3202
+- GCC_except_table3203
+- GCC_except_table3205
+- GCC_except_table3213
+- GCC_except_table3214
+- GCC_except_table3215
+- GCC_except_table3247
+- GCC_except_table3256
+- GCC_except_table3259
+- GCC_except_table3262
+- GCC_except_table3266
+- GCC_except_table3268
+- GCC_except_table3279
+- GCC_except_table3280
+- GCC_except_table3281
+- GCC_except_table3283
+- GCC_except_table3290
+- GCC_except_table3301
+- GCC_except_table3303
+- GCC_except_table3310
+- GCC_except_table3352
+- GCC_except_table3357
+- GCC_except_table3376
+- GCC_except_table3402
+- GCC_except_table3403
+- GCC_except_table3409
+- GCC_except_table3415
+- GCC_except_table3416
+- GCC_except_table3417
+- GCC_except_table3423
+- GCC_except_table3425
+- GCC_except_table3426
+- GCC_except_table3428
+- GCC_except_table3430
+- GCC_except_table3431
+- GCC_except_table3432
+- GCC_except_table3433
+- GCC_except_table3436
+- GCC_except_table3437
+- GCC_except_table3438
+- GCC_except_table3439
+- GCC_except_table3442
+- GCC_except_table3443
+- GCC_except_table3444
+- GCC_except_table3445
+- GCC_except_table3446
+- GCC_except_table3450
+- GCC_except_table3451
+- GCC_except_table3456
+- GCC_except_table3457
+- GCC_except_table3458
+- GCC_except_table3467
+- GCC_except_table3487
+- GCC_except_table3497
+- GCC_except_table3498
+- GCC_except_table3500
+- GCC_except_table3501
+- GCC_except_table3541
+- GCC_except_table3577
+- GCC_except_table386
+- GCC_except_table3877
+- GCC_except_table388
+- GCC_except_table3887
+- GCC_except_table3889
+- GCC_except_table390
+- GCC_except_table3912
+- GCC_except_table3914
+- GCC_except_table3924
+- GCC_except_table396
+- GCC_except_table397
+- GCC_except_table407
+- GCC_except_table408
+- GCC_except_table4083
+- GCC_except_table4087
+- GCC_except_table409
+- GCC_except_table4092
+- GCC_except_table4095
+- GCC_except_table4098
+- GCC_except_table4107
+- GCC_except_table4110
+- GCC_except_table4111
+- GCC_except_table4112
+- GCC_except_table4117
+- GCC_except_table415
+- GCC_except_table416
+- GCC_except_table4160
+- GCC_except_table4165
+- GCC_except_table4168
+- GCC_except_table417
+- GCC_except_table4171
+- GCC_except_table4175
+- GCC_except_table4179
+- GCC_except_table4183
+- GCC_except_table4186
+- GCC_except_table4189
+- GCC_except_table425
+- GCC_except_table426
+- GCC_except_table4268
+- GCC_except_table427
+- GCC_except_table4271
+- GCC_except_table4372
+- GCC_except_table438
+- GCC_except_table4386
+- GCC_except_table4388
+- GCC_except_table4390
+- GCC_except_table4391
+- GCC_except_table4392
+- GCC_except_table4395
+- GCC_except_table4401
+- GCC_except_table4406
+- GCC_except_table4431
+- GCC_except_table448
+- GCC_except_table45
+- GCC_except_table450
+- GCC_except_table4613
+- GCC_except_table4620
+- GCC_except_table4627
+- GCC_except_table4628
+- GCC_except_table4629
+- GCC_except_table463
+- GCC_except_table4635
+- GCC_except_table469
+- GCC_except_table4702
+- GCC_except_table4703
+- GCC_except_table4704
+- GCC_except_table4705
+- GCC_except_table4708
+- GCC_except_table4714
+- GCC_except_table4717
+- GCC_except_table4720
+- GCC_except_table4730
+- GCC_except_table4733
+- GCC_except_table4737
+- GCC_except_table4756
+- GCC_except_table4757
+- GCC_except_table4863
+- GCC_except_table4866
+- GCC_except_table4871
+- GCC_except_table4874
+- GCC_except_table4892
+- GCC_except_table4893
+- GCC_except_table4894
+- GCC_except_table4895
+- GCC_except_table5011
+- GCC_except_table5013
+- GCC_except_table5017
+- GCC_except_table5019
+- GCC_except_table5021
+- GCC_except_table5022
+- GCC_except_table5023
+- GCC_except_table504
+- GCC_except_table505
+- GCC_except_table5115
+- GCC_except_table5119
+- GCC_except_table512
+- GCC_except_table5123
+- GCC_except_table5126
+- GCC_except_table5127
+- GCC_except_table514
+- GCC_except_table5141
+- GCC_except_table5142
+- GCC_except_table5146
+- GCC_except_table5149
+- GCC_except_table5151
+- GCC_except_table5154
+- GCC_except_table5155
+- GCC_except_table5156
+- GCC_except_table5158
+- GCC_except_table5159
+- GCC_except_table5160
+- GCC_except_table5166
+- GCC_except_table5169
+- GCC_except_table5171
+- GCC_except_table5173
+- GCC_except_table5174
+- GCC_except_table5175
+- GCC_except_table5176
+- GCC_except_table5177
+- GCC_except_table5181
+- GCC_except_table5190
+- GCC_except_table5249
+- GCC_except_table5251
+- GCC_except_table5253
+- GCC_except_table5255
+- GCC_except_table5258
+- GCC_except_table5260
+- GCC_except_table5263
+- GCC_except_table5265
+- GCC_except_table5269
+- GCC_except_table5271
+- GCC_except_table5278
+- GCC_except_table5290
+- GCC_except_table5306
+- GCC_except_table5311
+- GCC_except_table5325
+- GCC_except_table5326
+- GCC_except_table5327
+- GCC_except_table5329
+- GCC_except_table5334
+- GCC_except_table5340
+- GCC_except_table5407
+- GCC_except_table5410
+- GCC_except_table5413
+- GCC_except_table5414
+- GCC_except_table5416
+- GCC_except_table5418
+- GCC_except_table5420
+- GCC_except_table5421
+- GCC_except_table5508
+- GCC_except_table5511
+- GCC_except_table5512
+- GCC_except_table5516
+- GCC_except_table5517
+- GCC_except_table5518
+- GCC_except_table5532
+- GCC_except_table5533
+- GCC_except_table5534
+- GCC_except_table5535
+- GCC_except_table5539
+- GCC_except_table5548
+- GCC_except_table5551
+- GCC_except_table5552
+- GCC_except_table5553
+- GCC_except_table5557
+- GCC_except_table5558
+- GCC_except_table556
+- GCC_except_table557
+- GCC_except_table558
+- GCC_except_table5608
+- GCC_except_table5617
+- GCC_except_table5622
+- GCC_except_table565
+- GCC_except_table566
+- GCC_except_table567
+- GCC_except_table5717
+- GCC_except_table5723
+- GCC_except_table5729
+- GCC_except_table573
+- GCC_except_table5735
+- GCC_except_table574
+- GCC_except_table5741
+- GCC_except_table5747
+- GCC_except_table5753
+- GCC_except_table5759
+- GCC_except_table5760
+- GCC_except_table5768
+- GCC_except_table5774
+- GCC_except_table578
+- GCC_except_table5780
+- GCC_except_table5786
+- GCC_except_table5794
+- GCC_except_table5801
+- GCC_except_table5807
+- GCC_except_table5810
+- GCC_except_table5836
+- GCC_except_table5864
+- GCC_except_table5872
+- GCC_except_table5885
+- GCC_except_table589
+- GCC_except_table5893
+- GCC_except_table5921
+- GCC_except_table5968
+- GCC_except_table5972
+- GCC_except_table5979
+- GCC_except_table598
+- GCC_except_table5982
+- GCC_except_table5986
+- GCC_except_table6004
+- GCC_except_table6007
+- GCC_except_table6018
+- GCC_except_table6046
+- GCC_except_table6047
+- GCC_except_table6049
+- GCC_except_table605
+- GCC_except_table6054
+- GCC_except_table607
+- GCC_except_table6096
+- GCC_except_table6097
+- GCC_except_table6099
+- GCC_except_table6100
+- GCC_except_table6101
+- GCC_except_table6102
+- GCC_except_table6103
+- GCC_except_table6104
+- GCC_except_table6105
+- GCC_except_table6107
+- GCC_except_table6109
+- GCC_except_table611
+- GCC_except_table6111
+- GCC_except_table6114
+- GCC_except_table6116
+- GCC_except_table6117
+- GCC_except_table6163
+- GCC_except_table620
+- GCC_except_table6209
+- GCC_except_table621
+- GCC_except_table6210
+- GCC_except_table6211
+- GCC_except_table6237
+- GCC_except_table6238
+- GCC_except_table6240
+- GCC_except_table6241
+- GCC_except_table6242
+- GCC_except_table6244
+- GCC_except_table6246
+- GCC_except_table6250
+- GCC_except_table6251
+- GCC_except_table6252
+- GCC_except_table6255
+- GCC_except_table6256
+- GCC_except_table6257
+- GCC_except_table6258
+- GCC_except_table6260
+- GCC_except_table6265
+- GCC_except_table6268
+- GCC_except_table6269
+- GCC_except_table6270
+- GCC_except_table6271
+- GCC_except_table6272
+- GCC_except_table6274
+- GCC_except_table628
+- GCC_except_table6287
+- GCC_except_table6291
+- GCC_except_table6299
+- GCC_except_table630
+- GCC_except_table6300
+- GCC_except_table6301
+- GCC_except_table6311
+- GCC_except_table6315
+- GCC_except_table634
+- GCC_except_table6342
+- GCC_except_table6345
+- GCC_except_table6348
+- GCC_except_table6352
+- GCC_except_table6359
+- GCC_except_table6408
+- GCC_except_table6409
+- GCC_except_table644
+- GCC_except_table645
+- GCC_except_table6458
+- GCC_except_table6460
+- GCC_except_table6461
+- GCC_except_table6469
+- GCC_except_table6470
+- GCC_except_table6471
+- GCC_except_table6472
+- GCC_except_table6473
+- GCC_except_table6474
+- GCC_except_table6475
+- GCC_except_table6483
+- GCC_except_table6485
+- GCC_except_table6486
+- GCC_except_table6487
+- GCC_except_table6489
+- GCC_except_table6490
+- GCC_except_table6492
+- GCC_except_table6493
+- GCC_except_table6495
+- GCC_except_table6497
+- GCC_except_table6500
+- GCC_except_table6518
+- GCC_except_table653
+- GCC_except_table6532
+- GCC_except_table6534
+- GCC_except_table6539
+- GCC_except_table6540
+- GCC_except_table6542
+- GCC_except_table6546
+- GCC_except_table6552
+- GCC_except_table6553
+- GCC_except_table6554
+- GCC_except_table6555
+- GCC_except_table6560
+- GCC_except_table6561
+- GCC_except_table6563
+- GCC_except_table6564
+- GCC_except_table6565
+- GCC_except_table6566
+- GCC_except_table6568
+- GCC_except_table6569
+- GCC_except_table6571
+- GCC_except_table6573
+- GCC_except_table6579
+- GCC_except_table658
+- GCC_except_table6585
+- GCC_except_table6587
+- GCC_except_table6588
+- GCC_except_table659
+- GCC_except_table6597
+- GCC_except_table660
+- GCC_except_table6613
+- GCC_except_table6614
+- GCC_except_table6615
+- GCC_except_table6619
+- GCC_except_table6621
+- GCC_except_table6623
+- GCC_except_table6625
+- GCC_except_table6628
+- GCC_except_table6634
+- GCC_except_table6635
+- GCC_except_table667
+- GCC_except_table6675
+- GCC_except_table6676
+- GCC_except_table6679
+- GCC_except_table668
+- GCC_except_table6680
+- GCC_except_table6681
+- GCC_except_table6682
+- GCC_except_table6683
+- GCC_except_table6684
+- GCC_except_table6685
+- GCC_except_table669
+- GCC_except_table6695
+- GCC_except_table6698
+- GCC_except_table6700
+- GCC_except_table6701
+- GCC_except_table6702
+- GCC_except_table6709
+- GCC_except_table6710
+- GCC_except_table6711
+- GCC_except_table6712
+- GCC_except_table6713
+- GCC_except_table6716
+- GCC_except_table6725
+- GCC_except_table6726
+- GCC_except_table6729
+- GCC_except_table6732
+- GCC_except_table6733
+- GCC_except_table6742
+- GCC_except_table6746
+- GCC_except_table6767
+- GCC_except_table6769
+- GCC_except_table6775
+- GCC_except_table6777
+- GCC_except_table6779
+- GCC_except_table6783
+- GCC_except_table6790
+- GCC_except_table688
+- GCC_except_table6915
+- GCC_except_table6920
+- GCC_except_table6930
+- GCC_except_table6931
+- GCC_except_table6932
+- GCC_except_table6935
+- GCC_except_table6936
+- GCC_except_table6938
+- GCC_except_table6953
+- GCC_except_table6954
+- GCC_except_table6955
+- GCC_except_table6961
+- GCC_except_table6966
+- GCC_except_table6967
+- GCC_except_table6968
+- GCC_except_table7007
+- GCC_except_table7015
+- GCC_except_table7016
+- GCC_except_table7017
+- GCC_except_table7018
+- GCC_except_table7019
+- GCC_except_table7020
+- GCC_except_table7021
+- GCC_except_table7022
+- GCC_except_table7028
+- GCC_except_table7029
+- GCC_except_table7030
+- GCC_except_table7031
+- GCC_except_table7032
+- GCC_except_table7033
+- GCC_except_table7039
+- GCC_except_table7040
+- GCC_except_table7041
+- GCC_except_table7053
+- GCC_except_table7054
+- GCC_except_table7055
+- GCC_except_table7056
+- GCC_except_table7057
+- GCC_except_table7059
+- GCC_except_table7082
+- GCC_except_table7083
+- GCC_except_table7089
+- GCC_except_table7109
+- GCC_except_table7131
+- GCC_except_table7132
+- GCC_except_table7163
+- GCC_except_table7170
+- GCC_except_table7194
+- GCC_except_table7217
+- GCC_except_table7218
+- GCC_except_table7219
+- GCC_except_table7242
+- GCC_except_table7247
+- GCC_except_table7250
+- GCC_except_table7274
+- GCC_except_table7294
+- GCC_except_table7373
+- GCC_except_table740
+- GCC_except_table741
+- GCC_except_table742
+- GCC_except_table7420
+- GCC_except_table7436
+- GCC_except_table751
+- GCC_except_table752
+- GCC_except_table760
+- GCC_except_table762
+- GCC_except_table7627
+- GCC_except_table768
+- GCC_except_table769
+- GCC_except_table7696
+- GCC_except_table7703
+- GCC_except_table7709
+- GCC_except_table7715
+- GCC_except_table7716
+- GCC_except_table7717
+- GCC_except_table773
+- GCC_except_table7732
+- GCC_except_table7736
+- GCC_except_table774
+- GCC_except_table778
+- GCC_except_table7782
+- GCC_except_table7788
+- GCC_except_table7792
+- GCC_except_table782
+- GCC_except_table784
+- GCC_except_table792
+- GCC_except_table805
+- GCC_except_table8099
+- GCC_except_table8100
+- GCC_except_table8101
+- GCC_except_table8107
+- GCC_except_table8109
+- GCC_except_table8110
+- GCC_except_table8113
+- GCC_except_table815
+- GCC_except_table82
+- GCC_except_table821
+- GCC_except_table827
+- GCC_except_table833
+- GCC_except_table839
+- GCC_except_table845
+- GCC_except_table883
+- GCC_except_table89
+- GCC_except_table947
+- GCC_except_table949
+- GCC_except_table95
+- GCC_except_table955
+- GCC_except_table97
+- GCC_except_table978
+- GCC_except_table982
+- GCC_except_table990
+- GCC_except_table994
+- _ML3AlbumPropertyIsFollowed
+- __ZN16ML3ImportSessionC1EP15ML3MusicLibraryP21ML3DatabaseConnectionib
+- __ZN18DAAPParserDelegateC2EP22ML3DAAPImportOperationNSt3__110shared_ptrIN6ML3CPP6ParserEEE32ML3DAAPImportOperationEntityTypeb
+- __ZNSt3__19allocatorI18DAAPParserDelegateE9constructB9fqe220106IS1_JRU8__strongKP22ML3DAAPImportOperationRNS_10shared_ptrIN6ML3CPP6ParserEEER32ML3DAAPImportOperationEntityTypebEEEvPT_DpOT0_
+CStrings:
++ "%@-%lu"
++ "<%@ %p libraryOwnedTracks=%@ libraryOwnedPlaylists=%@ pendingMatch=%@ _clientInitiatedReset=%@ pairedDeviceCanProcessStandaloneCollections=%@ _isDeferredItemUpdateImport=%@ libraryPath=\"%@\">"
++ "AFIsLinwoodDevice"
++ "ALTER TABLE item_store ADD COLUMN visual_traits INTEGER NOT NULL DEFAULT 0"
++ "BOOL soft_AFIsLinwoodDevice(void)"
++ "CCItemFieldPredicate"
++ "CCMediaSharedPlaylistContent"
++ "CCMediaSharedPlaylistMetaContent"
++ "CCSetDescriptor"
++ "CREATE INDEX IF NOT EXISTS AlbumCloudChannelName ON album (cloud_channel_name ASC)"
++ "CREATE INDEX IF NOT EXISTS AlbumHasAllTracks ON album (has_all_tracks ASC)"
++ "CREATE TABLE album_new (album_pid INTEGER PRIMARY KEY, album TEXT NOT NULL DEFAULT '', sort_album TEXT, album_artist_pid INTEGER NOT NULL DEFAULT 0, representative_item_pid INTEGER NOT NULL DEFAULT 0, grouping_key BLOB, cloud_status INTEGER NOT NULL DEFAULT 0, user_rating INTEGER NOT NULL DEFAULT 0, liked_state INTEGER NOT NULL DEFAULT 0, all_compilations INTEGER NOT NULL DEFAULT 0, feed_url TEXT, season_number INTEGER NOT NULL DEFAULT 0, album_year INTEGER NOT NULL DEFAULT 0, keep_local INTEGER NOT NULL DEFAULT 0, keep_local_status INTEGER NOT NULL DEFAULT 0, keep_local_status_reason INTEGER NOT NULL DEFAULT 0, keep_local_constraints INTEGER NOT NULL DEFAULT 0, app_data BLOB, contains_classical_work INTEGER NOT NULL DEFAULT 0, date_played_local INTEGER NOT NULL DEFAULT 0, user_rating_is_derived INTEGER NOT NULL DEFAULT 0, sync_id INTEGER NOT NULL DEFAULT 0, classical_experience_available INTEGER NOT NULL DEFAULT 0, store_id INTEGER NOT NULL DEFAULT 0, cloud_library_id TEXT NOT NULL DEFAULT '', liked_state_changed_date INTEGER NOT NULL DEFAULT 0, editorial_notes TEXT NOT NULL DEFAULT '', date_released INTEGER NOT NULL DEFAULT 0, is_prerelease INTEGER NOT NULL DEFAULT 0, release_event_aux_info INTEGER NOT NULL DEFAULT 0, album_type INTEGER NOT NULL DEFAULT 1, content_timestamp INTEGER NOT NULL DEFAULT 0, expected_release_date INTEGER NOT NULL DEFAULT 0, cloud_channel_name TEXT NOT NULL DEFAULT '', has_all_tracks INTEGER NOT NULL DEFAULT 0)"
++ "Class getCCItemFieldPredicateClass(void)_block_invoke"
++ "Class getCCMediaSharedPlaylistContentClass(void)_block_invoke"
++ "Class getCCMediaSharedPlaylistMetaContentClass(void)_block_invoke"
++ "Class getCCSetDescriptorClass(void)_block_invoke"
++ "Failed to add visual_traits column to item_store table"
++ "INSERT INTO album_new (album_pid, album, sort_album, album_artist_pid, representative_item_pid, grouping_key, cloud_status, user_rating, liked_state, all_compilations, feed_url, season_number, album_year, keep_local, keep_local_status, keep_local_status_reason, keep_local_constraints, app_data, contains_classical_work, date_played_local, user_rating_is_derived, sync_id, classical_experience_available, store_id, cloud_library_id, liked_state_changed_date, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name) SELECT album_pid, album, sort_album, album_artist_pid, representative_item_pid, grouping_key, cloud_status, user_rating, liked_state, all_compilations, feed_url, season_number, album_year, keep_local, keep_local_status, keep_local_status_reason, keep_local_constraints, app_data, contains_classical_work, date_played_local, user_rating_is_derived, sync_id, classical_experience_available, store_id, cloud_library_id, liked_state_changed_date, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name FROM album"
++ "Importing %llu bytes of album data from: %{public}@, fileAttributesError=%{public}@"
++ "Importing %llu bytes of artist data from: %{public}@, fileAttributesError=%{public}@"
++ "Importing %llu bytes of library pins data from: %{public}@, fileAttirbutesError=%{public}@"
++ "Importing %llu bytes of track data from: %{public}@, fileAttributesError=%{public}@"
++ "IntelligenceFlow"
++ "Linwood"
++ "ML3DatabaseOperationUtils.m"
++ "ML3UpdateSiriSharedPlaylistIndexOperation.m"
++ "MLDatabaseOperationTypeUpdateSiriSharedPlaylistIndex"
++ "PRAGMA user_version = 2410000;"
++ "PRAGMA user_version = 2410010;"
++ "PRAGMA user_version = 2420000;"
++ "SELECT album, sort_album, feed_url, editorial_notes, rowid, grouping_key, album_artist_pid, season_number, all_compilations, user_rating, liked_state, album_year, (CASE WHEN season_number > 0 THEN season_number ELSE IFNULL(sort_album, album) END), contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, store_id, liked_state_changed_date, cloud_library_id, representative_item_pid, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, has_all_tracks FROM album WHERE "
++ "SELECT album, sort_album, feed_url, rowid, grouping_key, album_artist_pid, season_number, all_compilations, user_rating, liked_state, album_year, (CASE WHEN season_number > 0 THEN season_number ELSE IFNULL(sort_album, album) END), contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, store_id, liked_state_changed_date, cloud_library_id, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, has_all_tracks FROM album "
++ "SELECT album, sort_album, feed_url, user_rating, liked_state, all_compilations, season_number, representative_item_pid, grouping_key, album_year, contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, liked_state_changed_date, store_id, cloud_library_id, album_artist_pid, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, has_all_tracks FROM album WHERE album_pid=?"
++ "SELECT album, sort_album, feed_url, user_rating, liked_state, liked_state_changed_date, all_compilations, season_number, representative_item_pid, grouping_key, album_year, contains_classical_work, user_rating_is_derived, sync_id, store_id, cloud_library_id, classical_experience_available, album_artist_pid, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, has_all_tracks FROM album WHERE album_pid=?"
++ "SELECT album_pid FROM album WHERE cloud_channel_name=?"
++ "Setting hasAllTracks=%{BOOL}u (oldValue=%{BOOL}u)"
++ "SiriSharedPlaylistIndexOperationState"
++ "Skipping track import for cloudChannel=%{public}@ as we don't have an album with that channel info"
++ "Skipping track import for invalid cloudChannel=%{public}@"
++ "UPDATE album SET contains_classical_work=(CASE WHEN EXISTS (SELECT album_pid FROM item JOIN item_extra USING (item_pid) WHERE album_pid=? AND (classical_work!='' OR (show_composer=1 AND grouping!=''))) THEN 1 ELSE 0 END) WHERE album_pid=?"
++ "Unsubscribing cloudChannelName='%{public}s'"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] - unsupported platform, skipping donations."
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Cancelling donation"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Donation completed"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Donation completed error=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Failed to create donation set. err='%{public}@'"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Failed to create predicate. err=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Not performing donation because of unexpected donation set class '%{public}@'"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Removing donations for accounts %{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Skipping library with no associated account: %{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] Skipping un-donatable playlist %{public}@: %{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] attempting to add or update item [incremental] with identifier=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] attempting to delete item [incremental] with identifier=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] attempting to register item [full index] with identifier=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to create CCItemInstance for playlist %{public}@. err=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to create CCMediaContent for playlist %{public}@. err=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to create CCMediaMetaContent for playlist %{public}@. err=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to create identifier for deleted item %lld in library %{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to delete item [incremental] because of error=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to register item because of error=%{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] failed to remove items for account ID %{public}@"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] operation complete [success = %{BOOL}u]"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] operation timed out"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] performing full index"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] performing incremental index fromRevision=%lld toRevision=%lld"
++ "[ML3UpdateSiriSharedPlaylistIndexOperation] skipping full index [same revision: %lld]"
++ "albumCloudChannelID"
++ "domainOverride"
++ "donationRevisions"
++ "got updateType=%d for response code=%d, setting to %d for the import session"
++ "has_all_tracks"
++ "isDeferredItemUpdateImport"
++ "item_store.visual_traits"
++ "starting import session %p. source=%s, itemCount=%d, isReset=%{BOOL}u, clientInitiatedReset=%{BOOL}u, isDeferredItemsUpdate=%{BOOL}u"
++ "starting import session with %lld tracks, %lld artists, %lld albums, %lld containers, %lld pins for update type %d, clientInitiatedReset=%d, albumCloudChannelID=%{public}@, isDeferredItemUpdateImport=%{BOOL}u"
++ "validity"
++ "vfs=memdb"
++ "visual_traits"
+- "<%@ %p libraryOwnedTracks=%@ libraryOwnedPlaylists=%@ pendingMatch=%@ _clientInitiatedReset=%@ pairedDeviceCanProcessStandaloneCollections=%@ libraryPath=\"%@\">"
+- "CREATE INDEX IF NOT EXISTS AlbumIsFollowed ON album (is_followed ASC)"
+- "Importing %llu bytes of album data from: %{public}@"
+- "Importing %llu bytes of artist data from: %{public}@"
+- "Importing %llu bytes of library pins data from: %{public}@"
+- "Importing %llu bytes of track data from: %{public}@"
+- "SELECT album, sort_album, feed_url, editorial_notes, rowid, grouping_key, album_artist_pid, season_number, all_compilations, user_rating, liked_state, album_year, (CASE WHEN season_number > 0 THEN season_number ELSE IFNULL(sort_album, album) END), contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, store_id, liked_state_changed_date, cloud_library_id, representative_item_pid, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, is_followed FROM album WHERE "
+- "SELECT album, sort_album, feed_url, rowid, grouping_key, album_artist_pid, season_number, all_compilations, user_rating, liked_state, album_year, (CASE WHEN season_number > 0 THEN season_number ELSE IFNULL(sort_album, album) END), contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, store_id, liked_state_changed_date, cloud_library_id, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, is_followed  FROM album "
+- "SELECT album, sort_album, feed_url, user_rating, liked_state, all_compilations, season_number, representative_item_pid, grouping_key, album_year, contains_classical_work, user_rating_is_derived, sync_id, classical_experience_available, liked_state_changed_date, store_id, cloud_library_id, album_artist_pid, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, is_followed FROM album WHERE album_pid=?"
+- "SELECT album, sort_album, feed_url, user_rating, liked_state, liked_state_changed_date, all_compilations, season_number, representative_item_pid, grouping_key, album_year, contains_classical_work, user_rating_is_derived, sync_id, store_id, cloud_library_id, classical_experience_available, album_artist_pid, editorial_notes, date_released, is_prerelease, release_event_aux_info, album_type, content_timestamp, expected_release_date, cloud_channel_name, is_followed FROM album WHERE album_pid=?"
+- "Setting isFollowed=%{BOOL}u (oldValue=%{BOOL}u)"
+- "UPDATE album SET contains_classical_work=(CASE WHEN EXISTS (SELECT album_pid FROM item JOIN item_extra USING (item_pid) WHERE album_pid=? AND classical_work!='' OR (show_composer=1 AND grouping!='')) THEN 1 ELSE 0 END) WHERE album_pid=?"
+- "is_followed"
+- "starting import session %p. source=%s, itemCount=%d, isReset=%d, clientInitiatedReset=%d"
+- "starting import session with %lld tracks, %lld artists, %lld albums, %lld containers, %lld pins for update type %d, clientInitiatedReset=%d"
+```

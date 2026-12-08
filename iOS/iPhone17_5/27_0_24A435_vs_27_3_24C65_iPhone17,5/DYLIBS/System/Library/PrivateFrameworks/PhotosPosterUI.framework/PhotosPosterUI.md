@@ -1,0 +1,656 @@
+## PhotosPosterUI
+
+> `/System/Library/PrivateFrameworks/PhotosPosterUI.framework/PhotosPosterUI`
+
+```diff
+
+-912.0.235.0.0
+-  __TEXT.__text: 0xc5ca4
+-  __TEXT.__objc_methlist: 0xa624
++922.0.105.0.0
++  __TEXT.__text: 0xc7d30
++  __TEXT.__objc_methlist: 0xa99c
++  __TEXT.__const: 0x2d78
+   __TEXT.__dlopen_cstrs: 0x64
+-  __TEXT.__const: 0x2f18
+-  __TEXT.__constg_swiftt: 0x177c
+-  __TEXT.__swift5_typeref: 0x50c2
+-  __TEXT.__swift5_builtin: 0xdc
+-  __TEXT.__swift5_reflstr: 0xf71
+-  __TEXT.__swift5_fieldmd: 0xb6c
+-  __TEXT.__swift5_assocty: 0x2d8
+-  __TEXT.__swift5_proto: 0xd0
++  __TEXT.__constg_swiftt: 0x1754
++  __TEXT.__swift5_typeref: 0x4f86
++  __TEXT.__swift5_fieldmd: 0xb60
++  __TEXT.__swift5_builtin: 0xc8
++  __TEXT.__swift5_reflstr: 0xf44
++  __TEXT.__swift5_assocty: 0x2a8
++  __TEXT.__swift5_proto: 0xb8
+   __TEXT.__swift5_types: 0xb8
+-  __TEXT.__cstring: 0x6e36
+-  __TEXT.__swift5_capture: 0x8cc
+-  __TEXT.__oslogstring: 0x49ee
+-  __TEXT.__swift_as_entry: 0x10
+-  __TEXT.__swift_as_ret: 0xc
+-  __TEXT.__swift_as_cont: 0x10
+-  __TEXT.__gcc_except_tab: 0x19ac
++  __TEXT.__cstring: 0x6f16
++  __TEXT.__oslogstring: 0x4f16
++  __TEXT.__swift5_capture: 0x88c
++  __TEXT.__swift_as_entry: 0xc
++  __TEXT.__swift_as_ret: 0x8
++  __TEXT.__swift_as_cont: 0x8
++  __TEXT.__gcc_except_tab: 0x1a74
+   __TEXT.__ustring: 0xdc
+-  __TEXT.__unwind_info: 0x3170
+-  __TEXT.__eh_frame: 0x4dc
++  __TEXT.__unwind_info: 0x3188
++  __TEXT.__eh_frame: 0x364
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x2d18
+-  __DATA_CONST.__objc_classlist: 0x340
++  __DATA_CONST.__const: 0x2d38
++  __DATA_CONST.__objc_classlist: 0x368
+   __DATA_CONST.__objc_catlist: 0x30
+-  __DATA_CONST.__objc_protolist: 0x268
++  __DATA_CONST.__objc_protolist: 0x228
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_selrefs: 0x7370
+-  __DATA_CONST.__objc_protorefs: 0x88
+-  __DATA_CONST.__objc_superrefs: 0x268
++  __DATA_CONST.__objc_selrefs: 0x7530
++  __DATA_CONST.__objc_protorefs: 0x68
++  __DATA_CONST.__objc_superrefs: 0x278
+   __DATA_CONST.__objc_arraydata: 0x60
+-  __DATA_CONST.__got: 0x1200
+-  __AUTH_CONST.__const: 0x32c0
+-  __AUTH_CONST.__cfstring: 0x5060
+-  __AUTH_CONST.__objc_const: 0x119a8
++  __DATA_CONST.__got: 0x1228
++  __AUTH_CONST.__const: 0x31d0
++  __AUTH_CONST.__cfstring: 0x5140
++  __AUTH_CONST.__objc_const: 0x12068
+   __AUTH_CONST.__objc_arrayobj: 0x48
+-  __AUTH_CONST.__objc_doubleobj: 0x60
+   __AUTH_CONST.__objc_intobj: 0xf0
+-  __AUTH_CONST.__auth_got: 0x1b10
+-  __AUTH.__objc_data: 0x3088
+-  __AUTH.__data: 0x9b0
+-  __DATA.__objc_ivar: 0xa88
+-  __DATA.__data: 0x2c68
+-  __DATA.__bss: 0x1df0
++  __AUTH_CONST.__objc_doubleobj: 0x60
++  __AUTH_CONST.__auth_got: 0x1b50
++  __AUTH.__objc_data: 0x32b8
++  __AUTH.__data: 0x978
++  __DATA.__objc_ivar: 0xad4
++  __DATA.__data: 0x2ac8
++  __DATA.__bss: 0x1ae0
+   __DATA.__common: 0x1a0
+   __DATA_DIRTY.__objc_data: 0xa0
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+
+   - /System/Library/PrivateFrameworks/ShareSheet.framework/ShareSheet
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+   - /System/Library/PrivateFrameworks/UIFoundation.framework/UIFoundation
+-  - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/swift/libswiftAVFoundation.dylib
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 5306
+-  Symbols:   7126
+-  CStrings:  1245
++  Functions: 5331
++  Symbols:   7236
++  CStrings:  1267
+ 
+Symbols:
++ +[PUWallpaperPosterDisplayFallback shouldReframeLayerStack:deviceConfiguration:]
++ +[PUWallpaperPosterDisplayFallback substituteLayerStackForWallpaperURL:bakedLayerStack:deviceConfiguration:]
++ -[PUParallaxImageLayerContentView _shouldAnimatePropertyWithKey:]
++ -[PUParallaxImageLayerView blurLayer]
++ -[PUParallaxLayerLayoutInfo viewBoundsSize]
++ -[PUParallaxLayerStackViewModel normalizedVisibleFrameFittingContainer:]
++ -[PUParallaxLayerView blurLayer]
++ -[PUPosterGlobalEditProperties .cxx_destruct]
++ -[PUPosterGlobalEditProperties initWithEditViewModel:]
++ -[PUPosterGlobalEditProperties initWithStyle:spatialPhotoEnabled:settlingEffectEnabled:depthEnabled:userAdjustedVisibleFrame:]
++ -[PUPosterGlobalEditProperties isDepthEnabled]
++ -[PUPosterGlobalEditProperties isSettlingEffectEnabled]
++ -[PUPosterGlobalEditProperties isSpatialPhotoEnabled]
++ -[PUPosterGlobalEditProperties style]
++ -[PUPosterGlobalEditProperties userAdjustedVisibleFrame]
++ -[PUWallpaperCachedLayerStack .cxx_destruct]
++ -[PUWallpaperCachedLayerStack layerStack]
++ -[PUWallpaperCachedLayerStack options]
++ -[PUWallpaperCachedLayerStack setLayerStack:]
++ -[PUWallpaperCachedLayerStack setOptions:]
++ -[PUWallpaperCachedLayerStack setSpatialScenes:]
++ -[PUWallpaperCachedLayerStack setWallpaperURL:]
++ -[PUWallpaperCachedLayerStack spatialScenes]
++ -[PUWallpaperCachedLayerStack wallpaperURL]
++ -[PUWallpaperPosterController _cacheLayerStack:forWallpaperURL:displayContext:options:]
++ -[PUWallpaperPosterController _cachedLayerStackForWallpaperURL:displayContext:options:]
++ -[PUWallpaperPosterController _containerBoundsInEnvironmentOrientation]
++ -[PUWallpaperPosterController _deviceConfigurationForDisplayContext:]
++ -[PUWallpaperPosterController _displayContextForScaledSize:scale:primary:]
++ -[PUWallpaperPosterController _invalidateLayerStackCache]
++ -[PUWallpaperPosterController _regularLayerStackLoadingOptions]
++ -[PUWallpaperPosterController _retainSpatialSceneForCurrentDisplay]
++ -[PUWallpaperPosterController _savedStyleForPosterMedia:displayContext:]
++ -[PUWallpaperPosterController _shouldReframeLayerStack:displayContext:]
++ -[PUWallpaperPosterController _substituteLayerStackForBakedLayerStack:wallpaperURL:displayContext:]
++ -[PUWallpaperPosterController _updatePosterImageWithLayerStack:]
++ -[PUWallpaperPosterController _wantsLayerStackCache]
++ -[PUWallpaperPosterController needsInitialSettlingEffectPlayback]
++ -[PUWallpaperPosterController setNeedsInitialSettlingEffectPlayback:]
++ -[PUWallpaperPosterEditModel _updateCurrentEditViewModel]
++ -[PUWallpaperPosterEditModel _updateGlobalEditProperties]
++ -[PUWallpaperPosterEditModel editConfigurationsPerDisplayMergedWith:posterWideConfiguration:]
++ -[PUWallpaperPosterEditModel globalEditProperties]
++ -[PUWallpaperPosterEditModel invalidateInactiveEditViewModels]
++ -[PUWallpaperPosterEditModel observable:didChange:context:]
++ -[PUWallpaperPosterEditModel setCurrentEditViewModel:]
++ -[PUWallpaperPosterEditModel setGlobalEditProperties:]
++ -[PUWallpaperPosterEditViewModel _normalizedVisibleFrameFittingContainer:]
++ -[PUWallpaperPosterEditViewModel applyGlobalEditProperties:]
++ -[PUWallpaperPosterEditorController _abandonOutfillGenerationForDisplayTransition]
++ -[PUWallpaperPosterEditorController _canAdoptBakedLayoutAtWallpaperURL:]
++ -[PUWallpaperPosterEditorController _cancelOutfillModeForDisplayTransition]
++ -[PUWallpaperPosterEditorController _compoundLayerStack:matchesDisplayContext:]
++ -[PUWallpaperPosterEditorController _createAndSetViewModelForDisplayContext:withLayerStack:segmentationItem:containerSize:]
++ -[PUWallpaperPosterEditorController _displayContextForCurrentContainer]
++ -[PUWallpaperPosterEditorController _displayContextForSize:]
++ -[PUWallpaperPosterEditorController _displayScale]
++ -[PUWallpaperPosterEditorController _loadContentForDisplayContext:containerSize:]
++ -[PUWallpaperPosterEditorController _recordShuffleEditConfiguration:forDisplayContext:]
++ -[PUWallpaperPosterEditorController _renderLayerStackForDisplayContext:segmentationItem:containerSize:]
++ -[PUWallpaperPosterEditorController _setVisibleFrameToLayout:animated:]
++ -[PUWallpaperPosterEditorController _transitionToDisplayContext:containerSize:withCoordinator:]
++ -[PUWallpaperPosterEditorController publishedDepthEffectEnabled]
++ -[PUWallpaperPosterEditorController setPublishedDepthEffectEnabled:]
++ -[PUWallpaperPosterEditorController setTransitioningContainerSize:]
++ -[PUWallpaperPosterEditorController transitioningContainerSize]
++ -[PUWallpaperShuffleLayerStackLoadingOperation editedPosterMedia]
++ -[PUWallpaperShuffleLayerStackLoadingOperation setEditedPosterMedia:]
++ -[PUWallpaperShuffleResourceExportOperation dynamicLayoutConfiguration]
++ -[PUWallpaperShuffleResourceExportOperation editedPosterMedia]
++ -[PUWallpaperShuffleResourceExportOperation setDynamicLayoutConfiguration:]
++ -[PUWallpaperShuffleResourceExportOperation setEditedPosterMedia:]
++ -[_PUMutablePosterEditorPreferences pu_contextLinkingMode]
++ -[_PUMutablePosterEditorPreferences setPu_contextLinkingMode:]
++ -[_PUPosterEditingEnvironment px_canvasSize]
++ -[_PUPosterEditingEnvironment setPx_depthEffectDisabled:]
++ -[_PUPosterEditingPreferences pu_contextLinkingMode]
++ -[_PUPosterRenderingEnvironment px_canvasSize]
++ -[_PUWallpaperDebugRenderingEnvironment px_canvasSize]
++ -[_PUWallpaperPosterEditorDebugEnvironment px_canvasSize]
++ -[_PUWallpaperPosterEditorDebugPreferences pu_contextLinkingMode]
++ -[_PUWallpaperPosterEditorDebugPreferences setPu_contextLinkingMode:]
++ GCC_except_table1287
++ GCC_except_table1289
++ GCC_except_table1299
++ GCC_except_table1300
++ GCC_except_table1403
++ GCC_except_table1464
++ GCC_except_table1552
++ GCC_except_table1590
++ GCC_except_table1598
++ GCC_except_table1610
++ GCC_except_table1633
++ GCC_except_table1635
++ GCC_except_table1637
++ GCC_except_table1681
++ GCC_except_table183
++ GCC_except_table186
++ GCC_except_table187
++ GCC_except_table2092
++ GCC_except_table2110
++ GCC_except_table2166
++ GCC_except_table2169
++ GCC_except_table2173
++ GCC_except_table2177
++ GCC_except_table2347
++ GCC_except_table2352
++ GCC_except_table2374
++ GCC_except_table2418
++ GCC_except_table2426
++ GCC_except_table2453
++ GCC_except_table2461
++ GCC_except_table2462
++ GCC_except_table2468
++ GCC_except_table2469
++ GCC_except_table2470
++ GCC_except_table2495
++ GCC_except_table2499
++ GCC_except_table2511
++ GCC_except_table2515
++ GCC_except_table2517
++ GCC_except_table2520
++ GCC_except_table2523
++ GCC_except_table2526
++ GCC_except_table2535
++ GCC_except_table2574
++ GCC_except_table2636
++ GCC_except_table2662
++ GCC_except_table2665
++ GCC_except_table2676
++ GCC_except_table2682
++ GCC_except_table2685
++ GCC_except_table2701
++ GCC_except_table2704
++ GCC_except_table2740
++ GCC_except_table2751
++ GCC_except_table2753
++ GCC_except_table2757
++ GCC_except_table2760
++ GCC_except_table2771
++ GCC_except_table2773
++ GCC_except_table2776
++ GCC_except_table2782
++ GCC_except_table2784
++ GCC_except_table2788
++ GCC_except_table2789
++ GCC_except_table2793
++ GCC_except_table2795
++ GCC_except_table2799
++ GCC_except_table2803
++ GCC_except_table2805
++ GCC_except_table2812
++ GCC_except_table2817
++ GCC_except_table2849
++ GCC_except_table2873
++ GCC_except_table2898
++ GCC_except_table2899
++ GCC_except_table2923
++ GCC_except_table3052
++ GCC_except_table3063
++ GCC_except_table3091
++ GCC_except_table3101
++ GCC_except_table3153
++ GCC_except_table3156
++ GCC_except_table3198
++ GCC_except_table3200
++ GCC_except_table3220
++ GCC_except_table3221
++ GCC_except_table3253
++ GCC_except_table3264
++ GCC_except_table3267
++ GCC_except_table630
++ GCC_except_table631
++ GCC_except_table706
++ GCC_except_table728
++ GCC_except_table731
++ GCC_except_table801
++ _CGImageRetain
++ _CGRectIntegral
++ _CGSizeCreateDictionaryRepresentation
++ _CVPixelBufferGetHeight
++ _CVPixelBufferGetWidth
++ _OBJC_CLASS_$_PFParallaxLayerStack
++ _OBJC_CLASS_$_PUParallaxImageLayerContentView
++ _OBJC_CLASS_$_PUPosterGlobalEditProperties
++ _OBJC_CLASS_$_PUSpatialPhotoRendererReuseAssertion
++ _OBJC_CLASS_$_PUWallpaperCachedLayerStack
++ _OBJC_CLASS_$_PUWallpaperPosterDisplayFallback
++ _OBJC_IVAR_$_PUPosterGlobalEditProperties._depthEnabled
++ _OBJC_IVAR_$_PUPosterGlobalEditProperties._settlingEffectEnabled
++ _OBJC_IVAR_$_PUPosterGlobalEditProperties._spatialPhotoEnabled
++ _OBJC_IVAR_$_PUPosterGlobalEditProperties._style
++ _OBJC_IVAR_$_PUPosterGlobalEditProperties._userAdjustedVisibleFrame
++ _OBJC_IVAR_$_PUWallpaperCachedLayerStack._layerStack
++ _OBJC_IVAR_$_PUWallpaperCachedLayerStack._options
++ _OBJC_IVAR_$_PUWallpaperCachedLayerStack._spatialScenes
++ _OBJC_IVAR_$_PUWallpaperCachedLayerStack._wallpaperURL
++ _OBJC_IVAR_$_PUWallpaperPosterController._layerStacksByDisplayContext
++ _OBJC_IVAR_$_PUWallpaperPosterController._needsInitialSettlingEffectPlayback
++ _OBJC_IVAR_$_PUWallpaperPosterController._spatialRendererReuseAssertion
++ _OBJC_IVAR_$_PUWallpaperPosterEditModel._currentEditViewModel
++ _OBJC_IVAR_$_PUWallpaperPosterEditModel._globalEditProperties
++ _OBJC_IVAR_$_PUWallpaperPosterEditorController._publishedDepthEffectEnabled
++ _OBJC_IVAR_$_PUWallpaperPosterEditorController._transitioningContainerSize
++ _OBJC_IVAR_$_PUWallpaperShuffleLayerStackLoadingOperation._editedPosterMedia
++ _OBJC_IVAR_$_PUWallpaperShuffleResourceExportOperation._dynamicLayoutConfiguration
++ _OBJC_IVAR_$_PUWallpaperShuffleResourceExportOperation._editedPosterMedia
++ _OBJC_IVAR_$__PUPosterEditingEnvironment._px_depthEffectDisabled
++ _OBJC_IVAR_$__PUWallpaperPosterEditorDebugPreferences._pu_contextLinkingMode
++ _OBJC_METACLASS_$_PUParallaxImageLayerContentView
++ _OBJC_METACLASS_$_PUPosterGlobalEditProperties
++ _OBJC_METACLASS_$_PUSpatialPhotoRendererReuseAssertion
++ _OBJC_METACLASS_$_PUWallpaperCachedLayerStack
++ _OBJC_METACLASS_$_PUWallpaperPosterDisplayFallback
++ _PFFigCreateCVPixelBufferFromURL
++ _PFFigDecodeOptionsWithMaxPixelSize
++ _PFParallaxLayerID_InactiveBackground
++ _PFParallaxZPositionOnlyBackground
++ _PLCurrentLibraryLogTag
++ _PPPosterContextLinkingModeUsingEditingPreferences
++ _PPPosterContextLinkingModeUsingMutableEditingPreferences
++ _PPPosterDescriptorPrefersCompactGalleryTime
++ _PPPosterSetContextLinkingModeUsingMutableEditingPreferences
++ _PUEditConfigurationsPerDisplayFramingEqual
++ _PUNormalizedFramesMatch
++ _PUWallpaperCacheURLForWallpaperURL
++ _PUWallpaperPosterReframedLayout
++ _PUWallpaperPosterRetainedCropFilling
++ _PUWallpaperPosterRetainedCropForDisplay
++ _PUWallpaperPosterSubstituteStack
++ _PXRectArea
++ _PXRectWithCenterAndSize
++ _PXSizeClampToSize
++ _PXSizeGetArea
++ _PXSizeGetAspectRatioWithDefault
++ _PXSizeWithAspectRatioFillingSize
++ __DATA_PUSpatialPhotoRendererReuseAssertion
++ __INSTANCE_METHODS_PUSpatialPhotoRendererReuseAssertion
++ __IVARS_PUSpatialPhotoRendererReuseAssertion
++ __METACLASS_DATA_PUSpatialPhotoRendererReuseAssertion
++ __OBJC_$_CLASS_METHODS_PUWallpaperPosterDisplayFallback
++ __OBJC_$_INSTANCE_METHODS_PUParallaxImageLayerContentView
++ __OBJC_$_INSTANCE_METHODS_PUPosterGlobalEditProperties
++ __OBJC_$_INSTANCE_METHODS_PUWallpaperCachedLayerStack
++ __OBJC_$_INSTANCE_VARIABLES_PUPosterGlobalEditProperties
++ __OBJC_$_INSTANCE_VARIABLES_PUWallpaperCachedLayerStack
++ __OBJC_$_PROP_LIST_PUPosterGlobalEditProperties
++ __OBJC_$_PROP_LIST_PUWallpaperCachedLayerStack
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PFParallaxAssetRegions
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PHPickerViewControllerDelegate
++ __OBJC_CLASS_PROTOCOLS_$_PUWallpaperPosterEditModel
++ __OBJC_CLASS_RO_$_PUParallaxImageLayerContentView
++ __OBJC_CLASS_RO_$_PUPosterGlobalEditProperties
++ __OBJC_CLASS_RO_$_PUWallpaperCachedLayerStack
++ __OBJC_CLASS_RO_$_PUWallpaperPosterDisplayFallback
++ __OBJC_METACLASS_RO_$_PUParallaxImageLayerContentView
++ __OBJC_METACLASS_RO_$_PUPosterGlobalEditProperties
++ __OBJC_METACLASS_RO_$_PUWallpaperCachedLayerStack
++ __OBJC_METACLASS_RO_$_PUWallpaperPosterDisplayFallback
++ ___103-[PUWallpaperPosterEditorController _renderLayerStackForDisplayContext:segmentationItem:containerSize:]_block_invoke
++ ___122-[PUWallpaperShuffleResourceManager exportResourcesForFinalPosterMedia:options:assetDirectory:progressHandler:completion:]_block_invoke_6
++ ___123-[PUWallpaperPosterEditorController _createAndSetViewModelForDisplayContext:withLayerStack:segmentationItem:containerSize:]_block_invoke
++ ___60-[PUWallpaperPosterEditViewModel applyGlobalEditProperties:]_block_invoke
++ ___64-[PUWallpaperPosterEditorController _handleOutfillButtonTapped:]_block_invoke_2
++ ___71-[PUWallpaperPosterEditorController _setVisibleFrameToLayout:animated:]_block_invoke
++ ___74-[PUWallpaperPosterEditorController(OutfillStatus) _showOutfillStatusView]_block_invoke_2
++ ___75-[PUWallpaperPosterEditorController _cancelOutfillModeForDisplayTransition]_block_invoke
++ ___82-[PUWallpaperPosterEditorController _abandonOutfillGenerationForDisplayTransition]_block_invoke
++ ___90-[PUWallpaperPosterEditorController _updateEditViewModelPropertiesFromPosterConfiguration]_block_invoke_3
++ ___95-[PUWallpaperPosterEditorController _transitionToDisplayContext:containerSize:withCoordinator:]_block_invoke
++ ___95-[PUWallpaperPosterEditorController _transitionToDisplayContext:containerSize:withCoordinator:]_block_invoke_2
++ ___block_descriptor_137_e8_32s40s_e29_v16?0"PUParallaxLayerView"8ls32l8s40l8
++ ___block_descriptor_34_e69_v24?0"<PUMutablePosterEditorPreferences>"8"<PXPosterTransition>"16l
++ ___block_descriptor_40_e8_32s_e66_v32?0"PFPosterDisplayContext"8"PFPosterEditConfiguration"16^B24ls32l8
++ ___block_descriptor_48_e8_32s40w_e8_v12?0B8lw40l8s32l8
++ ___block_descriptor_56_e8_32s40s48bs_e20_v16?0"NUResponse"8ls32l8s48l8s40l8
++ ___block_descriptor_64_e63_v24?0"<PXPosterMutablePreferences>"8"<PXPosterTransition>"16l
++ ___block_descriptor_64_e8_32r40r_e5_v8?0lr32l8r40l8
++ ___block_descriptor_64_e8_32s40s48s56s_e51_v24?0"PFWallpaperCompoundLayerStack"8"NSError"16ls32l8s40l8s48l8s56l8
++ ___block_descriptor_65_e49_v16?0"<PUWallpaperPosterMutableEditViewModel>"8l
++ ___block_descriptor_72_e8_32s40s48w_e51_v24?0"PFWallpaperCompoundLayerStack"8"NSError"16lw48l8s32l8s40l8
++ ___block_descriptor_80_e63_v24?0"<PXPosterMutablePreferences>"8"<PXPosterTransition>"16l
++ ___block_descriptor_80_e8_32s40s48bs56w_e52_v24?0"PUWallpaperPosterEditViewModel"8"NSError"16lw56l8s48l8s32l8s40l8
++ ___block_descriptor_80_e8_32s40s48s56s64bs72w_e42_v24?0"PISegmentationLoader"8"NSError"16lw72l8s32l8s40l8s64l8s48l8s56l8
++ ___block_descriptor_80_e8_32s40s48s56w_e51_v24?0"PFWallpaperCompoundLayerStack"8"NSError"16lw56l8s32l8s40l8s48l8
++ ___block_descriptor_96_e8_32s40s48s56s64bs72w_e42_v24?0"<PISegmentationItem>"8"NSError"16lw72l8s64l8s32l8s40l8s48l8s56l8
++ ___swift_closure_destructor.121Tm
++ ___swift_memcpy65_8
++ _get_witness_table 7SwiftUI15ModifiedContentVyACyACy06PhotosA6UICore0E10AsyncImageVyAA012_ConditionalD0VyAHyACyAA0H0VAA18_AspectRatioLayoutVGAA5ColorVGAOGAD0eg5AssetH8ProviderVGAA06_FrameL0VGAA11_ClipEffectVyAA16RoundedRectangleVGGA0_GAA4ViewHPA1_AAA3_HPAwAA3_HPAtAA3_HPyHC_AvA0U8ModifierHPyHCHC_A0_AAA4_HPyHCHC_A0_AAA4_HPyHCHC
++ _swift_release_x10
++ _symbolic SaySo6UIViewCGz_Xx
++ _symbolic SdSg
++ _symbolic _____ 14PhotosPosterUI36PUSpatialPhotoRendererReuseAssertionC
++ _symbolic _____ 22PhotosSpatialMediaCore0B5PhotoO18RealityKitRendererC14ReuseAssertionC
++ _symbolic _____yAAyAAy_____y_____yACyAAy__________G_____GAGG_____G_____G_____y_____GGAPG 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA5ColorV AD0eg5AssetH8ProviderV AA06_FrameL0V AA11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____yAAy_____y_____yACyAAy__________G_____GAGG_____G_____G_____y_____GG 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA5ColorV AD0eg5AssetH8ProviderV AA06_FrameL0V AA11_ClipEffectV AA16RoundedRectangleV
++ _symbolic _____y_____yABy_____y__________G_____GAGG_____G 17PhotosSwiftUICore0A10AsyncImageV 0B2UI19_ConditionalContentV AD08ModifiedH0V AD0E0V AD18_AspectRatioLayoutV AD5ColorV AA0ad5AssetE8ProviderV
++ _symbolic _____y_____y_____yACyAAy__________G_____GAGG_____G_____G 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA5ColorV AD0eg5AssetH8ProviderV AA06_FrameL0V
++ _symbolic yXlSg
+- -[PUWallpaperPosterController _detectDisplayContextChangeWithSize:]
+- -[PUWallpaperPosterEditModel editConfigurationsPerDisplay]
+- -[PUWallpaperPosterEditorController _animateVisibleFrameToLayout:]
+- -[PUWallpaperPosterEditorController _createAndSetViewModelForDisplayContext:withLayerStack:segmentationItem:]
+- -[PUWallpaperPosterEditorController _currentDisplaySupportsLandscape]
+- -[PUWallpaperPosterEditorController _displayContextFromContainerSize:]
+- -[PUWallpaperPosterEditorController _displayContextFromPresentationContext:]
+- -[PUWallpaperPosterEditorController _loadContentForDisplayContext:]
+- -[PUWallpaperPosterEditorController _renderLayerStackForDisplayContext:segmentationItem:]
+- -[PUWallpaperPosterEditorController _transitionToDisplayContext:withCoordinator:]
+- -[PUWallpaperPosterEditorController(OutfillStatus) _clampOutfillRect:toSafeEdgesWithOriginalRect:]
+- -[PUWallpaperPosterEditorController(OutfillStatus) _precomputeOutfillSafeEdges]
+- -[_PUPosterEditingEnvironment setPx_isDepthEffectDisabled:]
+- GCC_except_table1021
+- GCC_except_table1058
+- GCC_except_table1063
+- GCC_except_table1068
+- GCC_except_table1091
+- GCC_except_table1093
+- GCC_except_table1095
+- GCC_except_table1140
+- GCC_except_table1420
+- GCC_except_table1421
+- GCC_except_table152
+- GCC_except_table1541
+- GCC_except_table1542
+- GCC_except_table1566
+- GCC_except_table162
+- GCC_except_table1759
+- GCC_except_table1764
+- GCC_except_table1786
+- GCC_except_table1830
+- GCC_except_table1839
+- GCC_except_table1866
+- GCC_except_table1874
+- GCC_except_table1875
+- GCC_except_table1881
+- GCC_except_table1882
+- GCC_except_table1883
+- GCC_except_table1908
+- GCC_except_table1912
+- GCC_except_table1924
+- GCC_except_table1928
+- GCC_except_table1930
+- GCC_except_table1933
+- GCC_except_table1936
+- GCC_except_table1939
+- GCC_except_table1948
+- GCC_except_table1987
+- GCC_except_table2049
+- GCC_except_table2074
+- GCC_except_table2077
+- GCC_except_table2088
+- GCC_except_table2094
+- GCC_except_table2097
+- GCC_except_table2113
+- GCC_except_table2116
+- GCC_except_table2152
+- GCC_except_table2163
+- GCC_except_table2165
+- GCC_except_table2168
+- GCC_except_table2171
+- GCC_except_table2181
+- GCC_except_table2183
+- GCC_except_table2186
+- GCC_except_table2193
+- GCC_except_table2195
+- GCC_except_table2199
+- GCC_except_table2200
+- GCC_except_table2205
+- GCC_except_table2207
+- GCC_except_table2212
+- GCC_except_table2215
+- GCC_except_table2217
+- GCC_except_table2224
+- GCC_except_table2229
+- GCC_except_table2261
+- GCC_except_table2278
+- GCC_except_table2387
+- GCC_except_table2407
+- GCC_except_table2409
+- GCC_except_table2648
+- GCC_except_table2666
+- GCC_except_table3117
+- GCC_except_table3120
+- GCC_except_table3155
+- GCC_except_table3157
+- GCC_except_table3177
+- GCC_except_table3178
+- GCC_except_table3208
+- GCC_except_table3219
+- GCC_except_table3222
+- GCC_except_table3283
+- GCC_except_table3305
+- GCC_except_table3308
+- GCC_except_table3358
+- GCC_except_table3361
+- GCC_except_table3365
+- GCC_except_table3368
+- GCC_except_table3382
+- GCC_except_table420
+- GCC_except_table423
+- GCC_except_table424
+- GCC_except_table684
+- GCC_except_table744
+- GCC_except_table756
+- GCC_except_table757
+- GCC_except_table882
+- GCC_except_table893
+- _MGIsDeviceOfType
+- _OBJC_CLASS_$_NUAssetLoader
+- _OBJC_CLASS_$_PIParallaxSegmentationItem
+- _OBJC_IVAR_$__PUPosterEditingEnvironment._px_isDepthEffectDisabled
+- _OBJC_IVAR_$__PUPosterEditingEnvironment.px_depthEffectDisabled
+- _OUTLINED_FUNCTION_75
+- _OUTLINED_FUNCTION_76
+- _PUPosterShouldNormalizeBlurEdges.onceToken
+- _PUPosterShouldNormalizeBlurEdges.shouldNormalizeBlurEdges
+- _PXGetWallpaperOverlayForLockScreen
+- __OBJC_$_PROP_LIST_NUAsset
+- __OBJC_$_PROP_LIST_NUAssetPrivate
+- __OBJC_$_PROP_LIST_NUImageAssetPrivate
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_NUAsset
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_NUAssetPrivate
+- __OBJC_$_PROTOCOL_INSTANCE_METHODS_NUImageAssetPrivate
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NUAsset
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NUAssetPrivate
+- __OBJC_$_PROTOCOL_METHOD_TYPES_NUImageAssetPrivate
+- __OBJC_$_PROTOCOL_REFS_NUAssetPrivate
+- __OBJC_$_PROTOCOL_REFS_NUImageAsset
+- __OBJC_$_PROTOCOL_REFS_NUImageAssetPrivate
+- __OBJC_LABEL_PROTOCOL_$_NUAsset
+- __OBJC_LABEL_PROTOCOL_$_NUAssetPrivate
+- __OBJC_LABEL_PROTOCOL_$_NUImageAsset
+- __OBJC_LABEL_PROTOCOL_$_NUImageAssetPrivate
+- __OBJC_PROTOCOL_$_NUAsset
+- __OBJC_PROTOCOL_$_NUAssetPrivate
+- __OBJC_PROTOCOL_$_NUImageAsset
+- __OBJC_PROTOCOL_$_NUImageAssetPrivate
+- __ZL16SPRotation3DMake7SPAngle16SPRotationAxis3D
+- __ZL19SPRotation3DInverse12SPRotation3D
+- __ZL22SPAngleMakeWithDegreesd
+- ___109-[PUWallpaperPosterEditorController _createAndSetViewModelForDisplayContext:withLayerStack:segmentationItem:]_block_invoke
+- ___66-[PUWallpaperPosterEditorController _animateVisibleFrameToLayout:]_block_invoke
+- ___79-[PUWallpaperPosterEditorController(OutfillStatus) _precomputeOutfillSafeEdges]_block_invoke
+- ___79-[PUWallpaperPosterEditorController(OutfillStatus) _precomputeOutfillSafeEdges]_block_invoke_2
+- ___81-[PUWallpaperPosterEditorController _transitionToDisplayContext:withCoordinator:]_block_invoke
+- ___81-[PUWallpaperPosterEditorController _transitionToDisplayContext:withCoordinator:]_block_invoke_2
+- ___89-[PUWallpaperPosterEditorController _renderLayerStackForDisplayContext:segmentationItem:]_block_invoke
+- ___PUPosterShouldNormalizeBlurEdges_block_invoke
+- ___block_descriptor_137_e8_32s40s_e16_v16?0"UIView"8ls32l8s40l8
+- ___block_descriptor_32_e69_v24?0"<PUMutablePosterEditorPreferences>"8"<PXPosterTransition>"16l
+- ___block_descriptor_35_e69_v24?0"<PUMutablePosterEditorPreferences>"8"<PXPosterTransition>"16l
+- ___block_descriptor_40_e55_v16?0"<PUParallaxLayerStackMutableViewModelPrivate>"8l
+- ___block_descriptor_40_e8_32w_e15_v16?0"NSSet"8lw32l8
+- ___block_descriptor_56_e8_32s40s48bs_e20_v16?0"NUResponse"8ls32l8s40l8s48l8
+- ___block_descriptor_56_e8_32s40s48w_e17_v16?0"NSError"8lw48l8s32l8s40l8
+- ___block_descriptor_56_e8_32s40s48w_e51_v24?0"PFWallpaperCompoundLayerStack"8"NSError"16lw48l8s32l8s40l8
+- ___block_descriptor_56_e8_32s_e63_v24?0"<PXPosterMutablePreferences>"8"<PXPosterTransition>"16ls32l8
+- ___block_descriptor_72_e8_32s40s48s56w_e51_v24?0"PFWallpaperCompoundLayerStack"8"NSError"16lw56l8s32l8s40l8s48l8
+- ___block_descriptor_80_e8_32s40bs48w_e52_v24?0"PUWallpaperPosterEditViewModel"8"NSError"16lw48l8s40l8s32l8
+- ___block_descriptor_80_e8_32s40s48s56bs64w_e42_v24?0"PISegmentationLoader"8"NSError"16ls56l8w64l8s32l8s40l8s48l8
+- ___block_descriptor_88_e8_32r40r_e5_v8?0lr32l8r40l8
+- ___block_descriptor_96_e8_32s40s48s56bs64w_e42_v24?0"<PISegmentationItem>"8"NSError"16lw64l8s56l8s32l8s40l8s48l8
+- ___sincos_stret
+- ___swift_closure_destructor.128Tm
+- ___swift_memcpy73_8
+- _associated conformance So13NUAssetOptionaSHSCSQ
+- _associated conformance So13NUAssetOptionas20_SwiftNewtypeWrapperSCSY
+- _associated conformance So13NUAssetOptionas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentation
+- _flat unique So19NUImageAssetPrivate_p
+- _get_witness_table 7SwiftUI15ModifiedContentVyACyACy06PhotosA6UICore0E10AsyncImageVyAA012_ConditionalD0VyAHyACyACyAA0H0VAA18_AspectRatioLayoutVGAA16_OverlayModifierVyACyAmA06_FrameL0VGSgGGAA5ColorVGAWGAD0eg5AssetH8ProviderVGAQGAA11_ClipEffectVyAA16RoundedRectangleVGGA6_GAA4ViewHPA7_AAA9_HPA1_AAA9_HPA0_AAA9_HPyHC_AqA0wN0HPyHCHC_A6_AAA10_HPyHCHC_A6_AAA10_HPyHCHC
+- _swift_dynamicCastObjCProtocolConditional
+- _symbolic $ss21_ObjectiveCBridgeableP
+- _symbolic So5NSSetCSgIegg_
+- _symbolic So5NSSetCSgIeyBy_
+- _symbolic So7UIImageC
+- _symbolic So7UIImageCSg
+- _symbolic So8NSStringC
+- _symbolic _____ So13NUAssetOptiona
+- _symbolic ______p So19NUImageAssetPrivateP
+- _symbolic _____yAAyAAy_____y_____yACyAAyAAy__________G_____yAAyAF_____GSgGG_____GAMG_____GAHG_____y_____GGAUG 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA16_OverlayModifierV AA06_FrameL0V AA5ColorV AD0eg5AssetH8ProviderV AA11_ClipEffectV AA16RoundedRectangleV
+- _symbolic _____yAAy__________G_____GSg 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameH0V
+- _symbolic _____yAAy__________G_____yAAyAD_____GSgGG 7SwiftUI15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA16_OverlayModifierV AA06_FrameH0V
+- _symbolic _____yAAy_____y_____yACyAAyAAy__________G_____yAAyAF_____GSgGG_____GAMG_____GAHG_____y_____GG 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA16_OverlayModifierV AA06_FrameL0V AA5ColorV AD0eg5AssetH8ProviderV AA11_ClipEffectV AA16RoundedRectangleV
+- _symbolic _____y_____yABy__________G_____GSgG 7SwiftUI16_OverlayModifierV AA15ModifiedContentV AA5ImageV AA18_AspectRatioLayoutV AA06_FrameJ0V
+- _symbolic _____y_____yABy_____yACy__________G_____yACyAF_____GSgGG_____GAMG_____G 17PhotosSwiftUICore0A10AsyncImageV 0B2UI19_ConditionalContentV AD08ModifiedH0V AD0E0V AD18_AspectRatioLayoutV AD16_OverlayModifierV AD06_FrameL0V AD5ColorV AA0ad5AssetE8ProviderV
+- _symbolic _____y_____y_____yACyAAyAAy__________G_____yAAyAF_____GSgGG_____GAMG_____GAHG 7SwiftUI15ModifiedContentV 06PhotosA6UICore0E10AsyncImageV AA012_ConditionalD0V AA0H0V AA18_AspectRatioLayoutV AA16_OverlayModifierV AA06_FrameL0V AA5ColorV AD0eg5AssetH8ProviderV
+- _type_layout_string So13NUAssetOptiona
+CStrings:
++ "%{public}sFailed creating temp directory for Suggestion TTR. Error: %@"
++ "%{public}sFailed saving Suggestion<%@> description. Error: %@"
++ "%{public}sFailed to pass APGuard check with error: %@"
++ ", normalized landscape to portrait"
++ "-%@"
++ "Attempt to load wallpaper for context %{public}@ from poster url: %{public}@"
++ "CancelOutfill"
++ "Cannot initialize display context: neither backgroundView bounds nor canvas size are known yet"
++ "Cannot reframe poster: failed to load its asset resource: %{public}@"
++ "Cannot reframe poster: its asset resource holds no full-size image"
++ "Cannot resolve initial display context: neither view bounds nor canvas size are known"
++ "Contact poster resources were laid out for the lock screen, re-segmenting"
++ "ExtendOutfill"
++ "Failed to create poster image from background layer, code: %d"
++ "Failed to decode poster asset for display fallback, code: %d"
++ "Failed to fetch cold-start asset: %{public}@, reloading from wallpaper only"
++ "Failed to load baked layer stack for contact poster, re-segmenting: %{public}@"
++ "Failed to load regular layers, error: %{public}@"
++ "GlobalEditPropertiesObservationContext"
++ "Initial display context: %{public}@ (landscape=%d)"
++ "Initialized display context: %{public}@ (landscape=%d)"
++ "Initializing display context: bounds %.0f×%.0f, canvas %.0f×%.0f, embedded=%d, callServices=%d%{public}@"
++ "Layer stack was baked for %.0fx%.0f but display %{public}@ is %.0fx%.0f; re-rendering"
++ "Loaded layer stack is not spatial, falling back to loading regular layers"
++ "Not reframing poster: it has the %{public}@ photo style applied"
++ "PRPosterDescriptorGalleryOptions * _Nonnull PPCreatePosterDescriptorGalleryOptions(PFPosterDescriptor *__strong _Nonnull, id  _Nullable __strong, BOOL)"
++ "Poster retains %.0f%% of its saved crop on this display (saved for %{public}@, display portrait %{public}@ landscape %{public}@)"
++ "Reframed poster: portrait visible %{public}@, landscape visible %{public}@, decoded %zu×%zu"
++ "Reloading %{public}@ to establish outfill safe edges"
++ "Reusing cached layer stack for context %{public}@"
++ "Transitioning to display context: %{public}@ (landscape=%d)"
++ "Warmup load succeeded (complete: %{public}@), screen: %.0f×%.0f, image: %.0f×%.0f"
++ "asset.resource"
++ "filters.gaussianBlur.inputBounds"
++ "input.segmentation"
++ "v32@?0@\"PFPosterDisplayContext\"8@\"PFPosterEditConfiguration\"16^B24"
+- "Attempt to load wallpaper from poster url: %{public}@"
+- "Display context change detected from bounds: %{public}@ -> %{public}@"
+- "Failed creating temp directory for Suggestion TTR. Error: %@"
+- "Failed saving Suggestion<%@> description. Error: %@"
+- "Failed to fetch cold-start asset: %{public}@"
+- "Failed to pass APGuard check with error: %@"
+- "Initial display context from view frame: %{public}@"
+- "Initialized display context: %{public}@"
+- "PRPosterDescriptorGalleryOptions * _Nonnull PPCreatePosterDescriptorGalleryOptions(PFPosterDescriptor *__strong _Nonnull, id  _Nullable __strong)"
+- "Set initial display context from bounds: %{public}@"
+- "Transitioning to display context: %{public}@"
+- "Warmup load succeeded, screen: %.0f×%.0f, image: %.0f×%.0f"
+- "v16@?0@\"NSSet\"8"
+- "v16@?0@\"UIView\"8"
+```

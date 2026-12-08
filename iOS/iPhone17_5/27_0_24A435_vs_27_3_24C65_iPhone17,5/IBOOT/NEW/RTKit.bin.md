@@ -1,0 +1,57 @@
+## RTKit.bin
+
+- `%s: %s:%d: %s, %s GAPF error: addr=0x%llx, cmd=%c, valid=%d, id=%d`
+- `%s: error in mbox rsp: embox.error=%d`
+- `%s:%d SPMI error: %x`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/delay.cpp`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/mux.cpp`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/signalConvert.cpp`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/signalStore.cpp`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/singlePoleFilter.cpp`
+- `/SDKROOT/usr/local/standalone/firmware/acsk/V1_0/src/vectorDynamicMux.cpp`
+- `AON PTD GAPF start_addr = %llx, size = %llx `
+- `AON PTD Update for Id = %c%c%c%c, msg = 0x%llx, metadata = 0x%llx `
+- `BMS: Pack[%d] is missing`
+- `DCL%02x: 0x%08x 0x%08x 0x%08x 0x%08x 0x%08x 0x%08x 0x%08x 0x%08x`
+- `Error Reading %d: %d`
+- `GG:[%d]V/I/T/Q:%d/%d/%d/%d,DOD/ChgAccum:%d/%d`
+- `RS: st_role_swap_preferred failed with ret=0x%x`
+- `RS: st_set_local_tether_state failed with ret=0x%x`
+- `Read Shelf life- data=%d, return state=%d, rc=%#x`
+- `TXDS: alloc_stream failed with ret=%d`
+- `TXDS: error in alloc_stream: buf_size (%d) < req_buf_size (%d)`
+- `TXDS: error in alloc_stream: embox.error=%d; (sid=%d size=%d)`
+- `TXDS: error in release_buf: embox.error=%d`
+- `TXDS: error in start_transfer: embox.error=%d`
+- `TXDS: release_buf failed with ret=%d`
+- `TXDS: start_transfer failed with ret=%d`
+- `TXDS: start_xfr: err=%d, stream_id=%d`
+- `Write Shelf life state requested = %d, data=%d, rc = %d, `
+- `aon_ptd.cpp`
+- `charger_adc_accum_read: Enabling en_accum again...`
+- `crashlog: dump from dotara SRAM: %d bytes from 0x%x`
+- `drivers/charger/v1/rubicon/drv_rubicon_charger.cpp`
+- `drivers/devices/aon_ptd.cpp`
+- `drivers/devices/awl_bus.cpp`
+- `drivers/devices/gapf.cpp`
+- `drivers/devices/ptd.cpp`
+- `drivers/gasgauge/v1/veridian/drv_gg_veridian.cpp`
+- `drivers/inductive/drv_inductive_hal.cpp`
+- `drv_gg_veridian.cpp`
+- `drv_pmu_common_adc.cpp`
+- `drv_rubicon_charger.cpp`
+- `drv_stpma0tr.cpp`
+- `failed to wake up %d fwr %d st %d`
+- `fexcept %x`
+- `fw read zero. retrying: %d`
+- `fw status invalid`
+- `mware/acsk/V1_0/src/accumulator.cpp`
+- `no response available fifo_avail 0x%x ext header 0x%x`
+- `no response available fifo_avail 0x%x, header 0x%x`
+- `st_pout_request_tx_initiated_role_swap`
+- `st_read_multiple`
+- `st_transfer_core`
+- `stpma0tr.cpp`
+- `tx sreg %x ar %x h %x state %x qpp %d assert %d lpm %d`
+- `wakeup retry %d`
+- `wrong response type:%d, id:0x%x`

@@ -1,0 +1,407 @@
+## PegasusAPI
+
+> `/System/Library/PrivateFrameworks/PegasusAPI.framework/PegasusAPI`
+
+```diff
+
+-3600.56.26.11.2
+-  __TEXT.__text: 0xc110ec
+-  __TEXT.__const: 0x1101a8
+-  __TEXT.__constg_swiftt: 0x2cce8
+-  __TEXT.__swift5_typeref: 0x192c5
+-  __TEXT.__swift5_fieldmd: 0x34ee8
+-  __TEXT.__swift5_types: 0x2264
+-  __TEXT.__swift5_reflstr: 0x32375
+-  __TEXT.__swift5_proto: 0xb3e0
+-  __TEXT.__swift5_assocty: 0x5250
+-  __TEXT.__cstring: 0x10240
++3610.18.2.0.0
++  __TEXT.__text: 0xca4b58
++  __TEXT.__const: 0x1131e8
++  __TEXT.__constg_swiftt: 0x2e52c
++  __TEXT.__swift5_typeref: 0x19629
++  __TEXT.__swift5_fieldmd: 0x35db4
++  __TEXT.__swift5_types: 0x22a8
++  __TEXT.__cstring: 0x10ee0
++  __TEXT.__swift5_reflstr: 0x33c45
++  __TEXT.__swift5_proto: 0xb530
++  __TEXT.__swift5_assocty: 0x5310
+   __TEXT.__swift5_builtin: 0x12c
+   __TEXT.__swift5_mpenum: 0x80
+   __TEXT.__swift5_protos: 0x8
+-  __TEXT.__unwind_info: 0x55a28
+-  __TEXT.__eh_frame: 0x737a8
++  __TEXT.__unwind_info: 0x58f40
++  __TEXT.__eh_frame: 0x78968
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x141d0
+-  __DATA_CONST.__objc_classlist: 0x5f8
++  __DATA_CONST.__const: 0x15490
++  __DATA_CONST.__objc_classlist: 0x610
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__objc_selrefs: 0x40
+   __DATA_CONST.__got: 0x0
+-  __AUTH_CONST.__const: 0x236e8
+-  __AUTH_CONST.__objc_const: 0x22140
++  __AUTH_CONST.__const: 0x23ae8
++  __AUTH_CONST.__objc_const: 0x23ed8
+   __AUTH_CONST.__auth_got: 0x830
+-  __AUTH.__objc_data: 0xa0
+-  __AUTH.__data: 0xc690
+-  __DATA.__data: 0x271d8
+-  __DATA.__bss: 0x153080
+-  __DATA_DIRTY.__objc_data: 0x33e0
+-  __DATA_DIRTY.__data: 0x5c250
+-  __DATA_DIRTY.__bss: 0x14880
++  __AUTH.__objc_data: 0xf0
++  __AUTH.__data: 0x6c0
++  __DATA.__data: 0x27d50
++  __DATA_DIRTY.__objc_data: 0x3430
++  __DATA_DIRTY.__data: 0x6aab0
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+   - /System/Library/PrivateFrameworks/InternalSwiftProtobuf.framework/InternalSwiftProtobuf
+   - /usr/lib/libSystem.B.dylib
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+-  Functions: 133186
+-  Symbols:   15655
+-  CStrings:  1386
++  Functions: 136840
++  Symbols:   15771
++  CStrings:  1460
+ 
+Symbols:
++ _OUTLINED_FUNCTION_1916
++ _OUTLINED_FUNCTION_1917
++ _OUTLINED_FUNCTION_1918
++ _OUTLINED_FUNCTION_1919
++ _OUTLINED_FUNCTION_1920
++ _OUTLINED_FUNCTION_1921
++ _OUTLINED_FUNCTION_1922
++ _OUTLINED_FUNCTION_1923
++ _OUTLINED_FUNCTION_1924
++ _OUTLINED_FUNCTION_1925
++ __DATA__TtCV10PegasusAPI23Geopb_StructuredAddressP33_ED2D6EE4388E1EEB90A8D4C7BB98BC4313_StorageClass
++ __DATA__TtCV10PegasusAPI31Latencyinfopb_BanyanLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
++ __DATA__TtCV10PegasusAPI31Searchfoundation_RFAppIconImageP33_0AEDAABC261494161609F87E3CD3796D13_StorageClass
++ __DATA__TtCV10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionP33_29457967D3673AFB15B2330D1F0C438113_StorageClass
++ __DATA__TtCV10PegasusAPI66Apple_Parsec_Sam_V1alpha_StandardRepresentations_Video_VideoResultP33_E4A2175809744ABB03FC10328E28F24E13_StorageClass
++ __IVARS__TtCV10PegasusAPI23Geopb_StructuredAddressP33_ED2D6EE4388E1EEB90A8D4C7BB98BC4313_StorageClass
++ __IVARS__TtCV10PegasusAPI31Latencyinfopb_BanyanLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
++ __IVARS__TtCV10PegasusAPI31Searchfoundation_RFAppIconImageP33_0AEDAABC261494161609F87E3CD3796D13_StorageClass
++ __IVARS__TtCV10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionP33_29457967D3673AFB15B2330D1F0C438113_StorageClass
++ __IVARS__TtCV10PegasusAPI66Apple_Parsec_Sam_V1alpha_StandardRepresentations_Video_VideoResultP33_E4A2175809744ABB03FC10328E28F24E13_StorageClass
++ __METACLASS_DATA__TtCV10PegasusAPI23Geopb_StructuredAddressP33_ED2D6EE4388E1EEB90A8D4C7BB98BC4313_StorageClass
++ __METACLASS_DATA__TtCV10PegasusAPI31Latencyinfopb_BanyanLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
++ __METACLASS_DATA__TtCV10PegasusAPI31Searchfoundation_RFAppIconImageP33_0AEDAABC261494161609F87E3CD3796D13_StorageClass
++ __METACLASS_DATA__TtCV10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionP33_29457967D3673AFB15B2330D1F0C438113_StorageClass
++ __METACLASS_DATA__TtCV10PegasusAPI66Apple_Parsec_Sam_V1alpha_StandardRepresentations_Video_VideoResultP33_E4A2175809744ABB03FC10328E28F24E13_StorageClass
++ ___swift_get_extra_inhabitant_index.103Tm
++ ___swift_get_extra_inhabitant_index.111Tm
++ ___swift_get_extra_inhabitant_index.1651Tm
++ ___swift_get_extra_inhabitant_index.1676Tm
++ ___swift_get_extra_inhabitant_index.1703Tm
++ ___swift_get_extra_inhabitant_index.172Tm
++ ___swift_get_extra_inhabitant_index.1730Tm
++ ___swift_get_extra_inhabitant_index.1847Tm
++ ___swift_get_extra_inhabitant_index.1928Tm
++ ___swift_get_extra_inhabitant_index.1937Tm
++ ___swift_get_extra_inhabitant_index.1946Tm
++ ___swift_get_extra_inhabitant_index.1991Tm
++ ___swift_get_extra_inhabitant_index.2018Tm
++ ___swift_get_extra_inhabitant_index.215Tm
++ ___swift_get_extra_inhabitant_index.2186Tm
++ ___swift_get_extra_inhabitant_index.222Tm
++ ___swift_get_extra_inhabitant_index.2231Tm
++ ___swift_get_extra_inhabitant_index.2240Tm
++ ___swift_get_extra_inhabitant_index.2276Tm
++ ___swift_get_extra_inhabitant_index.231Tm
++ ___swift_get_extra_inhabitant_index.2357Tm
++ ___swift_get_extra_inhabitant_index.2456Tm
++ ___swift_get_extra_inhabitant_index.2483Tm
++ ___swift_get_extra_inhabitant_index.2501Tm
++ ___swift_get_extra_inhabitant_index.2690Tm
++ ___swift_get_extra_inhabitant_index.273Tm
++ ___swift_get_extra_inhabitant_index.2744Tm
++ ___swift_get_extra_inhabitant_index.59Tm
++ ___swift_get_extra_inhabitant_index.701Tm
++ ___swift_get_extra_inhabitant_index.728Tm
++ ___swift_get_extra_inhabitant_index.737Tm
++ ___swift_store_extra_inhabitant_index.104Tm
++ ___swift_store_extra_inhabitant_index.112Tm
++ ___swift_store_extra_inhabitant_index.1652Tm
++ ___swift_store_extra_inhabitant_index.1677Tm
++ ___swift_store_extra_inhabitant_index.1704Tm
++ ___swift_store_extra_inhabitant_index.1731Tm
++ ___swift_store_extra_inhabitant_index.173Tm
++ ___swift_store_extra_inhabitant_index.1848Tm
++ ___swift_store_extra_inhabitant_index.1929Tm
++ ___swift_store_extra_inhabitant_index.1938Tm
++ ___swift_store_extra_inhabitant_index.1947Tm
++ ___swift_store_extra_inhabitant_index.1992Tm
++ ___swift_store_extra_inhabitant_index.2019Tm
++ ___swift_store_extra_inhabitant_index.216Tm
++ ___swift_store_extra_inhabitant_index.2187Tm
++ ___swift_store_extra_inhabitant_index.2232Tm
++ ___swift_store_extra_inhabitant_index.223Tm
++ ___swift_store_extra_inhabitant_index.2241Tm
++ ___swift_store_extra_inhabitant_index.2277Tm
++ ___swift_store_extra_inhabitant_index.232Tm
++ ___swift_store_extra_inhabitant_index.2358Tm
++ ___swift_store_extra_inhabitant_index.2457Tm
++ ___swift_store_extra_inhabitant_index.2484Tm
++ ___swift_store_extra_inhabitant_index.2502Tm
++ ___swift_store_extra_inhabitant_index.2691Tm
++ ___swift_store_extra_inhabitant_index.2745Tm
++ ___swift_store_extra_inhabitant_index.274Tm
++ ___swift_store_extra_inhabitant_index.60Tm
++ ___swift_store_extra_inhabitant_index.702Tm
++ ___swift_store_extra_inhabitant_index.729Tm
++ ___swift_store_extra_inhabitant_index.738Tm
++ _associated conformance 10PegasusAPI21GenmojiPromptMetadataV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI21GenmojiPromptMetadataV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0I0
++ _associated conformance 10PegasusAPI21GenmojiPromptMetadataV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI21GenmojiPromptMetadataVSHAASQ
++ _associated conformance 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseV21InternalSwiftProtobuf26_MessageImplementationBaseAaF0K0
++ _associated conformance 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseVSHAASQ
++ _associated conformance 10PegasusAPI28Searchfoundation_RFDataImageV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI28Searchfoundation_RFDataImageV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0I0
++ _associated conformance 10PegasusAPI28Searchfoundation_RFDataImageV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI28Searchfoundation_RFDataImageVSHAASQ
++ _associated conformance 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeO21InternalSwiftProtobuf4EnumAASH
++ _associated conformance 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeO21InternalSwiftProtobuf4EnumAASY
++ _associated conformance 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeOSHAASQ
++ _associated conformance 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 10PegasusAPI30Useragentpb_DeviceCapabilitiesV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI30Useragentpb_DeviceCapabilitiesV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0I0
++ _associated conformance 10PegasusAPI30Useragentpb_DeviceCapabilitiesV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI30Useragentpb_DeviceCapabilitiesVSHAASQ
++ _associated conformance 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeO21InternalSwiftProtobuf4EnumAASH
++ _associated conformance 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeO21InternalSwiftProtobuf4EnumAASY
++ _associated conformance 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeOSHAASQ
++ _associated conformance 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderO21InternalSwiftProtobuf4EnumAASH
++ _associated conformance 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderO21InternalSwiftProtobuf4EnumAASY
++ _associated conformance 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderOSHAASQ
++ _associated conformance 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryO21InternalSwiftProtobuf4EnumAASH
++ _associated conformance 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryO21InternalSwiftProtobuf4EnumAASY
++ _associated conformance 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryOSHAASQ
++ _associated conformance 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryOs12CaseIterableAA8AllCasessADP_Sl
++ _associated conformance 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0L0
++ _associated conformance 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsVSHAASQ
++ _associated conformance 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0M0
++ _associated conformance 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultVSHAASQ
++ _associated conformance 10PegasusAPI49Apple_Parsec_Dictionary_V1alpha_SearchWikiRequestV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI49Apple_Parsec_Dictionary_V1alpha_SearchWikiRequestV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0M0
++ _associated conformance 10PegasusAPI49Apple_Parsec_Dictionary_V1alpha_SearchWikiRequestV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI49Apple_Parsec_Dictionary_V1alpha_SearchWikiRequestVSHAASQ
++ _associated conformance 10PegasusAPI50Apple_Parsec_Dictionary_V1alpha_SearchWikiResponseV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI50Apple_Parsec_Dictionary_V1alpha_SearchWikiResponseV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0M0
++ _associated conformance 10PegasusAPI50Apple_Parsec_Dictionary_V1alpha_SearchWikiResponseV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI50Apple_Parsec_Dictionary_V1alpha_SearchWikiResponseVSHAASQ
++ _associated conformance 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0M0
++ _associated conformance 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsVSHAASQ
++ _associated conformance 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV21InternalSwiftProtobuf26_MessageImplementationBaseAASH
++ _associated conformance 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV21InternalSwiftProtobuf26_MessageImplementationBaseAaD0N0
++ _associated conformance 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV21InternalSwiftProtobuf7MessageAAs28CustomDebugStringConvertible
++ _associated conformance 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionVSHAASQ
++ _symbolic SDy__________G s6UInt32V 10PegasusAPI21GenmojiPromptMetadataV
++ _symbolic Say_____G 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseV
++ _symbolic Say_____G 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeO
++ _symbolic Say_____G 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeO
++ _symbolic Say_____G 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderO
++ _symbolic Say_____G 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryO
++ _symbolic Say_____G 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultV
++ _symbolic _____ 10PegasusAPI055Apple_Parsec_Sam_V1alpha_StandardRepresentations_Video_I6ResultV13_StorageClass33_E4A2175809744ABB03FC10328E28F24ELLC
++ _symbolic _____ 10PegasusAPI21GenmojiPromptMetadataV
++ _symbolic _____ 10PegasusAPI23Geopb_StructuredAddressV10SubPremiseV
++ _symbolic _____ 10PegasusAPI23Geopb_StructuredAddressV13_StorageClass33_ED2D6EE4388E1EEB90A8D4C7BB98BC43LLC
++ _symbolic _____ 10PegasusAPI28Searchfoundation_RFDataImageV
++ _symbolic _____ 10PegasusAPI30Latencyinfopb_InferenceMetricsV12HedgeOutcomeO
++ _symbolic _____ 10PegasusAPI30Useragentpb_DeviceCapabilitiesV
++ _symbolic _____ 10PegasusAPI31Latencyinfopb_BanyanLatencyInfoV13_StorageClass33_48AF4F8F9C544A53665D795E883829B0LLC
++ _symbolic _____ 10PegasusAPI31Searchfoundation_RFAppIconImageV13_StorageClass33_0AEDAABC261494161609F87E3CD3796DLLC
++ _symbolic _____ 10PegasusAPI38Apple_Parsec_Sam_V1alpha_SearchPurposeO
++ _symbolic _____ 10PegasusAPI43Apple_Parsec_Dictionary_V1alpha_ResultOrderO
++ _symbolic _____ 10PegasusAPI43Apple_Parsec_Sam_V1alpha_SAMWeblinkCategoryO
++ _symbolic _____ 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV
++ _symbolic _____ 10PegasusAPI48Apple_Parsec_Dictionary_V1alpha_SearchWikiResultV
++ _symbolic _____ 10PegasusAPI49Apple_Parsec_Dictionary_V1alpha_SearchWikiRequestV
++ _symbolic _____ 10PegasusAPI50Apple_Parsec_Dictionary_V1alpha_SearchWikiResponseV
++ _symbolic _____ 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV
++ _symbolic _____ 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV
++ _symbolic _____ 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV13_StorageClass33_29457967D3673AFB15B2330D1F0C4381LLC
++ _symbolic _____3key______5valuet s6UInt32V 10PegasusAPI21GenmojiPromptMetadataV
++ _symbolic _____Sg 10PegasusAPI28Searchfoundation_RFDataImageV
++ _symbolic _____Sg 10PegasusAPI30Useragentpb_DeviceCapabilitiesV
++ _symbolic _____Sg 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV
++ _symbolic _____Sg 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV
++ _symbolic _____Sg 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV
++ _symbolic _____Sg_ABt 10PegasusAPI30Useragentpb_DeviceCapabilitiesV
++ _symbolic _____Sg_ABt 10PegasusAPI45Apple_Parsec_Sam_V1alpha_SAMClassifierSignalsV
++ _symbolic _____Sg_ABt 10PegasusAPI52Apple_Parsec_Sam_V1alpha_SAMWeblinkClassifierSignalsV
++ _symbolic _____Sg_ABt 10PegasusAPI55Searchfoundation_RFSummaryItemPairWithButtonCardSectionV
++ _symbolic _____y_____y_____G_____G 21InternalSwiftProtobuf16MessageExtensionC AA08OptionalE5FieldV AA0C4BoolV AA07Google_C17_EnumValueOptionsV
++ _symbolic _____y_____y_____G_____G 21InternalSwiftProtobuf16MessageExtensionC AA08OptionalE5FieldV AA0C6UInt32V AA07Google_C12_EnumOptionsV
++ _symbolic _____y_____y_____G_____G 21InternalSwiftProtobuf16MessageExtensionC AA08OptionalE5FieldV AA0C6UInt32V AA07Google_C17_EnumValueOptionsV
++ _symbolic _____y_____y_____G_____G 21InternalSwiftProtobuf16MessageExtensionC AA08OptionalE5FieldV AA0C6UInt32V AA07Google_c1_D7OptionsV
++ _symbolic _____y_____y_____G_____G 21InternalSwiftProtobuf16MessageExtensionC AA08OptionalE5FieldV AA0C6UInt32V AA07Google_c1_G7OptionsV
+- __DATA__TtCV10PegasusAPI29Aspiresnippetpb_StorefrontPoiP33_A28C9D7A423FB608873FF4C95F4BF4E213_StorageClass
+- __DATA__TtCV10PegasusAPI29Latencyinfopb_KfedLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
+- __IVARS__TtCV10PegasusAPI29Aspiresnippetpb_StorefrontPoiP33_A28C9D7A423FB608873FF4C95F4BF4E213_StorageClass
+- __IVARS__TtCV10PegasusAPI29Latencyinfopb_KfedLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
+- __METACLASS_DATA__TtCV10PegasusAPI29Aspiresnippetpb_StorefrontPoiP33_A28C9D7A423FB608873FF4C95F4BF4E213_StorageClass
+- __METACLASS_DATA__TtCV10PegasusAPI29Latencyinfopb_KfedLatencyInfoP33_48AF4F8F9C544A53665D795E883829B013_StorageClass
+- ___swift_get_extra_inhabitant_index.1616Tm
+- ___swift_get_extra_inhabitant_index.1641Tm
+- ___swift_get_extra_inhabitant_index.1668Tm
+- ___swift_get_extra_inhabitant_index.1812Tm
+- ___swift_get_extra_inhabitant_index.1893Tm
+- ___swift_get_extra_inhabitant_index.18Tm
+- ___swift_get_extra_inhabitant_index.1902Tm
+- ___swift_get_extra_inhabitant_index.1911Tm
+- ___swift_get_extra_inhabitant_index.1956Tm
+- ___swift_get_extra_inhabitant_index.1983Tm
+- ___swift_get_extra_inhabitant_index.202Tm
+- ___swift_get_extra_inhabitant_index.211Tm
+- ___swift_get_extra_inhabitant_index.2151Tm
+- ___swift_get_extra_inhabitant_index.2196Tm
+- ___swift_get_extra_inhabitant_index.2205Tm
+- ___swift_get_extra_inhabitant_index.220Tm
+- ___swift_get_extra_inhabitant_index.2241Tm
+- ___swift_get_extra_inhabitant_index.2322Tm
+- ___swift_get_extra_inhabitant_index.2349Tm
+- ___swift_get_extra_inhabitant_index.2421Tm
+- ___swift_get_extra_inhabitant_index.2448Tm
+- ___swift_get_extra_inhabitant_index.2466Tm
+- ___swift_get_extra_inhabitant_index.2709Tm
+- ___swift_get_extra_inhabitant_index.56Tm
+- ___swift_get_extra_inhabitant_index.63Tm
+- ___swift_get_extra_inhabitant_index.689Tm
+- ___swift_get_extra_inhabitant_index.716Tm
+- ___swift_get_extra_inhabitant_index.725Tm
+- ___swift_get_extra_inhabitant_index.96Tm
+- ___swift_get_extra_inhabitant_index.99Tm
+- ___swift_store_extra_inhabitant_index.100Tm
+- ___swift_store_extra_inhabitant_index.1617Tm
+- ___swift_store_extra_inhabitant_index.1642Tm
+- ___swift_store_extra_inhabitant_index.1669Tm
+- ___swift_store_extra_inhabitant_index.1813Tm
+- ___swift_store_extra_inhabitant_index.1894Tm
+- ___swift_store_extra_inhabitant_index.1903Tm
+- ___swift_store_extra_inhabitant_index.1912Tm
+- ___swift_store_extra_inhabitant_index.1957Tm
+- ___swift_store_extra_inhabitant_index.1984Tm
+- ___swift_store_extra_inhabitant_index.19Tm
+- ___swift_store_extra_inhabitant_index.203Tm
+- ___swift_store_extra_inhabitant_index.212Tm
+- ___swift_store_extra_inhabitant_index.2152Tm
+- ___swift_store_extra_inhabitant_index.2197Tm
+- ___swift_store_extra_inhabitant_index.2206Tm
+- ___swift_store_extra_inhabitant_index.221Tm
+- ___swift_store_extra_inhabitant_index.2242Tm
+- ___swift_store_extra_inhabitant_index.2323Tm
+- ___swift_store_extra_inhabitant_index.2350Tm
+- ___swift_store_extra_inhabitant_index.2422Tm
+- ___swift_store_extra_inhabitant_index.2449Tm
+- ___swift_store_extra_inhabitant_index.2467Tm
+- ___swift_store_extra_inhabitant_index.2710Tm
+- ___swift_store_extra_inhabitant_index.57Tm
+- ___swift_store_extra_inhabitant_index.64Tm
+- ___swift_store_extra_inhabitant_index.690Tm
+- ___swift_store_extra_inhabitant_index.717Tm
+- ___swift_store_extra_inhabitant_index.726Tm
+- ___swift_store_extra_inhabitant_index.97Tm
+- _symbolic _____ 10PegasusAPI29Aspiresnippetpb_StorefrontPoiV13_StorageClass33_A28C9D7A423FB608873FF4C95F4BF4E2LLC
+- _symbolic _____ 10PegasusAPI29Latencyinfopb_KfedLatencyInfoV13_StorageClass33_48AF4F8F9C544A53665D795E883829B0LLC
+CStrings:
++ "apple.parsec.dictionary.v1alpha.SearchWikiRequest"
++ "apple.parsec.dictionary.v1alpha.SearchWikiResponse"
++ "apple.parsec.dictionary.v1alpha.SearchWikiResult"
++ "apple.parsec.sam.v1alpha.SAMClassifierSignals"
++ "apple.parsec.sam.v1alpha.SAMWeblinkClassifierSignals"
++ "basemap.neutron.allows_duplicates"
++ "basemap.neutron.associated_projects"
++ "basemap.neutron.check_bbox_containment"
++ "basemap.neutron.convenience_copy_if"
++ "basemap.neutron.convenience_copy_of"
++ "basemap.neutron.current_version"
++ "basemap.neutron.deprecated_in_favor_of"
++ "basemap.neutron.deprecation_stage"
++ "basemap.neutron.enum_deprecation_stage"
++ "basemap.neutron.enum_description"
++ "basemap.neutron.enum_implementation_stage"
++ "basemap.neutron.enum_is_experimental"
++ "basemap.neutron.enum_value_associated_projects"
++ "basemap.neutron.enum_value_deprecated_in_favor_of"
++ "basemap.neutron.enum_value_deprecation_stage"
++ "basemap.neutron.enum_value_description"
++ "basemap.neutron.enum_value_implementation_stage"
++ "basemap.neutron.enum_value_is_deprecated"
++ "basemap.neutron.enum_value_is_experimental"
++ "basemap.neutron.enum_value_mapped_from"
++ "basemap.neutron.feature_type_subproto"
++ "basemap.neutron.field_description"
++ "basemap.neutron.has_convenience_copy_at"
++ "basemap.neutron.implementation_stage"
++ "basemap.neutron.include_in_bbox"
++ "basemap.neutron.index_parent_name"
++ "basemap.neutron.is_deprecated"
++ "basemap.neutron.is_experimental"
++ "basemap.neutron.is_feature_id"
++ "basemap.neutron.is_forbidden_if"
++ "basemap.neutron.is_gdf_time"
++ "basemap.neutron.is_immutable"
++ "basemap.neutron.is_indexed"
++ "basemap.neutron.is_legacy"
++ "basemap.neutron.is_obsolete"
++ "basemap.neutron.is_quark_generated_id"
++ "basemap.neutron.is_required"
++ "basemap.neutron.is_required_if"
++ "basemap.neutron.is_required_unless"
++ "basemap.neutron.legacy_reason"
++ "basemap.neutron.max_length"
++ "basemap.neutron.may_be_inactive"
++ "basemap.neutron.may_have_empty_elements"
++ "basemap.neutron.may_have_zero_length"
++ "basemap.neutron.message_deprecation_stage"
++ "basemap.neutron.message_description"
++ "basemap.neutron.message_implementation_stage"
++ "basemap.neutron.message_is_experimental"
++ "basemap.neutron.min_length"
++ "basemap.neutron.must_match_regular_expression"
++ "basemap.neutron.not_for_export"
++ "basemap.neutron.only_allowed_subfields"
++ "basemap.neutron.order_is_significant"
++ "basemap.neutron.prohibited_subfields"
++ "basemap.neutron.reciprocal"
++ "basemap.neutron.reference_lists"
++ "basemap.neutron.reference_to"
++ "basemap.neutron.render_empty_json"
++ "basemap.neutron.required_subfields"
++ "basemap.neutron.semantics_changed"
++ "basemap.neutron.special_inclusion_in_bbox"
++ "basemap.neutron.track_metadata_at"
++ "basemap.neutron.unique_fields"
++ "basemap.neutron.user_visible_string"
++ "basemap.neutron.valid_enum_sets"
++ "pirpb.PromptMetadata"
++ "searchfoundation.RFDataImage"
++ "searchfoundation.RFSummaryItemPairWithButtonCardSection"
++ "useragentpb.DeviceCapabilities"
+```

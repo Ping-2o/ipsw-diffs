@@ -1,0 +1,2012 @@
+## Fitness
+
+> `/private/var/staged_system_apps/Fitness.app/Fitness`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__ustring`
+- `__TEXT.__swift5_protos`
+- `__TEXT.__swift5_entry`
+- `__DATA_CONST.__objc_catlist`
+- `__DATA_CONST.__objc_catlist2`
+- `__DATA_CONST.__objc_arraydata`
+- `__DATA_CONST.__objc_arrayobj`
+- `__DATA_CONST.__objc_dictobj`
+- `__DATA.__objc_stublist`
+
+```diff
+
+-2027.0.123.1.10
+-  __TEXT.__text: 0x7725ac
+-  __TEXT.__auth_stubs: 0xe970
+-  __TEXT.__objc_stubs: 0x1e580
+-  __TEXT.__objc_methlist: 0xfb98
+-  __TEXT.__const: 0x3fe24
+-  __TEXT.__objc_methname: 0x343f6
+-  __TEXT.__oslogstring: 0xc53c
+-  __TEXT.__objc_classname: 0x688a
+-  __TEXT.__objc_methtype: 0x9355
+-  __TEXT.__cstring: 0x19cab
+-  __TEXT.__gcc_except_tab: 0x24dc
+-  __TEXT.__ustring: 0x18
++2027.2.26.0.0
++  __TEXT.__text: 0x7db5e0
++  __TEXT.__auth_stubs: 0xf8a0
++  __TEXT.__objc_stubs: 0x1bec0
++  __TEXT.__objc_methlist: 0xe560
++  __TEXT.__const: 0x44424
++  __TEXT.__gcc_except_tab: 0x1bb0
++  __TEXT.__cstring: 0x1a237
++  __TEXT.__objc_methname: 0x31066
++  __TEXT.__oslogstring: 0xcce7
++  __TEXT.__objc_classname: 0x63ba
++  __TEXT.__objc_methtype: 0x88fe
+   __TEXT.__dlopen_cstrs: 0xac
+-  __TEXT.__constg_swiftt: 0x177b0
+-  __TEXT.__swift5_typeref: 0x824b6
+-  __TEXT.__swift5_reflstr: 0x15f63
+-  __TEXT.__swift5_fieldmd: 0x113f4
+-  __TEXT.__swift5_builtin: 0x550
+-  __TEXT.__swift5_assocty: 0x3970
+-  __TEXT.__swift5_proto: 0x19ac
+-  __TEXT.__swift5_types: 0xfbc
+-  __TEXT.__swift5_capture: 0xadb4
+-  __TEXT.__swift_as_entry: 0x8d4
+-  __TEXT.__swift_as_cont: 0x1078
+-  __TEXT.__swift_as_ret: 0x840
++  __TEXT.__ustring: 0x18
++  __TEXT.__constg_swiftt: 0x17e68
++  __TEXT.__swift5_typeref: 0x8fd8e
++  __TEXT.__swift5_builtin: 0x5a0
++  __TEXT.__swift5_reflstr: 0x16966
++  __TEXT.__swift5_fieldmd: 0x11e1c
++  __TEXT.__swift5_assocty: 0x3cd0
++  __TEXT.__swift5_proto: 0x1af8
++  __TEXT.__swift5_types: 0x1074
++  __TEXT.__swift5_capture: 0xb8a4
++  __TEXT.__swift_as_entry: 0x9cc
++  __TEXT.__swift_as_ret: 0x9a4
++  __TEXT.__swift_as_cont: 0x1318
+   __TEXT.__swift5_protos: 0xb8
+-  __TEXT.__swift5_mpenum: 0x188
++  __TEXT.__swift5_mpenum: 0x198
+   __TEXT.__swift5_entry: 0x8
+-  __TEXT.__unwind_info: 0x15570
+-  __TEXT.__eh_frame: 0x16120
+-  __DATA_CONST.__const: 0x334d8
+-  __DATA_CONST.__cfstring: 0x43a0
+-  __DATA_CONST.__objc_classlist: 0xfa0
++  __TEXT.__unwind_info: 0x166f0
++  __TEXT.__eh_frame: 0x19810
++  __DATA_CONST.__const: 0x359f0
++  __DATA_CONST.__cfstring: 0x3ba0
++  __DATA_CONST.__objc_classlist: 0xed0
+   __DATA_CONST.__objc_catlist: 0x88
+   __DATA_CONST.__objc_catlist2: 0x8
+-  __DATA_CONST.__objc_protolist: 0x5e0
++  __DATA_CONST.__objc_protolist: 0x560
+   __DATA_CONST.__objc_imageinfo: 0x8
+-  __DATA_CONST.__objc_protorefs: 0x2b8
+-  __DATA_CONST.__objc_superrefs: 0x248
+-  __DATA_CONST.__objc_intobj: 0x390
++  __DATA_CONST.__objc_protorefs: 0x280
++  __DATA_CONST.__objc_superrefs: 0x220
++  __DATA_CONST.__objc_intobj: 0x378
+   __DATA_CONST.__objc_arraydata: 0x30
+   __DATA_CONST.__objc_arrayobj: 0x30
+-  __DATA_CONST.__objc_doubleobj: 0x50
++  __DATA_CONST.__objc_doubleobj: 0x40
+   __DATA_CONST.__objc_dictobj: 0x28
+-  __DATA_CONST.__auth_got: 0x74c8
+-  __DATA_CONST.__got: 0x4118
+-  __DATA_CONST.__auth_ptr: 0x5488
+-  __DATA.__objc_const: 0x44518
+-  __DATA.__objc_selrefs: 0x9b20
+-  __DATA.__objc_ivar: 0xc00
+-  __DATA.__objc_data: 0x1ca80
+-  __DATA.__data: 0x28118
++  __DATA_CONST.__auth_got: 0x7c60
++  __DATA_CONST.__got: 0x4410
++  __DATA_CONST.__auth_ptr: 0x58c8
++  __DATA.__objc_const: 0x3ec98
++  __DATA.__objc_selrefs: 0x9150
++  __DATA.__objc_ivar: 0xa20
++  __DATA.__objc_data: 0x1bb88
++  __DATA.__data: 0x29d58
+   __DATA.__objc_stublist: 0x8
+-  __DATA.__bss: 0x32038
+-  __DATA.__common: 0x1570
++  __DATA.__bss: 0x34bd8
++  __DATA.__common: 0x1588
+   - /System/Library/Frameworks/AVFAudio.framework/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+   - /System/Library/Frameworks/Accelerate.framework/Accelerate
+
+   - /System/Library/Frameworks/CoreData.framework/CoreData
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
++  - /System/Library/Frameworks/CoreImage.framework/CoreImage
+   - /System/Library/Frameworks/CoreLocation.framework/CoreLocation
+   - /System/Library/Frameworks/CoreMedia.framework/CoreMedia
+   - /System/Library/Frameworks/CoreMotion.framework/CoreMotion
+   - /System/Library/Frameworks/CoreServices.framework/CoreServices
+   - /System/Library/Frameworks/CoreText.framework/CoreText
++  - /System/Library/Frameworks/CoreTransferable.framework/CoreTransferable
+   - /System/Library/Frameworks/EventKit.framework/EventKit
+   - /System/Library/Frameworks/EventKitUI.framework/EventKitUI
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+
+   - /System/Library/Frameworks/Intents.framework/Intents
+   - /System/Library/Frameworks/LinkPresentation.framework/LinkPresentation
+   - /System/Library/Frameworks/MapKit.framework/MapKit
++  - /System/Library/Frameworks/MediaAccessibility.framework/MediaAccessibility
+   - /System/Library/Frameworks/MessageUI.framework/MessageUI
+   - /System/Library/Frameworks/Messages.framework/Messages
++  - /System/Library/Frameworks/PhotosUI.framework/PhotosUI
+   - /System/Library/Frameworks/QuartzCore.framework/QuartzCore
+   - /System/Library/Frameworks/StoreKit.framework/StoreKit
+   - /System/Library/Frameworks/SwiftUI.framework/SwiftUI
+   - /System/Library/Frameworks/TipKit.framework/TipKit
+   - /System/Library/Frameworks/UIKit.framework/UIKit
+   - /System/Library/Frameworks/UserNotifications.framework/UserNotifications
++  - /System/Library/Frameworks/Vision.framework/Vision
+   - /System/Library/Frameworks/WeatherKit.framework/WeatherKit
+   - /System/Library/Frameworks/WidgetKit.framework/WidgetKit
+   - /System/Library/Frameworks/WorkoutKit.framework/WorkoutKit
+
+   - /System/Library/Frameworks/_AppIntents_UIKit.framework/_AppIntents_UIKit
+   - /System/Library/Frameworks/_LocationEssentials.framework/_LocationEssentials
+   - /System/Library/Frameworks/_MapKit_SwiftUI.framework/_MapKit_SwiftUI
++  - /System/Library/Frameworks/_PhotosUI_SwiftUI.framework/_PhotosUI_SwiftUI
+   - /System/Library/PrivateFrameworks/AXRuntime.framework/AXRuntime
+   - /System/Library/PrivateFrameworks/AccessibilityUtilities.framework/AccessibilityUtilities
+   - /System/Library/PrivateFrameworks/ActivityAchievements.framework/ActivityAchievements
+
+   - /System/Library/PrivateFrameworks/Blackbeard.framework/Blackbeard
+   - /System/Library/PrivateFrameworks/BridgePreferences.framework/BridgePreferences
+   - /System/Library/PrivateFrameworks/CalendarUIKit.framework/CalendarUIKit
++  - /System/Library/PrivateFrameworks/ChronoServices.framework/ChronoServices
+   - /System/Library/PrivateFrameworks/ContactsAutocomplete.framework/ContactsAutocomplete
+   - /System/Library/PrivateFrameworks/ContactsAutocompleteUI.framework/ContactsAutocompleteUI
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+
+   - /System/Library/PrivateFrameworks/FitnessMachineServices.framework/FitnessMachineServices
+   - /System/Library/PrivateFrameworks/FitnessProductDetail.framework/FitnessProductDetail
+   - /System/Library/PrivateFrameworks/FitnessRegulatoryApproval.framework/FitnessRegulatoryApproval
++  - /System/Library/PrivateFrameworks/FitnessStrength.framework/FitnessStrength
+   - /System/Library/PrivateFrameworks/FitnessUI.framework/FitnessUI
+   - /System/Library/PrivateFrameworks/FitnessUtilities.framework/FitnessUtilities
+   - /System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices
+
+   - /System/Library/PrivateFrameworks/HealthBalance.framework/HealthBalance
+   - /System/Library/PrivateFrameworks/HealthBalanceUI.framework/HealthBalanceUI
+   - /System/Library/PrivateFrameworks/HealthDaemon.framework/HealthDaemon
+-  - /System/Library/PrivateFrameworks/HealthFeatures.framework/HealthFeatures
+   - /System/Library/PrivateFrameworks/HealthKitAdditions.framework/HealthKitAdditions
+   - /System/Library/PrivateFrameworks/HealthUI.framework/HealthUI
+   - /System/Library/PrivateFrameworks/IDSFoundation.framework/IDSFoundation
+
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+   - /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+   - /System/Library/PrivateFrameworks/StoreServices.framework/StoreServices
++  - /System/Library/PrivateFrameworks/TextAnimationSupport.framework/TextAnimationSupport
+   - /System/Library/PrivateFrameworks/UIFoundation.framework/UIFoundation
+   - /System/Library/PrivateFrameworks/WeatherCore.framework/WeatherCore
+   - /System/Library/PrivateFrameworks/WeatherUI.framework/WeatherUI
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 30818
+-  Symbols:   6863
+-  CStrings:  12259
++  Functions: 32072
++  Symbols:   7270
++  CStrings:  11765
+ 
+Symbols:
++ _$s015_PhotosUI_SwiftB00A10PickerItemV16loadTransferable4typexSgxm_tYaK04CoreG00G0RzlF
++ _$s015_PhotosUI_SwiftB00A10PickerItemV16loadTransferable4typexSgxm_tYaK04CoreG00G0RzlFTu
++ _$s015_PhotosUI_SwiftB00A10PickerItemV28EncodingDisambiguationPolicyV9automaticAEvgZ
++ _$s015_PhotosUI_SwiftB00A10PickerItemV28EncodingDisambiguationPolicyVMa
++ _$s015_PhotosUI_SwiftB00A10PickerItemVMa
++ _$s015_PhotosUI_SwiftB00A10PickerItemVMn
++ _$s015_PhotosUI_SwiftB00A10PickerItemVSQAAMc
++ _$s10AppIntents0A6EntityP20authenticationPolicyAA020IntentAuthenticationE0OvgZTq
++ _$s10AppIntents0A6EntityPAAE20authenticationPolicyAA020IntentAuthenticationE0OvgZ
++ _$s10Foundation11MeasurementVAASo11NSDimensionCRbzrlE11FormatStyleV6localeyAGyx_GAA6LocaleVF
++ _$s10Foundation11MeasurementVAASo11NSDimensionCRbzrlE11FormatStyleV9UnitWidthV4wideAIyx__GvgZ
++ _$s10Foundation12CharacterSetV11whitespacesACvgZ
++ _$s10Foundation12CharacterSetV13alphanumericsACvgZ
++ _$s10Foundation12CharacterSetV5unionyA2CF
++ _$s10Foundation12CharacterSetV8invertedACvg
++ _$s10Foundation13CustomNSErrorMp
++ _$s10Foundation13CustomNSErrorP11errorDomainSSvgZTq
++ _$s10Foundation13CustomNSErrorP13errorUserInfoSDySSypGvgTq
++ _$s10Foundation13CustomNSErrorP9errorCodeSivgTq
++ _$s10Foundation13CustomNSErrorPs5ErrorTb
++ _$s10Foundation16AttributedStringV10charactersAC13CharacterViewVvg
++ _$s10Foundation17URLResourceValuesV12creationDateAA0E0VSgvg
++ _$s10Foundation17URLResourceValuesVMa
++ _$s10Foundation18IntegerFormatStyleV6localeACyxGAA6LocaleV_tcfC
++ _$s10Foundation18IntegerFormatStyleV6localeyACyxGAA6LocaleVF
++ _$s10Foundation18IntegerFormatStyleVMn
++ _$s10Foundation18IntegerFormatStyleVyxGAA0cD0AAMc
++ _$s10Foundation18_ErrorCodeProtocolMp
++ _$s10Foundation18_ErrorCodeProtocolP01_B4TypeAC_AA21_BridgedStoredNSErrorTn
++ _$s10Foundation18_ErrorCodeProtocolPSQTb
++ _$s10Foundation19AttributedSubstringV13dynamicMemberAA24ScopedAttributeContainerVyxGs7KeyPathCyAA0G6ScopesOxmG_tcAA0G5ScopeRzluig
++ _$s10Foundation21_BridgedStoredNSErrorMp
++ _$s10Foundation21_BridgedStoredNSErrorP4CodeAC_8RawValueSYs17FixedWidthIntegerTn
++ _$s10Foundation21_BridgedStoredNSErrorP4CodeAC_AA06_ErrorE8ProtocolTn
++ _$s10Foundation21_BridgedStoredNSErrorP4CodeAC_SYTn
++ _$s10Foundation21_BridgedStoredNSErrorP8_nsErrorSo0D0CvgTq
++ _$s10Foundation21_BridgedStoredNSErrorP8_nsErrorxSo0D0C_tcfCTq
++ _$s10Foundation21_BridgedStoredNSErrorPAA06CustomD0Tb
++ _$s10Foundation21_BridgedStoredNSErrorPAA26_ObjectiveCBridgeableErrorTb
++ _$s10Foundation21_BridgedStoredNSErrorPAAE012_getEmbeddedD0yXlSgyF
++ _$s10Foundation21_BridgedStoredNSErrorPAAE08_bridgedD0xSgSo0D0C_tcfC
++ _$s10Foundation21_BridgedStoredNSErrorPAAE13errorUserInfoSDySSypGvg
++ _$s10Foundation21_BridgedStoredNSErrorPAAE2eeoiySbx_xtFZ
++ _$s10Foundation21_BridgedStoredNSErrorPAAE4code4CodeQzvg
++ _$s10Foundation21_BridgedStoredNSErrorPAAE4hash4intoys6HasherVz_tF
++ _$s10Foundation21_BridgedStoredNSErrorPAAE9errorCodeSivg
++ _$s10Foundation21_BridgedStoredNSErrorPSHTb
++ _$s10Foundation26MeasurementFormatUnitUsageV10asProvidedACyxGvgZ
++ _$s10Foundation30NumberFormatStyleConfigurationO9PrecisionV14fractionLengthyAExSXRzSi5BoundRtzlFZ
++ _$s10Foundation3URLV13DirectoryHintO03notC0yA2EmFWC
++ _$s10Foundation3URLV14resourceValues7forKeysAA011URLResourceD0VShySo16NSURLResourceKeyaG_tKF
++ _$s10Foundation3URLV4pathSSvg
++ _$s10Foundation4DataV16CoreTransferable0D0ADMc
++ _$s10Foundation4DataV5write2to7optionsyAA3URLV_So20NSDataWritingOptionsVtKF
++ _$s10Foundation4DateV2geoiySbAC_ACtFZ
++ _$s10Foundation4DateV2leoiySbAC_ACtFZ
++ _$s10Foundation6LocaleV17MeasurementSystemV2eeoiySbAE_AEtFZ
++ _$s10Foundation8CalendarV10identifierAC10IdentifierOvg
++ _$s10WeatherKit0A9ConditionO10sunShowersyA2CmFWC
++ _$s10WeatherKit0A9ConditionO11sunFlurriesyA2CmFWC
++ _$s10WeatherKit0A9ConditionO6breezyyA2CmFWC
++ _$s10WeatherKit0A9ConditionO8blizzardyA2CmFWC
++ _$s10WeatherKit0A9ConditionO9heavyRainyA2CmFWC
++ _$s10_ErrorType10Foundation01_A12CodeProtocolPTl
++ _$s11SeymourCore10MeditationVMa
++ _$s11SeymourCore10MeditationVMn
++ _$s11SeymourCore10PaceMetricVMa
++ _$s11SeymourCore10PaceMetricVMn
++ _$s11SeymourCore11ScoreMetricVMa
++ _$s11SeymourCore11ScoreMetricVMn
++ _$s11SeymourCore12EnergyMetricVMa
++ _$s11SeymourCore12EnergyMetricVMn
++ _$s11SeymourCore13ActivityRingsVMa
++ _$s11SeymourCore13ActivityRingsVMn
++ _$s11SeymourCore13CadenceMetricVMa
++ _$s11SeymourCore13CadenceMetricVMn
++ _$s11SeymourCore13CatalogLockupV8copyWith18accessibilityTitle10actionTags17artworkDescriptor23availableAudioLanguages19bundleDateRequested0P10LoadStatus0P8Progress0P6Reason14completedCount13contentRating019contextMenuSubtitleJ0011contextMenuhJ014dateBookmarked06detailJ08duration24dynamicBrickDisplayStyle23editorialCardIdentifier22healthKitActivityTypes10identifier23isIncompletePlanWorkout4link9mediaType10recencyTag13referenceType23sampleContentIdentifier16streamingArtwork24streamingArtworkCropCode17streamingSubtitle09streamingH012streamingURL08subtitleJ021subtitleTextAttribute05titleJ018titleTextAttributeACSSSg_SayAA8MediaTagOGSgAA07ArtworkL0OSgShySSGSg10Foundation0Q0VSg0aB10Foundation12PortableEnumOy0a5AssetB005AssetsT0OGSgAA011AssetBundleU0VSgA27_yAA11AssetBundleV0V0OGSgSiSgA27_yAA07ContentZ0OGSgA15_A15_A24_A15_SdSgA27_yAA24DynamicBrickDisplayStyleOGSgA11_SaySuGSgA11_SbSgAA0C4LinkOSgA27_yAA0C9MediaTypeOGSgA11_A27_yAA0C13ReferenceTypeOGSgA11_AA7ArtworkVSgA11_A11_A11_A21_3URLVSgA15_AA13TextAttributeVSgA15_A74_tF
++ _$s11SeymourCore13WorkoutIntentV5state13machTimestampAC0aB10Foundation12PortableEnumOyAC5StateOG_SdtcfC
++ _$s11SeymourCore13WorkoutIntentVMa
++ _$s11SeymourCore13WorkoutIntentVMn
++ _$s11SeymourCore14CatalogWorkoutV10sharingURL10Foundation0F0Vvg
++ _$s11SeymourCore14DistanceMetricVMa
++ _$s11SeymourCore14DistanceMetricVMn
++ _$s11SeymourCore14PlaybackIntentVMa
++ _$s11SeymourCore14PlaybackIntentVMn
++ _$s11SeymourCore15CatalogExerciseV09healthKitD4TypeSivg
++ _$s11SeymourCore15CatalogExerciseV10identifierSSvg
++ _$s11SeymourCore15CatalogExerciseV17requiredEquipmentSayAA0F0VGvg
++ _$s11SeymourCore15CatalogExerciseV18swappableEquipmentSayAA0F0VGvg
++ _$s11SeymourCore15CatalogExerciseV5titleSSvg
++ _$s11SeymourCore15CatalogExerciseVMa
++ _$s11SeymourCore15CatalogExerciseVMn
++ _$s11SeymourCore15HeartRateMetricVMa
++ _$s11SeymourCore15HeartRateMetricVMn
++ _$s11SeymourCore15UnitPreferencesVMa
++ _$s11SeymourCore15UnitPreferencesVMn
++ _$s11SeymourCore16GymKitConnectionVMa
++ _$s11SeymourCore16GymKitConnectionVMn
++ _$s11SeymourCore16MultiUserSessionVMa
++ _$s11SeymourCore16MultiUserSessionVMn
++ _$s11SeymourCore17StructuredWorkoutVMa
++ _$s11SeymourCore17StructuredWorkoutVMn
++ _$s11SeymourCore17StructuredWorkoutVSQAAMc
++ _$s11SeymourCore18DisplayPreferencesVMa
++ _$s11SeymourCore18DisplayPreferencesVMn
++ _$s11SeymourCore18UserBodyMassMetricVMn
++ _$s11SeymourCore20AudioFocusPreferenceVMa
++ _$s11SeymourCore20AudioFocusPreferenceVMn
++ _$s11SeymourCore20CatalogWorkoutDetailVMa
++ _$s11SeymourCore20MindfulMinutesMetricVMa
++ _$s11SeymourCore20MindfulMinutesMetricVMn
++ _$s11SeymourCore21CatalogExerciseFilterV09healthKitD4Type17trainerIdentifier29swappableEquipmentIdentifiers011muscleGroupM00fg9BodyFocusH00fg11ForceVectorH00fg8SymmetryH00fg10MotionPathH00fgu4AxisH00fguH00fg11OrientationH00fg17MovementHierarchyH00fg5PhaseH0013maximumHealthg12TrainingTierH0ACSiSg_SSSgShySSGAt10RtcfC
++ _$s11SeymourCore21CatalogExerciseFilterVMa
++ _$s11SeymourCore21StrengthWorkoutIntentVMa
++ _$s11SeymourCore21StrengthWorkoutIntentVMn
++ _$s11SeymourCore23RemoteDisplayConnectionVMa
++ _$s11SeymourCore23RemoteDisplayConnectionVMn
++ _$s11SeymourCore23StrengthSessionSetCountVMa
++ _$s11SeymourCore23StrengthSessionSetCountVMn
++ _$s11SeymourCore23StructuredWorkoutIntentVMa
++ _$s11SeymourCore23StructuredWorkoutIntentVMn
++ _$s11SeymourCore23WorkoutDeviceConnectionVMa
++ _$s11SeymourCore23WorkoutDeviceConnectionVMn
++ _$s11SeymourCore24CatalogExerciseReferenceV10identifierSSvg
++ _$s11SeymourCore24CatalogExerciseReferenceV18healthKitPhaseTypeSiSgvg
++ _$s11SeymourCore24CatalogExerciseReferenceVMa
++ _$s11SeymourCore24CatalogExerciseReferenceVMn
++ _$s11SeymourCore24PersonalizationCandidateV13referenceType0aB10Foundation12PortableEnumOyAA0cd9ReferenceF0OGvpMV
++ _$s11SeymourCore24WatchConnectionRejectionVMa
++ _$s11SeymourCore24WatchConnectionRejectionVMn
++ _$s11SeymourCore25HeartRateDeviceConnectionVMa
++ _$s11SeymourCore25HeartRateDeviceConnectionVMn
++ _$s11SeymourCore25StrengthWorkoutAssignmentV10identifier10Foundation4UUIDVvg
++ _$s11SeymourCore25StrengthWorkoutAssignmentV26catalogReferenceIdentifierAA0c8ExerciseH0Vvg
++ _$s11SeymourCore25StrengthWorkoutAssignmentVMa
++ _$s11SeymourCore26MultiUserSessionIdentitiesVMa
++ _$s11SeymourCore26MultiUserSessionIdentitiesVMn
++ _$s11SeymourCore26StrengthExerciseIdentifierV8rawValueSSvg
++ _$s11SeymourCore26StrengthExerciseIdentifierVMa
++ _$s11SeymourCore30PersonalizationShelfDescriptorV10identifierSSvg
++ _$s11SeymourCore30StrengthPrescriptionAdjustmentVMa
++ _$s11SeymourCore30StrengthPrescriptionAdjustmentVMn
++ _$s11SeymourCore37PersonalizationCandidateReferenceTypeOMn
++ _$s11SeymourCore7SessionV0A6ClientE5tokenAD0C5TokenCvg
++ _$s11SeymourCore7SessionV13isGymStrengthSbvg
++ _$s11SeymourCore7SessionV17structuredWorkoutAA010StructuredE0VSgvg
++ _$s11SeymourCore7WorkoutVMa
++ _$s11SeymourCore7WorkoutVMn
++ _$s11SeymourCore9EquipmentV09healthKitC4TypeSiSgvg
++ _$s11SeymourCore9EquipmentV4nameSSvg
++ _$s11SeymourCore9EquipmentVMa
++ _$s11SeymourCore9EquipmentVMn
++ _$s11WorkoutCore19ReadinessScoreModelV06scaledD0SiSgvg
++ _$s11WorkoutCore21ReadinessDataProviderC11healthStore8calendar23startFetchAutomaticallyACSo08HKHealthG0C_10Foundation8CalendarVSbtcfc
++ _$s11WorkoutCore21ReadinessDataProviderC12LoadingStateO7loadingyA2EmFWC
++ _$s11WorkoutCore26MenstrualCycleDataProviderC11healthStoreACSo08HKHealthH0C_tcfc
++ _$s11WorkoutCore26MenstrualCycleDataProviderCAA0cD9ProvidingAAWP
++ _$s11WorkoutCore26MenstrualCycleDataProviderCMa
++ _$s11WorkoutCore39ReadinessCycleTrackingViewModelProviderC11healthStore09menstrualdH0ACSo08HKHealthJ0C_AA09MenstrualD9Providing_ptcfc
++ _$s11WorkoutCore39ReadinessCycleTrackingViewModelProviderCMa
++ _$s12SeymourMedia0B17TagStringBuildingP0A2UIE014makeAttributedC7Strings3for22preferredAudioLanguageAD011ShelfLockuphcI0V0A4Core07CatalogO0V_0aP10Foundation0lM10PreferenceVSgtF
++ _$s13Accessibility0A12NotificationO13ScreenChangedVAA01_A13NotificationsAAWP
++ _$s13Accessibility0A12NotificationO13ScreenChangedVMa
++ _$s13Accessibility0A12NotificationO13ScreenChangedVyAEypSgcfC
++ _$s13SeymourClient07CatalogB8ProtocolP011fetchRemoteC9ExercisesyShy0A4Core0C8ExerciseVGShySSGYaKFTj
++ _$s13SeymourClient07CatalogB8ProtocolP011fetchRemoteC9ExercisesyShy0A4Core0C8ExerciseVGShySSGYaKFTjTu
++ _$s13SeymourClient07CatalogB8ProtocolP011queryCachedC9Exercises11identifiersShy0A4Core0C8ExerciseVGShySSG_tYaKFTj
++ _$s13SeymourClient07CatalogB8ProtocolP011queryCachedC9Exercises11identifiersShy0A4Core0C8ExerciseVGShySSG_tYaKFTjTu
++ _$s13SeymourClient07CatalogB8ProtocolP06filterC18ExerciseReferencesySay0A4Core0cF9ReferenceVGAE0cF6FilterVYaKFTj
++ _$s13SeymourClient07CatalogB8ProtocolP06filterC18ExerciseReferencesySay0A4Core0cF9ReferenceVGAE0cF6FilterVYaKFTjTu
++ _$s13SeymourClient07SessionB8ProtocolPAAE06updateC05token13activityRings20audioFocusPreference0i8LanguageK013cadenceMetric18displayPreferences08distanceN006energyN016gymKitConnection015heartRateDeviceU00vwN010meditation014mindfulMinutesN009multiUserC009multiUserC10Identities04paceN014playbackIntent8playback013remoteDisplayU005scoreN030strengthPrescriptionAdjustment08strengthC8SetCount21strengthWorkoutIntent17structuredWorkout23structuredWorkoutIntent11termination04unitP008userMassN007workoutxU005watchU9Rejection7workout13workoutIntentyAA0C5TokenC_0A4Core08ActivityH0VSgA11_05AudiojK0VSg0A14CoreFoundation05AudiolK0VSgA11_07CadenceN0VSgA11_07DisplayP0VSgA11_08DistanceN0VSgA11_06EnergyN0VSgA11_03GymtU0VSgA11_05HeartwxU0VSgA11_05HeartwN0VSgA11_10MeditationVSgA11_014MindfulMinutesN0VSgA11_09MultiUserC0VSgA11_09MultiUserC10IdentitiesVSgA11_04PaceN0VSgA11_14PlaybackIntentVSgA11_8PlaybackVSgA11_013RemoteDisplayU0VSgA11_05ScoreN0VSgA11_30StrengthPrescriptionAdjustmentVSgA11_08StrengthC8SetCountVSgA11_21StrengthWorkoutIntentVSgA11_17StructuredWorkoutVSgA11_23StructuredWorkoutIntentVSgA11_11TerminationVSgA11_04UnitP0VSgA11_012UserBodyMassN0VSgA11_07WorkoutxU0VSgA11_05WatchU9RejectionVSgA11_7WorkoutVSgA11_13WorkoutIntentVSgtF
++ _$s13SeymourClient08StrengthB8ProtocolMp
++ _$s13SeymourClient08StrengthB8ProtocolP20effectiveAssignments17workoutIdentifierSay0A4Core0C17WorkoutAssignmentVG10Foundation4UUIDV_tYaKFTj
++ _$s13SeymourClient08StrengthB8ProtocolP20effectiveAssignments17workoutIdentifierSay0A4Core0C17WorkoutAssignmentVG10Foundation4UUIDV_tYaKFTjTu
++ _$s13SeymourClient08StrengthB8ProtocolP29queryCoachingNoteAvailability0A4Core0cfgH0OyYaKFTj
++ _$s13SeymourClient08StrengthB8ProtocolP29queryCoachingNoteAvailability0A4Core0cfgH0OyYaKFTjTu
++ _$s13SeymourClient11HealthStoreVAA0cD12CloudSyncingAAWP
++ _$s13SeymourClient16SessionActivatedV7session0A4Core0C0Vvg
++ _$s13SeymourClient16SessionActivatedVAA5EventAAWP
++ _$s13SeymourClient16SessionActivatedVMa
++ _$s13SeymourClient18SessionDeactivatedVAA5EventAAWP
++ _$s13SeymourClient18SessionDeactivatedVMa
++ _$s13SeymourClient19HealthDataConstantsV25strengthPhaseTypePropertySSvgZ
++ _$s13SeymourClient19HealthDataConstantsV29strengthSetIdentifierPropertySSvgZ
++ _$s13SeymourClient19HealthDataConstantsV33strengthWorkoutIdentifierPropertySSvgZ
++ _$s13SeymourClient19HealthDataConstantsV36strengthAssignmentIdentifierPropertySSvgZ
++ _$s13SeymourClient19HealthDataConstantsV42strengthCatalogReferenceIdentifierPropertySSvgZ
++ _$s13SeymourClient19HealthDataConstantsV48strengthRepresentativeExerciseIdentifierPropertySSvgZ
++ _$s13SeymourClient23HealthStoreCloudSyncingMp
++ _$s15FitnessCoaching0a17PlusPlanScheduledD4TypeV07workoutD0ACvgZ
++ _$s15FitnessCoaching0a17PlusPlanScheduledD4TypeV8rawValueACSi_tcfC
++ _$s15FitnessCoaching0a17PlusPlanScheduledD4TypeV8strengthACvgZ
++ _$s15FitnessCoaching0a17PlusPlanScheduledD4TypeVMa
++ _$s15FitnessCoaching0a17PlusPlanScheduledD4TypeVs10SetAlgebraAAMc
++ _$s20FitnessDesignLibrary21DynamicCardGridLayoutC04makeG7Section3for17layoutEnvironment014boundaryRegionG5Guide08reservedN0So012NSCollectiongI0CSgSi_So0qgL0_pSo08UILayoutO0CSgSo6UIViewC5UIKitE08ReservedN0VSgtFTj
++ _$s20FitnessDesignLibrary30DynamicCardGridLayoutProvidingP10itemHeight3for4with2in12CoreGraphics7CGFloatVAA0dE0Vy7ContentQzG_AJSgSo012NSCollectionG11Environment_ptFTq
++ _$s20FitnessDesignLibrary30DynamicCardGridLayoutProvidingP16maximumRowLength2inSiSo012NSCollectionG11Environment_p_tFTq
++ _$s21SeymourCoreFoundation12PortableEnumO8rawValue03RawG0Qzvg
++ _$s21SeymourCoreFoundation12PortableEnumO8rawValue03RawG0QzvpMV
++ _$s21SeymourCoreFoundation23AudioLanguagePreferenceVMa
++ _$s21SeymourCoreFoundation23AudioLanguagePreferenceVMn
++ _$s23SeymourClientFoundation10UnfairLockC7acquireyxxyKXEKlF
++ _$s23SeymourClientFoundation10UnfairLockCACycfc
++ _$s23SeymourClientFoundation10UnfairLockCMa
++ _$s23SeymourClientFoundation10UnfairLockCMn
++ _$s4Code10Foundation21_BridgedStoredNSErrorPTl
++ _$s5UIKit15UIMutableTraitsPAAE28preferredContentSizeCategorySo09UIContentfG0avs
++ _$s5UIKit34UICollectionViewDiffableDataSourceC9indexPath3for10Foundation05IndexH0VSgq__tFTj
++ _$s6Charts33AxisValueLabelCollisionResolutionV6greedy8priority14minimumSpacingACSd_12CoreGraphics7CGFloatVSgtFZ
++ _$s6Vision14NormalizedRectV18toImageCoordinates_6originSo6CGRectVSo6CGSizeV_AA16CoordinateOriginOtF
++ _$s6Vision14NormalizedRectVMa
++ _$s6Vision15FaceObservationV11boundingBoxAA14NormalizedRectVvg
++ _$s6Vision15FaceObservationVMa
++ _$s6Vision16CoordinateOriginO9upperLeftyA2CmFWC
++ _$s6Vision16CoordinateOriginOMa
++ _$s6Vision19ImageRequestHandlerC7performy6ResultQzxQp_txxQpYaKRvzAA0aC0RzlF
++ _$s6Vision19ImageRequestHandlerC7performy6ResultQzxQp_txxQpYaKRvzAA0aC0RzlFTu
++ _$s6Vision19ImageRequestHandlerCMa
++ _$s6Vision19ImageRequestHandlerC_11orientationACSo10CGImageRefa_So0F19PropertyOrientationVSgtcfC
++ _$s6Vision23InstanceMaskObservationV014generateScaledC03for17scaledToImageFromSo11CVBufferRefa10Foundation8IndexSetV_AA0J14RequestHandlerCtKF
++ _$s6Vision23InstanceMaskObservationV12allInstances10Foundation8IndexSetVvg
++ _$s6Vision23InstanceMaskObservationV19generateMaskedImage3for9imageFrom24croppedToInstancesExtentSo11CVBufferRefa10Foundation8IndexSetV_AA0G14RequestHandlerCSbtKF
++ _$s6Vision23InstanceMaskObservationVMa
++ _$s6Vision23InstanceMaskObservationVMn
++ _$s6Vision27DetectFaceRectanglesRequestV8RevisionOMa
++ _$s6Vision27DetectFaceRectanglesRequestV8RevisionOMn
++ _$s6Vision27DetectFaceRectanglesRequestVAA0aE0AAMc
++ _$s6Vision27DetectFaceRectanglesRequestVMa
++ _$s6Vision27DetectFaceRectanglesRequestVyA2C8RevisionOSgcfC
++ _$s6Vision33GeneratePersonInstanceMaskRequestV8RevisionOMa
++ _$s6Vision33GeneratePersonInstanceMaskRequestV8RevisionOMn
++ _$s6Vision33GeneratePersonInstanceMaskRequestVAA0aF0AAMc
++ _$s6Vision33GeneratePersonInstanceMaskRequestVMa
++ _$s6Vision33GeneratePersonInstanceMaskRequestVyA2C8RevisionOSgcfC
++ _$s7SwiftUI10DatePickerV9selection2in19displayedComponents5labelACyxGAA7BindingVy10Foundation0C0VG_s19PartialRangeThroughVyAMGAA0cdH0VxyXEtcfC
++ _$s7SwiftUI10LazyHStackV9alignment7spacing11pinnedViews7contentACyxGAA17VerticalAlignmentV_12CoreGraphics7CGFloatVSgAA016PinnedScrollableH0VxyXEtcfC
++ _$s7SwiftUI10LazyHStackVMn
++ _$s7SwiftUI10LazyHStackVyxGAA4ViewAAMc
++ _$s7SwiftUI10TapGestureVAA0D0AAMc
++ _$s7SwiftUI11AnyGradientVAA10ShapeStyleAAMc
++ _$s7SwiftUI11ControlSizeO4miniyA2CmFWC
++ _$s7SwiftUI11_BlurEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI11_BlurEffectVN
++ _$s7SwiftUI12_FrameLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI12_FrameLayoutVN
++ _$s7SwiftUI12_ScaleEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI12_ScaleEffectVN
++ _$s7SwiftUI13GeometryProxyV15reservedRegions4kind7options23layoutDirectionBehaviorSayAA14ReservedRegionVGAI4KindV_AI12QueryOptionsVAA06LayoutjK0OtF
++ _$s7SwiftUI13GeometryProxyVAAE14contentMargins3for5edgesAA10EdgeInsetsVAA18ContentMarginGuideV_AA0I0O3SetVtF
++ _$s7SwiftUI13GeometryProxyVyxAA6AnchorVyxGcluig
++ _$s7SwiftUI13ImageRendererC02uiC0So7UIImageCSgvg
++ _$s7SwiftUI13ImageRendererC12proposedSizeAA012ProposedViewF0Vvs
++ _$s7SwiftUI13ImageRendererC5scale12CoreGraphics7CGFloatVvs
++ _$s7SwiftUI13ImageRendererC7contentACyxGx_tcfc
++ _$s7SwiftUI13ImageRendererCMn
++ _$s7SwiftUI13TextAlignmentON
++ _$s7SwiftUI13_OffsetEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI13_ShadowEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI13_ShadowEffectVN
++ _$s7SwiftUI14HorizontalEdgeOMn
++ _$s7SwiftUI14LinearGradientVAA10ShapeStyleAAMc
++ _$s7SwiftUI14ReservedRegionV12QueryOptionsV8rawValueAESi_tcfC
++ _$s7SwiftUI14ReservedRegionV4KindV8divisionAEvgZ
++ _$s7SwiftUI14ReservedRegionV4KindVMa
++ _$s7SwiftUI14ReservedRegionV5frameSo6CGRectVvg
++ _$s7SwiftUI14ReservedRegionV8isActiveSbvg
++ _$s7SwiftUI14ReservedRegionVMa
++ _$s7SwiftUI14ReservedRegionVMn
++ _$s7SwiftUI14TintShapeStyleVACycfC
++ _$s7SwiftUI14TintShapeStyleVMn
++ _$s7SwiftUI14_OpacityEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI14_OpacityEffectVN
++ _$s7SwiftUI14_PaddingLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI15ModifiedContentVA2A31AccessibilityAttachmentModifierVRs_rlE17accessibilityHintyACyxAEGAA4TextVF
++ _$s7SwiftUI15_HiddenModifierVAA04ViewD0AAMc
++ _$s7SwiftUI15_HiddenModifierVMn
++ _$s7SwiftUI15_HiddenModifierVN
++ _$s7SwiftUI15_PositionLayoutVMn
++ _$s7SwiftUI15_RotationEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI15_RotationEffectVN
++ _$s7SwiftUI16ProposedViewSizeV4zeroACvgZ
++ _$s7SwiftUI16RoundedRectangleV6_InsetVMa
++ _$s7SwiftUI16RoundedRectangleV6_InsetVMn
++ _$s7SwiftUI16_BlendModeEffectVAA12ViewModifierAAMc
++ _$s7SwiftUI16_BlendModeEffectVMa
++ _$s7SwiftUI16_FixedSizeLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI16_FixedSizeLayoutVN
++ _$s7SwiftUI16_FlexFrameLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI17EnvironmentValuesV12displayScale12CoreGraphics7CGFloatVvg
++ _$s7SwiftUI17EnvironmentValuesV12displayScale12CoreGraphics7CGFloatVvpMV
++ _$s7SwiftUI17EnvironmentValuesV12displayScale12CoreGraphics7CGFloatVvs
++ _$s7SwiftUI17EnvironmentValuesVAAE19toolbarVerticalEdgeAA010HorizontalG0OSgvg
++ _$s7SwiftUI17EnvironmentValuesVAAE19toolbarVerticalEdgeAA010HorizontalG0OSgvpMV
++ _$s7SwiftUI17EnvironmentValuesVAAE19toolbarVerticalEdgeAA010HorizontalG0OSgvs
++ _$s7SwiftUI18ContentMarginGuideV9containerACvgZ
++ _$s7SwiftUI18ContentMarginGuideVMa
++ _$s7SwiftUI18PresentationDetentV5largeACvgZ
++ _$s7SwiftUI18PresentationDetentV6mediumACvgZ
++ _$s7SwiftUI18PresentationDetentVMa
++ _$s7SwiftUI18PresentationDetentVMn
++ _$s7SwiftUI18PresentationDetentVSHAAMc
++ _$s7SwiftUI18PresentationDetentVSQAAMc
++ _$s7SwiftUI18_AspectRatioLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI18_AspectRatioLayoutVN
++ _$s7SwiftUI19AccessibilityTraitsV17updatesFrequentlyACvgZ
++ _$s7SwiftUI19HorizontalAlignmentVN
++ _$s7SwiftUI22HierarchicalShapeStyleV10quaternaryACvgZ
++ _$s7SwiftUI22HierarchicalShapeStyleVAA0dE0AAMc
++ _$s7SwiftUI22PlaceholderContentViewVMn
++ _$s7SwiftUI22PlaceholderContentViewVyxGAA0E0AAMc
++ _$s7SwiftUI22_AnchorWritingModifierVMn
++ _$s7SwiftUI22_AnchorWritingModifierVyxq_GAA04ViewE0AAMc
++ _$s7SwiftUI23LayoutDirectionBehaviorO7mirrorsACvgZ
++ _$s7SwiftUI23LayoutDirectionBehaviorOMa
++ _$s7SwiftUI23_GeometryActionModifierV5value6actionACyxGxAA0C5ProxyVc_yxctcfC
++ _$s7SwiftUI23_GeometryActionModifierVMa
++ _$s7SwiftUI24_AnchorTransformModifierVMn
++ _$s7SwiftUI24_GridUnsizedAxesModifierVAA04ViewF0AAMc
++ _$s7SwiftUI24_GridUnsizedAxesModifierVMn
++ _$s7SwiftUI24_GridUnsizedAxesModifierVN
++ _$s7SwiftUI25AccessibilityActionResultO7failureyACSbcACmFWC
++ _$s7SwiftUI25AccessibilityActionResultO7successyA2CmFWC
++ _$s7SwiftUI25AccessibilityActionResultOMa
++ _$s7SwiftUI25_AlignmentWritingModifierVAA04ViewE0AAMc
++ _$s7SwiftUI25_AlignmentWritingModifierVN
++ _$s7SwiftUI25_AllowsHitTestingModifierVAA04ViewF0AAMc
++ _$s7SwiftUI25_AllowsHitTestingModifierVN
++ _$s7SwiftUI25_AppearanceActionModifierVAA04ViewE0AAMc
++ _$s7SwiftUI25_AppearanceActionModifierVN
++ _$s7SwiftUI26_OverlayPreferenceModifierVMn
++ _$s7SwiftUI30_SafeAreaRegionsIgnoringLayoutVAA12ViewModifierAAMc
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorV05LimitG0V9automaticAEvgZ
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorV05LimitG0VMa
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorV05limitG0A2C05LimitG0V_tcfC
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorVAA0efG0AAWP
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorVMa
++ _$s7SwiftUI31ViewAlignedScrollTargetBehaviorVMn
++ _$s7SwiftUI4FontV18uppercaseSmallCapsACyF
++ _$s7SwiftUI4PathV7addLine2toySo7CGPointV_tF
++ _$s7SwiftUI4PathVyACyACzXEcfC
++ _$s7SwiftUI4TextV0C16AnimationSupportE23textGlassWipeTransition9alignmentQrAA19HorizontalAlignmentV_tF
++ _$s7SwiftUI4TextV0C16AnimationSupportE23textGlassWipeTransition9alignmentQrAA19HorizontalAlignmentV_tFQOMQ
++ _$s7SwiftUI4TextVAA4ViewAAMc
++ _$s7SwiftUI4ViewP07_Photosb1_aB0E12photosPicker11isPresented9selection8matching21preferredItemEncodingQrAA7BindingVySbG_AKyAD0dfL0VSgG0dB014PHPickerFilterVSgAN0M20DisambiguationPolicyVtF
++ _$s7SwiftUI4ViewP07_Photosb1_aB0E12photosPicker11isPresented9selection8matching21preferredItemEncodingQrAA7BindingVySbG_AKyAD0dfL0VSgG0dB014PHPickerFilterVSgAN0M20DisambiguationPolicyVtFQOMQ
++ _$s7SwiftUI4ViewP20TextAnimationSupportE27textGlassWipeTransitionTint5colorQrAA5ColorVSg_tF
++ _$s7SwiftUI4ViewP20TextAnimationSupportE27textGlassWipeTransitionTint5colorQrAA5ColorVSg_tFQOMQ
++ _$s7SwiftUI4ViewP20TextAnimationSupportE28textGlassWipeTransitionFrostyQrSfSgF
++ _$s7SwiftUI4ViewP20TextAnimationSupportE28textGlassWipeTransitionFrostyQrSfSgFQOMQ
++ _$s7SwiftUI4ViewP20TextAnimationSupportE31textGlassWipeTransitionAnimatedyQrSbF
++ _$s7SwiftUI4ViewP20TextAnimationSupportE31textGlassWipeTransitionAnimatedyQrSbFQOMQ
++ _$s7SwiftUI4ViewP20TextAnimationSupportE41textGlassWipeTransitionReduceTransparencyyQrSbF
++ _$s7SwiftUI4ViewP20TextAnimationSupportE41textGlassWipeTransitionReduceTransparencyyQrSbFQOMQ
++ _$s7SwiftUI4ViewPAAE14contentMargins3for5edges9alignmentQrAA18ContentMarginGuideV_AA4EdgeO3SetVAA9AlignmentVSgtF
++ _$s7SwiftUI4ViewPAAE14contentMargins3for5edges9alignmentQrAA18ContentMarginGuideV_AA4EdgeO3SetVAA9AlignmentVSgtFQOMQ
++ _$s7SwiftUI4ViewPAAE14scrollPosition2id6anchorQrAA7BindingVyqd__SgG_AA9UnitPointVSgtSHRd__lF
++ _$s7SwiftUI4ViewPAAE14scrollPosition2id6anchorQrAA7BindingVyqd__SgG_AA9UnitPointVSgtSHRd__lFQOMQ
++ _$s7SwiftUI4ViewPAAE15navigationTitleyQrAA4TextVF
++ _$s7SwiftUI4ViewPAAE15navigationTitleyQrAA4TextVFQOMQ
++ _$s7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lF
++ _$s7SwiftUI4ViewPAAE18accessibilityLabel7contentQrqd__AA018PlaceholderContentC0VyxGXE_tAaBRd__lFQOMQ
++ _$s7SwiftUI4ViewPAAE18accessibilityLabelyAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGAA4TextVF
++ _$s7SwiftUI4ViewPAAE18scrollTargetLayout9isEnabledQrSb_tF
++ _$s7SwiftUI4ViewPAAE18scrollTargetLayout9isEnabledQrSb_tFQOMQ
++ _$s7SwiftUI4ViewPAAE19accessibilityAction4kind_AA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGAA0iE4KindV_AA0iE6ResultOyctF
++ _$s7SwiftUI4ViewPAAE19accessibilityHidden_9isEnabledAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGSb_SbtF
++ _$s7SwiftUI4ViewPAAE19presentationDetentsyQrShyAA18PresentationDetentVGF
++ _$s7SwiftUI4ViewPAAE19presentationDetentsyQrShyAA18PresentationDetentVGFQOMQ
++ _$s7SwiftUI4ViewPAAE28accessibilityCustomAttribute_5valueAA15ModifiedContentVyxAA31AccessibilityAttachmentModifierVGSS_SbtF
++ _$s7SwiftUI4ViewPAAE4fontyQrAA4FontVSgF
++ _$s7SwiftUI4ViewPAAE9menuOrderyQrAA04MenuE0VF
++ _$s7SwiftUI4ViewPAAE9menuOrderyQrAA04MenuE0VFQOMQ
++ _$s7SwiftUI5ColorV06accentC0ACvgZ
++ _$s7SwiftUI5ColorV15FitnessStrengthE13exerciseGreenACvgZ
++ _$s7SwiftUI5ColorVAA10ShapeStyleAAMc
++ _$s7SwiftUI5ColorVAA4ViewAAMc
++ _$s7SwiftUI5ImageVAA4ViewAAMc
++ _$s7SwiftUI6AnchorV6SourceVAASo6CGRectVRszlE6boundsAEyAG_GvgZ
++ _$s7SwiftUI6AnchorVMn
++ _$s7SwiftUI6AnchorVyxGSQAASQRzlMc
++ _$s7SwiftUI6LayoutPAAyt5CacheRtzrlE04makeD08subviewsyAA0C8SubviewsV_tF
++ _$s7SwiftUI6SpacerVAA4ViewAAMc
++ _$s7SwiftUI7AnyViewVAA0D0AAMc
++ _$s7SwiftUI8GridItemV4SizeO5fixedyAE12CoreGraphics7CGFloatVcAEmFWC
++ _$s7SwiftUI8GridItemVMn
++ _$s7SwiftUI8MaterialVAA10ShapeStyleAAMc
++ _$s7SwiftUI9EmptyViewVAA0D0AAMc
++ _$s7SwiftUI9MenuOrderV5fixedACvgZ
++ _$s7SwiftUI9MenuOrderVMa
++ _$s8PhotosUI14PHPickerFilterV11screenshotsACvgZ
++ _$s8PhotosUI14PHPickerFilterV3all2ofACSayACG_tFZ
++ _$s8PhotosUI14PHPickerFilterV3notyA2CFZ
++ _$s8PhotosUI14PHPickerFilterV6imagesACvgZ
++ _$s8PhotosUI14PHPickerFilterVMa
++ _$s8PhotosUI14PHPickerFilterVMn
++ _$s9HealthKit15HKWorkoutWeightO5valueyACSo10HKQuantityCcACmFWC
++ _$s9HealthKit15HKWorkoutWeightOMa
++ _$s9HealthKit18HKWorkoutEquipmentO8rawValueSivg
++ _$s9HealthKit18HKWorkoutEquipmentOMa
++ _$s9HealthKit18HKWorkoutEquipmentOMn
++ _$s9HealthKit19HKMetadataValueTypeO6stringyACSScACmFWC
++ _$s9HealthKit19HKMetadataValueTypeO7integeryACSicACmFWC
++ _$s9HealthKit19HKMetadataValueTypeOMa
++ _$s9HealthKit19HKWorkoutMuscleSideV4leftACvgZ
++ _$s9HealthKit19HKWorkoutMuscleSideV5rightACvgZ
++ _$s9HealthKit19HKWorkoutMuscleSideVMa
++ _$s9HealthKit19HKWorkoutMuscleSideVSQAAMc
++ _$s9HealthKit21HKWorkoutActivityUnitO4restyAcA0C12RestExerciseVcACmFWC
++ _$s9HealthKit21HKWorkoutActivityUnitO5groupyACSayACGcACmFWC
++ _$s9HealthKit21HKWorkoutActivityUnitO8strengthyAcA0C16StrengthExerciseVcACmFWC
++ _$s9HealthKit21HKWorkoutActivityUnitOMa
++ _$s9HealthKit23HKWorkoutRepetitionTypeO13notApplicableyA2CmFWC
++ _$s9HealthKit23HKWorkoutRepetitionTypeO5valueyACSi_tcACmFWC
++ _$s9HealthKit23HKWorkoutRepetitionTypeO7unknownyA2CmFWC
++ _$s9HealthKit23HKWorkoutRepetitionTypeOMa
++ _$s9HealthKit25HKWorkoutStrengthExerciseV13SeymourClientE8isWarmupSbvg
++ _$s9HealthKit25HKWorkoutStrengthExerciseV13configurationAA0cD13ConfigurationVvg
++ _$s9HealthKit25HKWorkoutStrengthExerciseV7allSetsSayAA0cD11TrainingSetVGvg
++ _$s9HealthKit25HKWorkoutStrengthExerciseV8metadataSDySSAA19HKMetadataValueTypeOGSgvg
++ _$s9HealthKit25HKWorkoutStrengthExerciseVMa
++ _$s9HealthKit25HKWorkoutStrengthExerciseVMn
++ _$s9HealthKit25HKWorkoutStrengthExerciseVSHAAMc
++ _$s9HealthKit25HKWorkoutStrengthExerciseVSQAAMc
++ _$s9HealthKit28HKWorkoutStrengthTrainingSetV7actionsSayAA0cdE6MetricVGvg
++ _$s9HealthKit28HKWorkoutStrengthTrainingSetV8durationSdSgvg
++ _$s9HealthKit28HKWorkoutStrengthTrainingSetV8metadataSDySSAA19HKMetadataValueTypeOGSgvg
++ _$s9HealthKit28HKWorkoutStrengthTrainingSetVMa
++ _$s9HealthKit30HKWorkoutStrengthConfigurationV12exerciseTypeAA0cd16TrainingExerciseG0Ovg
++ _$s9HealthKit30HKWorkoutStrengthConfigurationVMa
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricV14repetitionTypeAA0c10RepetitionH0Ovg
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricV4sideAA0C10MuscleSideVvg
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricV6weightAA0C6WeightOvg
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricV8durationSdSgvg
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricV9equipmentShyAA0C9EquipmentOGSgvg
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricVMa
++ _$s9HealthKit31HKWorkoutStrengthTrainingMetricVMn
++ _$s9HealthKit37HKWorkoutStrengthTrainingExerciseTypeO8rawValueSivg
++ _$s9HealthKit37HKWorkoutStrengthTrainingExerciseTypeOMa
++ _$s9SeymourUI32MarketingPaletteBannerDisplayingPAAE07paletteE6InsetsSo06UIEdgeH0Vvg
++ _$s9SeymourUI36NotificationConsentMessageControllerC04makee4ViewF010onContinue19UnifiedMessagingKit0ehF0CyycSg_tF
++ _$s9SeymourUI36NotificationConsentMessageControllerC19contentAvailabilityAC0A4Core07ContentH0O_tcfC
++ _$s9SeymourUI36NotificationConsentMessageControllerCMa
++ _$s9WidgetKit0A6CenterC15reloadTimelines6ofKindySS_tFTj
++ _$s9WorkoutUI0A18ReadinessDataStoreC10startQueryyyF
++ _$s9WorkoutUI0A18ReadinessDataStoreC12displayStateAA0c7DisplayG0Ovg
++ _$s9WorkoutUI0A18ReadinessDataStoreC12loadingState0A4Core0cD8ProviderC07LoadingG0Ovg
++ _$s9WorkoutUI0A18ReadinessDataStoreC19readinessScoreModel0A4Core0cgH0VSgvg
++ _$s9WorkoutUI0A18ReadinessDataStoreC31sleepingSampleViewModelProvider012trainingLoadhiJ0014daytimeMetricshiJ009readinessdJ0013cycleTrackinghiJ08calendarAC013HealthBalanceB008SleepingghiJ0C_AA08TraininglhiJ0CAJ07DaytimenhiJ0CSg0A4Core0cdJ0CAR0c5CycleqhiJ0C10Foundation8CalendarVtcfC
++ _$s9WorkoutUI0A18ReadinessDataStoreC7refreshyyYaF
++ _$s9WorkoutUI0A18ReadinessDataStoreC7refreshyyYaFTu
++ _$s9WorkoutUI0A18ReadinessDataStoreCAA0cdE0AAMc
++ _$s9WorkoutUI0A18ReadinessDataStoreCMa
++ _$s9WorkoutUI0A18ReadinessDataStoreCMn
++ _$s9WorkoutUI21ReadinessDisplayStateO2eeoiySbAC_ACtFZ
++ _$s9WorkoutUI21ReadinessDisplayStateO5scoreyAC0A4Core0C10ScoreModelVcACmFWC
++ _$s9WorkoutUI21ReadinessDisplayStateO7loadingyA2CmFWC
++ _$s9WorkoutUI21ReadinessDisplayStateOMa
++ _$s9WorkoutUI21TrainingLoadDayWidgetV02isF9SupportedSbvgZ
++ _$s9WorkoutUI21TrainingLoadDayWidgetV4kindSSvgZ
++ _$s9WorkoutUI23ReadinessScoreViewModelC5scoreACSiSg_tcfc
++ _$s9WorkoutUI24ReadinessDetailViewModelC014createActivitydE020activitySummaryToday0iJ9Yesterday08workoutsK00mL017formattingManager18navigationProvider14rowLinkVariant8onAppearQrSo010HKActivityJ0CSg_AOSaySo9HKWorkoutCGARSo014FIUIFormattingO0CAA0c10NavigationQ0_pAA0chdeF0V03RowsT0OyyScMYcctF
++ _$s9WorkoutUI24ReadinessDetailViewModelC014createActivitydE020activitySummaryToday0iJ9Yesterday08workoutsK00mL017formattingManager18navigationProvider14rowLinkVariant8onAppearQrSo010HKActivityJ0CSg_AOSaySo9HKWorkoutCGARSo014FIUIFormattingO0CAA0c10NavigationQ0_pAA0chdeF0V03RowsT0OyyScMYcctFQOMQ
++ _$s9WorkoutUI24ReadinessDetailViewModelC8calendar9dataStore21componentDataOverrideAC10Foundation8CalendarV_AA0ckI0_pSbAA0C13ComponentTypeOcSgtcfc
++ _$s9WorkoutUI27ReadinessNavigationProviderP20navigateToSleepSetupyyFTq
++ _$s9WorkoutUI27ReadinessNavigationProviderP23navigateToHealthProfileyyFTq
++ _$s9WorkoutUI27ReadinessNavigationProviderP33navigateToFitnessTrackingSettingsyyFTq
++ _$s9WorkoutUI27ReadinessNavigationProviderPAAE20navigateToSleepSetupyyF
++ _$s9WorkoutUI27ReadinessNavigationProviderPAAE33navigateToFitnessTrackingSettingsyyF
++ _$s9WorkoutUI32ReadinessActivityDetailViewModelV14RowLinkVariantO8standardyA2EmFWC
++ _$s9WorkoutUI32ReadinessActivityDetailViewModelV14RowLinkVariantOMa
++ _$sScEMa
++ _$sScG17makeAsyncIteratorScG0C0Vyx_GyF
++ _$sScG4next9isolationxSgScA_pSgYi_tYaF
++ _$sScG4next9isolationxSgScA_pSgYi_tYaFTu
++ _$sScG8IteratorV4next9isolationxSgScA_pSgYi_tYaF
++ _$sScG8IteratorV4next9isolationxSgScA_pSgYi_tYaFTu
++ _$sScG8IteratorVMn
++ _$sSfN
++ _$sSi7SwiftUI18_FormatSpecifiableAAMc
++ _$sSl5countSivgTj
++ _$sSl5index_8offsetBy07limitedC05IndexQzSgAE_SiAEtFTj
++ _$sSly11SubSequenceQzSny5IndexQzGcigTj
++ _$sSo17AXChartDescriptorC13AccessibilityE5xAxisSo06AXDatadB0_pvg
++ _$sSo17AXChartDescriptorC13AccessibilityE5xAxisSo06AXDatadB0_pvs
++ _$sSo17UITraitCollectionC5UIKitE15modifyingTraitsyAByAC09UIMutableE0_pzXEF
++ _$sSo6UIViewC5UIKitE14ReservedRegionV12QueryOptionsVMa
++ _$sSo6UIViewC5UIKitE14ReservedRegionV12QueryOptionsVMn
++ _$sSo6UIViewC5UIKitE14ReservedRegionV12QueryOptionsVs10SetAlgebraACMc
++ _$sSo6UIViewC5UIKitE14ReservedRegionV20FitnessDesignLibraryE10isVerticalSbvg
++ _$sSo6UIViewC5UIKitE14ReservedRegionV4KindV8divisionAGvgZ
++ _$sSo6UIViewC5UIKitE14ReservedRegionV4KindVMa
++ _$sSo6UIViewC5UIKitE14ReservedRegionV5frameSo6CGRectVvg
++ _$sSo6UIViewC5UIKitE14ReservedRegionVMa
++ _$sSo6UIViewC5UIKitE14ReservedRegionVMn
++ _$sSo6UIViewC5UIKitE15reservedRegions4kind7optionsSayAbCE14ReservedRegionVGAH4KindV_AH12QueryOptionsVtF
++ _$sSo8NSObjectC10ObjectiveCE9hashValueSivg
++ _$sSo9HKWorkoutC9HealthKitE5unitsSayAC0A12ActivityUnitOGvg
++ _$sSy10FoundationE10components11separatedBySaySSGAA12CharacterSetV_tF
++ _$sSz10FoundationE9formattedy12FormatOutputQyd__qd__0C5InputQyd__RszAA0C5StyleRd__lF
++ _$ss10SetAlgebraP10isSuperset2ofSbx_tFTj
++ _$ss18EnumeratedSequenceVyxGSksSkRzrlMc
++ _$ss30_findStringSwitchCaseWithCache5cases6string5cacheSiSays06StaticB0VG_SSs07_OpaquebcF0VztF
++ _$ss5ErrorP10FoundationAC13CustomNSErrorRzrlE5_codeSivg
++ _$ss5ErrorP10FoundationAC13CustomNSErrorRzrlE7_domainSSvg
++ _$ss5NeverO7SwiftUI4ViewACMc
++ _$ss5UInt8VN
++ _$ss8DurationV10FoundationE16UnitsFormatStyleV4UnitV7secondsAGvgZ
++ _$ss8DurationV10FoundationE16UnitsFormatStyleV6localeyAeC6LocaleVF
++ _$ss8DurationV10FoundationE16UnitsFormatStyleV9UnitWidthV4wideAGvgZ
++ _AVPlayerItemFailedToPlayToEndTimeErrorKey
++ _AVPlayerItemFailedToPlayToEndTimeNotification
++ _CFAbsoluteTimeGetCurrent
++ _HKErrorDomain
++ _MAImageCaptioningSetCaption
++ _NSURLCreationDateKey
++ _OBJC_CLASS_$_CHSDescriptorEnablementChangeRequest
++ _OBJC_CLASS_$_CHSDescriptorService
++ _OBJC_CLASS_$_CIContext
++ _OBJC_CLASS_$_CIImage
++ _OBJC_CLASS_$_LPImageProperties
++ _OBJC_CLASS_$_MKPointOfInterestFilter
++ _OBJC_CLASS_$_NSListFormatter
++ _OBJC_CLASS_$_NSUbiquitousKeyValueStore
++ _OBJC_CLASS_$_UIGraphicsImageRendererFormat
++ _UIActivityTypeMarkupAsPDF
++ _UIActivityTypePrint
++ _UIActivityTypeSaveToCameraRoll
++ __UIEnhancedLandscapeBarEnabled
++ _kCIFormatRGBA8
++ _log
++ _memset
++ _swift_release_x3
+- _$s10Foundation26MeasurementFormatUnitUsageV7generalACyxGvgZ
+- _$s10WeatherKit0A9ConditionO24accessibilityDescriptionSSvg
+- _$s11SeymourCore13CatalogLockupV8copyWith18accessibilityTitle10actionTags17artworkDescriptor23availableAudioLanguages19bundleDateRequested0P10LoadStatus0P8Progress0P6Reason14completedCount13contentRating019contextMenuSubtitleJ0011contextMenuhJ014dateBookmarked06detailJ08duration24dynamicBrickDisplayStyle23editorialCardIdentifier22healthKitActivityTypes10identifier23isIncompletePlanWorkout4link9mediaType10recencyTag13referenceType23sampleContentIdentifier16streamingArtwork24streamingArtworkCropCode17streamingSubtitle09streamingH012streamingURL08subtitleJ021subtitleTextAttribute05titleJ018titleTextAttributeACSSSg_SayAA8MediaTagOGSgAA07ArtworkL0OSgShySSGSg10Foundation0Q0VSg0aB10Foundation12PortableEnumOyAA05AssetsT0OGSgAA011AssetBundleU0VSgA27_yAA11AssetBundleV0V0OGSgSiSgA27_yAA07ContentZ0OGSgA15_A15_A24_A15_SdSgA27_yAA24DynamicBrickDisplayStyleOGSgA11_SaySuGSgA11_SbSgAA0C4LinkOSgA27_yAA0C9MediaTypeOGSgA11_A27_yAA0C13ReferenceTypeOGSgA11_AA7ArtworkVSgA11_A11_A11_A21_3URLVSgA15_AA13TextAttributeVSgA15_A73_tF
+- _$s11SeymourCore23AudioLanguagePreferenceVMa
+- _$s11SeymourCore23AudioLanguagePreferenceVMn
+- _$s11SeymourCore37PersonalizationCandidateReferenceTypeOSQAAMc
+- _$s11WorkoutCore21ReadinessDataProviderC013startFetchingC13ScoreIfNeededyyFTj
+- _$s11WorkoutCore21ReadinessDataProviderC11healthStore8calendarACSo08HKHealthG0C_10Foundation8CalendarVtcfc
+- _$s11WorkoutCore21ReadinessDataProviderC12loadingStateAC07LoadingG0OvgTj
+- _$s11WorkoutCore21ReadinessDataProviderC14readinessModelAA0c5ScoreG0VSgvgTj
+- _$s11WorkoutCore21ReadinessDataProviderCMn
+- _$s12SeymourMedia0B17TagStringBuildingP0A2UIE014makeAttributedC7Strings3for22preferredAudioLanguageAD011ShelfLockuphcI0V0A4Core07CatalogO0V_AJ0lM10PreferenceVSgtF
+- _$s13SeymourClient10UnfairLockC7acquireyxxyKXEKlF
+- _$s13SeymourClient10UnfairLockCACycfc
+- _$s13SeymourClient10UnfairLockCMa
+- _$s13SeymourClient10UnfairLockCMn
+- _$s14HealthFeatures13FeatureStatusO25isOnboardingRecordPresentSbvg
+- _$s14HealthFeatures13FeatureStatusOMa
+- _$s14HealthFeatures22FeatureStatusProvidingPAASo09HKFeaturedE0RzrlE07featureD0AA0cD0OyKF
+- _$s20FitnessDesignLibrary21DynamicCardGridLayoutC04makeG7Section3for17layoutEnvironmentSo012NSCollectiongI0CSgSi_So0mgL0_ptFTj
+- _$s20FitnessDesignLibrary30DynamicCardGridLayoutProvidingP8itemSize3for8ofLength011withinRowOfM02inSo6CGSizeVAA0dE0Vy7ContentQzG_S2iSo012NSCollectionG11Environment_ptFTq
+- _$s7SwiftUI10DatePickerV9selection19displayedComponents5labelACyxGAA7BindingVy10Foundation0C0VG_AA0cdG0VxyXEtcfC
+- _$s7SwiftUI10ScenePhaseO2eeoiySbAC_ACtFZ
+- _$s7SwiftUI10ScenePhaseO6activeyA2CmFWC
+- _$s7SwiftUI10ScenePhaseOMa
+- _$s7SwiftUI10ScenePhaseOMn
+- _$s7SwiftUI10ScenePhaseOSQAAMc
+- _$s7SwiftUI10TapGestureVAA0D0AAWP
+- _$s7SwiftUI11AnyGradientVAA10ShapeStyleAAWP
+- _$s7SwiftUI11_BlurEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI12VerticalEdgeO8rawValues4Int8Vvg
+- _$s7SwiftUI12_FrameLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI13_OffsetEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI13_ShadowEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI14LinearGradientVAA10ShapeStyleAAWP
+- _$s7SwiftUI14_OpacityEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI14_PaddingLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI15_RotationEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI16PageTabViewStyleV16IndexDisplayModeV9automaticAEvgZ
+- _$s7SwiftUI16PageTabViewStyleV16IndexDisplayModeVMa
+- _$s7SwiftUI16PageTabViewStyleV16indexDisplayModeA2C05IndexhI0V_tcfC
+- _$s7SwiftUI16PageTabViewStyleVAA0deF0AAWP
+- _$s7SwiftUI16PageTabViewStyleVMa
+- _$s7SwiftUI16PageTabViewStyleVMn
+- _$s7SwiftUI16_BlendModeEffectVAA12ViewModifierAAWP
+- _$s7SwiftUI16_FixedSizeLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI16_FlexFrameLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI17EnvironmentValuesV10scenePhaseAA05SceneF0Ovg
+- _$s7SwiftUI17EnvironmentValuesV10scenePhaseAA05SceneF0OvpMV
+- _$s7SwiftUI17EnvironmentValuesV10scenePhaseAA05SceneF0Ovs
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvg
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvpMV
+- _$s7SwiftUI17EnvironmentValuesV11lineSpacing12CoreGraphics7CGFloatVvs
+- _$s7SwiftUI18_AspectRatioLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI19ConcentricRectangleV7corners9isUniformAcA4EdgeOAAE6CornerO5StyleV_SbtcfC
+- _$s7SwiftUI19ConcentricRectangleVMn
+- _$s7SwiftUI19UIHostingControllerC8rootViewxvgTj
+- _$s7SwiftUI22HierarchicalShapeStyleVAA0dE0AAWP
+- _$s7SwiftUI25_AlignmentWritingModifierVAA04ViewE0AAWP
+- _$s7SwiftUI25_AllowsHitTestingModifierVAA04ViewF0AAWP
+- _$s7SwiftUI25_AppearanceActionModifierVAA04ViewE0AAWP
+- _$s7SwiftUI30_SafeAreaRegionsIgnoringLayoutVAA12ViewModifierAAWP
+- _$s7SwiftUI4EdgeOAAE6CornerO5StyleV10concentricAGvgZ
+- _$s7SwiftUI4TextVAA4ViewAAWP
+- _$s7SwiftUI4ViewPAAE03tabC5StyleyQrqd__AA03TabcE0Rd__lF
+- _$s7SwiftUI4ViewPAAE03tabC5StyleyQrqd__AA03TabcE0Rd__lFQOMQ
+- _$s7SwiftUI4ViewPAAE15monospacedDigitQryF
+- _$s7SwiftUI4ViewPAAE15monospacedDigitQryFQOMQ
+- _$s7SwiftUI4ViewPAAE18toolbarColorScheme_3forQrAA0eF0OSg_AA16ToolbarPlacementVdtF
+- _$s7SwiftUI4ViewPAAE18toolbarColorScheme_3forQrAA0eF0OSg_AA16ToolbarPlacementVdtFQOMQ
+- _$s7SwiftUI4ViewPAAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVAN_AGtctF
+- _$s7SwiftUI4ViewPAAE22containerRelativeFrame_9alignment_QrAA4AxisO3SetV_AA9AlignmentV12CoreGraphics7CGFloatVAN_AGtctFQOMQ
+- _$s7SwiftUI5ColorVAA10ShapeStyleAAWP
+- _$s7SwiftUI5ColorVAA4ViewAAWP
+- _$s7SwiftUI5ImageVAA4ViewAAWP
+- _$s7SwiftUI6SpacerVAA4ViewAAWP
+- _$s7SwiftUI7AnyViewVAA0D0AAWP
+- _$s7SwiftUI7TabViewV9selection7contentACyxq_GAA7BindingVyxGSg_q_yXEtcfC
+- _$s7SwiftUI7TabViewVMn
+- _$s7SwiftUI7TabViewVyxq_GAA0D0AAMc
+- _$s7SwiftUI8MaterialVAA10ShapeStyleAAWP
+- _$s7SwiftUI9EmptyViewVAA0D0AAWP
+- _$s9SeymourUI33NotificationConsentViewControllerC19contentAvailabilityAC0A4Core07ContentH0O_tcfC
+- _$s9SeymourUI33NotificationConsentViewControllerC21continueButtonHandleryycSgvs
+- _$s9SeymourUI33NotificationConsentViewControllerCMa
+- _$s9WorkoutUI18ReadinessScoreViewV7VariantO8standardyA2EmFWC
+- _$s9WorkoutUI24ReadinessDetailViewModelC014createActivitydE020activitySummaryToday0iJ9Yesterday08workoutsK00mL017formattingManager18navigationProvider8onAppearQrSo010HKActivityJ0CSg_ANSaySo9HKWorkoutCGAQSo014FIUIFormattingO0CAA0c10NavigationQ0_pyyScMYcctF
+- _$s9WorkoutUI24ReadinessDetailViewModelC014createActivitydE020activitySummaryToday0iJ9Yesterday08workoutsK00mL017formattingManager18navigationProvider8onAppearQrSo010HKActivityJ0CSg_ANSaySo9HKWorkoutCGAQSo014FIUIFormattingO0CAA0c10NavigationQ0_pyyScMYcctFQOMQ
+- _$s9WorkoutUI24ReadinessDetailViewModelC11healthStore8calendar014sleepingSampleeF8Provider012trainingLoadefL0013readinessDataL017workoutCountTodayACSo08HKHealthH0C_10Foundation8CalendarV013HealthBalanceB008SleepingkefL0CAA08TrainingnefL0C0A4Core0cpL0CSitcfc
+- _$s9WorkoutUI24ReadinessDetailViewModelC11healthStore8calendar014sleepingSampleeF8Provider012trainingLoadefL0014daytimeMetricsefL0013readinessDataL017workoutCountTodayACSo08HKHealthH0C_10Foundation8CalendarV013HealthBalanceB008SleepingkefL0CAA08TrainingnefL0CAP07DaytimepefL0C0A4Core0crL0CSitcfc
+- _$sSi7SwiftUI18_FormatSpecifiableAAWP
+- _$sSo18NSLayoutConstraintC9FitnessUIE8priorityyABXDSo16UILayoutPriorityaF
+- _$sSo18UIFocusEnvironmentP5UIKitE8containsySbSoAA_pF
+- _$sSo22HKFeatureStatusManagerC14HealthFeatures07FeatureB9ProvidingACWP
+- _$sSo23FIUIWorkoutActivityTypeC11WorkoutCoreE5otherABvgZ
+- _$sSo6CGRectV12SeymourMediaE8centered2inA2B_tF
+- _$sSo6UIViewC9FitnessUIE17layerCornerRadiusyABXD12CoreGraphics7CGFloatVF
+- _$sSo8NSNumberC9FitnessUIE5valueAB12CoreGraphics7CGFloatV_tcfC
+- _$ss5NeverO7SwiftUI4ViewACWP
+- _FIIsFitnessTrackingEnabled
+- _HKFeatureIdentifierSleepTracking
+- _NSTemporaryDirectory
+- _OBJC_CLASS_$_FIUIChartAxisLabel
+- _OBJC_CLASS_$_FIUIChartDashedBackgroundView
+- _OBJC_CLASS_$_FIUIChartDateAnchorRule
+- _OBJC_CLASS_$_FIUIChartFloatingBarSeries
+- _OBJC_CLASS_$_FIUIChartMinMaxValueAxisDescriptor
+- _OBJC_CLASS_$_FIUIChartPointMultiple
+- _OBJC_CLASS_$_FIUIChartTimeAxisDescriptor
+- _OBJC_CLASS_$_FIUIChartView
+- _OBJC_CLASS_$_HKFeatureStatusManager
+- _OBJC_CLASS_$_HKKeyValueDomain
+- _OBJC_CLASS_$_HKSeriesType
+- _OBJC_CLASS_$_MKMapCameraZoomRange
+- _OBJC_CLASS_$_NSDateComponents
+- _OBJC_CLASS_$_NSNull
+- _OBJC_CLASS_$_UIContentSizeCategoryPreference
+- _OBJC_CLASS_$_WKUIRemoteViewServiceAdaptor
+- _OBJC_METACLASS_$_FIUIChartTimeAxisDescriptor
+- __HKPrivateWorkoutBuilderSnapshotMetadataFinalWorkoutUUIDStringKey
+- ___assert_rtn
+- _kHKNanolifestylePreferencesDomain
+- _kHKWorkoutHeartRateRecoveryDisplayInterval
+- _kHKWorkoutHeartRateRecoveryIntervalInMinutes
+- _objc_retain_x5
+CStrings:
++ " shouldShowFitnessPlusStrengthWhatsNew:"
++ "%s Effort relationship query failed because the device is locked. Awaiting protected data instead of retrying."
++ "%s Re-establishing Effort relationship query after %s"
++ "%s cachedEffort miss: workout=%s key=%s type=%s duration=%ldmin date=%s cacheSize=%ld"
++ "%s did receive significantTimeChangeNotification"
++ "%s set completed Fitness+ Strength what's new view; newPhase %ld"
++ "%s updateEfforts: workout=%s key=%s type=%s duration=%ldmin date=%s samples=%ld chosenEffort=%@"
++ "@\"CHReadinessDataProvider\""
++ "@\"NSURL\""
++ "@\"UIWindowScene\"24@0:8@\"UIApplication\"16"
++ "@\"UNNotificationResponse\""
++ "AXLabelUIAccessibilityTokenDurationTimeMMSS"
++ "AX_COMBINED_LABEL_VALUE"
++ "Active Fitness+ session could not apply %s"
++ "CHFitnessPlusStrengthWhatsNewViewController"
++ "CHReadinessDataProvider"
++ "Could not write the share card to %s: %s"
++ "Error finding comparable workouts: %s"
++ "Error getting body mass for power curve: %s"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_COACHING_DESCRIPTION"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_COACHING_TITLE"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_DEMOS_DESCRIPTION"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_DEMOS_TITLE"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_DETAIL"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_GYM_DESCRIPTION"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_GYM_TITLE"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_NEXT"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_PROGRESS_DESCRIPTION"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_PROGRESS_TITLE"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_TITLE"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_WATCH_DESCRIPTION"
++ "FITNESS_PLUS_STRENGTH_WHATS_NEW_WATCH_TITLE"
++ "FITNESS_UNIT_FORMAT_NO_SPACE_BREAKABLE"
++ "Failed to query coaching note availability: %{public}s"
++ "Failed to query content availability, checking the privacy preference: %{public}s"
++ "Failed to query content availability, presenting the privacy notice alone: %{public}s"
++ "Failed to query intro sheet, presenting the privacy notice alone: %{public}s"
++ "Fitness+ is unavailable in the storefront, privacy notice not needed"
++ "Fitness+ privacy notice already acknowledged, completing welcome onboarding"
++ "Fitness.FitnessPlusStrengthWhatsNew.Next"
++ "FitnessApp.CHReadinessDataProvider"
++ "FitnessApp.FitnessPlusStrengthWhatsNewViewController"
++ "FitnessApp.ReadinessOnboardingViewController"
++ "FitnessApp.ShareCustomizationViewController"
++ "FitnessApp/ShareCustomizationViewController.swift"
++ "ImageRenderer produced no image for SharableSummaryView; share sheet not presented"
++ "Localizable-Strength"
++ "Opens the photo library"
++ "Optional<HorizontalEdge>"
++ "PhoneSceneDelegate Activity app not set up yet; deferring start fitness machine session URL"
++ "PhoneSceneDelegate Replaying deferred start fitness machine session URL"
++ "PhoneSceneDelegate _setupMachineControllerBridgeIfNeeded: workoutUIController not created yet, skipping"
++ "Preparing the photo"
++ "Presenting Fitness+ privacy notice at end of welcome onboarding"
++ "READINESS_ONBOARDING_DISCLAIMER"
++ "Ring celebration failed to load video duration"
++ "Ring celebration movie URL not found"
++ "Ring celebration movie URL: %{public}@"
++ "Ring celebration video playback failed: %{public}@"
++ "STRENGTH_DURATION_COLUMN_TITLE"
++ "STRENGTH_DURATION_SECONDS_FORMAT"
++ "STRENGTH_EXERCISES_TITLE"
++ "STRENGTH_LOAD_COLUMN_TITLE"
++ "STRENGTH_NAME_COLUMN_TITLE"
++ "STRENGTH_REPS_COLUMN_TITLE"
++ "STRENGTH_SET_COLUMN_TITLE"
++ "STRENGTH_SET_LEFT_SIDE_FORMAT"
++ "STRENGTH_SET_RIGHT_SIDE_FORMAT"
++ "STRENGTH_WARMUP_TITLE"
++ "Sending %s to the gym strength session"
++ "Share card produced no PNG data; sharing it in memory instead"
++ "ShareCardMetrics"
++ "ShareCustomization"
++ "Shows the picture"
++ "T@\"CHReadinessDataProvider\",&,N,V_readinessDataProvider"
++ "T@\"NSURL\",&,N,V_pendingStartFitnessMachineSessionURL"
++ "T@\"UIView\",N,W,VhorizontalSafeAreaInsetsSource"
++ "T@\"UNNotificationResponse\",&,N,V_pendingSeymourNotificationResponse"
++ "TB,R,N,V_isInitialQueryOngoing"
++ "Timed out waiting for coaching note availability"
++ "View.task @ FitnessApp/ShareCustomizationView.swift:"
++ "View.task @ FitnessApp/WorkoutSummaryPowerCurveView.swift:"
++ "View.task @ FitnessApp/WorkoutSummaryPowerView.swift:"
++ "WORKOUT_COMPLETED_FITNESS_PLUS_GYM_STRENGTH"
++ "WORKOUT_POWER_CURVE_COMPARISON_LOADING"
++ "WORKOUT_POWER_CURVE_FOOTER_TEXT"
++ "WORKOUT_POWER_CURVE_LEGEND_6_WEEK_BEST"
++ "WORKOUT_POWER_CURVE_LEGEND_THIS_WORKOUT"
++ "WORKOUT_POWER_CURVE_PAGE_TITLE"
++ "WORKOUT_POWER_CURVE_POWER_WITH_WATTS_PER_KILOGRAM_AX"
++ "WORKOUT_POWER_CURVE_WATTS_PER_KILOGRAM_UNIT"
++ "WOReadinessWidgetEnablement"
++ "WOTrainingLoadWidgetEnablement"
++ "[FitnessPlusCardDataProvider] Attempt %{public}ld of %{public}ld failed: %{public}s"
++ "[FitnessPlusCardDataProvider] Catalog returned no lockups for %{public}ld placeholders"
++ "[FitnessPlusCardDataProvider] No %{public}s shelf in response. Shelves: [%{public}s]"
++ "[FitnessPlusCardDataProvider] No workout candidates in shelf %{public}s. Candidate reference types: [%{public}s]"
++ "[FitnessPlusCardDataProvider] None of the %{public}ld lockups matched a candidate identifier"
++ "[FitnessPlusCardDataProvider] Recommendation request failed: %{public}s"
++ "[Readiness Widget] Enablement update failed: %{public}s"
++ "[Readiness Widget] Pushing enablement -> %{bool}d"
++ "[Training Load Widget] Enablement update failed: %{public}s"
++ "[Training Load Widget] Pushing enablement -> %{bool}d"
++ "[TrophyCase] Celebration movie URL not found for achievement: %{public}@"
++ "[TrophyCase] Celebration video playback complete"
++ "[TrophyCase] Celebration video playback failed: %{public}@"
++ "[TrophyCase] Setting up celebration video for achievement: %{public}@, URL: %{public}@"
++ "[charts] Error getting %s: %s"
++ "[charts] Error getting heart rates: %s"
++ "[map] Built route for %s: %ld points → %ld styled, %ld chartMode polylines in %sms (extendedMode=%{bool}d)"
++ "[map] Coalescing still left %ld polylines, past the %ld budget — drawing the route as a single simplified run."
++ "[map] Route segmented into %ld polylines, past the %ld budget - falling back to distance coloring (removing speed-bands)."
++ "[routes] ImageRenderer returned no image for BalloonMarker"
++ "[seymour] %@ failed to fetch catalog workout detail for identifier: %@ error: %@"
++ "[seymour] %@ failed to load catalog identifier for catalog item: %@"
++ "[seymour] %{public}@ failed to fetch remote catalog exercises: %{public}@"
++ "[seymour] %{public}@ failed to filter exercise references for exercise type: %ld error: %{public}@"
++ "[seymour] %{public}@ failed to query cached catalog exercises: %{public}@"
++ "[seymour] %{public}@ failed to query effective assignments for strength workout: %{public}@ error: %{public}@"
++ "[seymour] %{public}@ no strength workout identifier on workout: %{public}@"
++ "[seymour] Deferring notification response until navigation controller is available"
++ "[seymour] Replaying deferred notification response"
++ "[seymour] strength exercise type: %ld assignment: %{public}@ catalog reference: %{public}@ (source: %{public}@)"
++ "[sharing] Artwork has no CGImage; skipping subject detection"
++ "[sharing] Could not load the chosen photo"
++ "[sharing] Could not rasterize the subject cut-out"
++ "[sharing] Lifted %ld subject(s) from artwork, top edge %f, %ld face(s)"
++ "[sharing] No known share card metrics in %s for activityType=%@. Will use defaults."
++ "[sharing] No map background for %ld route point(s); the card falls back to its icon"
++ "[sharing] No people found in artwork; featured value will not be masked"
++ "[sharing] Saved share card metrics for activityType=%@ metrics=%s"
++ "[sharing] Share card metrics for activityType=%@ aren't an array of raw values; discarding them and using the defaults"
++ "[sharing] Subject detection cancelled"
++ "[sharing] Subject detection failed for %fx%f artwork: %s"
++ "_TtC10FitnessApp13ShareCardItem"
++ "_TtC10FitnessApp23ShareCustomizationModel"
++ "_TtC10FitnessApp24WorkoutRouteMapGenerator"
++ "_TtC10FitnessApp32ShareCustomizationViewController"
++ "_TtC10FitnessApp33ReadinessOnboardingViewController"
++ "_TtC10FitnessApp46ActivitySharingFriendDetailFooterTableViewCell"
++ "_TtC10FitnessAppP33_2D2B4D20538F6E318093D4F86921AF7836DismissObservingNavigationController"
++ "_artworkSubject"
++ "_artworkSubjectTask"
++ "_background"
++ "_bodyMassInKG"
++ "_bodyMassTask"
++ "_cachedMapSharing"
++ "_comparisonState"
++ "_didResolveStrengthExercises"
++ "_eagerSharingImageGenerationTask"
++ "_formattedAveragePower"
++ "_isInitialQueryOngoing"
++ "_isPreparingArtwork"
++ "_isStructuredWorkoutSessionActive"
++ "_makeFitnessPlusStrengthWhatsNewViewControllerInNavigationController:"
++ "_mapSharingGeneration"
++ "_pendingSeymourNotificationResponse"
++ "_pendingStartFitnessMachineSessionURL"
++ "_photo"
++ "_photoSubject"
++ "_powerCurve"
++ "_powerTypeForWorkout:workoutActivity:"
++ "_presentFitnessPlusStrengthWhatsNewOnboarding"
++ "_replayPendingSeymourNotificationResponseIfNeeded"
++ "_replayPendingStartFitnessMachineSessionURLIfNeeded"
++ "_setPreferredAxis:"
++ "_setShowsVenues:"
++ "_sharingURL"
++ "_skyOverride"
++ "_slots"
++ "_strengthExercises"
++ "_strengthWarmup"
++ "_userChangedPickerTypes"
++ "_viewWidth"
++ "addBulletedListItemWithTitle:description:symbolName:tintColor:"
++ "apple.intelligence"
++ "arrow.down.right.and.arrow.up.left"
++ "arrow.up.right.and.arrow.down.left"
++ "arrow.uturn.backward"
++ "availableMetrics"
++ "averageCadence"
++ "averagePace"
++ "averagePower"
++ "base"
++ "catalogReference"
++ "clear"
++ "cloudy"
++ "columnSizer"
++ "com.apple.Fitness.FitnessWidget"
++ "com.apple.Fitness.Readiness"
++ "com.apple.journal.JournalShareExtension"
++ "comparableWorkouts(workout:workoutActivity:healthStore:)"
++ "comparisonTask"
++ "configureWithTitle:subtitle:horizontalMargin:topMargin:bottomMargin:"
++ "contentInsets"
++ "contentSizeCategoryCap"
++ "contentsOfDirectoryAtURL:includingPropertiesForKeys:options:error:"
++ "createCGImage:fromRect:"
++ "createDirectoryAtURL:withIntermediateDirectories:attributes:error:"
++ "cycling speed data"
++ "dayOfWeekStackLeftConstraint"
++ "dayOfWeekStackRightConstraint"
++ "defaultStore"
++ "deleteButtonSuppressedCardUUID"
++ "didBeginDragging"
++ "didFinish"
++ "distanceFromLocation:"
++ "diveSessionTime"
++ "downhillRunDistance"
++ "effectiveContentInsets"
++ "effortQueryRestartObservers"
++ "elevationGain"
++ "encoded"
++ "extent"
++ "fetchCatalogExercises(for:)"
++ "fetchCatalogReferenceIdentifiersByAssignment(for:exercises:)"
++ "fetchSharingURL(for:completion:)"
++ "fetchTypeMatchedReferenceIdentifiers(for:)"
++ "figure.strengthtraining.traditional"
++ "fileURL"
++ "filterExcludingAllCategories"
++ "fitnessapp://maketh/strengthPlanDetail"
++ "flightsClimbed"
++ "fog"
++ "fontAttributes"
++ "ground contact time"
++ "hasAddedBullets"
++ "hasCompleted"
++ "hasCompletedFitnessPlusStrengthWhatsNewView"
++ "hasRequestedBodyMass"
++ "horizontalSafeAreaInsetsSource"
++ "imageByApplyingTransform:"
++ "imageByPreparingThumbnailOfSize:"
++ "imageOrientation"
++ "initWithCVPixelBuffer:"
++ "initWithCompletion:"
++ "initWithData:MIMEType:properties:"
++ "initWithExtensionBundleIdentifier:kind:enabled:"
++ "initWithHealthStore:calendar:balanceDataProvider:"
++ "initWithPlatformImage:properties:"
++ "initWithSize:format:"
++ "initialSlots"
++ "isAwaitingProtectedDataForEffortQuery"
++ "isCoachingSupported"
++ "isFetching"
++ "isInitialQueryOngoing"
++ "isMovingFromParentViewController"
++ "isPresentingSessionStructuredWorkout"
++ "lapCount"
++ "layoutDirection"
++ "loadArtworkSubject"
++ "loadBodyMass(healthStore:)"
++ "loadHeartRateData()"
++ "loadRouteImage"
++ "localizedStringByJoiningStrings:"
++ "makeFitnessPlusPrivacyNoticeViewControllerWithShowsWelcomePage:dismissHandler:completion:"
++ "maxDivingDepth"
++ "metricTitles"
++ "modifyDescriptorEnablement:completion:"
++ "navigateToPlansLandingToday()"
++ "navigateToStrengthPlanDetail()"
++ "navigationBarMinimization"
++ "nextButton"
++ "noWorkoutCandidates"
++ "numberOfDives"
++ "onShare"
++ "pendingSeymourNotificationResponse"
++ "pendingStartFitnessMachineSessionURL"
++ "photo.badge.plus"
++ "playerFailed:"
++ "poolLength"
++ "postWorkoutHeartRateSection"
++ "powerCurveSection"
++ "powerSamples(for:dataCalculator:)"
++ "precipitation"
++ "predicateForWorkoutsWithOperatorType:quantityType:maximumQuantity:"
++ "preferredFormat"
++ "readRoutePointCount"
++ "refetch while awaiting protected data"
++ "refreshOnForeground"
++ "refreshReadinessScoreWithCompletionHandler:"
++ "removeItemAtURL:error:"
++ "render:toBitmap:rowBytes:bounds:format:colorSpace:"
++ "resetFitnessPlusStrengthWhatsNewSeen"
++ "resolveMetric"
++ "scrubberFlagpoleWidthConstraint"
++ "sendToWorkout(_:)"
++ "series"
++ "setAccessibilityText:"
++ "setAxisBehavior:"
++ "setCompletedFitnessPlusStrengthWhatsNewView"
++ "setCustomIconContainerHeight:"
++ "setForceLeadingAlignedIcon:"
++ "setHorizontalSafeAreaInsetsSource:"
++ "setMaximumUnitCount:"
++ "setMinimizationBehavior:"
++ "setOriginalURL:"
++ "setPendingSeymourNotificationResponse:"
++ "setPendingStartFitnessMachineSessionURL:"
++ "setPointOfInterestFilter:"
++ "setSeries:"
++ "setYAxis:"
++ "shareCard"
++ "shareTask"
++ "sharedCardShowsRoute"
++ "sharingURL"
++ "shoe.running.and.shadow.fill"
++ "storm"
++ "strengthClient"
++ "strengthExercisesSection"
++ "stride length data"
++ "synchronize"
++ "temporaryDirectory"
++ "totalDownhillRuns"
++ "uncachedPowerSamplesForWorkout:completion:"
++ "underwaterTime"
++ "unknown"
++ "v16@?0@\"NSError\"8"
++ "v36@0:8B16@?20@?28"
++ "v56@0:8@16@24d32d40d48"
++ "vertical oscillation data"
++ "warmup exercises "
++ "waterTemperature"
++ "weekCount"
++ "windowSceneForTestingApplication:"
++ "yAxis"
+- "#"
+- "%s - failed to draw background"
+- "%s - failed to draw gradient"
+- "%s - failed to draw keyline"
+- "%s cachedEffort miss: workout=%s type=%s duration=%ldmin date=%s cacheSize=%ld"
+- "%s failed to fetch heart rate; semaphore timed out"
+- "%s found unexpected _HKPrivateMindfulnessType %ld; falling back to false"
+- "%s found unexpected _HKPrivateMindfulnessType %ld; falling back to nil"
+- "%s starting daytime vitals query"
+- "%s updateEfforts: workout=%s type=%s duration=%ldmin date=%s samples=%ld chosenEffort=%@"
+- "-[CHWorkoutDetailDataSource _createTableItems]"
+- "-[CHWorkoutDetailDataSource _registerCellClasses]"
+- "@\"<CHWorkoutDetailLocationFetcherObserver>\""
+- "@\"<FIUIChartPoint>\"40@0:8@\"FIUIChartView\"16Q24Q32"
+- "@\"CHDivingDataCalculator\""
+- "@\"CHInferenceRecordController\""
+- "@\"CHScoreSummaryWrapper\""
+- "@\"CHWorkoutDetailDataSource\""
+- "@\"CHWorkoutDownhillRun\""
+- "@\"CHWorkoutDownhillRunsStats\""
+- "@\"CHWorkoutInterval\""
+- "@\"CHWorkoutRouteMapGenerator\""
+- "@\"CHWorkoutSegment\""
+- "@\"CHWorkoutSummaryDataSourceBridge\""
+- "@\"CHWorkoutSwimmingSet\""
+- "@\"CHWorkoutSwimmingSplit\""
+- "@\"CHWorkoutTrackLap\""
+- "@\"FIUIChartAxisLabel\""
+- "@\"FIUIChartDashedBackgroundView\""
+- "@\"FIUIChartFloatingBarSeries\""
+- "@\"FIUIChartSeries\"32@0:8@\"FIUIChartView\"16Q24"
+- "@\"FIUIChartView\""
+- "@\"FIUIWorkoutSplit\""
+- "@\"HKKeyValueDomain\""
+- "@\"HKLocationFetcher\""
+- "@\"HKLocationReadings\""
+- "@\"MKAnnotationView\"32@0:8@\"MKMapView\"16@\"<MKAnnotation>\"24"
+- "@\"MKClusterAnnotation\"32@0:8@\"MKMapView\"16@\"NSArray\"24"
+- "@\"MKMapSnapshotter\""
+- "@\"MKOverlayRenderer\"32@0:8@\"MKMapView\"16@\"<MKOverlay>\"24"
+- "@\"MKOverlayView\"32@0:8@\"MKMapView\"16@\"<MKOverlay>\"24"
+- "@\"MKSelectionAccessory\"32@0:8@\"MKMapView\"16@\"<MKAnnotation>\"24"
+- "@\"NSArray\"32@0:8@\"FIUIChartView\"16Q24"
+- "@\"NSDateFormatter\""
+- "@\"NSDateIntervalFormatter\""
+- "@\"NSNumber\"24@0:8@\"FIUIChartView\"16"
+- "@\"NSNumberFormatter\""
+- "@\"UIViewController<CHWorkoutDetailNavigationDelegate>\""
+- "@\"WOReadinessDataProvider\""
+- "@108@0:8@16@24@32@40@48@56@64@72@80@88@96B104"
+- "@112@0:8@16@24@32@40@48@56@64@72@80@88@96B104B108"
+- "@120@0:8@16@24@32@40@48@56@64@72@80@88@96B104B108@112"
+- "@132@0:8@16@24@32@40@48@56@64@72@80@88@96@104@112@120B128"
+- "@140@0:8@16@24@32@40@48@56@64@72@80@88@96@104@112@120B128@132"
+- "@144@0:8@16@24@32@40@48@56@64@72@80@88@96@104@112@120B128B132@136"
+- "@24@0:8#16"
+- "@32@0:8@16Q24"
+- "@40@0:8@16Q24Q32"
+- "@52@0:8@16@24B32@36@44"
+- "@?24@0:8q16"
+- "B24@0:8d16"
+- "B32@?0@\"UIViewController\"8Q16^B24"
+- "B48@0:8{?={?=dd}{?=dd}}16"
+- "BPM_AVG"
+- "BURN_BAR"
+- "CHWorkoutDetailActivityTableViewCell"
+- "CHWorkoutDetailDataSource"
+- "CHWorkoutDetailDataSource.m"
+- "CHWorkoutDetailExpandingHeaderViewDelegate"
+- "CHWorkoutDetailHeartRateChartHeartRateAxisDescriptor"
+- "CHWorkoutDetailHeartRateChartHeartRateRecoveryAxisDescriptor"
+- "CHWorkoutDetailHeartRateChartView"
+- "CHWorkoutDetailHeartRateTableViewCell"
+- "CHWorkoutDetailLocationFetcherObserver"
+- "CHWorkoutDetailMapAndWeatherTableViewCell"
+- "CHWorkoutDetailNavigationDelegate"
+- "CHWorkoutDetailPaceSelectionDelegate"
+- "CHWorkoutDetailPowerTableViewCell"
+- "CHWorkoutDetailViewController"
+- "CHWorkoutDetailedHeartRateViewController"
+- "CHWorkoutDetailedMetricsViewController"
+- "CHWorkoutDetailedPowerViewController"
+- "CHWorkoutRouteMapGenerator"
+- "CHWorkoutRouteViewController"
+- "Check out this route I took on my workout!"
+- "Completed Route"
+- "Couldn't create FIActivitySettingsController"
+- "Couldn't read sleep feature status: %@"
+- "DaytimeMetrics"
+- "Embedded Route"
+- "Error getting cadence: %s"
+- "Error getting ground contact time data: %s"
+- "Error getting pace data: %s"
+- "Error getting stride length data: %s"
+- "Error getting vertical oscillation data: %s"
+- "Error loading swimming splits pace: %s"
+- "Error: Incorrect layer class"
+- "FIUIChartDataSource"
+- "Failed to retrieve activity item providers for seymour workout: %@. Falling back to sharing generic workout"
+- "FitnessApp.ReadinessDataProviderBridge"
+- "FitnessApp.WorkoutAppRecommendationCollectionViewController"
+- "FitnessApp.WorkoutDetailedHeartRateViewController"
+- "FitnessApp.WorkoutDetailedMetricsViewController"
+- "FitnessApp.WorkoutDetailedPowerViewController"
+- "FitnessApp.WorkoutRouteMapGenerator"
+- "FitnessApp.WorkoutRouteViewController"
+- "FitnessApp/RecentWorkoutAppRecommendationTableViewCell.swift"
+- "FitnessApp/WorkoutDetailActivityTableViewCell.swift"
+- "FitnessApp/WorkoutDetailHeartRateTableViewCell.swift"
+- "FitnessApp/WorkoutDetailMapAndWeatherTableViewCell.swift"
+- "FitnessApp/WorkoutDetailPowerTableViewCell.swift"
+- "FitnessApp/WorkoutDetailedHeartRateViewController.swift"
+- "FitnessApp/WorkoutDetailedMetricsViewController.swift"
+- "FitnessApp/WorkoutDetailedPowerViewController.swift"
+- "FitnessApp/WorkoutGradientView.swift"
+- "FitnessApp/WorkoutRouteViewController.swift"
+- "HKKeyValueDomainObserver"
+- "Health"
+- "MKMapViewDelegate"
+- "MKOverlay"
+- "MindfulnessBreatheSharingBackground"
+- "MindfulnessMuseSharingBackground"
+- "MindfulnessReflectSharingBackground"
+- "MindfulnessSessionSharingUtilities"
+- "No downhill runs for downhill snow sport workout.  Hiding Runs card."
+- "OpenWorkoutButtonInViewer"
+- "Preview Configuration"
+- "Preview Configuration with Completed Route"
+- "Preview Configuration with Embedded Route"
+- "Q24@0:8@\"FIUIChartView\"16"
+- "Q32@0:8@\"FIUIChartView\"16Q24"
+- "Q32@0:8@16Q24"
+- "READINESS_BODY_METRICS_NOT_SET_BUTTON"
+- "READINESS_BODY_METRICS_NOT_SET_DESCRIPTION"
+- "READINESS_FITNESS_TRACKING_OFF_BUTTON"
+- "READINESS_FITNESS_TRACKING_OFF_DESCRIPTION"
+- "READINESS_GATE_TITLE"
+- "READINESS_SLEEP_TRACKING_OFF_BUTTON"
+- "READINESS_SLEEP_TRACKING_OFF_DESCRIPTION"
+- "ReadinessCardFactory"
+- "Share Configuration with Completed Route"
+- "Share Configuration with Embedded Route"
+- "T#,&,N,V_cellClass"
+- "T@\"<CHWorkoutDetailAnalyticsHandler>\",N,W,VanalyticsHandler"
+- "T@\"<CHWorkoutDetailLocationFetcherObserver>\",W,N,V_locationFetcherObserver"
+- "T@\"<CHWorkoutDetailNavigationDelegate>\",N,W,VnavigationDelegate"
+- "T@\"CHCatalogItemViewModel\",&,N,V_catalogItemViewModel"
+- "T@\"CHDivingDataCalculator\",&,N,V_divingDataCalculator"
+- "T@\"CHScoreSummaryWrapper\",&,N,V_scoreSummaryWrapper"
+- "T@\"CHWorkoutDataCalculator\",&,N,V_dataCalculator"
+- "T@\"CHWorkoutDownhillRun\",&,N,V_downhillRun"
+- "T@\"CHWorkoutDownhillRunsStats\",&,N,V_downhillRunsStats"
+- "T@\"CHWorkoutInterval\",&,N,V_interval"
+- "T@\"CHWorkoutRouteMapGenerator\",&,N,V_snapshotGenerator"
+- "T@\"CHWorkoutSegment\",&,N,V_segment"
+- "T@\"CHWorkoutSwimmingSet\",&,N,V_set"
+- "T@\"CHWorkoutSwimmingSplit\",&,N,V_swimmingSplit"
+- "T@\"CHWorkoutTrackLap\",&,N,V_trackLap"
+- "T@\"CLLocation\",&,N,V_firstCoordinate"
+- "T@\"FIUIWorkoutSplit\",&,N,V_split"
+- "T@\"HKAnchoredObjectQuery\",&,N,V_routeQuery"
+- "T@\"HKKeyValueDomain\",&,N,V_trackValueDomain"
+- "T@\"HKLocationFetcher\",&,N,V_locationFetcher"
+- "T@\"HKLocationReadings\",&,N,V_locationReadings"
+- "T@\"HKLocationReadings\",N,&,VlocationReadings"
+- "T@\"HKQuantity\",&,N,V_effortQuantity"
+- "T@\"HKWorkout\",&,N,V_workout"
+- "T@\"HKWorkoutActivity\",&,N,V_workoutActivity"
+- "T@\"MKMapSnapshotter\",N,&,VmapSnapshotter"
+- "T@\"NSArray\",&,N,V_cellClassesBySection"
+- "T@\"NSArray\",&,N,V_indexPathsForSplitCells"
+- "T@\"NSArray\",&,N,V_subItems"
+- "T@\"NSArray\",&,N,V_tableSectionHeaders"
+- "T@\"NSAttributedString\",C,N,V_valueAttrString"
+- "T@\"NSDictionary\",&,N,V_swimmingSplitItems"
+- "T@\"NSMutableArray\",&,N,V_tableItemsBySection"
+- "T@\"NSString\",C,N,V_titleString"
+- "T@\"UIImage\",&,N,V_routeImageForSharing"
+- "T@\"UIImage\",&,N,V_sharingImage"
+- "T@\"UITableView\",W,N,V_tableView"
+- "T@\"UIViewController<CHWorkoutDetailNavigationDelegate>\",W,N,V_delegate"
+- "T@\"WOReadinessDataProvider\",&,N,V_readinessDataProvider"
+- "T@?,C,N,V_firstCoordinateUpdatedBlock"
+- "T@?,C,N,V_paceFormatUpdatedBlock"
+- "T@?,C,N,V_swimDistanceByStrokeStyleUpdateBlock"
+- "T@?,C,N,V_updateBlock"
+- "TB,N,V_burnBarExpanded"
+- "TB,N,V_didSetInitialSwimmingPaceFormat"
+- "TB,N,V_isSwimmingActivity"
+- "TB,N,V_isTopLevelMultisport"
+- "TB,N,V_isUnderwaterDive"
+- "TB,N,V_segmentsExpanded"
+- "TB,N,V_splitsExpanded"
+- "TB,N,V_workoutIsFirstParty"
+- "TB,N,V_workoutIsPoolSwim"
+- "TB,R,N,V_hasAdequateDataForDisplay"
+- "TOTAL_TIME"
+- "TQ,N,V_distanceUnit"
+- "TQ,N,V_trackDistanceUnit"
+- "Td,N,V_expectedSplitDistance"
+- "Tq,N,V_currentlySelectedSwimmingPaceFormat"
+- "Tq,N,V_downhillRunIndex"
+- "Tq,N,V_intervalIndex"
+- "Tq,N,V_outroState"
+- "Tq,N,V_segmentIndex"
+- "Tq,N,V_setIndex"
+- "Tq,N,V_splitIndex"
+- "Try out this workout route!"
+- "T{?={?=dd}{?=dd}},R,N"
+- "URLByAppendingPathComponent:"
+- "View.task @ FitnessApp/WorkoutDetailHeartRateView.swift:"
+- "View.task @ FitnessApp/WorkoutDetailPowerView.swift:"
+- "VitalsEnhancements"
+- "WORKOUT_EMPTY_TIME"
+- "WORKOUT_POWER_CHART_TITLE"
+- "WORKOUT_POWER_ZONES_PAGE_TITLE"
+- "WORKOUT_ROUTE_MAP_ACCESSIBILITY_LABEL_MAP_VIEW"
+- "WORKOUT_ROUTE_MAP_ACCESSIBILITY_LABEL_SATELLITE_VIEW"
+- "WORKOUT_SHARE_PREVIEW_ITEM_TITLE"
+- "WOReadinessDataProvider"
+- "WOTrackWorkoutsUnit"
+- "Workout %{public}@ was deleted while in workout detail view."
+- "Workout heart rate chart unavailable for statistics pairs with data: %{public}@, mininum required: %{public}@, readings/min: %{public}@, minimum required: %{public}@"
+- "Workout.SummaryView"
+- "Workout.SummaryView.Done"
+- "Workout.workout"
+- "WorkoutKit"
+- "WorkoutPlanRoute"
+- "WorkoutUI"
+- "[Internal Only] Debug Options"
+- "[mirror] Error fetching workout: %@"
+- "[mirror] Error updating workout: %@"
+- "[mirror] No workout found for UUID: %@"
+- "[mirror] Workout found for UUID: %@"
+- "[mirror] _isWorkoutSummaryFetchRequired is set to true. Not using existing workout data."
+- "[routes] Discarding empty location update."
+- "[routes] Discarding location updates that would wipe out known good data."
+- "[routes] Error from anchored route query: %@"
+- "[routes] Finished fetching data for workout %@ with %ld location readings"
+- "[routes] No location found in the metadata, no placeholder to display"
+- "[routes] Received an update from the anchored route query, loading data through location fetcher."
+- "[routes] Setting up route query"
+- "[routes] Starting anchored route query"
+- "[routes] Storing %li locations"
+- "[routes] Using location from metadata as route placeholder"
+- "[seymour] %@ failed to load catalog workout identifier for catalog item: %@"
+- "[seymour] fetched burn bar score (%@)"
+- "_CHWorkoutDetailAwardItem"
+- "_CHWorkoutDetailBurnBarTableItem"
+- "_CHWorkoutDetailDownhillRunTableItem"
+- "_CHWorkoutDetailDownhillRunsStatsTableItem"
+- "_CHWorkoutDetailEffortItem"
+- "_CHWorkoutDetailGuidedRunMediaMomentsTableItem"
+- "_CHWorkoutDetailHeartRateTableItem"
+- "_CHWorkoutDetailIntervalTableItem"
+- "_CHWorkoutDetailMultiSportTableItem"
+- "_CHWorkoutDetailPowerTableItem"
+- "_CHWorkoutDetailRouteAndWeatherItem"
+- "_CHWorkoutDetailSegmentTableItem"
+- "_CHWorkoutDetailSplitTableItem"
+- "_CHWorkoutDetailSummaryLocationItem"
+- "_CHWorkoutDetailSwimSetTableItem"
+- "_CHWorkoutDetailTableItem"
+- "_CHWorkoutDetailTableSubItem"
+- "_CHWorkoutDetailTrackLapTableItem"
+- "_CHWorkoutVoiceOutroItem"
+- "_TtC10FitnessApp43RecentWorkoutAppRecommendationTableViewCell"
+- "_TtC10FitnessApp48WorkoutAppRecommendationCollectionViewController"
+- "_TtC10FitnessAppP33_225B8E2A52B0CA7110FEA39F315ADADA36DismissObservingNavigationController"
+- "_TtP10FitnessApp40LocationReadingsUpdateableViewController_"
+- "_achievementResourceProvider"
+- "_activeEnergyInfoForWorkout:"
+- "_averageHeartRateLabel"
+- "_averagePower"
+- "_awardsDataProvider"
+- "_backgroundView"
+- "_burnBarExpanded"
+- "_cachedLabels"
+- "_cachedRecords"
+- "_cachedSubLabels"
+- "_cellClass"
+- "_cellClassesBySection"
+- "_chartType"
+- "_chartView"
+- "_createAndInsertValuesSection"
+- "_createAverageHeartRateLabel"
+- "_createAwardSection"
+- "_createBurnBarSection"
+- "_createCatalogItemViewModelIfNeeded"
+- "_createCustomSplits"
+- "_createDiveSection"
+- "_createDownhillRunsSection"
+- "_createEffortSection"
+- "_createGuidedRunMediaMomentsSection"
+- "_createHeartRateSectionWithHeartRateReadings:averageHeartRate:recoveryHeartRateReadings:"
+- "_createIntervalsSection"
+- "_createMultiSportSection"
+- "_createNormalSplits"
+- "_createPowerSectionWithPowerSamples:"
+- "_createRouteAndWeatherCellIfNeeded"
+- "_createRouteAndWeatherSection"
+- "_createSegmentsSection"
+- "_createSplitsSection"
+- "_createSubItemsForWorkoutMetrics"
+- "_createSummarySection"
+- "_createSummarySubSections"
+- "_createSwimSetsSection"
+- "_createSwimSplits"
+- "_createTableItems"
+- "_createTrackLapsSection"
+- "_createValuesSection"
+- "_createWorkoutVoiceTranscriptSection"
+- "_currentlySelectedSwimmingPaceFormat"
+- "_dateInterval"
+- "_dateIntervalFormatter"
+- "_didAddInferenceRecordsToolbarItem"
+- "_didSetInitialSwimmingPaceFormat"
+- "_distanceInfoForWorkout:"
+- "_distanceUnit"
+- "_divingDataCalculator"
+- "_downhillRun"
+- "_downhillRunIndex"
+- "_downhillRunsStats"
+- "_durationInfoForWorkout:"
+- "_effortQuantity"
+- "_emptyItem"
+- "_expectedSplitDistance"
+- "_fetchBurnBarScoreSummary"
+- "_fetchPreferredTrackDistanceUnit"
+- "_firstCoordinate"
+- "_firstCoordinateUpdatedBlock"
+- "_fitsWidth:"
+- "_fiuiFormattingManager"
+- "_handleDidUpdateDemoOverrideEffortValues"
+- "_handleFitnessUnitPreferencesDidChange"
+- "_handleLocations:"
+- "_hasAdequateDataForDisplay"
+- "_hasAverageHeartRate"
+- "_heartRateBarSeries"
+- "_heartRateChartPoints"
+- "_hourMinuteFormatter"
+- "_indexPathsForSplitCells"
+- "_inferenceFeedbackButtonTapped:"
+- "_inferenceRecordController"
+- "_insertBurnBarSection"
+- "_insertDownhillRunsSection"
+- "_insertEffortSection"
+- "_insertGuidedRunMediaMomentsSection"
+- "_insertHeartRateSection"
+- "_insertIntervalsSection"
+- "_insertMultiSportSection"
+- "_insertPowerSection"
+- "_insertSegmentsSection"
+- "_insertSplitsSection"
+- "_insertSwimSetsSection"
+- "_insertTrackLapsSection"
+- "_insertWorkoutVoiceOutroSection"
+- "_interval"
+- "_intervalIndex"
+- "_isExtendedMode"
+- "_isSwimmingActivity"
+- "_isTopLevelMultisport"
+- "_isUnderwaterDive"
+- "_isWorkoutSummaryFetchRequired"
+- "_labelsForHeartRateRecovery"
+- "_loadInferenceRecordsIfNecessary"
+- "_locationFetcher"
+- "_locationFetcherObserver"
+- "_makeAppleWeatherFooterView"
+- "_makeUltraModeFooterView"
+- "_maxDepthInfoForDive:"
+- "_minuteNumberFormatter"
+- "_normalizeSubItemsArray:"
+- "_outroState"
+- "_paceFormatUpdatedBlock"
+- "_presentActivityViewControllerForItems:"
+- "_presentConfigurationData:"
+- "_presentShareSheetWithTitle:image:workoutData:"
+- "_recoveryHeartRateReadingsByMinute"
+- "_refreshWorkoutDataWithUpdatedWorkout"
+- "_registerCellClasses"
+- "_reloadChartPoints"
+- "_rightBarButtonItems"
+- "_routeImageForSharing"
+- "_routeQuery"
+- "_scoreSummaryWrapper"
+- "_section:setExpanded:"
+- "_segment"
+- "_segmentIndex"
+- "_segmentsExpanded"
+- "_set"
+- "_setEdgeInsets:"
+- "_setIndex"
+- "_setZIndex:"
+- "_shareIconForWorkout:routeImage:"
+- "_shareSeymourWorkout"
+- "_shareValueForWorkout:"
+- "_shareWorkout"
+- "_sharingImageGenerationTask"
+- "_shouldExposeDeepLinkToTrainingLoadFromEffort"
+- "_shouldShowSplits"
+- "_showAveragePaceForWorkout:workoutActivity:"
+- "_showCurrentWorkloadButton"
+- "_snapshotGenerator"
+- "_split"
+- "_splitIndex"
+- "_splitsExpanded"
+- "_startObservingWorkouts"
+- "_stopRouteQueryIfNecessary"
+- "_stringFromDate:withTimeInterval:textStyle:forceAMPM:"
+- "_subItems"
+- "_subLabelsForHeartRateRecovery"
+- "_supplementaryDataSource"
+- "_swimDistanceByStrokeStyleUpdateBlock"
+- "_swimmingSplit"
+- "_swimmingSplitItems"
+- "_tableItemsBySection"
+- "_tableSectionHeaders"
+- "_titleString"
+- "_trackDistanceUnit"
+- "_trackLap"
+- "_trackValueDomain"
+- "_transitionAnimatorFromViewController"
+- "_underwaterTimeInfoForDive:"
+- "_updateBlock"
+- "_updateChartSpacing"
+- "_updatePaceFormatForSets:"
+- "_valueAttrString"
+- "_warmDataCalculatorCache"
+- "_workoutActivity"
+- "_workoutIsFirstParty"
+- "_workoutIsPoolSwim"
+- "_workoutTypeInfoForWorkout:"
+- "_workoutWasDeleted:"
+- "addAnnotation:"
+- "addOverlay:level:"
+- "analyticsHandler"
+- "annotations"
+- "axisLabels"
+- "axisSubLabels"
+- "backgroundImageName(for:)"
+- "barColor"
+- "bridge:root=PRIVACY_ID#FITNESS_TRACKING_ENABLED_LABEL"
+- "burnBarExpanded"
+- "canReplaceMapContent"
+- "cancel"
+- "cancelAllOperations"
+- "catalogItemViewModel"
+- "cellClassesBySection"
+- "centerCoordinate"
+- "chart:dataPointAtIndex:forSeriesAtIndex:"
+- "chart:dataPointsForSeriesAtIndex:"
+- "chart:labelsForSeriesAtIndex:"
+- "chart:numberOfDataPointsForSeriesAtIndex:"
+- "chart:seriesAtIndex:"
+- "chartHeaderView"
+- "chartPointWithDate:valueIndexSet:"
+- "chartsController"
+- "checkmark.ring.closed"
+- "chevron.backward"
+- "completed.route.preview.configuration"
+- "completed.route.share.configuration"
+- "completedFetchWithLocationReadings:"
+- "configurationByApplyingConfiguration:"
+- "configurationWithHierarchicalColor:"
+- "configureForDive"
+- "configureInitialBarButtonItem"
+- "configureWithTitle:subtitle:horizontalMargin:"
+- "configureWithWorkout:workoutActivity:dataCalculator:formattingManager:heartRateReadings:averageHeartRate:parent:"
+- "configureWithWorkout:workoutActivity:dataCalculator:formattingManager:parent:locationReadings:"
+- "configureWithWorkout:workoutActivity:dataCalculator:formattingManager:powerSamples:parent:"
+- "configureWithWorkout:workoutActivity:formattingManager:dataCalculator:"
+- "currentlySelectedSwimmingPaceFormat"
+- "d24@0:8@\"FIUIChartView\"16"
+- "dateBySettingUnit:value:ofDate:options:"
+- "defaultOverrideMaxYValueInChart:"
+- "defaultOverrideMinYValueInChart:"
+- "deleteButtonSuppressedCell"
+- "didSetInitialSwimmingPaceFormat"
+- "didTapWorkoutActivity"
+- "didUpdateKeyValueDomain:"
+- "dismissRemoteViewControllerOnHostController:"
+- "distanceQueue"
+- "divingDataCalculator"
+- "doc.text.magnifyingglass"
+- "downhillRunIndex"
+- "drawAtPoint:blendMode:alpha:"
+- "drawInRect:blendMode:alpha:"
+- "drawViewHierarchyInRect:afterScreenUpdates:"
+- "durationChanged:"
+- "durationControl"
+- "durationOptions"
+- "effort"
+- "effortImageView"
+- "effortLabel"
+- "effortQuantity"
+- "ellipsis.circle"
+- "embedded.route.preview.configuration"
+- "embedded.route.share.configuration"
+- "excludedActivityTypes"
+- "expectedSplitDistance"
+- "feedback"
+- "fetchAndUpdateHeartRate()"
+- "fetchAndUpdatePower()"
+- "fetchLocations"
+- "firstCoordinate"
+- "firstCoordinateUpdatedBlock"
+- "fu_fontWithStraightSidedNumbers"
+- "geoMapFeatureAccess"
+- "groupView"
+- "hasAdequateDataForDisplay"
+- "heartRateController"
+- "heartRateView"
+- "highlightedLabelColor"
+- "highlightedSubLabelColor"
+- "highlightedYValueInChart:"
+- "imageFlippedForRightToLeftLayoutDirection"
+- "indexOfObjectPassingTest:"
+- "indexPathsForSplitCells"
+- "indexSet"
+- "initWithCategory:domainName:healthStore:"
+- "initWithChartType:"
+- "initWithDateInterval:"
+- "initWithFeatureIdentifier:healthStore:"
+- "initWithHealthStore:calendar:"
+- "initWithImage:menu:"
+- "initWithLocationReadings:title:sharingEnabled:shareText:excludedActivityTypes:"
+- "initWithMinCenterCoordinateDistance:"
+- "initWithPathRendererClass:"
+- "initWithPlatformImage:"
+- "initWithTableView:workout:workoutActivity:healthStore:model:fitnessAppContext:formattingManager:badgeImageFactory:achievementLocalizationProvider:awardsDataProvider:fiuiFormattingManager:showCurrentWorkloadButton:"
+- "initWithTableView:workout:workoutActivity:healthStore:model:fitnessAppContext:formattingManager:badgeImageFactory:achievementLocalizationProvider:awardsDataProvider:fiuiFormattingManager:showCurrentWorkloadButton:isWorkoutSummaryFetchRequired:"
+- "initWithTableView:workout:workoutActivity:healthStore:model:fitnessAppContext:formattingManager:badgeImageFactory:achievementLocalizationProvider:awardsDataProvider:fiuiFormattingManager:showCurrentWorkloadButton:isWorkoutSummaryFetchRequired:supplementaryDataSource:"
+- "initWithWorkout:workoutActivity:dataCalculator:formattingManager:locationReadings:"
+- "initWithWorkout:workoutActivity:formattingManager:"
+- "initWithWorkout:workoutActivity:healthStore:formattingManager:isFirstPartyWorkout:"
+- "initWithWorkout:workoutActivity:healthStore:model:fitnessAppContext:workoutFormattingManager:workoutDataProvider:badgeImageFactory:friendListManager:achievementLocalizationProvider:pauseRingsCoordinator:achievementResourceProvider:formattingManager:awardsDataProvider:shouldExposeDeepLinkToTrainingLoadFromEffort:"
+- "initWithWorkout:workoutActivity:healthStore:model:fitnessAppContext:workoutFormattingManager:workoutDataProvider:badgeImageFactory:friendListManager:achievementLocalizationProvider:pauseRingsCoordinator:achievementResourceProvider:formattingManager:awardsDataProvider:shouldExposeDeepLinkToTrainingLoadFromEffort:isWorkoutSummaryFetchRequired:supplementaryDataSource:"
+- "initWithWorkout:workoutActivity:healthStore:model:fitnessAppContext:workoutFormattingManager:workoutDataProvider:badgeImageFactory:friendListManager:achievementLocalizationProvider:pauseRingsCoordinator:achievementResourceProvider:formattingManager:awardsDataProvider:shouldExposeDeepLinkToTrainingLoadFromEffort:supplementaryDataSource:"
+- "interfaceOrientation"
+- "intersectsMapRect:"
+- "intervalIndex"
+- "invalidateCaches"
+- "isForDive"
+- "isRouteable"
+- "isSwimmingActivity"
+- "isTopLevelMultisport"
+- "isUnderwaterDive"
+- "localizedShareTextWithWorkout:shareValue:"
+- "localizedStringWithHeartRate:unitStyle:"
+- "location.circle"
+- "locationFetcher"
+- "locationFetcherObserver"
+- "makeFitnessPlusPrivacyNoticeViewControllerWithDismissHandler:"
+- "mapAndWeatherViewModel"
+- "mapGradientView"
+- "mapRoutePolyline"
+- "mapSnapshotter"
+- "mapType"
+- "mapView"
+- "mapView:annotationView:calloutAccessoryControlTapped:"
+- "mapView:annotationView:didChangeDragState:fromOldState:"
+- "mapView:clusterAnnotationForMemberAnnotations:"
+- "mapView:didAddAnnotationViews:"
+- "mapView:didAddOverlayRenderers:"
+- "mapView:didAddOverlayViews:"
+- "mapView:didChangeUserTrackingMode:animated:"
+- "mapView:didDeselectAnnotation:"
+- "mapView:didDeselectAnnotationView:"
+- "mapView:didFailToLocateUserWithError:"
+- "mapView:didSelectAnnotation:"
+- "mapView:didSelectAnnotationView:"
+- "mapView:didUpdateUserLocation:"
+- "mapView:regionDidChangeAnimated:"
+- "mapView:regionWillChangeAnimated:"
+- "mapView:rendererForOverlay:"
+- "mapView:selectionAccessoryForAnnotation:"
+- "mapView:viewForAnnotation:"
+- "mapView:viewForOverlay:"
+- "mapViewDidChangeVisibleRegion:"
+- "mapViewDidFailLoadingMap:withError:"
+- "mapViewDidFinishLoadingMap:"
+- "mapViewDidFinishRenderingMap:fullyRendered:"
+- "mapViewDidStopLocatingUser:"
+- "mapViewWillStartLoadingMap:"
+- "mapViewWillStartLocatingUser:"
+- "mapViewWillStartRenderingMap:"
+- "maximumContentSizeCategory"
+- "menu.completed.route"
+- "menu.embedded.route"
+- "menuWithTitle:children:"
+- "menuWithTitle:image:identifier:options:children:"
+- "minValue"
+- "minimumYRangeForChart:"
+- "navigateToSection:"
+- "navigationActionForHeaderInSection:"
+- "null"
+- "numberForKey:error:"
+- "numberOfSeriesInChart:"
+- "outroState"
+- "overlays"
+- "overrideMinMaxYValueInChart:"
+- "paceFormatUpdatedBlock"
+- "paletteBannerInsets"
+- "perMinuteWorkoutRecoveryHeartRateFromReadings:workoutEndDate:"
+- "performCustomDismissHandler"
+- "popToViewController:animated:"
+- "powerController"
+- "powerView"
+- "presentAchievement:badgeRect:cell:"
+- "presentEffortViewController:presentationCompletion:"
+- "presentPageForSection:"
+- "presentRemoteViewControllerOnHostController:workoutPlanData:dismissHandler:completionHandler:"
+- "presentViewController:completion:"
+- "preview.configuration"
+- "pushViewController:"
+- "pushWorkoutActivity:waitForSummaryRefresh:"
+- "q24@?0@\"HKWorkoutActivity\"8@\"HKWorkoutActivity\"16"
+- "refreshWorkoutLocations"
+- "removeAnnotation:"
+- "removeAnnotations:"
+- "removeObserver:name:object:"
+- "removeOverlay:"
+- "removeOverlays:"
+- "reportProblem"
+- "reportProblemButton"
+- "route"
+- "routeImageForSharing"
+- "routeQuery"
+- "scoreSummaryWrapper"
+- "scrubbedAnnotation"
+- "segmentIndex"
+- "segmentsExpanded"
+- "self.cellClassesBySection.count == CHWorkoutDetailSectionRowCount"
+- "self.tableSectionHeaders.count == CHWorkoutDetailSectionRowCount"
+- "setAnalyticsHandler:"
+- "setAnchorRule:"
+- "setAxisDescriptorPadding:"
+- "setAxisSpacing:"
+- "setBarColor:"
+- "setBurnBarExpanded:"
+- "setCalendarUnit:"
+- "setCameraZoomRange:"
+- "setCatalogItemViewModel:"
+- "setCellClass:"
+- "setCellClassesBySection:"
+- "setCenterCoordinate:"
+- "setCollisionMode:"
+- "setContentBufferEdgeInsets:"
+- "setCurrentlySelectedSwimmingPaceFormat:"
+- "setDataCalculator:"
+- "setDateInterval:"
+- "setDidSetInitialSwimmingPaceFormat:"
+- "setDirection:"
+- "setDivingDataCalculator:"
+- "setDownhillRun:"
+- "setDownhillRunIndex:"
+- "setDownhillRunsStats:"
+- "setEffortQuantity:"
+- "setExpectedSplitDistance:"
+- "setFirstCoordinate:"
+- "setFirstCoordinateUpdatedBlock:"
+- "setForceAMPMOnFirstLabel:"
+- "setHeartRateReadings:averageHeartRate:workout:"
+- "setHideClippedLabels:"
+- "setHidesSharedBackground:"
+- "setHighlightedLabelColor:"
+- "setHighlightedSubLabelColor:"
+- "setIndex"
+- "setIndexPathsForSplitCells:"
+- "setInterval:"
+- "setIntervalIndex:"
+- "setIsSwimmingActivity:"
+- "setIsTopLevelMultisport:"
+- "setIsUnderwaterDive:"
+- "setLabelAttributes:"
+- "setLabelColor:"
+- "setLabelFont:"
+- "setLineInsets:"
+- "setLocationFetcher:"
+- "setLocationFetcherObserver:"
+- "setLocationReadings:"
+- "setLocations:"
+- "setMapSize:"
+- "setMapSnapshotter:"
+- "setMaskedCorners:"
+- "setMinute:"
+- "setNumLines:"
+- "setOutroState:"
+- "setPaceFormatUpdatedBlock:"
+- "setRoundingValue:"
+- "setRouteImageForSharing:"
+- "setRouteQuery:"
+- "setScoreSummaryWrapper:"
+- "setSectionFooterHeight:"
+- "setSegment:"
+- "setSegmentIndex:"
+- "setSegmentsExpanded:"
+- "setSet:"
+- "setSetIndex:"
+- "setSharingImage:"
+- "setShouldCenterLines:"
+- "setShowsAttribution:"
+- "setShowsCompass:"
+- "setShowsScale:"
+- "setSnapshotGenerator:"
+- "setSplit:"
+- "setSplitIndex:"
+- "setSplitsExpanded:"
+- "setSubAnchorRule:"
+- "setSubAxisDescriptorPadding:"
+- "setSubAxisSpacing:"
+- "setSubItems:"
+- "setSubLabelAlignment:"
+- "setSubTimeInterval:"
+- "setSwimDistanceByStrokeStyleUpdateBlock:"
+- "setSwimmingSplit:"
+- "setSwimmingSplitItems:"
+- "setTableItemsBySection:"
+- "setTableSectionHeaders:"
+- "setTextStyle:"
+- "setTimeInterval:"
+- "setTrackDistanceUnit:"
+- "setTrackLap:"
+- "setTrackValueDomain:"
+- "setUnhighlightedLabelColor:"
+- "setUnhighlightedSubLabelColor:"
+- "setUpdateBlock:"
+- "setValueAttrString:"
+- "setVisibleMapRect:"
+- "setVisibleMapRect:animated:"
+- "setWorkout:"
+- "setWorkoutActivity:"
+- "setWorkoutIsFirstParty:"
+- "setWorkoutIsPoolSwim:"
+- "setXAxisDescriptor:"
+- "setYAxisDescriptor:"
+- "shareButtonPressed"
+- "shareImageForWorkout:routeImage:"
+- "shareText"
+- "shareTextForWorkout:"
+- "sharingEnabled"
+- "sharingWorkout"
+- "shifter"
+- "shouldIncludeHeartRate(for:)"
+- "snapshotGenerator"
+- "snapshotWithSize:lineWidth:traitCollection:insets:completion:"
+- "splitIndex"
+- "splitsExpanded"
+- "standardAnchors"
+- "startObservation:"
+- "startWithQueue:completionHandler:"
+- "stopObservation:"
+- "subItems"
+- "supportsDistance"
+- "swimDistanceByStrokeStyleUpdateBlock"
+- "swimmingSplit"
+- "swimmingSplitItems"
+- "tableItemsBySection"
+- "tableSectionHeaders"
+- "toggleMapType"
+- "toggleMapTypeButton"
+- "topView"
+- "topViewHiddenConstraint"
+- "trackLap"
+- "trackValueDomain"
+- "trainer"
+- "transitionAnchors"
+- "updateBlock"
+- "updateLocationReadings:"
+- "updateSharingImage"
+- "uppercaseString"
+- "urlForMapAttribution"
+- "v16@?0@\"CHScoreSummaryWrapper\"8"
+- "v16@?0@\"CLLocation\"8"
+- "v16@?0@\"NSAttributedString\"8"
+- "v24@0:8#16"
+- "v24@0:8@\"HKKeyValueDomain\"16"
+- "v24@0:8@\"HKLocationReadings\"16"
+- "v24@0:8@\"MKMapView\"16"
+- "v28@0:8@\"CHWorkoutDetailExpandingHeaderView\"16B24"
+- "v28@0:8@\"HKWorkoutActivity\"16B24"
+- "v28@0:8@\"MKMapView\"16B24"
+- "v32@0:8@\"CHWorkoutDetailPaceTableViewCell\"16q24"
+- "v32@0:8@\"MKMapView\"16@\"<MKAnnotation>\"24"
+- "v32@0:8@\"MKMapView\"16@\"MKAnnotationView\"24"
+- "v32@0:8@\"MKMapView\"16@\"MKUserLocation\"24"
+- "v32@0:8@\"MKMapView\"16@\"NSArray\"24"
+- "v32@0:8@\"MKMapView\"16@\"NSError\"24"
+- "v32@0:8@\"UIViewController\"16@?<v@?>24"
+- "v32@?0@\"CHWorkoutDownhillRun\"8Q16^B24"
+- "v32@?0@\"CHWorkoutInterval\"8Q16^B24"
+- "v32@?0@\"CHWorkoutSegment\"8Q16^B24"
+- "v32@?0@\"CHWorkoutSwimmingSet\"8Q16^B24"
+- "v32@?0@\"CHWorkoutSwimmingSplit\"8Q16^B24"
+- "v32@?0@\"CHWorkoutTrackLap\"8Q16^B24"
+- "v32@?0@\"FIUIWorkoutSplit\"8Q16^B24"
+- "v36@0:8@\"MKMapView\"16q24B32"
+- "v40@0:8@\"MKMapView\"16@\"MKAnnotationView\"24@\"UIControl\"32"
+- "v48@0:8@\"MKMapView\"16@\"MKAnnotationView\"24Q32Q40"
+- "v48@0:8@16@24Q32Q40"
+- "v64@0:8@\"ACHAchievement\"16{CGRect={CGPoint=dd}{CGSize=dd}}24@\"CHWorkoutDetailAwardTableViewCell\"56"
+- "v64@0:8@16@24@32@40@48@56"
+- "v64@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24@56"
+- "v72@0:8@16@24@32@40@48@56@64"
+- "v88@0:8{CGSize=dd}16d32@40{UIEdgeInsets=dddd}48@?80"
+- "valueAttrString"
+- "valueDisplayColor"
+- "viewWidth"
+- "weatherOrLocationAvailableForWorkout"
+- "workoutAppRecommendationCollectionViewController"
+- "workoutIsFirstParty"
+- "workoutIsPoolSwim"
+- "workoutRouteType"
+- "workoutTypeLabel"
+- "x-apple-health://SleepHealthAppPlugin.healthplugin/onboardSleepCoaching"
+- "xAxisDescriptor"
+- "{?=dd}24@0:8@\"FIUIChartView\"16"
+- "{?=dd}24@0:8@16"
+- "{?={?=dd}{?=dd}}16@0:8"
+```
