@@ -1,0 +1,13 @@
+{
+  "os": "macOS",
+  "device": "Mac17,6",
+  "status": "baseline_recorded",
+  "do_diff": false,
+  "prev_build": "",
+  "prev_version": "",
+  "next_build": "26C60",
+  "next_version": "27.3 RC",
+  "next_major": "27",
+  "next_released": "2026-12-07",
+  "path": ""
+}
