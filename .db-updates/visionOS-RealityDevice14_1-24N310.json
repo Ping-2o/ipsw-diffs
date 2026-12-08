@@ -1,0 +1,13 @@
+{
+  "os": "visionOS",
+  "device": "RealityDevice14,1",
+  "status": "diff",
+  "do_diff": true,
+  "prev_build": "24N5307a",
+  "prev_version": "27.3 beta 3",
+  "next_build": "24N310",
+  "next_version": "27.3 RC",
+  "next_major": "27",
+  "next_released": "2026-12-07",
+  "path": ""
+}

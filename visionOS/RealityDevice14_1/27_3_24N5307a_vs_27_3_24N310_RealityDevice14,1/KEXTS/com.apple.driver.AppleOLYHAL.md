@@ -1,0 +1,15 @@
+## com.apple.driver.AppleOLYHAL
+
+> `com.apple.driver.AppleOLYHAL`
+
+```diff
+
+ 538.1.0.0.0
+   __TEXT.__const: 0x1f88
+   __TEXT.__cstring: 0x4f2a
+-  __TEXT_EXEC.__text: 0x1d3e8
++  __TEXT_EXEC.__text: 0x1d3f4
+   __TEXT_EXEC.__auth_stubs: 0x710
+   __DATA.__data: 0x18c
+   __DATA.__common: 0x170
+```

@@ -1,0 +1,69 @@
+## WebGPU
+
+> `/System/Library/PrivateFrameworks/WebGPU.framework/WebGPU`
+
+```diff
+
+-626.1.17.14.3
+-  __TEXT.__text: 0x2533f0
++626.1.17.14.4
++  __TEXT.__text: 0x2542b4
+   __TEXT.__objc_methlist: 0x614
+   __TEXT.__const: 0x2614
+   __TEXT.__dlsym_cstr: 0x97
+-  __TEXT.__gcc_except_tab: 0xbb60
++  __TEXT.__gcc_except_tab: 0xbca0
+   __TEXT.__swift5_typeref: 0x7d8
+-  __TEXT.__cstring: 0x2decc
++  __TEXT.__cstring: 0x2df4c
+   __TEXT.__constg_swiftt: 0xb7c
+   __TEXT.__swift5_fieldmd: 0x400
+   __TEXT.__swift5_builtin: 0xdc
+
+   __TEXT.__swift5_types: 0x4c
+   __TEXT.__swift5_protos: 0x50
+   __TEXT.__swift5_types2: 0x4
+-  __TEXT.__unwind_info: 0x4970
++  __TEXT.__unwind_info: 0x49b0
+   __TEXT.__eh_frame: 0xe98
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+
+   __DATA_CONST.__objc_protorefs: 0x10
+   __DATA_CONST.__objc_superrefs: 0x18
+   __DATA_CONST.__got: 0x338
+-  __AUTH_CONST.__const: 0x57e0
+-  __AUTH_CONST.__cfstring: 0x3dc0
++  __AUTH_CONST.__const: 0x5838
++  __AUTH_CONST.__cfstring: 0x3e00
+   __AUTH_CONST.__objc_const: 0xc50
+   __AUTH_CONST.__weak_auth_got: 0x10
+   __AUTH_CONST.__auth_got: 0xa80
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+-  Functions: 3895
+-  Symbols:   4462
+-  CStrings:  2828
++  Functions: 3904
++  Symbols:   4472
++  CStrings:  2830
+ 
+Symbols:
++ __ZN3WTF6Detail15CallableWrapperIZZN6WebGPU17RenderPassEncoder14executeBundlesEONS_6VectorINS_3RefINS2_12RenderBundleENS_12RawPtrTraitsIS6_EENS_21DefaultRefDerefTraitsIS6_EEEELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEEEEN3$_2clEPU27objcproto16MTLCommandBuffer11objc_objectEUlvE_vJEE4callEv
++ __ZN3WTF6Detail15CallableWrapperIZZN6WebGPU17RenderPassEncoder14executeBundlesEONS_6VectorINS_3RefINS2_12RenderBundleENS_12RawPtrTraitsIS6_EENS_21DefaultRefDerefTraitsIS6_EEEELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEEEEN3$_2clEPU27objcproto16MTLCommandBuffer11objc_objectEUlvE_vJEED0Ev
++ __ZN3WTF6Detail15CallableWrapperIZZN6WebGPU17RenderPassEncoder14executeBundlesEONS_6VectorINS_3RefINS2_12RenderBundleENS_12RawPtrTraitsIS6_EENS_21DefaultRefDerefTraitsIS6_EEEELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEEEEN3$_2clEPU27objcproto16MTLCommandBuffer11objc_objectEUlvE_vJEED1Ev
++ __ZN6WebGPUL32setViewportMinMaxDepthIntoBufferIN3WTF6VectorIjLm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEEEvRT_ff
++ __ZTVN3WTF6Detail15CallableWrapperIZZN6WebGPU17RenderPassEncoder14executeBundlesEONS_6VectorINS_3RefINS2_12RenderBundleENS_12RawPtrTraitsIS6_EENS_21DefaultRefDerefTraitsIS6_EEEELm0ENS_15CrashOnOverflowELm16ENS_10FastMallocEEEEN3$_2clEPU27objcproto16MTLCommandBuffer11objc_objectEUlvE_vJEEE
++ __ZZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEEN3$_2C1ERKSE_
++ __ZZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEEN3$_2D1Ev
++ __ZZZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEEN3$_2clEPU27objcproto16MTLCommandBuffer11objc_objectENUlvE_D1Ev
++ ___block_descriptor_104_ea8_32c205_ZTSKZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEE3$_2_e28_v16?0"<MTLCommandBuffer>"8l
++ ___copy_helper_block_ea8_32c205_ZTSKZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEE3$_2
++ ___destroy_helper_block_ea8_32c205_ZTSKZN6WebGPU17RenderPassEncoder14executeBundlesEON3WTF6VectorINS1_3RefINS_12RenderBundleENS1_12RawPtrTraitsIS4_EENS1_21DefaultRefDerefTraitsIS4_EEEELm0ENS1_15CrashOnOverflowELm16ENS1_10FastMallocEEEE3$_2
+- GCC_except_table97
+CStrings:
++ "executeBundles: failed to re-encode an already-encoded indirect draw"
++ "render pipeline state could not be created prior to draw"
+```

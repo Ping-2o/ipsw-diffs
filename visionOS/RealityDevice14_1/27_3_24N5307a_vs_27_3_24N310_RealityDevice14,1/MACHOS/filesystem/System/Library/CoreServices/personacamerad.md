@@ -1,0 +1,111 @@
+## personacamerad
+
+> `/System/Library/CoreServices/personacamerad`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__eh_frame`
+- `__DATA.__objc_selrefs`
+
+```diff
+
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+   Functions: 29
+-  Symbols:   125
++  Symbols:   216
+   CStrings:  10
+ 
+Symbols:
++ _$s11PersonaCore0A14PolarisSessionC6sharedACvgZ
++ _$s11PersonaCore0A14PolarisSessionCAA0a9ExecutionD0AAWP
++ _$s11PersonaCore0A14PolarisSessionCMa
++ _$s11PersonaCore0A15PolarisDelegateC16executionSessionAcA0a9ExecutionF0_p_tcfC
++ _$s11PersonaCore0A15PolarisDelegateC8registeryySayAA0acD12Registerable_pXpGF
++ _$s11PersonaCore0A15PolarisDelegateCMa
++ _$s11PersonaCore0A16CameraDaemonHostC6sharedACSgvsZ
++ _$s11PersonaCore0A16CameraDaemonHostC8delegate5localACSgAA0A15PolarisDelegateC_SbtcfC
++ _$s11PersonaCore0A16CameraDaemonHostC8delegate5localACSgAA0A15PolarisDelegateC_SbtcfcfA0_
++ _$s11PersonaCore0A16CameraDaemonHostCMa
++ _$s11PersonaCore0A16NetworkFaceGraphCAA0A27PolarisDelegateRegisterableAAWP
++ _$s11PersonaCore0A16NetworkFaceGraphCMa
++ _$s11PersonaCore0A27PolarisDelegateRegisterableMp
++ _$s11PersonaCore0A9BodyGraphCAA0A27PolarisDelegateRegisterableAAWP
++ _$s11PersonaCore0A9BodyGraphCMa
++ _$s11PersonaCore0A9FaceGraphCAA0A27PolarisDelegateRegisterableAAWP
++ _$s11PersonaCore0A9FaceGraphCMa
++ _$s11PersonaCore19FaceDataWriterGraphCAA0A27PolarisDelegateRegisterableAAWP
++ _$s11PersonaCore19FaceDataWriterGraphCMa
++ _$s11PersonaCore21DonDoffFrameProcessorC15gazeLogsEnabledSbvgZ
++ _$s11PersonaCore21DonDoffFrameProcessorC37shouldUseSkinDetectionForUserPresenceSbvgZ
++ _$s11PersonaCore21DonDoffFrameProcessorC37shouldUseSkinDetectionForUserPresenceSbvsZ
++ _$s11PersonaCore21DonDoffFrameProcessorCMa
++ _$s11PersonaCore8FeaturesO18personacameradVCamyA2CmFWC
++ _$s11PersonaCore8FeaturesO9isEnabledSbvg
++ _$s11PersonaCore8FeaturesOMa
++ _$s14personacamerad20DonDoffSkinDetectionCACycfC
++ _$s14personacamerad20DonDoffSkinDetectionCACycfCTq
++ _$s14personacamerad20DonDoffSkinDetectionCACycfc
++ _$s14personacamerad20DonDoffSkinDetectionCACycfcy2os6LoggerVcfU_
++ _$s14personacamerad20DonDoffSkinDetectionCACycfcy2os6LoggerVcfU_TA
++ _$s14personacamerad20DonDoffSkinDetectionCACycfcySo23CFNotificationCenterRefaSg_SvSgSo0F4NameaSgSVSgSo012CFDictionaryH0aSgtcfU0_To
++ _$s14personacamerad20DonDoffSkinDetectionCACycfcySo23CFNotificationCenterRefaSg_SvSgSo0F4NameaSgSVSgSo012CFDictionaryH0aSgtcfU0_y2os6LoggerVcfU_
++ _$s14personacamerad20DonDoffSkinDetectionCMF
++ _$s14personacamerad20DonDoffSkinDetectionCMa
++ _$s14personacamerad20DonDoffSkinDetectionCMf
++ _$s14personacamerad20DonDoffSkinDetectionCMm
++ _$s14personacamerad20DonDoffSkinDetectionCMn
++ _$s14personacamerad20DonDoffSkinDetectionCN
++ _$s14personacamerad20DonDoffSkinDetectionCfD
++ _$s14personacamerad20DonDoffSkinDetectionCfd
++ _$s14personacamerad8delegate11PersonaCore0C15PolarisDelegateCvp
++ _$s14personacameradMXM
++ _$s14personacameradyyScMYcXEfU_
++ _$s17PersonaFoundation0A18VirtualCameraGraphC0A4Core0A27PolarisDelegateRegisterableAAMc
++ _$s17PersonaFoundation0A18VirtualCameraGraphCAC0A4Core0A27PolarisDelegateRegisterableAAWL
++ _$s17PersonaFoundation0A18VirtualCameraGraphCAC0A4Core0A27PolarisDelegateRegisterableAAWl
++ _$s17PersonaFoundation0A18VirtualCameraGraphCMa
++ _$s17PersonaFoundation13SceneRendererC6EngineC7preloadyyFZ
++ _$s17PersonaFoundation13SceneRendererC6EngineCMa
++ _$s2os0A11LogInternal_3log4typeyAA12OSLogMessageV_So03OS_a1_D0CSo0a1_d1_E2_tatFyySpys5UInt8VGz_SpySo8NSObjectCSgGSgzSpyypGSgztcXEfU_
++ _$s2os32getNullTerminatedUTF8PointerImpl_21storingStringOwnersInSVSS_SpyypGSgztF
++ _$s2os6LoggerV11PersonaCoreE12internalOnly8override10logClosureS2b_yACctF
++ _$s2os6LoggerV11PersonaCoreE4coreACvgZ
++ _$s2os6LoggerV11PersonaCoreE6streamACvgZ
++ _$s2os6LoggerV9logObjectSo03OS_a1_C0Cvg
++ _$s2os6LoggerVMa
++ _$s2os9serialize_2atys5UInt8V_SpyAEGztF
++ _$sBoWV
++ _$sSS6appendyySSF
++ _$sSS8UTF8ViewV13_foreignCountSiyF
++ _$sSa6append10contentsOfyqd__n_t7ElementQyd__RszSTRd__lFs5UInt8V_SayAFGTgq5
++ _$sScM14assumeIsolated_4file4linexxyKScMYcXE_s12StaticStringVSutKs8SendableRzlFZyt_Tg5
++ _$sScM6sharedScMvgZ
++ _$sScMMa
++ _$sSo10AXSettingsC22AccessibilityUtilitiesE6sharedABvgZ
++ _$sSo10AXSettingsCML
++ _$sSo10AXSettingsCMa
++ _$sSo13os_log_type_ta0A0E5debugABvgZ
++ _$sSo13os_log_type_ta0A0E7defaultABvgZ
++ _$ss11_StringGutsV16_deconstructUTF87scratchyXlSg5owner_xSi6lengthSb11usesScratchSb15allocatedMemorytSwSg_ts8_PointerRzlFSV_Tgq5
++ _$ss11_StringGutsV16_foreignCopyUTF84intoSiSgSrys5UInt8VG_tF
++ _$ss11_StringGutsV23_allocateForDeconstructyXl5owner_SVSi6lengthtyF
++ _$ss11_StringGutsV23_allocateForDeconstructyXl5owner_SVSi6lengthtyFTv_r
++ _$ss11_StringGutsV4growyySiF
++ _$ss11_StringGutsVN
++ _$ss12_ArrayBufferV20_consumeAndCreateNew14bufferIsUnique15minimumCapacity13growForAppendAByxGSb_SiSbtFs5UInt8V_Tgq5
++ _$ss13_StringObjectV10sharedUTF8SRys5UInt8VGvg
++ _$ss17_assertionFailure__4file4line5flagss5NeverOs12StaticStringV_SSAHSus6UInt32VtF
++ _$ss20__StaticArrayStorageCN
++ _$ss22_ContiguousArrayBufferV19_uninitializedCount15minimumCapacityAByxGSi_SitcfCs5UInt8V_Tt1gq5
++ _$ss23_ContiguousArrayStorageCMn
++ _$ss23_ContiguousArrayStorageCy11PersonaCore0D27PolarisDelegateRegisterable_pXpGMR
++ _$ss23_ContiguousArrayStorageCy11PersonaCore0D27PolarisDelegateRegisterable_pXpGMd
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMR
++ _$ss23_ContiguousArrayStorageCys5UInt8VGMd
++ _$ss32_copyCollectionToContiguousArrayys0dE0Vy7ElementQzGxSlRzlFSS8UTF8ViewV_Tgq5
++ _$ss5ErrorMp
++ _$ss5UInt8VMn
++ _$ss9_typeName_9qualifiedSSypXp_SbtF
++ _$sypWOc
+```
