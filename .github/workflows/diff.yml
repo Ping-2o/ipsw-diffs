@@ -318,12 +318,23 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          # Populate or refresh local AppleDB clone when APPLEDB_OS is set
+          # Ensure a usable local AppleDB checkout. ipsw's own refresh runs
+          # `git pull --rebase`, which fails hard (exit 128) on the shallow
+          # checkout restored from cache once upstream history diverges; heal
+          # the checkout here and let every ipsw query use --no-update.
           if [ -n "$APPLEDB_OS" ]; then
+            appledb_dir="$HOME/.config/ipsw/appledb"
             find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
-            if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1; then
-              rm -rf "$HOME/.config/ipsw/appledb"
-              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1 || true
+            if [ -d "$appledb_dir/.git" ]; then
+              git -C "$appledb_dir" rebase --abort 2>/dev/null || true
+              git -C "$appledb_dir" reset --hard 2>/dev/null || true
+              git -C "$appledb_dir" clean -fdx 2>/dev/null || true
+              if git -C "$appledb_dir" fetch --depth 1 origin HEAD 2>/dev/null; then
+                git -C "$appledb_dir" reset --hard FETCH_HEAD 2>/dev/null || true
+              fi
+            fi
+            if [ ! -d "$appledb_dir/.git" ]; then
+              git clone --depth 1 https://github.com/littlebyteorg/appledb.git "$appledb_dir" || true
             fi
           fi
 
@@ -434,7 +445,7 @@ jobs:
               if not builds:
                   try:
                       raw = subprocess.check_output(
-                          ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-color"],
+                          ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-update", "--no-color"],
                           text=True,
                           stderr=subprocess.DEVNULL,
                       )
@@ -791,8 +802,15 @@ jobs:
                 return 0
               fi
               find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
-              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
-                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
+              # --no-update never touches git; --api needs no local checkout.
+              for query_flag in --no-update --api; do
+                url="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls "$query_flag" --no-color 2>/dev/null \
+                  | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
+                if [ -n "$url" ]; then
+                  printf '%s\n' "$url"
+                  return 0
+                fi
+              done
             else
               ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
                 | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
@@ -821,11 +839,9 @@ jobs:
             local build="$1"
             local out_dir="$2"
             echo "Falling back to ipsw dl for $build"
-            find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
             if [ -n "$APPLEDB_OS" ]; then
-              if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm; then
-                rm -rf "$HOME/.config/ipsw/appledb"
-                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --no-update; then
+                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --api
               fi
             else
               ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
