@@ -743,44 +743,46 @@ jobs:
           set -euo pipefail
           device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
 
-          fetch_ipsw() {
+          # Remove any stale git lock files in cached AppleDB repo
+          find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
+
+          resolve_ipsw_url() {
+            local build="$1"
+            if [ -n "$APPLEDB_OS" ]; then
+              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
+                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
+            else
+              ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
+                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
+            fi
+          }
+
+          download_with_aria2() {
+            local build="$1"
+            local url="$2"
+            local out_dir="$3"
+            echo "aria2c downloading $build -> $url"
+            aria2c \
+              --max-connection-per-server=8 \
+              --split=8 \
+              --min-split-size=1M \
+              --max-tries=5 \
+              --retry-wait=3 \
+              --file-allocation=none \
+              --console-log-level=warn \
+              --summary-interval=15 \
+              --dir="$out_dir" \
+              "$url"
+          }
+
+          fallback_ipsw_dl() {
             local build="$1"
             local out_dir="$2"
-            local url=""
-
+            echo "Falling back to ipsw dl for $build"
             if [ -n "$APPLEDB_OS" ]; then
-              url="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
-                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
+              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
             else
-              url="$(ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
-                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
-            fi
-
-            if [ -n "$url" ]; then
-              echo "aria2c downloading $build -> $url"
-              aria2c \
-                --max-connection-per-server=8 \
-                --split=8 \
-                --min-split-size=1M \
-                --max-tries=5 \
-                --retry-wait=3 \
-                --file-allocation=none \
-                --console-log-level=warn \
-                --summary-interval=15 \
-                --dir="$out_dir" \
-                "$url"
-            else
-              echo "Falling back to ipsw dl for $build"
-              if [ -n "$APPLEDB_OS" ]; then
-                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
-              else
-                ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
-              fi
-            fi
-
-            if ! compgen -G "$out_dir/*.ipsw" > /dev/null; then
-              echo "::error::No IPSW file downloaded for ${APPLEDB_OS:-$MATRIX_OS} ($DEVICE) build $build"
-              return 1
+              ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
             fi
           }
 
@@ -800,70 +802,37 @@ jobs:
             rm -rf "$prev_dir" "$next_dir"
             mkdir -p "$prev_dir" "$next_dir"
 
-            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build (aria2c parallel)"
-            fetch_ipsw "$prev_build" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
-            pid_prev=$!
-            fetch_ipsw "$next_build" "$next_dir" >"$RUNNER_TEMP/dl_next.log" 2>&1 &
-            pid_next=$!
+            # Resolve URLs sequentially so ipsw never updates ~/.config/ipsw/appledb concurrently
+            prev_url="$(resolve_ipsw_url "$prev_build")"
+            next_url="$(resolve_ipsw_url "$next_build")"
 
-            rc=0
-            wait "$pid_prev" || rc=$?
-            cat "$RUNNER_TEMP/dl_prev.log"
-            [ "$rc" -eq 0 ] || exit "$rc"
+            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build"
+            if [ -n "$prev_url" ] && [ -n "$next_url" ]; then
+              download_with_aria2 "$prev_build" "$prev_url" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+              pid_prev=$!
+              download_with_aria2 "$next_build" "$next_url" "$next_dir" >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+              pid_next=$!
 
-            wait "$pid_next" || rc=$?
-            cat "$RUNNER_TEMP/dl_next.log"
-            [ "$rc" -eq 0 ] || exit "$rc"
+              rc=0
+              wait "$pid_prev" || rc=$?
+              cat "$RUNNER_TEMP/dl_prev.log"
+              [ "$rc" -eq 0 ] || exit "$rc"
+
+              wait "$pid_next" || rc=$?
+              cat "$RUNNER_TEMP/dl_next.log"
+              [ "$rc" -eq 0 ] || exit "$rc"
+            else
+              [ -n "$prev_url" ] && download_with_aria2 "$prev_build" "$prev_url" "$prev_dir" || fallback_ipsw_dl "$prev_build" "$prev_dir"
+              [ -n "$next_url" ] && download_with_aria2 "$next_build" "$next_url" "$next_dir" || fallback_ipsw_dl "$next_build" "$next_dir"
+            fi
             echo "::endgroup::"
 
-            echo "::group::Diff $prev_build -> $next_build"
-            mkdir -p "$DIFF_OUTPUT"
-            ipsw diff --output "$DIFF_OUTPUT" \
-              --device "$DEVICE" \
-              --markdown \
-              --fw \
-              --launchd \
-              --feat \
-              --strs \
-              --ent \
-              --files \
-              --starts \
-              --signatures "$RUNNER_TEMP/symbolicator/kernel" \
-              --block-list "__TEXT.__info_plist" \
-              --block-list "__AUTH_CONST.__auth_ptr" \
-              "$prev_dir"/*.ipsw \
-              "$next_dir"/*.ipsw
-            echo "::endgroup::"
-
-            rm -rf "$prev_dir" "$next_dir"
-
-            diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${next_build}" | head -n1 || true)"
-            mkdir -p .db-updates
-            jq -n \
-              --arg os "$MATRIX_OS" \
-              --arg dev "$DEVICE" \
-              --arg status "$status" \
-              --arg pb "$prev_build" \
-              --arg pv "$prev_version" \
-              --arg nb "$next_build" \
-              --arg nv "$next_version" \
-              --arg nm "$next_major" \
-              --arg nr "$next_released" \
-              --arg path "$diff_dir" \
-              '{
-                os: $os,
-                device: $dev,
-                status: $status,
-                do_diff: true,
-                prev_build: $pb,
-                prev_version: $pv,
-                next_build: $nb,
-                next_version: $nv,
-                next_major: $nm,
-                next_released: $nr,
-                path: $path
-              }' > ".db-updates/${MATRIX_OS}-${device_key}-${next_build}.json"
-          done
+            for check_dir in "$prev_dir" "$next_dir"; do
+              if ! compgen -G "$check_dir/*.ipsw" > /dev/null; then
+                echo "::error::No IPSW file downloaded in $check_dir for ${APPLEDB_OS:-$MATRIX_OS} ($DEVICE)"
+                exit 1
+              fi
+            done
 
       - name: Record leg updates & push
         env:
