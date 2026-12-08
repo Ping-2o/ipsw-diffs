@@ -1,0 +1,18 @@
+## portrait_filters_archive_bin.metallib
+
+> `/System/Library/CoreImage/PortraitFilters.cifilter/portrait_filters_archive_bin.metallib`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__reflection`
+- `__TEXT.__metallib`
+
+```diff
+
+   __TEXT.__reflection: 0x19690
+-  __TEXT.__compute: 0x90780
++  __TEXT.__compute: 0x90790
+   __TEXT.__descriptor: 0x6df0
+   __TEXT.__metallib: 0xe4dd40
+   Functions: 0
+```
