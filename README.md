@@ -2,11 +2,11 @@
 
 Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and filesystem diffs across Apple platforms — powered by [`blacktop/ipsw`](https://github.com/blacktop/ipsw) and backed by [`database.json`](database.json).
 
-![Total Diffs](https://img.shields.io/badge/Total_Diffs-190-blue?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-9-black?style=flat-square) ![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-10-success?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026--12--08_04%3A35%3A16_UTC-informational?style=flat-square)
+![Total Diffs](https://img.shields.io/badge/Total_Diffs-191-blue?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-9-black?style=flat-square) ![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-10-success?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026--12--08_07%3A24%3A32_UTC-informational?style=flat-square)
 
 > **On-Demand Diffs:** Trigger a comparison anytime from [**Actions -> Diff**](https://github.com/Ping-2o/ipsw-diffs/actions/workflows/diff.yml).
 
-**Jump to System:** [iOS (158)](#ios) | [iPadOS (2)](#ipados) | [macOS (25)](#macos) | [watchOS (1)](#watchos) | [tvOS (1)](#tvos) | [visionOS (2)](#visionos) | [audioOS (0)](#audioos) | [bridgeOS (0)](#bridgeos) | [HomeView (1)](#homeview)
+**Jump to System:** [iOS (159)](#ios) | [iPadOS (2)](#ipados) | [macOS (25)](#macos) | [watchOS (1)](#watchos) | [tvOS (1)](#tvos) | [visionOS (2)](#visionos) | [audioOS (0)](#audioos) | [bridgeOS (0)](#bridgeos) | [HomeView (1)](#homeview)
 
 ---
 
@@ -14,7 +14,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 
 | System | Tracked Devices | Latest Baseline | Diffs | Latest Report |
 | :--- | :--- | :--- | :---: | :--- |
-| [**iOS**](#ios) | `iPhone17,5`, `iPhone18,1` | **27.3 beta 3** `24C5058a` (2026-11-30) | **158** | [`24C5049f` -> `24C5058a`](iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a/README.md) |
+| [**iOS**](#ios) | `iPhone17,5`, `iPhone18,1` | **27.3 beta 3** `24C5058a` (2026-11-30) | **159** | [`24C5049f` -> `24C5058a`](iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a/README.md) |
 | [**iPadOS**](#ipados) | `iPad16,6` | **27.3 beta 3** `24C5058a` (2026-11-30) | **2** | [`24C5049f` -> `24C5058a`](iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a/README.md) |
 | [**macOS**](#macos) | `Mac17,6` | **27.2.26B5086k** `Mac18,5` (2026-11-30T00:00:00Z) | **25** | [`26A5421a` -> `26A5425a`](macOS/27_0_26A5421a_vs_27_0_26A5425a/README.md) |
 | [**watchOS**](#watchos) | `Watch7,11` | **27.2.1** `24S132` (2026-11-09) | **1** | [`24S118` -> `24S132`](watchOS/Watch7_11/27_2_24S118_vs_27_2_1_24S132/README.md) |
@@ -34,6 +34,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 
 | Device | Major | Version | Build | Released |
 | :--- | :---: | :--- | :---: | :--- |
+| `iPhone17,5` | `27.x` | **27.3.24C65** | `iPhone17,5` | — |
 | `iPhone17,5` | `18.x` | **18.4** | `22E5222f` | — |
 | `iPhone18,1` | `27.x` | **27.3 beta 3** | `24C5058a` | 2026-11-30 |
 | `iPhone18,1` | `26.x` | **26.7.1** | `23H30` | — |
@@ -64,7 +65,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 | `Legacy` | 27.0 | `24A5408d` | **27.0** | **`24A5418b`** | [Markdown](iOS/27_0_24A5408d_vs_27_0_24A5418b/README.md) / [Directory](iOS/27_0_24A5408d_vs_27_0_24A5418b) |
 | `Legacy` | 27.0 | `24A5390f` | **27.0** | **`24A5408d`** | [Markdown](iOS/27_0_24A5390f_vs_27_0_24A5408d/README.md) / [Directory](iOS/27_0_24A5390f_vs_27_0_24A5408d) |
 
-<details><summary>Archive (143 older iOS diffs)</summary>
+<details><summary>Archive (144 older iOS diffs)</summary>
 
 | Device | From Version | From Build | To Version | To Build | Report |
 | :--- | :--- | :---: | :--- | :---: | :--- |
@@ -210,6 +211,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 | `Legacy` | 15.8.6 | `19H402` | **15.8.7** | **`19H411`** | [Markdown](iOS/15_8_6_19H402__vs_15_8_7_19H411/README.md) / [Directory](iOS/15_8_6_19H402__vs_15_8_7_19H411) |
 | `Legacy` | 12.5.7 | `16H81` | **12.5.8** | **`16H88`** | [Markdown](iOS/12_5_7_16H81__vs_12_5_8_16H88/README.md) / [Directory](iOS/12_5_7_16H81__vs_12_5_8_16H88) |
 | `iPhone18,1` | 27.3 | `24C5058a` | **27.3.24C65** | **`iPhone18,1`** | [Markdown](iOS/iPhone18_1/27_3_24C5058a_vs_27_3_24C65_iPhone18,1/README.md) / [Directory](iOS/iPhone18_1/27_3_24C5058a_vs_27_3_24C65_iPhone18,1) |
+| `iPhone17,5` | 27.0 | `24A435` | **27.3.24C65** | **`iPhone17,5`** | [Markdown](iOS/iPhone17_5/27_0_24A435_vs_27_3_24C65_iPhone17,5/README.md) / [Directory](iOS/iPhone17_5/27_0_24A435_vs_27_3_24C65_iPhone17,5) |
 | `Legacy` | 23D8133 | `iPhone17,1` | **23D771330a** | **`iPhone17,1`** | [Markdown](iOS/23D8133__iPhone17,1__vs_23D771330a__iPhone17,1/README.md) / [Directory](iOS/23D8133__iPhone17,1__vs_23D771330a__iPhone17,1) |
 
 </details>
