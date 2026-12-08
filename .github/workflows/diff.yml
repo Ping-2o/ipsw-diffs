@@ -320,7 +320,11 @@ jobs:
           set -euo pipefail
           # Populate or refresh local AppleDB clone when APPLEDB_OS is set
           if [ -n "$APPLEDB_OS" ]; then
-            ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1 || true
+            find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
+            if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1; then
+              rm -rf "$HOME/.config/ipsw/appledb"
+              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --show-latest --no-color >/dev/null 2>&1 || true
+            fi
           fi
 
           python3 - <<'PY'
@@ -743,12 +747,50 @@ jobs:
           set -euo pipefail
           device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
 
-          # Remove any stale git lock files in cached AppleDB repo
-          find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
-
           resolve_ipsw_url() {
             local build="$1"
             if [ -n "$APPLEDB_OS" ]; then
+              local url=""
+              url="$(python3 - "$HOME/.config/ipsw" "$APPLEDB_OS" "$DEVICE" "$build" <<'PY'
+          import json, os, sys
+
+          home_ipsw, appledb_os, device, target_build = sys.argv[1:5]
+          os_root = None
+          for root, dirs, _ in os.walk(home_ipsw):
+              if "osFiles" in dirs:
+                  os_root = os.path.join(root, "osFiles", appledb_os)
+                  break
+
+          if not os_root or not os.path.isdir(os_root):
+              sys.exit(0)
+
+          for root, _, files in os.walk(os_root):
+              for fn in files:
+                  if not fn.endswith(".json"):
+                      continue
+                  try:
+                      with open(os.path.join(root, fn), "r", encoding="utf-8") as f:
+                          data = json.load(f)
+                  except Exception:
+                      continue
+                  if str(data.get("build", "")) != target_build:
+                      continue
+                  if device not in data.get("deviceMap", []):
+                      continue
+                  for src in data.get("sources", []):
+                      if src.get("type") == "ipsw" and device in src.get("deviceMap", []):
+                          links = [l for l in src.get("links", []) if l.get("active", True) and l.get("url")]
+                          links.sort(key=lambda l: 0 if l.get("preferred") else 1)
+                          if links:
+                              print(links[0]["url"])
+                              sys.exit(0)
+          PY
+              )"
+              if [ -n "$url" ]; then
+                printf '%s\n' "$url"
+                return 0
+              fi
+              find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
               ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
                 | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
             else
@@ -779,8 +821,12 @@ jobs:
             local build="$1"
             local out_dir="$2"
             echo "Falling back to ipsw dl for $build"
+            find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
             if [ -n "$APPLEDB_OS" ]; then
-              ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm; then
+                rm -rf "$HOME/.config/ipsw/appledb"
+                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              fi
             else
               ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
             fi
@@ -802,11 +848,11 @@ jobs:
             rm -rf "$prev_dir" "$next_dir"
             mkdir -p "$prev_dir" "$next_dir"
 
-            # Resolve URLs sequentially so ipsw never updates ~/.config/ipsw/appledb concurrently
+            # Resolve URLs sequentially before parallel aria2c downloads to avoid git lock contention
             prev_url="$(resolve_ipsw_url "$prev_build")"
             next_url="$(resolve_ipsw_url "$next_build")"
 
-            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build"
+            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build (aria2c parallel)"
             if [ -n "$prev_url" ] && [ -n "$next_url" ]; then
               download_with_aria2 "$prev_build" "$prev_url" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
               pid_prev=$!
@@ -822,8 +868,16 @@ jobs:
               cat "$RUNNER_TEMP/dl_next.log"
               [ "$rc" -eq 0 ] || exit "$rc"
             else
-              [ -n "$prev_url" ] && download_with_aria2 "$prev_build" "$prev_url" "$prev_dir" || fallback_ipsw_dl "$prev_build" "$prev_dir"
-              [ -n "$next_url" ] && download_with_aria2 "$next_build" "$next_url" "$next_dir" || fallback_ipsw_dl "$next_build" "$next_dir"
+              if [ -n "$prev_url" ]; then
+                download_with_aria2 "$prev_build" "$prev_url" "$prev_dir"
+              else
+                fallback_ipsw_dl "$prev_build" "$prev_dir"
+              fi
+              if [ -n "$next_url" ]; then
+                download_with_aria2 "$next_build" "$next_url" "$next_dir"
+              else
+                fallback_ipsw_dl "$next_build" "$next_dir"
+              fi
             fi
             echo "::endgroup::"
 
@@ -833,6 +887,55 @@ jobs:
                 exit 1
               fi
             done
+
+            echo "::group::Diff $prev_build -> $next_build"
+            mkdir -p "$DIFF_OUTPUT"
+            ipsw diff --output "$DIFF_OUTPUT" \
+              --device "$DEVICE" \
+              --markdown \
+              --fw \
+              --launchd \
+              --feat \
+              --strs \
+              --ent \
+              --files \
+              --starts \
+              --signatures "$RUNNER_TEMP/symbolicator/kernel" \
+              --block-list "__TEXT.__info_plist" \
+              --block-list "__AUTH_CONST.__auth_ptr" \
+              "$prev_dir"/*.ipsw \
+              "$next_dir"/*.ipsw
+            echo "::endgroup::"
+
+            rm -rf "$prev_dir" "$next_dir"
+
+            diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${next_build}" | head -n1 || true)"
+            mkdir -p .db-updates
+            jq -n \
+              --arg os "$MATRIX_OS" \
+              --arg dev "$DEVICE" \
+              --arg status "$status" \
+              --arg pb "$prev_build" \
+              --arg pv "$prev_version" \
+              --arg nb "$next_build" \
+              --arg nv "$next_version" \
+              --arg nm "$next_major" \
+              --arg nr "$next_released" \
+              --arg path "$diff_dir" \
+              '{
+                os: $os,
+                device: $dev,
+                status: $status,
+                do_diff: true,
+                prev_build: $pb,
+                prev_version: $pv,
+                next_build: $nb,
+                next_version: $nv,
+                next_major: $nm,
+                next_released: $nr,
+                path: $path
+              }' > ".db-updates/${MATRIX_OS}-${device_key}-${next_build}.json"
+          done
 
       - name: Record leg updates & push
         env:
