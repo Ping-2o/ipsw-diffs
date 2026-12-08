@@ -25,6 +25,18 @@
       "report": "visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a/README.md"
     },
     {
+      "device": "RealityDevice14,1",
+      "id": "visionOS/RealityDevice14_1/27_3_24N5307a_vs_27_3_24N310_RealityDevice14,1",
+      "next_build": "RealityDevice14,1",
+      "next_version": "27.3.24N310",
+      "os": "visionOS",
+      "path": "visionOS/RealityDevice14_1/27_3_24N5307a_vs_27_3_24N310_RealityDevice14,1",
+      "prev_build": "24N5307a",
+      "prev_version": "27.3",
+      "released": "",
+      "report": "visionOS/RealityDevice14_1/27_3_24N5307a_vs_27_3_24N310_RealityDevice14,1/README.md"
+    },
+    {
       "device": "AppleTV5,3",
       "id": "tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3",
       "next_build": "AppleTV5,3",
@@ -347,6 +359,18 @@
       "prev_version": "27.3 beta 2",
       "released": "2026-11-30",
       "report": "iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a/README.md"
+    },
+    {
+      "device": "iPad16,6",
+      "id": "iPadOS/iPad16_6/27_3_24C5058a_vs_27_3_24C65_iPad16,6",
+      "next_build": "iPad16,6",
+      "next_version": "27.3.24C65",
+      "os": "iPadOS",
+      "path": "iPadOS/iPad16_6/27_3_24C5058a_vs_27_3_24C65_iPad16,6",
+      "prev_build": "24C5058a",
+      "prev_version": "27.3",
+      "released": "",
+      "report": "iPadOS/iPad16_6/27_3_24C5058a_vs_27_3_24C65_iPad16,6/README.md"
     },
     {
       "device": "iPhone18,1",
@@ -2221,6 +2245,18 @@
       "report": "iOS/12_5_7_16H81__vs_12_5_8_16H88/README.md"
     },
     {
+      "device": "iPhone18,1",
+      "id": "iOS/iPhone18_1/27_3_24C5058a_vs_27_3_24C65_iPhone18,1",
+      "next_build": "iPhone18,1",
+      "next_version": "27.3.24C65",
+      "os": "iOS",
+      "path": "iOS/iPhone18_1/27_3_24C5058a_vs_27_3_24C65_iPhone18,1",
+      "prev_build": "24C5058a",
+      "prev_version": "27.3",
+      "released": "",
+      "report": "iOS/iPhone18_1/27_3_24C5058a_vs_27_3_24C65_iPhone18,1/README.md"
+    },
+    {
       "device": "Legacy",
       "id": "iOS/23D8133__iPhone17,1__vs_23D771330a__iPhone17,1",
       "next_build": "iPhone17,1",
@@ -2417,5 +2453,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-05T11:04:05Z"
+  "updated_at": "2026-12-08T04:35:16Z"
 }
