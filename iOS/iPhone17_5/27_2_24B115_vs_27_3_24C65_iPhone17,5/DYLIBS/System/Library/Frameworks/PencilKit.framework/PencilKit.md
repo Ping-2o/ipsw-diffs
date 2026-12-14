@@ -1,0 +1,1021 @@
+## PencilKit
+
+> `/System/Library/Frameworks/PencilKit.framework/PencilKit`
+
+```diff
+
+-622.1.2.0.0
+-  __TEXT.__text: 0x357494
+-  __TEXT.__objc_methlist: 0x261bc
+-  __TEXT.__const: 0x8f84
+-  __TEXT.__dlopen_cstrs: 0x563
+-  __TEXT.__constg_swiftt: 0x1f2c
+-  __TEXT.__swift5_typeref: 0x1f06
++622.2.5.0.0
++  __TEXT.__text: 0x364804
++  __TEXT.__objc_methlist: 0x26b3c
++  __TEXT.__const: 0x9084
++  __TEXT.__dlopen_cstrs: 0x625
++  __TEXT.__constg_swiftt: 0x1f50
++  __TEXT.__swift5_typeref: 0x1f56
+   __TEXT.__swift5_builtin: 0x118
+-  __TEXT.__swift5_reflstr: 0x1683
+-  __TEXT.__swift5_fieldmd: 0x1aac
++  __TEXT.__swift5_reflstr: 0x16ad
++  __TEXT.__swift5_fieldmd: 0x1ad4
+   __TEXT.__swift5_assocty: 0x728
+-  __TEXT.__swift5_proto: 0x398
+-  __TEXT.__swift5_types: 0x1dc
+-  __TEXT.__swift5_capture: 0xacc
+-  __TEXT.__cstring: 0xf96b
+-  __TEXT.__oslogstring: 0xedff
+-  __TEXT.__swift_as_entry: 0xf0
+-  __TEXT.__swift_as_cont: 0x218
+-  __TEXT.__swift_as_ret: 0xac
++  __TEXT.__swift5_proto: 0x3a0
++  __TEXT.__swift5_types: 0x1e0
++  __TEXT.__swift5_capture: 0xaf4
++  __TEXT.__cstring: 0xfde5
++  __TEXT.__oslogstring: 0x1021a
++  __TEXT.__swift_as_entry: 0xf8
++  __TEXT.__swift_as_cont: 0x234
++  __TEXT.__swift_as_ret: 0xb4
+   __TEXT.__swift5_protos: 0xc
+   __TEXT.__swift5_mpenum: 0x8
+-  __TEXT.__gcc_except_tab: 0x25584
++  __TEXT.__gcc_except_tab: 0x25988
+   __TEXT.__ustring: 0x23a
+-  __TEXT.__unwind_info: 0x107d0
+-  __TEXT.__eh_frame: 0x2ae8
++  __TEXT.__unwind_info: 0x10b90
++  __TEXT.__eh_frame: 0x2c18
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x6fe8
+-  __DATA_CONST.__objc_classlist: 0x1188
++  __DATA_CONST.__const: 0x71e8
++  __DATA_CONST.__objc_classlist: 0x11f8
+   __DATA_CONST.__objc_catlist: 0x80
+-  __DATA_CONST.__objc_protolist: 0x7e8
++  __DATA_CONST.__objc_protolist: 0x840
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__weak_got: 0x10
+-  __DATA_CONST.__objc_selrefs: 0x13650
++  __DATA_CONST.__objc_selrefs: 0x13a80
+   __DATA_CONST.__objc_protorefs: 0x118
+-  __DATA_CONST.__objc_superrefs: 0xdb0
+-  __DATA_CONST.__objc_arraydata: 0x958
+-  __DATA_CONST.__got: 0x22d0
+-  __AUTH_CONST.__const: 0x8688
+-  __AUTH_CONST.__cfstring: 0xe7c0
+-  __AUTH_CONST.__objc_const: 0x491d8
++  __DATA_CONST.__objc_superrefs: 0xdf8
++  __DATA_CONST.__objc_arraydata: 0x978
++  __DATA_CONST.__got: 0x24e8
++  __AUTH_CONST.__const: 0x8890
++  __AUTH_CONST.__cfstring: 0xebc0
++  __AUTH_CONST.__objc_const: 0x4a700
+   __AUTH_CONST.__weak_auth_got: 0x30
+-  __AUTH_CONST.__objc_intobj: 0x918
+-  __AUTH_CONST.__objc_arrayobj: 0x6d8
++  __AUTH_CONST.__objc_intobj: 0x978
++  __AUTH_CONST.__objc_arrayobj: 0x738
+   __AUTH_CONST.__objc_dictobj: 0x488
+   __AUTH_CONST.__objc_doubleobj: 0xb0
+-  __AUTH_CONST.__auth_got: 0x1e30
+-  __AUTH.__objc_data: 0xa680
++  __AUTH_CONST.__auth_got: 0x1eb8
++  __AUTH.__objc_data: 0xaae8
+   __AUTH.__data: 0xbf8
+-  __DATA.__objc_ivar: 0x2cdc
+-  __DATA.__data: 0x6da0
+-  __DATA.__bss: 0x7030
++  __DATA.__objc_ivar: 0x2d5c
++  __DATA.__data: 0x7218
++  __DATA.__bss: 0x7140
+   __DATA.__common: 0x160
+-  __DATA_DIRTY.__objc_ivar: 0x1178
++  __DATA_DIRTY.__objc_ivar: 0x11b4
+   __DATA_DIRTY.__objc_data: 0x1878
+   __DATA_DIRTY.__data: 0x78
+-  __DATA_DIRTY.__bss: 0x7f0
++  __DATA_DIRTY.__bss: 0x860
+   __DATA_DIRTY.__common: 0x20
+   - /System/Library/Frameworks/AVFAudio.framework/AVFAudio
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+
+   - /System/Library/PrivateFrameworks/AudioToolboxCore.framework/AudioToolboxCore
+   - /System/Library/PrivateFrameworks/BackBoardServices.framework/BackBoardServices
+   - /System/Library/PrivateFrameworks/BannerKit.framework/BannerKit
++  - /System/Library/PrivateFrameworks/BaseBoard.framework/BaseBoard
+   - /System/Library/PrivateFrameworks/Calculate.framework/Calculate
+   - /System/Library/PrivateFrameworks/CoreAnalytics.framework/CoreAnalytics
+   - /System/Library/PrivateFrameworks/CoreHandwriting.framework/CoreHandwriting
++  - /System/Library/PrivateFrameworks/FrontBoardServices.framework/FrontBoardServices
+   - /System/Library/PrivateFrameworks/GenerativeModels.framework/GenerativeModels
+   - /System/Library/PrivateFrameworks/IOMobileFramebuffer.framework/IOMobileFramebuffer
+   - /System/Library/PrivateFrameworks/InternationalSupport.framework/InternationalSupport
+
+   - /System/Library/PrivateFrameworks/MaterialKit.framework/MaterialKit
+   - /System/Library/PrivateFrameworks/OnBoardingKit.framework/OnBoardingKit
+   - /System/Library/PrivateFrameworks/ProtocolBuffer.framework/ProtocolBuffer
++  - /System/Library/PrivateFrameworks/RunningBoardServices.framework/RunningBoardServices
+   - /System/Library/PrivateFrameworks/SoftLinking.framework/SoftLinking
+   - /System/Library/PrivateFrameworks/SpringBoardServices.framework/SpringBoardServices
+   - /System/Library/PrivateFrameworks/TextInput.framework/TextInput
+
+   - /usr/lib/libicucore.A.dylib
+   - /usr/lib/libobjc.A.dylib
+   - /usr/lib/libz.1.dylib
++  - /usr/lib/swift/libswiftAccelerate.dylib
+   - /usr/lib/swift/libswiftCore.dylib
+   - /usr/lib/swift/libswiftCoreAudio.dylib
+   - /usr/lib/swift/libswiftCoreFoundation.dylib
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftQuartzCore.dylib
+   - /usr/lib/swift/libswiftSpatial.dylib
++  - /usr/lib/swift/libswiftSynchronization.dylib
+   - /usr/lib/swift/libswiftUniformTypeIdentifiers.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 18494
+-  Symbols:   33152
+-  CStrings:  3599
++  Functions: 18730
++  Symbols:   33707
++  CStrings:  3742
+ 
+Symbols:
++ +[PKPaletteFloatingKeyboardController isPresentingRegularKeyboard]
++ +[PKPencilVisualIntelligenceAction actionWithEventType:invocationSource:fromWindowScene:]
++ +[PKPencilVisualIntelligenceAction sendActionWithEventType:fromWindowScene:]
++ +[PKPencilVisualIntelligenceAction sendActionWithEventType:invocationSource:fromWindowScene:]
++ +[PKPencilVisualIntelligenceInteraction existingPencilVisualIntelligenceInteractionForWindowScene:]
++ +[PKPencilVisualIntelligenceInteractionImplFactory makePencilVisualIntelligenceInteractionImplWithInteraction:]
++ +[PKPencilVisualIntelligenceInteractionSpringBoardController sharedController]
++ +[PKPencilVisualIntelligencePreferences _isPencilDoubleTapVisualIntelligenceHighlightPlatformSupported]
++ +[PKPencilVisualIntelligencePreferences disallowedAppBundleIdentifiers]
++ +[PKPencilVisualIntelligencePreferences globalPencilDoubleTapVisualIntelligenceHighlightEnabled]
++ +[PKPencilVisualIntelligencePreferences isPencilDoubleTapVisualIntelligenceHighlightSupported]
++ +[PKPencilVisualIntelligencePreferences isPencilVisualIntelligenceAllowedInCurrentApp]
++ +[PKPencilVisualIntelligencePreferences setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]
++ +[PKPencilVisualIntelligencePreferences sharedInstance]
++ +[PKSettingsDaemon globalPencilDoubleTapVisualIntelligenceHighlightEnabled]
++ +[PKSettingsDaemon setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]
++ +[PKTextInputSingleElementFinder _isTappableViewOutsideElement:atPositionInWindow:]
++ +[PKTextInputSingleElementFinder _viewHasPencilTapGestureRecognizer:]
++ +[PKTextInputUtilities textRangeAdjustmentGestureRecognizerInView:]
++ -[PKDeviceLockStateObserver initWithHandler:]
++ -[PKDeviceLockStateObserver isDeviceLocked]
++ -[PKMetalRenderer flippedViewScissor]
++ -[PKMetalResourceHandler compositeEraseShaderWithMode:clipping:colorAttachmentIndex:renderMask:secondaryPaintEnabled:bitmapEraserMask:pipelineConfig:]
++ -[PKPencilSqueezeController _dismissPaletteView]
++ -[PKPencilSqueezeInteraction _dismissPaletteView]
++ -[PKPencilSqueezeInteraction _isSqueezeInProgress]
++ -[PKPencilVisualIntelligenceAction _expectsResponse]
++ -[PKPencilVisualIntelligenceAction bundleIdentifier]
++ -[PKPencilVisualIntelligenceAction eventType]
++ -[PKPencilVisualIntelligenceAction invocationSource]
++ -[PKPencilVisualIntelligenceAction keyDescriptionForSetting:]
++ -[PKPencilVisualIntelligenceAction systemDisplayIdentifier]
++ -[PKPencilVisualIntelligenceActionHandler handleAction:]
++ -[PKPencilVisualIntelligenceBannerView .cxx_destruct]
++ -[PKPencilVisualIntelligenceBannerView init]
++ -[PKPencilVisualIntelligenceBannerView intrinsicContentSize]
++ -[PKPencilVisualIntelligenceBannerViewController .cxx_destruct]
++ -[PKPencilVisualIntelligenceBannerViewController dealloc]
++ -[PKPencilVisualIntelligenceBannerViewController delegate]
++ -[PKPencilVisualIntelligenceBannerViewController dismiss]
++ -[PKPencilVisualIntelligenceBannerViewController init]
++ -[PKPencilVisualIntelligenceBannerViewController isClippingEnabled]
++ -[PKPencilVisualIntelligenceBannerViewController loadView]
++ -[PKPencilVisualIntelligenceBannerViewController preferredContentSize]
++ -[PKPencilVisualIntelligenceBannerViewController present]
++ -[PKPencilVisualIntelligenceBannerViewController presentableDidAppearAsBanner:]
++ -[PKPencilVisualIntelligenceBannerViewController presentableWillDisappearAsBanner:withReason:]
++ -[PKPencilVisualIntelligenceBannerViewController presentableWillNotAppearAsBanner:withReason:]
++ -[PKPencilVisualIntelligenceBannerViewController providesHostedContent]
++ -[PKPencilVisualIntelligenceBannerViewController requestIdentifier]
++ -[PKPencilVisualIntelligenceBannerViewController requesterIdentifier]
++ -[PKPencilVisualIntelligenceBannerViewController setDelegate:]
++ -[PKPencilVisualIntelligenceBannerViewController supportedInterfaceOrientations]
++ -[PKPencilVisualIntelligenceBannerViewController viewController]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView init]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView sizeThatFits:]
++ -[PKPencilVisualIntelligenceHoverIndicatorToolTipView sizeToFit]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController .cxx_destruct]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _handleHoverGesture:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _handlePencilTouchDown:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _removeGestureRecognizers]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _removeToolTipView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _toolTipCenterForHoverLocation:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController _updateToolTipView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController dealloc]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController delegate]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController dismissToolTip]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController loadView]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController presentToolTip]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController setDelegate:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController viewDidAppear:]
++ -[PKPencilVisualIntelligenceHoverIndicatorViewController viewDidDisappear:]
++ -[PKPencilVisualIntelligenceInteraction .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteraction _deviceLockStateDidChange]
++ -[PKPencilVisualIntelligenceInteraction _shouldEnableFallbackPencilInteraction]
++ -[PKPencilVisualIntelligenceInteraction _toolPickerWillShow:]
++ -[PKPencilVisualIntelligenceInteraction _updatePencilInteractionTap]
++ -[PKPencilVisualIntelligenceInteraction dealloc]
++ -[PKPencilVisualIntelligenceInteraction didMoveToView:]
++ -[PKPencilVisualIntelligenceInteraction enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteraction exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteraction init]
++ -[PKPencilVisualIntelligenceInteraction pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteraction pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteraction pencilVisualIntelligencePreferencesDidChange:]
++ -[PKPencilVisualIntelligenceInteraction reclaimSystemFocus]
++ -[PKPencilVisualIntelligenceInteraction view]
++ -[PKPencilVisualIntelligenceInteraction willMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl _sendPencilVisualIntelligenceActionForEventType:invocationSource:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl didMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteractionClientAppImpl pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _analyticsCacheHighlightOriginWithInvocationSource:bundleIdentifier:systemDisplayIdentifier:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _overlayAlertDidTearDownForHandle:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _sendAnalyticsSignal:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController _updateTouchDeliveryObservation]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController dealloc]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController enterPencilVisualIntelligenceHighlightForAction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController init]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidBeginInterceptingTouches]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidEndInterceptingTouches]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController overlayDidMakeSelection]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController registerInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remoteAlertHandle:didInvalidateWithError:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remoteAlertHandleDidDeactivate:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilInteractionDidReceiveSqueeze]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilInteractionDidReceiveTap]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilVisualIntelligenceDidReceiveEnterHighlightNotification]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController remotePencilVisualIntelligenceDidReceiveExitHighlightNotification]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController setPencilVisualIntelligenceHighlightEnabled:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController togglePencilVisualIntelligenceHighlightForAction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController touchDeliveryDidObserveOccurrence:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardController unregisterInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl .cxx_destruct]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl _dispatchPencilVisualIntelligenceEventType:invocationSource:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl _handleHoverGesture:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl dealloc]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl didMoveToView:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl enterPencilVisualIntelligenceHighlightWithInvocationSource:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl exitPencilVisualIntelligenceHighlight]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl initWithInteraction:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl pencilInteraction:didReceiveSqueeze:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl pencilInteraction:didReceiveTap:]
++ -[PKPencilVisualIntelligenceInteractionSpringBoardImpl willMoveToView:]
++ -[PKPencilVisualIntelligencePassthroughView hitTest:withEvent:]
++ -[PKPencilVisualIntelligencePreferences .cxx_destruct]
++ -[PKPencilVisualIntelligencePreferences _handleEnhancedSiriAvailabilityDidChange]
++ -[PKPencilVisualIntelligencePreferences _handleRemotePencilVisualIntelligenceSettingsDidChange]
++ -[PKPencilVisualIntelligencePreferences _notifyPencilVisualIntelligencePreferencesDidChange]
++ -[PKPencilVisualIntelligencePreferences addObserver:]
++ -[PKPencilVisualIntelligencePreferences dealloc]
++ -[PKPencilVisualIntelligencePreferences init]
++ -[PKPencilVisualIntelligencePreferences removeObserver:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver .cxx_destruct]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver _notifyHandlersForEnterHighlight:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver addRemoteNotificationHandler:]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver dealloc]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver init]
++ -[PKPencilVisualIntelligenceRemoteNotificationObserver removeRemoteNotificationHandler:]
++ -[PKRecognitionController fetchMappedTranscriptionForStrokes:cancelBlock:completion:]
++ -[PKRecognitionController fetchTranscriptionForStrokes:makePresentable:cancelBlock:completion:]
++ -[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]
++ -[PKRecognitionSessionManager fetchTranscriptionForStrokes:makePresentable:cancelBlock:completion:]
++ -[PKRemotePencilInteractionObserver addPencilInteractionHandler:]
++ -[PKRemotePencilInteractionObserver removePencilInteractionHandler:]
++ -[PKSelectionController setIsWritingToolsManagingSelection:]
++ -[PKSqueezePaletteButtonFactory makeVisualIntelligenceButtonWithAction:]
++ -[PKSqueezePaletteViewMiniPaletteLayout wantsVisualIntelligenceButtonVisible]
++ -[PKSqueezePaletteViewUndoRedoLayout wantsVisualIntelligenceButtonVisible]
++ -[PKStroke _isWritingToolsGeneratedStroke]
++ -[PKStroke _setIsWritingToolsGeneratedStroke:]
++ -[PKTextInputInteraction _shouldAvoidStartingDrawingForSelectionHandleTouch:hitView:]
++ -[PKTextInputInteraction _touch:isInsideSelectionHandleHitRegionForGestureInView:]
++ -[PKTileController strokes:updateWithAdditionalStrokes:]
++ -[PKTiledCanvasView _updateMetalLayerDisplayCompositing]
++ -[PKTiledCanvasView attachmentCoversCanvas]
++ -[PKTiledView _additionalStrokesAppliedForDrawing:]
++ -[PKToolPicker pencilVisualIntelligencePreferencesDidChange:]
++ GCC_except_table215
++ GCC_except_table227
++ GCC_except_table335
++ GCC_except_table338
++ GCC_except_table342
++ GCC_except_table345
++ GCC_except_table352
++ GCC_except_table354
++ GCC_except_table358
++ GCC_except_table362
++ GCC_except_table370
++ GCC_except_table377
++ GCC_except_table381
++ GCC_except_table386
++ GCC_except_table390
++ GCC_except_table393
++ GCC_except_table400
++ GCC_except_table407
++ GCC_except_table413
++ GCC_except_table480
++ _$s10Foundation6LocaleV8LanguageV6system_AE4siritMR
++ _$s10Foundation6LocaleV8LanguageV6system_AE4siritMd
++ _$s15Synchronization6AtomicVMn
++ _$s15Synchronization6AtomicVySbGMR
++ _$s15Synchronization6AtomicVySbGMd
++ _$s16GenerativeModels0aB12AvailabilityV0C0O10restrictedyA2E14RestrictedInfoVcAEmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O11unavailableyA2E15UnavailableInfoVcAEmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO026selectedLanguageIneligibleE0yAI10Foundation6LocaleV0H0VcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO030selectedSiriLanguageIneligibleE0yAI10Foundation6LocaleV0I0VcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO040selectedLanguageDoesNotMatchSelectedSiriH0yA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO040selectedLanguageDoesNotMatchSelectedSirihE0yAI10Foundation6LocaleV0H0V_AOtcAImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO10sharedIPadyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO13policyLimitedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO14unknownUseCaseyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO15useCaseDisabledyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16deviceIsInsecureyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16deviceNotCapableyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16localeIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16regionIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO16signInNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO17externalBootDriveyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO19parentalRestrictionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO19workspaceNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO20profileMisconfiguredyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO21deviceClassIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO21mdmAndParentalControlyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO24countryBillingIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO25countryLocationIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO26selectedLanguageIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO30externalIntelligenceNotAllowedyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO30selectedSiriLanguageIneligibleyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO34useCaseDoesNotSupportCurrentRegionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO35useCaseDoesNotAllowUserLocaleRegionyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO35useCaseDoesNotSupportSystemLanguageyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO38useCaseDoesNotSupportRequestedLanguageyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonO39useCaseDoesNotAllowCurrentIPCountryCodeyA2ImFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOAISHAAWL
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV0D6ReasonOSHAAMc
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoV7reasonsShyAG0D6ReasonOGvg
++ _$s16GenerativeModels0aB12AvailabilityV0C0O15UnavailableInfoVMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0O2eeoiySbAE_AEtFZ
++ _$s16GenerativeModels0aB12AvailabilityV0C0O9availableyA2EmFWC
++ _$s16GenerativeModels0aB12AvailabilityV0C0OMa
++ _$s16GenerativeModels0aB12AvailabilityV0C0OMn
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgMR
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgMd
++ _$s16GenerativeModels0aB12AvailabilityV0C0OSgWOh
++ _$s16GenerativeModels0aB12AvailabilityV12enhancedSiriAC0C0OvgZ
++ _$s16GenerativeModels0aB12AvailabilityV19enhancedSiriChangesAC08EnhancedE14ChangeSequenceVvgZ
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV17makeAsyncIteratorAE0J0VyF
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVAGScIAAWL
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVAGScIAAWlTm
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVMa
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceV8IteratorVScIAAMc
++ _$s16GenerativeModels0aB12AvailabilityV26EnhancedSiriChangeSequenceVMa
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO11presentableyA2EmFWC
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO16topTranscriptionyA2EmFWC
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO2eeoiySbAE_AEtFZ
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO4hash4intoys6HasherVz_tF
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO9hashValueSivg
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatO9hashValueSivpMV
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOAESQAAWL
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOAESQAAWl
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOMF
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOMa
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOMf
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOMn
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatON
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAAMc
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAAMcMK
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAASH13_rawHashValue4seedS2i_tFTW
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAASH4hash4intoys6HasherVz_tFTW
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAASH9hashValueSivgTW
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAASQWb
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSQAAMc
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSQAAMcMK
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOSQAASQ2eeoiySbx_xtFZTW
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOWV
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOwet
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOwst
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOwug
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOwui
++ _$s9PencilKit25RecognitionStrokeProviderC10TextFormatOwup
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaF
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFAGyYaYCXEfU_yScCyAGs5NeverOGXEfU_SbycfU_TA
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFAGyYaYCXEfU_yScCyAGs5NeverOGXEfU_yAGYbcfU0_
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFAGyYaYCXEfU_yScCyAGs5NeverOGXEfU_yAGYbcfU0_TA
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFTQ1_
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFTY0_
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFTY2_
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFTu
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokes6formatSSSgSayAA8PKStrokeVG_AC0G6FormatOtYaFyyXEfU0_TA
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFTQ0_
++ _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFTY1_
++ _$s9PencilKit30PKTiledViewAnimationControllerC019hideStrokesAndStartE033_EA3564AC04D8BA328C91CB29423F696CLL_2in05tiledD08durationSbSayAA8PKStrokeVG_AA9PKDrawingVSo0cD0CSdtYaFyScCySbs5NeverOGXEfU_yycfU_
++ _$s9PencilKit30PKTiledViewAnimationControllerC019hideStrokesAndStartE033_EA3564AC04D8BA328C91CB29423F696CLL_2in05tiledD08durationSbSayAA8PKStrokeVG_AA9PKDrawingVSo0cD0CSdtYaFyScCySbs5NeverOGXEfU_yycfU_TA
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ11_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ5_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ8_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY12_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY4_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY6_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY9_
++ _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFyScCyyts5NeverOGXEfU0_
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL2os6LoggerVvp
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL_WZ
++ _$s9PencilKit6logger33_1B03D49F872D9BBBC7D92B44B9228791LL_Wz
++ _$sIeAgH_ytIeAgHr_TRTA.100TQ0_
++ _$sIeAgH_ytIeAgHr_TRTA.100Tu
++ _$sIeAgH_ytIeAgHr_TRTA.115TQ0_
++ _$sIeAgH_ytIeAgHr_TRTA.115Tu
++ _$sIeAgH_ytIeAgHr_TRTA.130TQ0_
++ _$sIeAgH_ytIeAgHr_TRTA.130Tu
++ _$sIeAgH_ytIeAgHr_TRTA.145TQ0_
++ _$sIeAgH_ytIeAgHr_TRTA.145Tu
++ _$sIeghH_IeAgH_TRTA.110TQ0_
++ _$sIeghH_IeAgH_TRTA.110Tu
++ _$sIeghH_IeAgH_TRTA.125TQ0_
++ _$sIeghH_IeAgH_TRTA.125Tu
++ _$sIeghH_IeAgH_TRTA.140TQ0_
++ _$sIeghH_IeAgH_TRTA.140Tu
++ _$sIeghH_IeAgH_TRTA.95TQ0_
++ _$sIeghH_IeAgH_TRTA.95Tu
++ _$sSSSgIeghg_So8NSStringCSgIeyBhy_TR
++ _$sSSSgMR
++ _$sSSSgMd
++ _$sSbIegd_SbIeyBd_TR
++ _$sScCySSSgs5NeverOGMR
++ _$sScCySSSgs5NeverOGMd
++ _$sScI4next7ElementQzSgyYaKFTj
++ _$sScI4next7ElementQzSgyYaKFTjTu
++ _$sSh11descriptionSSvg
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriAvailableSbvgZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriSupportedSbvgZTf4d_n
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE23isEnhancedSiriSupportedSbvgZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZTo
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TA
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TATQ0_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TATu
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TQ1_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY0_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY2_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY3_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_TY4_
++ _$sSo37PKPencilVisualIntelligencePreferencesC9PencilKitE29_setUpEnhancedSiriObservationyyFZyyYacfU_Tu
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.82TQ0_
++ _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.82Tu
++ _BNBannerRevocationReasonDragDismissal
++ _FBSSceneVisibilityEndowmentNamespace
++ _OBJC_CLASS_$_BKSTouchDeliveryObservationService
++ _OBJC_CLASS_$_BNBannerSource
++ _OBJC_CLASS_$_BSAction
++ _OBJC_CLASS_$_BSMutableSettings
++ _OBJC_CLASS_$_CHContextualTextResults
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceAction
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceActionHandler
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceBannerView
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceBannerViewController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteraction
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionImplFactory
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ _OBJC_CLASS_$_PKPencilVisualIntelligencePassthroughView
++ _OBJC_CLASS_$_PKPencilVisualIntelligencePreferences
++ _OBJC_CLASS_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ _OBJC_CLASS_$_RBSProcessHandle
++ _OBJC_CLASS_$_RBSProcessIdentifier
++ _OBJC_CLASS_$_RBSProcessIdentity
++ _OBJC_CLASS_$_RBSProcessPredicate
++ _OBJC_CLASS_$_RBSProcessState
++ _OBJC_CLASS_$_RBSProcessStateDescriptor
++ _OBJC_CLASS_$_SBSRemoteAlertActivationContext
++ _OBJC_CLASS_$_SBSRemoteAlertConfigurationContext
++ _OBJC_CLASS_$_SBSRemoteAlertDefinition
++ _OBJC_CLASS_$_SBSRemoteAlertHandle
++ _OBJC_IVAR_$_PKPencilSqueezeController.__isSqueezeInProgress
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceBannerView._contentStackView
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._deviceLockStateObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._fallbackPencilInteraction
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._impl
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteraction._view
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionClientAppImpl._view
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._deviceLockStateObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightBundleIdentifier
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightInvocationSource
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._highlightSystemDisplayIdentifier
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._observingTouchDelivery
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._overlayAlertHandle
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._overlayInterceptsTouches
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pencilHoverInRange
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pencilVisualIntelligenceHighlightEnabled
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._pidBundleIdCache
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._remotePencilInteractionObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._remotePencilNotificationObserver
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardController._weakInteractions
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._controller
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._interaction
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._isPencilHoverInRange
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl._pencilHoverGestureRecognizer
++ _OBJC_IVAR_$_PKPencilVisualIntelligencePreferences._observers
++ _OBJC_IVAR_$_PKPencilVisualIntelligenceRemoteNotificationObserver._weakHandlers
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonAngle
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonCenterXConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonCenterYConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonHeightConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._viButtonWidthConstraint
++ _OBJC_IVAR_$_PKSqueezePaletteViewUndoRedoLayout._visualIntelligenceButton
++ _OBJC_METACLASS_$_BSAction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceAction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceActionHandler
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceBannerView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceBannerViewController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteraction
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionImplFactory
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ _OBJC_METACLASS_$_PKPencilVisualIntelligencePassthroughView
++ _OBJC_METACLASS_$_PKPencilVisualIntelligencePreferences
++ _OBJC_METACLASS_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ _PKPaletteToolOrderKey
++ _PKPencilDoubleTapForVIEnabled
++ _PKPencilSqueezeForVIEnabled
++ _PKPencilVisualIntelligenceHoverIndicatorViewLength
++ _PKPencilVisualIntelligenceHoverToolTipBottomMargin
++ _PKPencilVisualIntelligenceOverlayConfigurationIdentifier
++ _PKPencilVisualIntelligenceOverlayInitialChromeBanner
++ _PKPencilVisualIntelligenceOverlayInitialChromeKey
++ _PKPencilVisualIntelligenceOverlayInitialChromeTooltip
++ _PKRemoteEnterPencilVisualIntelligenceHighlightNotification
++ _PKRemoteExitPencilVisualIntelligenceHighlightNotification
++ _PKSqueezePaletteVisualIntelligenceButtonCanShow
++ _PKSqueezePaletteVisualIntelligenceViewMargin
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligenceAction
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_CLASS_METHODS_PKPencilVisualIntelligencePreferences(PencilKit)
++ __OBJC_$_CLASS_METHODS_PKTextInputSingleElementFinder
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceAction
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceActionHandler
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceBannerView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligencePassthroughView
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligencePreferences
++ __OBJC_$_INSTANCE_METHODS_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceBannerView
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligencePreferences
++ __OBJC_$_INSTANCE_VARIABLES_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_$_PROP_LIST_BNHostedContentProviding
++ __OBJC_$_PROP_LIST_BNPresentable
++ __OBJC_$_PROP_LIST_BNPresentableIdentifying
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceAction
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteraction
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_$_PROP_LIST_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNPresentable
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_BNPresentableObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_INSTANCE_METHODS_OPT_SBSRemoteAlertHandleObserver
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentable
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_METHOD_TYPES_BNPresentableObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_METHOD_TYPES_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_METHOD_TYPES_SBSRemoteAlertHandleObserver
++ __OBJC_$_PROTOCOL_REFS_BKSTouchDeliveryObserving
++ __OBJC_$_PROTOCOL_REFS_BNBannerSourceDelegate
++ __OBJC_$_PROTOCOL_REFS_BNHostedContentProviding
++ __OBJC_$_PROTOCOL_REFS_BNPresentable
++ __OBJC_$_PROTOCOL_REFS_BNPresentableIdentifying
++ __OBJC_$_PROTOCOL_REFS_BNPresentableObserving
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_$_PROTOCOL_REFS_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_$_PROTOCOL_REFS_PKRemotePencilInteractionHandling
++ __OBJC_$_PROTOCOL_REFS_SBSRemoteAlertHandleObserver
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_CLASS_PROTOCOLS_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceAction
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceActionHandler
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceBannerView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionImplFactory
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligencePassthroughView
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligencePreferences
++ __OBJC_CLASS_RO_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_LABEL_PROTOCOL_$_BKSTouchDeliveryObserving
++ __OBJC_LABEL_PROTOCOL_$_BNBannerSourceDelegate
++ __OBJC_LABEL_PROTOCOL_$_BNHostedContentProviding
++ __OBJC_LABEL_PROTOCOL_$_BNPresentable
++ __OBJC_LABEL_PROTOCOL_$_BNPresentableIdentifying
++ __OBJC_LABEL_PROTOCOL_$_BNPresentableObserving
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_LABEL_PROTOCOL_$_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_LABEL_PROTOCOL_$_PKRemotePencilInteractionHandling
++ __OBJC_LABEL_PROTOCOL_$_SBSRemoteAlertHandleObserver
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceAction
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceActionHandler
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceBannerView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceBannerViewController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorToolTipView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceHoverIndicatorViewController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteraction
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionClientAppImpl
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionImplFactory
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardController
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceInteractionSpringBoardImpl
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligencePassthroughView
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligencePreferences
++ __OBJC_METACLASS_RO_$_PKPencilVisualIntelligenceRemoteNotificationObserver
++ __OBJC_PROTOCOL_$_BKSTouchDeliveryObserving
++ __OBJC_PROTOCOL_$_BNBannerSourceDelegate
++ __OBJC_PROTOCOL_$_BNHostedContentProviding
++ __OBJC_PROTOCOL_$_BNPresentable
++ __OBJC_PROTOCOL_$_BNPresentableIdentifying
++ __OBJC_PROTOCOL_$_BNPresentableObserving
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligenceInteractionImpl
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligencePreferencesObserving
++ __OBJC_PROTOCOL_$_PKPencilVisualIntelligenceRemoteNotificationHandling
++ __OBJC_PROTOCOL_$_PKRemotePencilInteractionHandling
++ __OBJC_PROTOCOL_$_SBSRemoteAlertHandleObserver
++ __PKHandleRemotePencilVisualIntelligenceHighlightNotification
++ __PKHandleRemotePencilVisualIntelligenceSettingsDidChange
++ ___45-[PKDeviceLockStateObserver initWithHandler:]_block_invoke
++ ___45-[PKPencilVisualIntelligenceInteraction init]_block_invoke
++ ___48-[PKPencilSqueezeController _dismissPaletteView]_block_invoke
++ ___49-[PKToolPicker _hasSeenPencilPairingUIDidChange:]_block_invoke
++ ___55+[PKPencilVisualIntelligencePreferences sharedInstance]_block_invoke
++ ___55-[PKPencilVisualIntelligenceInteraction didMoveToView:]_block_invoke
++ ___59-[PKPencilVisualIntelligenceInteraction reclaimSystemFocus]_block_invoke
++ ___66-[PKPencilVisualIntelligenceInteractionSpringBoardController init]_block_invoke
++ ___67+[PKTextInputUtilities textRangeAdjustmentGestureRecognizerInView:]_block_invoke
++ ___71+[PKPencilVisualIntelligencePreferences disallowedAppBundleIdentifiers]_block_invoke
++ ___72-[PKRecognitionController supportsRefinementForStrokes:completionBlock:]_block_invoke_2
++ ___76-[PKPencilVisualIntelligenceHoverIndicatorViewController _updateToolTipView]_block_invoke
++ ___77-[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]_block_invoke
++ ___77-[PKPencilVisualIntelligenceHoverIndicatorViewController _setToolTipVisible:]_block_invoke_2
++ ___78+[PKPencilVisualIntelligenceInteractionSpringBoardController sharedController]_block_invoke
++ ___79+[PKSettingsDaemon setGlobalPencilDoubleTapVisualIntelligenceHighlightEnabled:]_block_invoke
++ ___85-[PKRecognitionController fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke
++ ___87-[PKRecognitionSessionManager fetchTranscriptionForStrokes:cancelBlock:withCompletion:]_block_invoke
++ ___87-[PKRecognitionSessionManager fetchTranscriptionForStrokes:cancelBlock:withCompletion:]_block_invoke_2
++ ___89-[PKPencilVisualIntelligenceRemoteNotificationObserver _notifyHandlersForEnterHighlight:]_block_invoke
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke_2
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke_3
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke_4
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke_5
++ ___89-[PKRecognitionSessionManager fetchMappedTranscriptionForStrokes:cancelBlock:completion:]_block_invoke_6
++ ___96-[PKPencilVisualIntelligenceInteractionSpringBoardController _overlayAlertDidTearDownForHandle:]_block_invoke
++ ___96-[PKPencilVisualIntelligenceInteractionSpringBoardController touchDeliveryDidObserveOccurrence:]_block_invoke
++ ___99-[PKRecognitionSessionManager fetchTranscriptionForStrokes:makePresentable:cancelBlock:completion:]_block_invoke
++ ___99-[PKRecognitionSessionManager fetchTranscriptionForStrokes:makePresentable:cancelBlock:completion:]_block_invoke_2
++ ___99-[PKRecognitionSessionManager fetchTranscriptionForStrokes:makePresentable:cancelBlock:completion:]_block_invoke_3
++ ____PKHandleRemotePencilVisualIntelligenceSettingsDidChange_block_invoke
++ ____PKPencilVIAllowedTouchBundleIds_block_invoke
++ ___block_descriptor_40_e8_32bs_e8_v12?0i8ls32l8
++ ___block_descriptor_40_ea8_32bs_e33_v16?0"CHContextualTextResults"8ls32l8
++ ___block_descriptor_40_ea8_32bs_e35_v24?0"NSString"8"NSDictionary"16ls32l8
++ ___block_descriptor_48_ea8_32s40bs_e33_v16?0"CHContextualTextResults"8ls40l8s32l8
++ ___block_descriptor_48_ea8_32s40s_e33_v32?0"NSValue"8"NSArray"16^B24ls32l8s40l8
++ ___block_descriptor_64_ea8_32s40s48bs56bs_e5_v8?0ls32l8s48l8s56l8s40l8
++ ___block_descriptor_65_ea8_32s40s48bs56bs_e5_v8?0ls32l8s48l8s56l8s40l8
++ ___block_descriptor_65_ea8_32s40s48bs56bs_e5_v8?0ls48l8s56l8s32l8s40l8
++ ___block_descriptor_72_ea8_32s40s48s56bs64bs_e5_v8?0ls56l8s64l8s32l8s40l8s48l8
++ ___getIASignalAnalyticsClass_block_invoke
++ ___getkSBUIPresentableShouldBypassScreenSharingUserInfoKeySymbolLoc_block_invoke
++ ___swift_closure_destructor.64Tm
++ ___swift_closure_destructor.68Tm
++ __swift_FORCE_LOAD_$_swiftAccelerate
++ __swift_FORCE_LOAD_$_swiftAccelerate_$_PencilKit
++ _associated conformance 9PencilKit25RecognitionStrokeProviderC10TextFormatOSHAASQ
++ _kPKRemotePencilVisualIntelligenceSettingsDidChangeNotificationName
++ _kSBSLockStateNotifyKey
++ _notify_get_state
++ _notify_register_dispatch
++ _swift_task_addCancellationHandler
++ _swift_task_removeCancellationHandler
++ _swift_willThrowTypedImpl
++ _symbolic SSSg
++ _symbolic ScCySSSg_____G s5NeverO
++ _symbolic So11PKTiledViewC
++ _symbolic _____ 9PencilKit25RecognitionStrokeProviderC10TextFormatO
++ _symbolic _____6system_AA4sirit 10Foundation6LocaleV8LanguageV
++ _symbolic _____Sg 16GenerativeModels0aB12AvailabilityV0C0O
++ _symbolic _____ySbG 15Synchronization6AtomicV
+- -[PKMetalResourceHandler compositeEraseShaderWithMode:clipping:colorAttachmentIndex:secondaryPaintEnabled:bitmapEraserMask:pipelineConfig:]
+- -[PKRecognitionController fetchTranscriptionForStrokes:withCompletion:]
+- -[PKRecognitionSessionManager fetchTranscriptionForStrokes:callCompletionOnMainThread:cancelBlock:withCompletion:]
+- GCC_except_table228
+- GCC_except_table328
+- GCC_except_table341
+- GCC_except_table343
+- GCC_except_table350
+- GCC_except_table353
+- GCC_except_table355
+- GCC_except_table360
+- GCC_except_table367
+- GCC_except_table373
+- GCC_except_table378
+- GCC_except_table382
+- GCC_except_table387
+- GCC_except_table391
+- GCC_except_table395
+- GCC_except_table401
+- GCC_except_table409
+- GCC_except_table479
+- _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFTQ1_
+- _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFTY0_
+- _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFTY2_
+- _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFyScCySSs5NeverOGXEfU_ySSYbcfU_
+- _$s9PencilKit25RecognitionStrokeProviderC14recognizedText7strokesSSSgSayAA8PKStrokeVG_tYaFyScCySSs5NeverOGXEfU_ySSYbcfU_TA
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ4_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ6_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTQ9_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY5_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFTY8_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFyScCyyts5NeverOGXEfU1_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFyScCyyts5NeverOGXEfU1_yycfU_
+- _$s9PencilKit30PKTiledViewAnimationControllerC6refine4from2to2inSo13PKUndoCommandCSgSayAA8PKStrokeVG_AmA9PKDrawingVtYaFyScCyyts5NeverOGXEfU1_yycfU_TA
+- _$sIeAgH_ytIeAgHr_TRTA.114TQ0_
+- _$sIeAgH_ytIeAgHr_TRTA.114Tu
+- _$sIeAgH_ytIeAgHr_TRTA.129TQ0_
+- _$sIeAgH_ytIeAgHr_TRTA.129Tu
+- _$sIeAgH_ytIeAgHr_TRTA.144TQ0_
+- _$sIeAgH_ytIeAgHr_TRTA.144Tu
+- _$sIeAgH_ytIeAgHr_TRTA.99TQ0_
+- _$sIeAgH_ytIeAgHr_TRTA.99Tu
+- _$sIeghH_IeAgH_TRTA.109TQ0_
+- _$sIeghH_IeAgH_TRTA.109Tu
+- _$sIeghH_IeAgH_TRTA.124TQ0_
+- _$sIeghH_IeAgH_TRTA.124Tu
+- _$sIeghH_IeAgH_TRTA.139TQ0_
+- _$sIeghH_IeAgH_TRTA.139Tu
+- _$sIeghH_IeAgH_TRTA.94TQ0_
+- _$sIeghH_IeAgH_TRTA.94Tu
+- _$sSSIeghg_So8NSStringCIeyBhy_TR
+- _$sScCySSs5NeverOGMR
+- _$sScCySSs5NeverOGMd
+- _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.81TQ0_
+- _$sxIeAgHr_xs5Error_pIegHrzo_s8SendableRzs5NeverORs_r0_lTRyt_Tgq5TA.81Tu
+- ___114-[PKRecognitionSessionManager fetchTranscriptionForStrokes:callCompletionOnMainThread:cancelBlock:withCompletion:]_block_invoke
+- ___114-[PKRecognitionSessionManager fetchTranscriptionForStrokes:callCompletionOnMainThread:cancelBlock:withCompletion:]_block_invoke_2
+- ___71-[PKRecognitionController fetchTranscriptionForStrokes:withCompletion:]_block_invoke
+- ___swift_closure_destructor.63Tm
+- ___swift_closure_destructor.67Tm
+- _symbolic ScCySS_____G s5NeverO
+CStrings:
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:293: libc++ Hardening assertion __k != __leftmost failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:603: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:615: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:633: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:638: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:669: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:682: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:692: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:697: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__utility/is_pointer_in_range.h:38: libc++ Hardening assertion std::__is_valid_range(__begin, __end) failed: [__begin, __end) is not a valid range\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:1161: libc++ Hardening assertion __position != end() failed: vector::erase(iterator) called with a non-dereferenceable iterator\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:1171: libc++ Hardening assertion __first <= __last failed: vector::erase(first, last) called with invalid range\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:414: libc++ Hardening assertion __n < size() failed: vector[] index out of bounds\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:419: libc++ Hardening assertion __n < size() failed: vector[] index out of bounds\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:434: libc++ Hardening assertion !empty() failed: front() called on an empty vector\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:442: libc++ Hardening assertion !empty() failed: back() called on an empty vector\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:446: libc++ Hardening assertion !empty() failed: back() called on an empty vector\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/__vector/vector.h:509: libc++ Hardening assertion !empty() failed: vector::pop_back called on an empty vector\n"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/usr/include/c++/v1/list:1500: libc++ Hardening assertion this != std::addressof(__c) failed: list::splice(iterator, list) called with this == &list\n"
++ "Avoid element %@ because the touch is on tappable view %@ outside of it"
++ "Avoid starting to draw on view %@ because the touch is inside a text selection handle's hit region"
++ "EnterHighlightDoubleTap"
++ "EnterHighlightSqueezePalette"
++ "EnterHighlightUnspecified"
++ "ExitHighlight"
++ "Highlight"
++ "Highlight to Ask Siri"
++ "IASignalAnalytics"
++ "IntelligenceFlow"
++ "LassoSelection"
++ "PENCIL_VI_BANNER_TITLE"
++ "PENCIL_VI_TOOLTIP_TITLE"
++ "PKPaletteToolOrder"
++ "PKPencilDoubleTapVisualIntelligenceHighlightEnabledKey"
++ "PKPencilVisualIntelligenceBannerViewController dealloc"
++ "PKPencilVisualIntelligenceBannerViewController init"
++ "PKRemoteEnterPencilVisualIntelligenceHighlightNotification"
++ "PKRemoteExitPencilVisualIntelligenceHighlightNotification"
++ "PKRemotePencilVisualIntelligenceSettingsDidChange"
++ "PencilDoubleTapForVI"
++ "PencilSqueezeForVI"
++ "PencilVI"
++ "PencilVisualIntelligence"
++ "PencilVisualIntelligenceOverlay"
++ "UITextRangeAdjustmentGestureRecognizer"
++ "Unable to init %@ -- unsupported"
++ "VI button tapped"
++ "Visual-Intelligence-Button"
++ "_updatePencilInteractionTap called before interaction setup!"
++ "activate pencil vi overlay remote alert: %{private}@"
++ "add handler: %p"
++ "add pencil vi settings observer: %{private}@"
++ "banner"
++ "banner presentation failed, error: %@"
++ "bundleIdentifier"
++ "clean up interaction: %p, view: %p, id: %{private}@"
++ "com.apple.PencilKit.PencilVisualIntelligenceEffectsViewService"
++ "com.apple.camera"
++ "com.apple.campo"
++ "com.apple.pencil.pairing.app"
++ "device did lock -- exit pencil vi highlight"
++ "disallowed app is visible: %{private}@"
++ "dismiss pencil vi banner"
++ "dismiss squeeze palette for pencil tap vi highlight"
++ "enter"
++ "error dismissing banner: %@"
++ "eventType"
++ "exit"
++ "exit pencil vi highlight -- tool picker (Markup) presented"
++ "failed to get bundle identifier for pid %d"
++ "failed to get process handle for pid %d, error: %@"
++ "failed to get process states for disallowed apps, error: %@"
++ "force first responder to resign for pencil VI highlight"
++ "handle device lock state change -- reevaluate pencil vi interaction"
++ "handle enhanced Siri availability change: pencilVisualIntelligenceEnabled: %{BOOL}d"
++ "handle enter pencil vi highlight"
++ "handle exit pencil vi highlight"
++ "handle local enter pencil vi highlight request"
++ "handle local exit pencil vi highlight request"
++ "handle overlay did begin intercepting touches"
++ "handle overlay did end intercepting touches"
++ "handle overlay did make selection"
++ "handle pencil vi enter action from display: %{private}@"
++ "handle pencil vi exit action from display: %{private}@"
++ "handle pencil vi overlay did begin intercepting touches action from display: %{private}@"
++ "handle pencil vi overlay did end intercepting touches action from display: %{private}@"
++ "handle pencil vi overlay did make selection action from display: %{private}@"
++ "handle pencil vi preferences did change"
++ "handle pencil vi toggle action from display: %{private}@"
++ "handle remote pencil vi enter highlight notification"
++ "handle remote pencil vi exit highlight notification"
++ "handle remote pencil vi settings change, pencilVisualIntelligenceEnabled: %{BOOL}d"
++ "handle remote pencil visual intelligence %s highlight notification"
++ "handle toggle pencil vi highlight"
++ "handle visual intelligence button tapped"
++ "hideStrokesAndStartAnimation(_:in:tiledView:duration:)"
++ "ignoring pencil vi action -- unexpected action class: %{public}@"
++ "ignoring pencil vi action -- unrecognized event type: %ld"
++ "initialChrome"
++ "invalidate pencil vi overlay remote alert"
++ "invocationSource"
++ "invoke pencil vi for window scene: %{private}@"
++ "isEnhancedSiriSupported: %{bool}d, reasons: %s"
++ "isEnhancedSiriSupported: false"
++ "kSBUIPresentableShouldBypassScreenSharingUserInfoKey"
++ "lasso.badge.sparkles"
++ "make pencil vi interaction for client app: %@"
++ "make pencil vi interaction for springboard: %@"
++ "no pencil vi interaction found for window scene: %{private}@"
++ "notify %s highlight notification handler: %p"
++ "notify pencil vi settings did change, observer: %{private}@"
++ "overlay remote alert finished tearing down"
++ "pencil vi banner did appear"
++ "pencil vi banner will disappear, reason: %@"
++ "pencil vi banner won't appear, reason: %@"
++ "pencil vi double-tap enabled: %{BOOL}d"
++ "pencil vi double-tap set enabled: %{BOOL}d"
++ "pencil vi interaction: %p, enable pencil interaction: %{BOOL}d, on view: %p, bundle: %{private}@"
++ "pencil vi unsupported: bincompat iOS on visionOS"
++ "pencil vi unsupported: ff"
++ "pencil vi unsupported: siri"
++ "present pencil vi banner"
++ "reclaim pencil vi system focus: %p"
++ "recognizedText(strokes:format:)"
++ "register interaction: %p"
++ "remove handler: %p"
++ "remove pencil hover gesture recognizer"
++ "remove pencil touch down gesture recognizer"
++ "remove pencil vi settings observer: %{private}@"
++ "resign first responder: %{private}@"
++ "send pencil vi action for event type %ld, invocation source %ld via app workspace"
++ "send pencil vi analytics signal: %{private}@, payload: %{private}@"
++ "set pencil double-tap for VI highlight enabled: %{BOOL}d"
++ "set pencil vi highlight enabled: %{BOOL}d, pencilHoverInRange: %{BOOL}d, from bundle id: %{private}@, from invocation: %ld"
++ "set up interaction: %p, view: %p, id: %{private}@"
++ "skip enabling pencil vi highlight -- device is locked"
++ "skip enabling pencil vi highlight -- disallowed app is visible"
++ "skip pencil squeeze for vi highlight -- not currently enabled"
++ "skip pencil tap for vi highlight -- not currently enabled"
++ "skip pencil tap for vi highlight -- squeeze in progress"
++ "skip pencil vi action -- active tool picker visible"
++ "skip pencil vi action -- markup squeeze palette visible"
++ "skip pencil vi action -- no window"
++ "skip pencil vi action -- not allowed in current app: %{private}@"
++ "skip pencil vi analytics signal: %{private}@ -- InputAnalytics unavailable"
++ "softlink:o:path:/System/Library/PrivateFrameworks/InputAnalytics.framework/InputAnalytics"
++ "start observing touch delivery down events"
++ "stop observing touch delivery events"
++ "systemDisplayIdentifier"
++ "tooltip"
++ "touch down occurred in context: %u, pid: %d, bundleId: %{private}@"
++ "unable to find window to install pencil gesture recognizers"
++ "unable to invoke pencil vi -- no window scene found"
++ "unable to invoke pencil vi -- pencil vi not allowed in current app"
++ "unable to read pencil double-tap for vi highlight preference -- unsupported"
++ "unable to send pencil vi action for event type %ld -- no app workspace"
++ "unable to set pencil double-tap for VI highlight setting, error: %@"
++ "unable to set pencil double-tap for vi highlight preference -- unsupported"
++ "underlyingBundleId"
++ "unregister interaction: %p"
++ "v12@?0i8"
++ "v24@?0@\"NSString\"8@\"NSDictionary\"16"
++ "v32@?0@\"NSValue\"8@\"NSArray\"16^B24"
++ "vi-state-changed"
++ "\xf2"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:293: libc++ Hardening assertion __k != __leftmost failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:603: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:615: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:633: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:638: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:669: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:682: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:692: libc++ Hardening assertion __first != __end failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__algorithm/sort.h:697: libc++ Hardening assertion __last != __begin failed: Would read out of bounds, does your comparator satisfy the strict-weak ordering requirement?\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__utility/is_pointer_in_range.h:38: libc++ Hardening assertion std::__is_valid_range(__begin, __end) failed: [__begin, __end) is not a valid range\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:1161: libc++ Hardening assertion __position != end() failed: vector::erase(iterator) called with a non-dereferenceable iterator\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:1171: libc++ Hardening assertion __first <= __last failed: vector::erase(first, last) called with invalid range\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:414: libc++ Hardening assertion __n < size() failed: vector[] index out of bounds\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:419: libc++ Hardening assertion __n < size() failed: vector[] index out of bounds\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:434: libc++ Hardening assertion !empty() failed: front() called on an empty vector\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:442: libc++ Hardening assertion !empty() failed: back() called on an empty vector\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:446: libc++ Hardening assertion !empty() failed: back() called on an empty vector\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/__vector/vector.h:509: libc++ Hardening assertion !empty() failed: vector::pop_back called on an empty vector\n"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/usr/include/c++/v1/list:1500: libc++ Hardening assertion this != std::addressof(__c) failed: list::splice(iterator, list) called with this == &list\n"
+- "recognizedText(strokes:)"
+- "\xa2"
+- "\xf0\xf1\x82A\xf01"
+```

@@ -1,0 +1,2307 @@
+## Message
+
+> `/System/Library/PrivateFrameworks/Message.framework/Message`
+
+```diff
+
+-3901.200.71.2.2
+-  __TEXT.__text: 0xb01390
+-  __TEXT.__objc_methlist: 0x144c4
+-  __TEXT.__const: 0x6b898
+-  __TEXT.__gcc_except_tab: 0x370c0
+-  __TEXT.__cstring: 0x31576
++3901.300.60.0.0
++  __TEXT.__text: 0xc1d438
++  __TEXT.__objc_methlist: 0x148f4
++  __TEXT.__const: 0x7b3c8
++  __TEXT.__gcc_except_tab: 0x3798c
++  __TEXT.__cstring: 0x322d6
+   __TEXT.__dlopen_cstrs: 0xae
+-  __TEXT.__oslogstring: 0x27ec0
++  __TEXT.__oslogstring: 0x287e0
+   __TEXT.__ustring: 0x23ca
+-  __TEXT.__swift5_typeref: 0x10d2c
+-  __TEXT.__swift5_capture: 0x33978
+-  __TEXT.__constg_swiftt: 0xda74
+-  __TEXT.__swift5_reflstr: 0xf390
+-  __TEXT.__swift5_fieldmd: 0x15508
+-  __TEXT.__swift5_builtin: 0xd70
+-  __TEXT.__swift5_assocty: 0x1d38
+-  __TEXT.__swift5_proto: 0x2a40
+-  __TEXT.__swift5_types: 0x1834
+-  __TEXT.__swift5_mpenum: 0x7f0
+-  __TEXT.__swift5_protos: 0x6c
+-  __TEXT.__swift_as_entry: 0x8
+-  __TEXT.__swift_as_ret: 0x8
+-  __TEXT.__swift_as_cont: 0xc
+-  __TEXT.__unwind_info: 0x1ec88
+-  __TEXT.__eh_frame: 0x18b40
++  __TEXT.__swift5_typeref: 0x144fa
++  __TEXT.__swift5_capture: 0x354c8
++  __TEXT.__constg_swiftt: 0x106bc
++  __TEXT.__swift5_reflstr: 0x11310
++  __TEXT.__swift5_fieldmd: 0x19bb4
++  __TEXT.__swift5_builtin: 0xe4c
++  __TEXT.__swift5_assocty: 0x2b80
++  __TEXT.__swift5_proto: 0x3ac8
++  __TEXT.__swift5_types: 0x1c30
++  __TEXT.__swift5_mpenum: 0x860
++  __TEXT.__swift5_protos: 0x84
++  __TEXT.__swift_as_entry: 0x68
++  __TEXT.__swift_as_ret: 0x78
++  __TEXT.__swift_as_cont: 0xe4
++  __TEXT.__unwind_info: 0x23968
++  __TEXT.__eh_frame: 0x1d61c
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x15470
+-  __DATA_CONST.__objc_classlist: 0xb68
++  __DATA_CONST.__const: 0x15558
++  __DATA_CONST.__objc_classlist: 0xbb0
+   __DATA_CONST.__objc_catlist: 0x70
+-  __DATA_CONST.__objc_protolist: 0x530
++  __DATA_CONST.__objc_protolist: 0x548
+   __DATA_CONST.__objc_imageinfo: 0x8
+   __DATA_CONST.__weak_got: 0x10
+-  __DATA_CONST.__objc_selrefs: 0xb8c0
+-  __DATA_CONST.__objc_protorefs: 0x1b0
+-  __DATA_CONST.__objc_superrefs: 0x678
++  __DATA_CONST.__objc_selrefs: 0xbab0
++  __DATA_CONST.__objc_protorefs: 0x1c8
++  __DATA_CONST.__objc_superrefs: 0x690
+   __DATA_CONST.__objc_arraydata: 0xeb8
+-  __DATA_CONST.__got: 0x2eb0
+-  __AUTH_CONST.__const: 0xacda8
+-  __AUTH_CONST.__cfstring: 0x18740
+-  __AUTH_CONST.__objc_const: 0x23108
++  __DATA_CONST.__got: 0x2f80
++  __AUTH_CONST.__const: 0xba2d8
++  __AUTH_CONST.__cfstring: 0x186c0
++  __AUTH_CONST.__objc_const: 0x23cf0
+   __AUTH_CONST.__weak_auth_got: 0x20
+   __AUTH_CONST.__objc_intobj: 0x9a8
+   __AUTH_CONST.__objc_arrayobj: 0xb10
+   __AUTH_CONST.__objc_dictobj: 0x78
+-  __AUTH_CONST.__auth_got: 0x4098
+-  __AUTH.__objc_data: 0x5e28
+-  __AUTH.__data: 0xb5d0
+-  __DATA.__objc_ivar: 0x1388
+-  __DATA.__data: 0xe9c8
++  __AUTH_CONST.__auth_got: 0x4358
++  __AUTH.__objc_data: 0x6148
++  __AUTH.__data: 0xd910
++  __DATA.__objc_ivar: 0x13b8
++  __DATA.__data: 0x12da0
+   __DATA.__crash_info: 0x148
+-  __DATA.__bss: 0x53a60
+-  __DATA.__common: 0xec9
++  __DATA.__bss: 0x74900
++  __DATA.__common: 0x1189
+   __DATA_DIRTY.__objc_data: 0x1040
+-  __DATA_DIRTY.__bss: 0x310
++  __DATA_DIRTY.__bss: 0x320
+   - /System/Library/Frameworks/AVFoundation.framework/AVFoundation
+   - /System/Library/Frameworks/Accounts.framework/Accounts
+   - /System/Library/Frameworks/CFNetwork.framework/CFNetwork
+
+   - /usr/lib/swift/libswift_StringProcessing.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  Functions: 48722
+-  Symbols:   21355
+-  CStrings:  8552
++  Functions: 56480
++  Symbols:   22967
++  CStrings:  8811
+ 
+Symbols:
++ +[MFAPSManager APSURLTokenInfo]
++ +[MFAPSManager applePushServiceBundle]
++ +[MFAccountHealer log]
++ -[GmailAccount serverRoleForType:]
++ -[IMAPAccount _deleteHook]
++ -[IMAPAccount _postContentsDidChangeForMailboxes:]
++ -[IMAPAccount _postExternalNotificationsForMailboxes:]
++ -[IMAPAccount handlePushNotificationOnMailboxRemoteIDs:]
++ -[IMAPAccount serverRoleForType:]
++ -[MFAPSManager requestWebPushURLForTopic:vapidPublicKey:completion:]
++ -[MFAPSManager setWebPushHandler:forTopic:]
++ -[MFAccountAutoFetchController startExpectingOneTimeCodeForAccount:]
++ -[MFAccountAutoFetchController stopExpectingOneTimeCodeForAccount:]
++ -[MFAccountHealer .cxx_destruct]
++ -[MFAccountHealer _alternateAccount]
++ -[MFAccountHealer _fetchServerFromACEDB:forIncomingServer:]
++ -[MFAccountHealer _getMailAccountFromDeliveryAccount:]
++ -[MFAccountHealer _lastTimeConnectToACEDBForAccount:]
++ -[MFAccountHealer _overwriteAccount:withAlternateAccount:]
++ -[MFAccountHealer _renewCredentialsWithError:completionHandler:]
++ -[MFAccountHealer _shouldHealAccount:withNewAccount:]
++ -[MFAccountHealer account]
++ -[MFAccountHealer alternateAccount]
++ -[MFAccountHealer error]
++ -[MFAccountHealer healFromAlternateAccountWithCompletion:]
++ -[MFAccountHealer healSilentlyWithCompletion:]
++ -[MFAccountHealer initWithAccount:networkController:error:]
++ -[MFAccountHealer networkController]
++ -[MFAccountHealer shouldHealFromAlternateAccount]
++ -[MFConnection authenticateUsingAccount:scheme:]
++ -[MFMailboxHierarchyNode .cxx_destruct]
++ -[MFMailboxHierarchyNode _findNodeForMailbox:removeNode:]
++ -[MFMailboxHierarchyNode addChild:]
++ -[MFMailboxHierarchyNode children]
++ -[MFMailboxHierarchyNode description]
++ -[MFMailboxHierarchyNode displayName]
++ -[MFMailboxHierarchyNode findNodeForMailbox:]
++ -[MFMailboxHierarchyNode initWithMailbox:]
++ -[MFMailboxHierarchyNode level]
++ -[MFMailboxHierarchyNode mailbox]
++ -[MFMailboxHierarchyNode parentMailbox]
++ -[MFMailboxHierarchyNode removeNodeForMailbox:]
++ -[MFMailboxHierarchyNode setDisplayName:]
++ -[MFMailboxHierarchyNode setLevel:]
++ -[MFMailboxHierarchyNode setParentMailbox:]
++ -[MFMailboxHierarchyTree .cxx_destruct]
++ -[MFMailboxHierarchyTree _addChildNode:toParentNode:]
++ -[MFMailboxHierarchyTree _insertMailboxUidsFlattenedFromMailboxNode:intoArray:currentLevel:]
++ -[MFMailboxHierarchyTree addChildMailbox:forMailboxNode:]
++ -[MFMailboxHierarchyTree displayNameForMailbox:]
++ -[MFMailboxHierarchyTree flattenedMailboxTreeRepresentation]
++ -[MFMailboxHierarchyTree initWithRootMailbox:]
++ -[MFMailboxHierarchyTree levelForMailbox:]
++ -[MFMailboxHierarchyTree mailboxHasSubMailboxes:]
++ -[MFMailboxHierarchyTree moveMailbox:toParent:]
++ -[MFMailboxHierarchyTree parentForMailbox:]
++ -[MFMailboxHierarchyTree removeNodeForMailbox:]
++ -[MFMailboxHierarchyTree rootMailboxNode]
++ -[MFMailboxHierarchyTree setDisplayName:forMailbox:]
++ -[MFMailboxUid _mailboxPersistenceForRemoteID]
++ -[MFMailboxUid childWithServerRole:]
++ -[MFMailboxUid descendantWithServerRole:]
++ -[MFMailboxUid level]
++ -[MFMailboxUid remoteID]
++ -[MFMailboxUid serverRole]
++ -[MFMailboxUid setRemoteID:]
++ -[MFSMTPConnection _authenticationSchemesToTryForAccount:preferredScheme:]
++ -[MFSearchableIndexManager_iOS downloadStatistics]
++ -[MFSearchableIndexManager_iOS initWithDatabase:messagePersistence:richLinkPersistence:hookRegistry:accountsProvider:]
++ -[MFSearchableIndexManager_iOS test_tearDown]
++ -[MailAccount _addGenericChildrenToMailboxTree:forNode:hideNotes:]
++ -[MailAccount _addSpecialMailbox:toTree:]
++ -[MailAccount _allMailboxesIncludingLocals:withOutbox:hideInbox:hideNotes:]
++ -[MailAccount _putMailboxesRootedAt:intoArray:hideNotes:]
++ -[MailAccount _treeOfAllMailboxesIncludingLocals:withOutbox:hideInbox:hideNotes:]
++ -[MailAccount addSpecialMailbox:toArray:]
++ -[MailAccount allMailboxUidsSortedWithSpecialsAtTopIncludingLocals:]
++ -[MailAccount emailAddressesIncludingAliases]
++ -[MailAccount treeOfAllGenericMailboxes]
++ -[MailAccount treeOfAllMailboxUidsSortedWithSpecialsAtTopIncludingLocals:client:outbox:]
++ GCC_except_table166
++ GCC_except_table226
++ GCC_except_table238
++ GCC_except_table277
++ GCC_except_table278
++ GCC_except_table321
++ GCC_except_table332
++ GCC_except_table338
++ GCC_except_table342
++ GCC_except_table350
++ GCC_except_table378
++ GCC_except_table380
++ GCC_except_table400
++ GCC_except_table403
++ GCC_except_table422
++ GCC_except_table450
++ GCC_except_table472
++ GCC_except_table475
++ GCC_except_table481
++ GCC_except_table484
++ GCC_except_table485
++ GCC_except_table486
++ GCC_except_table487
++ GCC_except_table490
++ GCC_except_table491
++ GCC_except_table500
++ GCC_except_table514
++ GCC_except_table519
++ GCC_except_table521
++ GCC_except_table523
++ GCC_except_table524
++ GCC_except_table525
++ GCC_except_table526
++ GCC_except_table551
++ GCC_except_table554
++ GCC_except_table556
++ GCC_except_table557
++ GCC_except_table558
++ GCC_except_table560
++ _APSURLTokenInfo.klass
++ _APSURLTokenInfo.onceToken
++ _EDMailboxRoleFromSpecialUseAttributes
++ _MFAPSManagerErrorDomain
++ _OBJC_CLASS_$_EDAddMailboxRemoteIDUpgradeStep
++ _OBJC_CLASS_$_EDAddSearchableAccountsTableUpgradeStep
++ _OBJC_CLASS_$_EDServerMessagePersistence
++ _OBJC_CLASS_$_MFAccountHealer
++ _OBJC_CLASS_$_MFMailboxHierarchyNode
++ _OBJC_CLASS_$_MFMailboxHierarchyTree
++ _OBJC_IVAR_$_MFAPSManager._webPushHandlers
++ _OBJC_IVAR_$_MFAccountHealer._account
++ _OBJC_IVAR_$_MFAccountHealer._alternateAccount
++ _OBJC_IVAR_$_MFAccountHealer._error
++ _OBJC_IVAR_$_MFAccountHealer._networkController
++ _OBJC_IVAR_$_MFCertificateTrustInfo._isTrustConfigured
++ _OBJC_IVAR_$_MFCertificateTrustInfo._trust
++ _OBJC_IVAR_$_MFMailboxHierarchyNode._children
++ _OBJC_IVAR_$_MFMailboxHierarchyNode._displayName
++ _OBJC_IVAR_$_MFMailboxHierarchyNode._level
++ _OBJC_IVAR_$_MFMailboxHierarchyNode._mailbox
++ _OBJC_IVAR_$_MFMailboxHierarchyNode._parentMailbox
++ _OBJC_IVAR_$_MFMailboxHierarchyTree._mailboxStructureHasBeenCached
++ _OBJC_IVAR_$_MFMailboxHierarchyTree._nodesByMailbox
++ _OBJC_IVAR_$_MFMailboxHierarchyTree._rootMailboxNode
++ _OBJC_METACLASS_$_MFAccountHealer
++ _OBJC_METACLASS_$_MFMailboxHierarchyNode
++ _OBJC_METACLASS_$_MFMailboxHierarchyTree
++ _OBJC_METACLASS_$__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ _OBJC_METACLASS_$__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ __CompareMFMailboxHierarchyNodes
++ __DATA__TtC12NIOIMAPCore219NIONetworkInterface
++ __DATA__TtC7Message20JMAPPushRegistration
++ __DATA__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ __DATA__TtC8JMAPCore10JMAPClient
++ __DATA__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ __DATA__TtCV12NIOIMAPCore216NIONetworkDeviceP33_0376AFE35F6C75FF3DBC73C1B95A56AC7Backing
++ __INSTANCE_METHODS__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ __INSTANCE_METHODS__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ __IVARS__TtC12NIOIMAPCore219NIONetworkInterface
++ __IVARS__TtC12NIOIMAPCore23Box
++ __IVARS__TtC7Message20JMAPPushRegistration
++ __IVARS__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ __IVARS__TtC8JMAPCore10JMAPClient
++ __IVARS__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ __IVARS__TtCV12NIOIMAPCore216NIONetworkDeviceP33_0376AFE35F6C75FF3DBC73C1B95A56AC7Backing
++ __METACLASS_DATA__TtC12NIOIMAPCore219NIONetworkInterface
++ __METACLASS_DATA__TtC7Message20JMAPPushRegistration
++ __METACLASS_DATA__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ __METACLASS_DATA__TtC8JMAPCore10JMAPClient
++ __METACLASS_DATA__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ __METACLASS_DATA__TtCV12NIOIMAPCore216NIONetworkDeviceP33_0376AFE35F6C75FF3DBC73C1B95A56AC7Backing
++ __OBJC_$_CLASS_METHODS_IMAPAccount(URLComponents|Swift)
++ __OBJC_$_CLASS_METHODS_MFAccountAutoFetchController(Swift)
++ __OBJC_$_CLASS_METHODS_MFAccountHealer
++ __OBJC_$_CLASS_PROP_LIST_MFAccountHealer
++ __OBJC_$_INSTANCE_METHODS_IMAPAccount(URLComponents|Swift)
++ __OBJC_$_INSTANCE_METHODS_MFAccountHealer
++ __OBJC_$_INSTANCE_METHODS_MFMailboxHierarchyNode
++ __OBJC_$_INSTANCE_METHODS_MFMailboxHierarchyTree
++ __OBJC_$_INSTANCE_VARIABLES_MFAccountHealer
++ __OBJC_$_INSTANCE_VARIABLES_MFMailboxHierarchyNode
++ __OBJC_$_INSTANCE_VARIABLES_MFMailboxHierarchyTree
++ __OBJC_$_PROP_LIST_MFAccountHealer
++ __OBJC_$_PROP_LIST_MFMailboxHierarchyNode
++ __OBJC_CLASS_PROTOCOLS_$_MFAccountHealer
++ __OBJC_CLASS_RO_$_MFAccountHealer
++ __OBJC_CLASS_RO_$_MFMailboxHierarchyNode
++ __OBJC_CLASS_RO_$_MFMailboxHierarchyTree
++ __OBJC_METACLASS_RO_$_MFAccountHealer
++ __OBJC_METACLASS_RO_$_MFMailboxHierarchyNode
++ __OBJC_METACLASS_RO_$_MFMailboxHierarchyTree
++ __PROTOCOLS__TtC7MessageP33_2E5593978000CC81741F5B785C5DDC7B26SameOriginRedirectDelegate
++ __PROTOCOLS__TtCC8JMAPCore10JMAPClientP33_433B19AE96FC22D7151227C4178DE44518URLSessionDelegate
++ ___22+[MFAccountHealer log]_block_invoke
++ ___31+[MFAPSManager APSURLTokenInfo]_block_invoke
++ ___38+[MFAPSManager applePushServiceBundle]_block_invoke
++ ___43-[MFAPSManager setWebPushHandler:forTopic:]_block_invoke
++ ___46-[MFAccountHealer healSilentlyWithCompletion:]_block_invoke
++ ___54-[MFAccountHealer _getMailAccountFromDeliveryAccount:]_block_invoke
++ ___58-[MFAccountHealer healFromAlternateAccountWithCompletion:]_block_invoke
++ ___64-[MFAccountHealer _renewCredentialsWithError:completionHandler:]_block_invoke
++ ___67-[MFAccountAutoFetchController stopExpectingOneTimeCodeForAccount:]_block_invoke
++ ___68-[MFAPSManager requestWebPushURLForTopic:vapidPublicKey:completion:]_block_invoke
++ ___68-[MFAccountAutoFetchController startExpectingOneTimeCodeForAccount:]_block_invoke
++ ___93+[MailAccount _accountContainingEmailAddress:matchingAddress:fullUserName:includingInactive:]_block_invoke_2
++ ___93+[MailAccount _accountContainingEmailAddress:matchingAddress:fullUserName:includingInactive:]_block_invoke_3
++ ___block_descriptor_32_e25_v16?0"<MFTaskManager>"8l
++ ___block_descriptor_40_ea8_32bs_e20_v24?0Q8"MFError"16ls32l8
++ ___block_descriptor_40_ea8_32s_e42_B48?0{EDMessageRemoteIDAndGlobal=IIqqqq}8ls32l8
++ ___block_descriptor_48_ea8_32s40bs_e33_v24?0"APSURLToken"8"NSError"16ls40l8s32l8
++ ___block_descriptor_48_ea8_32s40bs_e8_v12?0B8ls32l8s40l8
++ ___block_descriptor_49_ea8_32s40bs_e5_v8?0ls40l8s32l8
++ ___block_descriptor_56_ea8_32s40s48bs_e5_v8?0ls48l8s32l8s40l8
++ ___block_descriptor_80_ea8_32s40s48s56r64r_e42_B48?0{EDMessageRemoteIDAndGlobal=IIqqqq}8ls32l8s40l8s48l8r56l8r64l8
++ ___block_descriptor_88_ea8_32s40s48s56s64r72r_e42_B48?0{EDMessageRemoteIDAndGlobal=IIqqqq}8ls32l8s40l8s48l8s56l8r64l8r72l8
++ ___preferredMatchingAccount_block_invoke
++ ___swift_closure_destructor.31Tm
++ ___swift_exist.box.addr_destructor.14Tm
++ ___swift_get_extra_inhabitant_index.132Tm
++ ___swift_get_extra_inhabitant_index.161Tm
++ ___swift_get_extra_inhabitant_index.175Tm
++ ___swift_get_extra_inhabitant_index.37Tm
++ ___swift_memcpy121_8
++ ___swift_memcpy160_8
++ ___swift_memcpy20_4
++ ___swift_memcpy258_8
++ ___swift_memcpy280_8
++ ___swift_memcpy50_8
++ ___swift_memcpy51_8
++ ___swift_memcpy58_8
++ ___swift_memcpy82_8
++ ___swift_project_boxed_opaque_existential_1Tm
++ ___swift_store_extra_inhabitant_index.133Tm
++ ___swift_store_extra_inhabitant_index.162Tm
++ ___swift_store_extra_inhabitant_index.176Tm
++ ___swift_store_extra_inhabitant_index.38Tm
++ ___unnamed_10
++ ___unnamed_11
++ ___unnamed_12
++ ___unnamed_134
++ ___unnamed_15
++ ___unnamed_16
++ ___unnamed_18
++ ___unnamed_21
++ ___unnamed_23
++ ___unnamed_5
++ ___unnamed_6
++ ___unnamed_64
++ ___unnamed_72
++ ___unnamed_9
++ __mailboxesWithRemoteIDs
++ __swift_FORCE_LOAD_$_swiftCoreFoundation_$_JMAPCore
++ __swift_FORCE_LOAD_$_swiftCoreFoundation_$_JMAPMail
++ __swift_FORCE_LOAD_$_swiftDispatch_$_JMAPCore
++ __swift_FORCE_LOAD_$_swiftDispatch_$_JMAPMail
++ __swift_FORCE_LOAD_$_swiftFoundation_$_JMAPCore
++ __swift_FORCE_LOAD_$_swiftFoundation_$_JMAPMail
++ __swift_FORCE_LOAD_$_swiftObjectiveC_$_JMAPCore
++ __swift_FORCE_LOAD_$_swiftObjectiveC_$_JMAPMail
++ __swift_FORCE_LOAD_$_swiftXPC_$_JMAPCore
++ __swift_FORCE_LOAD_$_swiftXPC_$_JMAPMail
++ __swift_FORCE_LOAD_$_swift_Builtin_float_$_JMAPCore
++ __swift_FORCE_LOAD_$_swift_Builtin_float_$_JMAPMail
++ __swift_stdlib_reportUnimplementedInitializer
++ _applePushServiceBundle.bundle
++ _applePushServiceBundle.onceToken
++ _associated conformance 12NIOIMAPCore212NIOBSDSocketO11OptionLevelVSHAASQ
++ _associated conformance 12NIOIMAPCore212NIOBSDSocketO13AddressFamilyVSHAASQ
++ _associated conformance 12NIOIMAPCore212NIOBSDSocketO14ProtocolFamilyVSHAASQ
++ _associated conformance 12NIOIMAPCore212NIOBSDSocketO6OptionVSHAASQ
++ _associated conformance 12NIOIMAPCore213SocketAddressOSHAASQ
++ _associated conformance 12NIOIMAPCore216NIONetworkDeviceVSHAASQ
++ _associated conformance 12NIOIMAPCore218SocketAddressErrorO25FailedToParseIPByteBufferVSHAASQ
++ _associated conformance 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportO6OptionOSHAASQ
++ _associated conformance 15IMAP2Connection9MechanismO4KindOSHAASQ
++ _associated conformance 15IMAP2Connection9MechanismO4SASLO4KindOSHAASQ
++ _associated conformance 15IMAP2Connection9MechanismO4SASLOSHAASQ
++ _associated conformance 15IMAP2Connection9MechanismOSHAASQ
++ _associated conformance 15IMAP2Connection9MechanismOSLAASQ
++ _associated conformance 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysOSHAASQ
++ _associated conformance 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysOs0K3KeyAAs23CustomStringConvertible
++ _associated conformance 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysOs0K3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 7Message18JMAPPushSubscriberV7PayloadOSHAASQ
++ _associated conformance 8JMAPCore10CapabilityVSHAASQ
++ _associated conformance 8JMAPCore10CapabilityVs26ExpressibleByStringLiteralAA0eF4TypesADP_s01_cd7BuiltineF0
++ _associated conformance 8JMAPCore10CapabilityVs26ExpressibleByStringLiteralAAs0cd23ExtendedGraphemeClusterF0
++ _associated conformance 8JMAPCore10CapabilityVs33ExpressibleByUnicodeScalarLiteralAA0efG4TypesADP_s01_cd7BuiltinefG0
++ _associated conformance 8JMAPCore10CapabilityVs43ExpressibleByExtendedGraphemeClusterLiteralAA0efgH4TypesADP_s01_cd7BuiltinefgH0
++ _associated conformance 8JMAPCore10CapabilityVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0cd13UnicodeScalarH0
++ _associated conformance 8JMAPCore10ComparatorV10CodingKeys33_72D0B01425954BFB78D79698C13A7A21LLOyx_GSHAASQ
++ _associated conformance 8JMAPCore10ComparatorV10CodingKeys33_72D0B01425954BFB78D79698C13A7A21LLOyx_Gs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore10ComparatorV10CodingKeys33_72D0B01425954BFB78D79698C13A7A21LLOyx_Gs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore10ComparatorVyxGSHAASQ
++ _associated conformance 8JMAPCore10JMAPClientC11UploadErrorOSHAASQ
++ _associated conformance 8JMAPCore10JMAPClientC13DownloadErrorOSHAASQ
++ _associated conformance 8JMAPCore10JMAPClientC9SendErrorOSHAASQ
++ _associated conformance 8JMAPCore10MethodNameVSHAASQ
++ _associated conformance 8JMAPCore10MethodNameVs26ExpressibleByStringLiteralAA0fG4TypesADP_s01_de7BuiltinfG0
++ _associated conformance 8JMAPCore10MethodNameVs26ExpressibleByStringLiteralAAs0de23ExtendedGraphemeClusterG0
++ _associated conformance 8JMAPCore10MethodNameVs33ExpressibleByUnicodeScalarLiteralAA0fgH4TypesADP_s01_de7BuiltinfgH0
++ _associated conformance 8JMAPCore10MethodNameVs43ExpressibleByExtendedGraphemeClusterLiteralAA0fghI4TypesADP_s01_de7BuiltinfghI0
++ _associated conformance 8JMAPCore10MethodNameVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0de13UnicodeScalarI0
++ _associated conformance 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLOSHAASQ
++ _associated conformance 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore10QueryErrorOSHAASQ
++ _associated conformance 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLOSHAASQ
++ _associated conformance 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore11MethodErrorO4Kind33_4E3BC2C06D97E2052DCFF4CF04801E10LLOSHAASQ
++ _associated conformance 8JMAPCore11MethodErrorOSHAASQ
++ _associated conformance 8JMAPCore12AnyCodingKey33_747912AEB736F16445334A0E302B906ALLVs0cD0AAs23CustomStringConvertible
++ _associated conformance 8JMAPCore12AnyCodingKey33_747912AEB736F16445334A0E302B906ALLVs0cD0AAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLOSHAASQ
++ _associated conformance 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore12CapabilitiesV4CoreVSHAASQ
++ _associated conformance 8JMAPCore12CapabilitiesVSHAASQ
++ _associated conformance 8JMAPCore12MethodCallIDVSHAASQ
++ _associated conformance 8JMAPCore12MethodCallIDVs26ExpressibleByStringLiteralAA0gH4TypesADP_s01_ef7BuiltingH0
++ _associated conformance 8JMAPCore12MethodCallIDVs26ExpressibleByStringLiteralAAs0ef23ExtendedGraphemeClusterH0
++ _associated conformance 8JMAPCore12MethodCallIDVs33ExpressibleByUnicodeScalarLiteralAA0ghI4TypesADP_s01_ef7BuiltinghI0
++ _associated conformance 8JMAPCore12MethodCallIDVs43ExpressibleByExtendedGraphemeClusterLiteralAA0ghiJ4TypesADP_s01_ef7BuiltinghiJ0
++ _associated conformance 8JMAPCore12MethodCallIDVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0ef13UnicodeScalarJ0
++ _associated conformance 8JMAPCore12ResultsErrorOSHAASQ
++ _associated conformance 8JMAPCore14MethodArgumentO9ReferenceVSHAASQ
++ _associated conformance 8JMAPCore14MethodArgumentOSHAASQ
++ _associated conformance 8JMAPCore14MethodArgumentOs26ExpressibleByStringLiteralAA0fG4TypesADP_s01_de7BuiltinfG0
++ _associated conformance 8JMAPCore14MethodArgumentOs26ExpressibleByStringLiteralAAs0de23ExtendedGraphemeClusterG0
++ _associated conformance 8JMAPCore14MethodArgumentOs27ExpressibleByIntegerLiteralAA0fG4TypesADP_s01_de7BuiltinfG0
++ _associated conformance 8JMAPCore14MethodArgumentOs33ExpressibleByUnicodeScalarLiteralAA0fgH4TypesADP_s01_de7BuiltinfgH0
++ _associated conformance 8JMAPCore14MethodArgumentOs43ExpressibleByExtendedGraphemeClusterLiteralAA0fghI4TypesADP_s01_de7BuiltinfghI0
++ _associated conformance 8JMAPCore14MethodArgumentOs43ExpressibleByExtendedGraphemeClusterLiteralAAs0de13UnicodeScalarI0
++ _associated conformance 8JMAPCore15ResultReferenceVyxGSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetV8ResponseVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVAA6MethodAA5ErrorAaFP_SE
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVAA6MethodAA5ErrorAaFP_Se
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVAA6MethodAA5ErrorAaFP_sAG
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVAA6MethodAA8ResponseAaFP_SE
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVAA6MethodAA8ResponseAaFP_Se
++ _associated conformance 8JMAPCore16PushSubscriptionV3GetVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3NewVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetV8ResponseVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVAA6MethodAA5ErrorAaFP_SE
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVAA6MethodAA5ErrorAaFP_Se
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVAA6MethodAA5ErrorAaFP_sAG
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVAA6MethodAA8ResponseAaFP_SE
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVAA6MethodAA8ResponseAaFP_Se
++ _associated conformance 8JMAPCore16PushSubscriptionV3SetVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV4KeysV06CodingD033_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV4KeysV06CodingD033_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV4KeysV06CodingD033_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV4KeysVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushSubscriptionV6UpdateVSHAASQ
++ _associated conformance 8JMAPCore16PushSubscriptionVSHAASQ
++ _associated conformance 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLOSHAASQ
++ _associated conformance 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore16PushVerificationVSHAASQ
++ _associated conformance 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLOSHAASQ
++ _associated conformance 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore17QueryChangesErrorOSHAASQ
++ _associated conformance 8JMAPCore17RequestCodingKeys33_517317D6213C1DAA9030A5053767B049LLOSHAASQ
++ _associated conformance 8JMAPCore17RequestCodingKeys33_517317D6213C1DAA9030A5053767B049LLOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore17RequestCodingKeys33_517317D6213C1DAA9030A5053767B049LLOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE5EmailVyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE6ThreadVyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE7MailboxVyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD17SubmissionAccountVRszlE05EmailD0Vyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD17SubmissionAccountVRszlE8IdentityVyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDV8JMAPMailAD23VacationResponseAccountVRszlE0dE0Vyx_GSHADSQ
++ _associated conformance 8JMAPCore2IDVA2A7AccountVRszlE4BlobVyx_GSHAASQ
++ _associated conformance 8JMAPCore2IDVyxGSHAASQ
++ _associated conformance 8JMAPCore2IDVyxGs26ExpressibleByStringLiteralAA0eF4TypesAEP_s01_cd7BuiltineF0
++ _associated conformance 8JMAPCore2IDVyxGs26ExpressibleByStringLiteralAAs0cd23ExtendedGraphemeClusterF0
++ _associated conformance 8JMAPCore2IDVyxGs33ExpressibleByUnicodeScalarLiteralAA0efG4TypesAEP_s01_cd7BuiltinefG0
++ _associated conformance 8JMAPCore2IDVyxGs43ExpressibleByExtendedGraphemeClusterLiteralAA0efgH4TypesAEP_s01_cd7BuiltinefgH0
++ _associated conformance 8JMAPCore2IDVyxGs43ExpressibleByExtendedGraphemeClusterLiteralAAs0cd13UnicodeScalarH0
++ _associated conformance 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOSHAASQ
++ _associated conformance 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4BlobO4CopyV8ResponseVSHAASQ
++ _associated conformance 8JMAPCore4BlobO4CopyVAA6MethodAA5ErrorAaFP_SE
++ _associated conformance 8JMAPCore4BlobO4CopyVAA6MethodAA5ErrorAaFP_Se
++ _associated conformance 8JMAPCore4BlobO4CopyVAA6MethodAA5ErrorAaFP_sAG
++ _associated conformance 8JMAPCore4BlobO4CopyVAA6MethodAA8ResponseAaFP_SE
++ _associated conformance 8JMAPCore4BlobO4CopyVAA6MethodAA8ResponseAaFP_Se
++ _associated conformance 8JMAPCore4BlobO4CopyVSHAASQ
++ _associated conformance 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOSHAASQ
++ _associated conformance 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4BlobO6UploadVSHAASQ
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV8ResponseV10CodingKeysOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV8ResponseV10CodingKeysOy_x__Gs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV8ResponseV10CodingKeysOy_x__Gs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV9AddedItemV10CodingKeys33_102C23892CC06C91C9450A2AA5DFAA63LLOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV9AddedItemV10CodingKeys33_102C23892CC06C91C9450A2AA5DFAA63LLOy_x__Gs0G3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV9AddedItemV10CodingKeys33_102C23892CC06C91C9450A2AA5DFAA63LLOy_x__Gs0G3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesV9AddedItemVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO12QueryChangesVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3GetV5ErrorO10CodingKeys33_60D54C2882D7A9696E6D24AF8ED43CB2LLOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3GetV5ErrorO10CodingKeys33_60D54C2882D7A9696E6D24AF8ED43CB2LLOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3GetV5ErrorO10CodingKeys33_60D54C2882D7A9696E6D24AF8ED43CB2LLOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3GetV5ErrorOy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3GetV8ResponseV10CodingKeysOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3GetV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3GetV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3GetV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO3GetVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3SetV8ResponseV10CodingKeys33_4E57A96F6E7BBD3C5F2ABB673D2AA8AALLOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3SetV8ResponseV10CodingKeys33_4E57A96F6E7BBD3C5F2ABB673D2AA8AALLOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3SetV8ResponseV10CodingKeys33_4E57A96F6E7BBD3C5F2ABB673D2AA8AALLOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO3SetV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO3SetVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JMAPO4CopyV8ResponseV10CodingKeys33_B103604E800B5DA177D902F7E7123376LLOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO4CopyV8ResponseV10CodingKeys33_B103604E800B5DA177D902F7E7123376LLOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO4CopyV8ResponseV10CodingKeys33_B103604E800B5DA177D902F7E7123376LLOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO4CopyV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO4CopyVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JMAPO5QueryV8ResponseV10CodingKeysOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO5QueryV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO5QueryV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO5QueryV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO5QueryVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JMAPO7ChangesV5ErrorO10CodingKeys33_361A769F2BC15ABFB6154B907DF58522LLOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO7ChangesV5ErrorO10CodingKeys33_361A769F2BC15ABFB6154B907DF58522LLOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO7ChangesV5ErrorO10CodingKeys33_361A769F2BC15ABFB6154B907DF58522LLOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO7ChangesV5ErrorOy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO7ChangesV8ResponseV10CodingKeysOy_x__GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO7ChangesV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JMAPO7ChangesV8ResponseV10CodingKeysOy_x__Gs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JMAPO7ChangesV8ResponseVy_x_GSHAASQ
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGAA6MethodAA5ErrorAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGAA6MethodAA5ErrorAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGAA6MethodAA5ErrorAaGP_sAH
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGAA6MethodAA8ResponseAaGP_SE
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGAA6MethodAA8ResponseAaGP_Se
++ _associated conformance 8JMAPCore4JMAPO7ChangesVy_xGSHAASQ
++ _associated conformance 8JMAPCore4JSONO10InvocationVSHAASQ
++ _associated conformance 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLOSHAASQ
++ _associated conformance 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore4JSONO8ResponseVSHAASQ
++ _associated conformance 8JMAPCore4JSONOSHAASQ
++ _associated conformance 8JMAPCore5StateVyxGSHAASQ
++ _associated conformance 8JMAPCore5StateVyxGs26ExpressibleByStringLiteralAA0eF4TypesAEP_s01_cd7BuiltineF0
++ _associated conformance 8JMAPCore5StateVyxGs26ExpressibleByStringLiteralAAs0cd23ExtendedGraphemeClusterF0
++ _associated conformance 8JMAPCore5StateVyxGs33ExpressibleByUnicodeScalarLiteralAA0efG4TypesAEP_s01_cd7BuiltinefG0
++ _associated conformance 8JMAPCore5StateVyxGs43ExpressibleByExtendedGraphemeClusterLiteralAA0efgH4TypesAEP_s01_cd7BuiltinefgH0
++ _associated conformance 8JMAPCore5StateVyxGs43ExpressibleByExtendedGraphemeClusterLiteralAAs0cd13UnicodeScalarH0
++ _associated conformance 8JMAPCore6FilterO10CodingKeys33_85BE5CC51277829FAB259E015A10E7EFLLOyx_GSHAASQ
++ _associated conformance 8JMAPCore6FilterO10CodingKeys33_85BE5CC51277829FAB259E015A10E7EFLLOyx_Gs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore6FilterO10CodingKeys33_85BE5CC51277829FAB259E015A10E7EFLLOyx_Gs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore6FilterO8Operator33_85BE5CC51277829FAB259E015A10E7EFLLOyx_GSHAASQ
++ _associated conformance 8JMAPCore6FilterOyxGSHAASQ
++ _associated conformance 8JMAPCore7AccountV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPCore7AccountV10CodingKeysOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore7AccountV10CodingKeysOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOSHADSQ
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0E3KeyADs23CustomStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0E3KeyADs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE10SubmissionVSHADSQ
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE16VacationResponseV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0F3KeyADs23CustomStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE16VacationResponseV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0F3KeyADs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE16VacationResponseVSHADSQ
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOSHADSQ
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0E3KeyADs23CustomStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0E3KeyADs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE4MailVSHADSQ
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE9EmailPushV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0F3KeyADs23CustomStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE9EmailPushV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLOs0F3KeyADs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7AccountV8JMAPMailE9EmailPushVSHADSQ
++ _associated conformance 8JMAPCore7AccountVSHAASQ
++ _associated conformance 8JMAPCore7JMAPSetV3Key33_39C28FB69F0941E411BE4C18CDF3F645LLVyx_Gs06CodingC0AAs23CustomStringConvertible
++ _associated conformance 8JMAPCore7JMAPSetV3Key33_39C28FB69F0941E411BE4C18CDF3F645LLVyx_Gs06CodingC0AAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7JMAPSetVyxGSHAASQ
++ _associated conformance 8JMAPCore7RequestVyxxQp_QPGSHAASQ
++ _associated conformance 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLOSHAASQ
++ _associated conformance 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore7SessionVSHAASQ
++ _associated conformance 8JMAPCore8ArgumentOyxGSHAASQ
++ _associated conformance 8JMAPCore8DataTypeVSHAASQ
++ _associated conformance 8JMAPCore8DataTypeVs26ExpressibleByStringLiteralAA0fgC0sADP_s01_de7BuiltinfG0
++ _associated conformance 8JMAPCore8DataTypeVs26ExpressibleByStringLiteralAAs0de23ExtendedGraphemeClusterG0
++ _associated conformance 8JMAPCore8DataTypeVs33ExpressibleByUnicodeScalarLiteralAA0fghC0sADP_s01_de7BuiltinfgH0
++ _associated conformance 8JMAPCore8DataTypeVs43ExpressibleByExtendedGraphemeClusterLiteralAA0fghiC0sADP_s01_de7BuiltinfghI0
++ _associated conformance 8JMAPCore8DataTypeVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0de13UnicodeScalarI0
++ _associated conformance 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLOSHAASQ
++ _associated conformance 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore8SetErrorOSHAASQ
++ _associated conformance 8JMAPCore9CollationVSHAASQ
++ _associated conformance 8JMAPCore9CollationVs26ExpressibleByStringLiteralAA0eF4TypesADP_s01_cd7BuiltineF0
++ _associated conformance 8JMAPCore9CollationVs26ExpressibleByStringLiteralAAs0cd23ExtendedGraphemeClusterF0
++ _associated conformance 8JMAPCore9CollationVs33ExpressibleByUnicodeScalarLiteralAA0efG4TypesADP_s01_cd7BuiltinefG0
++ _associated conformance 8JMAPCore9CollationVs43ExpressibleByExtendedGraphemeClusterLiteralAA0efgH4TypesADP_s01_cd7BuiltinefgH0
++ _associated conformance 8JMAPCore9CollationVs43ExpressibleByExtendedGraphemeClusterLiteralAAs0cd13UnicodeScalarH0
++ _associated conformance 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLOSHAASQ
++ _associated conformance 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore9CopyErrorOSHAASQ
++ _associated conformance 8JMAPCore9SetUpdateO12AnyCodingKey33_37B2ADF8CC3C0246645E32CFB4AFA27FLLVyx_Gs0eF0AAs23CustomStringConvertible
++ _associated conformance 8JMAPCore9SetUpdateO12AnyCodingKey33_37B2ADF8CC3C0246645E32CFB4AFA27FLLVyx_Gs0eF0AAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPCore9SetUpdateOyxGSHAASQ
++ _associated conformance 8JMAPCore9SortOrderOSHAASQ
++ _associated conformance 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysOs0J3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysOs0J3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLVSHAASQ
++ _associated conformance 8JMAPMail11MailAccountVSHAASQ
++ _associated conformance 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailPushConfigV7UrgencyOSHAASQ
++ _associated conformance 8JMAPMail15EmailPushConfigVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV10CodingKeysOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV10CodingKeysOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV10UndoStatusOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusV9DeliveredVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusV9DisplayedVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV14DeliveryStatusVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3NewVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV7CreatedVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetV8ResponseVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV3SetVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV6UpdateVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV7AddressVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV8EnvelopeVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA3NewAdEP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA3NewAdEP_SH
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA3NewAdEP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA6UpdateAdEP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA6UpdateAdEP_SH
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA6UpdateAdEP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA8SetErrorAdEP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA8SetErrorAdEP_SH
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA8SetErrorAdEP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore13SettableModelAA8SetErrorAdEP_s0H0
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore14QueryableModelAA9ConditionAdEP_SE
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore14QueryableModelAA9ConditionAdEP_SH
++ _associated conformance 8JMAPMail15EmailSubmissionV8JMAPCore14QueryableModelAA9ConditionAdEP_Se
++ _associated conformance 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0F3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV8SetErrorOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail15EmailSubmissionV9ConditionVSHAASQ
++ _associated conformance 8JMAPMail15EmailSubmissionVSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV10CodingKeysOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV10CodingKeysOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV3NewVSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail16VacationResponseV6UpdateVSHAASQ
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA3NewAdEP_SE
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA3NewAdEP_SH
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA3NewAdEP_Se
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA6UpdateAdEP_SE
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA6UpdateAdEP_SH
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA6UpdateAdEP_Se
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA8SetErrorAdEP_SE
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA8SetErrorAdEP_SH
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA8SetErrorAdEP_Se
++ _associated conformance 8JMAPMail16VacationResponseV8JMAPCore13SettableModelAA8SetErrorAdEP_s0H0
++ _associated conformance 8JMAPMail16VacationResponseVSHAASQ
++ _associated conformance 8JMAPMail17SubmissionAccountVSHAASQ
++ _associated conformance 8JMAPMail23VacationResponseAccountVSHAASQ
++ _associated conformance 8JMAPMail5EmailV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail5EmailV10CodingKeysOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV10CodingKeysOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV11DispositionVSHAASQ
++ _associated conformance 8JMAPMail5EmailV12QueryChangesV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV12QueryChangesV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV12QueryChangesV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV12QueryChangesV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV12QueryChangesV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV12QueryChangesVSHAASQ
++ _associated conformance 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV3NewVSHAASQ
++ _associated conformance 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV3SetV7CreatedVSHAASQ
++ _associated conformance 8JMAPMail5EmailV3SetV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV3SetV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV3SetV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV3SetV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV3SetV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV3SetV8ResponseVSHAASQ
++ _associated conformance 8JMAPMail5EmailV3SetVSHAASQ
++ _associated conformance 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV4CopyV4ItemVSHAASQ
++ _associated conformance 8JMAPMail5EmailV4CopyV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV4CopyV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV4CopyV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV4CopyV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV4CopyV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV4CopyV8ResponseVSHAASQ
++ _associated conformance 8JMAPMail5EmailV4CopyVSHAASQ
++ _associated conformance 8JMAPMail5EmailV5ParseV06ParsedB0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV5ParseV06ParsedB0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV5ParseV06ParsedB0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV5ParseV06ParsedB0VSHAASQ
++ _associated conformance 8JMAPMail5EmailV5ParseV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV5ParseV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV5ParseV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV5ParseV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV5ParseV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV5ParseV8ResponseVSHAASQ
++ _associated conformance 8JMAPMail5EmailV5ParseVSHAASQ
++ _associated conformance 8JMAPMail5EmailV5QueryV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV5QueryV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV5QueryV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV5QueryV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV5QueryV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV5QueryVSHAASQ
++ _associated conformance 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV6HeaderVSHAASQ
++ _associated conformance 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV6ImportV4ItemVSHAASQ
++ _associated conformance 8JMAPMail5EmailV6ImportV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail5EmailV6ImportV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail5EmailV6ImportV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail5EmailV6ImportV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail5EmailV6ImportV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV6ImportV8ResponseVSHAASQ
++ _associated conformance 8JMAPMail5EmailV6ImportVSHAASQ
++ _associated conformance 8JMAPMail5EmailV6UpdateVSHAASQ
++ _associated conformance 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV7AddressVSHAASQ
++ _associated conformance 8JMAPMail5EmailV7KeywordVSHAASQ
++ _associated conformance 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV7PartialVSHAASQ
++ _associated conformance 8JMAPMail5EmailV8BodyPartV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail5EmailV8BodyPartV10CodingKeysOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV8BodyPartV10CodingKeysOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV8BodyPartVSHAASQ
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13CopyableModelAA8CopyItemAdEP_SE
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13CopyableModelAA8CopyItemAdEP_SH
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13CopyableModelAA8CopyItemAdEP_Se
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA3NewAdEP_SE
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA3NewAdEP_SH
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA3NewAdEP_Se
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA6UpdateAdEP_SE
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA6UpdateAdEP_SH
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA6UpdateAdEP_Se
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA8SetErrorAdEP_SE
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA8SetErrorAdEP_SH
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA8SetErrorAdEP_Se
++ _associated conformance 8JMAPMail5EmailV8JMAPCore13SettableModelAA8SetErrorAdEP_s0G0
++ _associated conformance 8JMAPMail5EmailV8JMAPCore14QueryableModelAA9ConditionAdEP_SE
++ _associated conformance 8JMAPMail5EmailV8JMAPCore14QueryableModelAA9ConditionAdEP_SH
++ _associated conformance 8JMAPMail5EmailV8JMAPCore14QueryableModelAA9ConditionAdEP_Se
++ _associated conformance 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV8SetErrorOSHAASQ
++ _associated conformance 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV9BodyValueVSHAASQ
++ _associated conformance 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOSHAASQ
++ _associated conformance 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail5EmailV9ConditionVSHAASQ
++ _associated conformance 8JMAPMail5EmailVSHAASQ
++ _associated conformance 8JMAPMail6ThreadV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail6ThreadV10CodingKeysOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail6ThreadV10CodingKeysOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail6ThreadVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV10CodingKeysOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV10CodingKeysOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail7MailboxV10CodingKeysOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail7MailboxV3NewVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV3SetV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail7MailboxV3SetV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail7MailboxV3SetV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail7MailboxV3SetV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail7MailboxV3SetV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail7MailboxV3SetVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV4RoleVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV5QueryV8JMAPCore6MethodAA5ErrorAfGP_SE
++ _associated conformance 8JMAPMail7MailboxV5QueryV8JMAPCore6MethodAA5ErrorAfGP_Se
++ _associated conformance 8JMAPMail7MailboxV5QueryV8JMAPCore6MethodAA5ErrorAfGP_sAH
++ _associated conformance 8JMAPMail7MailboxV5QueryV8JMAPCore6MethodAA8ResponseAfGP_SE
++ _associated conformance 8JMAPMail7MailboxV5QueryV8JMAPCore6MethodAA8ResponseAfGP_Se
++ _associated conformance 8JMAPMail7MailboxV5QueryVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV5RightOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV5RightOs12CaseIterableAA8AllCasessAFP_Sl
++ _associated conformance 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail7MailboxV6UpdateVSHAASQ
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA3NewAdEP_SE
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA3NewAdEP_SH
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA3NewAdEP_Se
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA6UpdateAdEP_SE
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA6UpdateAdEP_SH
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA6UpdateAdEP_Se
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA8SetErrorAdEP_SE
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA8SetErrorAdEP_SH
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA8SetErrorAdEP_Se
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore13SettableModelAA8SetErrorAdEP_s0G0
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore14QueryableModelAA9ConditionAdEP_SE
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore14QueryableModelAA9ConditionAdEP_SH
++ _associated conformance 8JMAPMail7MailboxV8JMAPCore14QueryableModelAA9ConditionAdEP_Se
++ _associated conformance 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail7MailboxV8SetErrorOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOSHAASQ
++ _associated conformance 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail7MailboxV9ConditionVSHAASQ
++ _associated conformance 8JMAPMail7MailboxVSHAASQ
++ _associated conformance 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOSHAASQ
++ _associated conformance 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0C3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0C3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOSHAASQ
++ _associated conformance 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail8IdentityV3NewVSHAASQ
++ _associated conformance 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOSHAASQ
++ _associated conformance 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail8IdentityV6UpdateVSHAASQ
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA3NewAdEP_SE
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA3NewAdEP_SH
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA3NewAdEP_Se
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA6UpdateAdEP_SE
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA6UpdateAdEP_SH
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA6UpdateAdEP_Se
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA8SetErrorAdEP_SE
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA8SetErrorAdEP_SH
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA8SetErrorAdEP_Se
++ _associated conformance 8JMAPMail8IdentityV8JMAPCore13SettableModelAA8SetErrorAdEP_s0G0
++ _associated conformance 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOSHAASQ
++ _associated conformance 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0E3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLOs0E3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail8IdentityV8SetErrorOSHAASQ
++ _associated conformance 8JMAPMail8IdentityVSHAASQ
++ _associated conformance 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOSHAASQ
++ _associated conformance 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOs0D3KeyAAs23CustomStringConvertible
++ _associated conformance 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLOs0D3KeyAAs28CustomDebugStringConvertible
++ _associated conformance 8JMAPMail9EmailPushVSHAASQ
++ _flat unique So12MFAPSManager_p
++ _freeaddrinfo
++ _freeifaddrs
++ _generic environment 8JMAPCore13SettableModelRzl
++ _generic environment 8JMAPCore5ModelRzl
++ _get_enum_tag_for_layout_string 12NIOIMAPCore213SocketAddressO
++ _get_enum_tag_for_layout_string 12NIOIMAPCore218SocketAddressErrorO
++ _get_enum_tag_for_layout_string 12NIOIMAPCore27IOErrorV18FailureDescriptionO
++ _get_enum_tag_for_layout_string 13IMAP2Behavior5StateV6RemoteV6ServerVSg
++ _get_enum_tag_for_layout_string 15IMAP2Connection9MechanismO
++ _get_enum_tag_for_layout_string 15IMAP2Connection9MechanismO4SASLO
++ _get_enum_tag_for_layout_string 7Message18JMAPPushSubscriberV7FailureO
++ _get_enum_tag_for_layout_string 7Message18JMAPPushSubscriberV7PayloadO
++ _get_enum_tag_for_layout_string 8JMAPCore14MethodArgumentO
++ _get_enum_tag_for_layout_string 8JMAPCore2IDVy8JMAPMail7MailboxVGSgSg
++ _get_enum_tag_for_layout_string 8JMAPCore6FilterOy8JMAPMail5EmailVG
++ _get_enum_tag_for_layout_string 8JMAPCore6FilterOy8JMAPMail5EmailVGSg
++ _get_enum_tag_for_layout_string 8JMAPCore6FilterOyxG
++ _get_enum_tag_for_layout_string 8JMAPCore8SetErrorO
++ _get_enum_tag_for_layout_string 8JMAPCore9SetUpdateOyAA2IDVy8JMAPMail7MailboxVGG
++ _get_enum_tag_for_layout_string 8JMAPCore9SetUpdateOyAA2IDVy8JMAPMail7MailboxVGGSg
++ _get_enum_tag_for_layout_string 8JMAPCore9SetUpdateOyxG
++ _get_enum_tag_for_layout_string 8JMAPMail15EmailSubmissionV8EnvelopeVSg
++ _get_enum_tag_for_layout_string 8JMAPMail15EmailSubmissionV8SetErrorO
++ _get_enum_tag_for_layout_string 8JMAPMail5EmailV8SetErrorO
++ _get_enum_tag_for_layout_string 8JMAPMail7MailboxV8SetErrorO
++ _get_enum_tag_for_layout_string 8JMAPMail8IdentityV8SetErrorO
++ _getaddrinfo
++ _getifaddrs
++ _if_nametoindex
++ _inet_ntop
++ _inet_pton
++ _keypath_get_selector_remoteID
++ _mailboxHasRole
++ _os_unfair_recursive_lock_lock
++ _preferredMatchingAccount
++ _pthread_main_np
++ _strnlen
++ _symbolic $s12NIOIMAPCore216SockAddrProtocolP
++ _symbolic $s8JMAPCore13CopyableModelP
++ _symbolic $s8JMAPCore13SettableModelP
++ _symbolic $s8JMAPCore14QueryableModelP
++ _symbolic $s8JMAPCore5ModelP
++ _symbolic $s8JMAPCore6MethodP
++ _symbolic 3New_____Qz 8JMAPCore13SettableModelP
++ _symbolic 5Error_____Qz 8JMAPCore6MethodP
++ _symbolic 6Update_____Qz 8JMAPCore13SettableModelP
++ _symbolic 8CopyItem_____Qz 8JMAPCore13CopyableModelP
++ _symbolic 8RawValueSYQz
++ _symbolic 8Response_____Qz 8JMAPCore6MethodP
++ _symbolic 8SetError_____Qz 8JMAPCore13SettableModelP
++ _symbolic 9Condition_____Qz 8JMAPCore14QueryableModelP
++ _symbolic IeAgH_
++ _symbolic IeghH_
++ _symbolic SDyS2SSgG
++ _symbolic SDyS2SSgGSg
++ _symbolic SDySS3New_____QzG 8JMAPCore13SettableModelP
++ _symbolic SDySS8CopyItem_____QzG 8JMAPCore13CopyableModelP
++ _symbolic SDySS8SetError_____QzG 8JMAPCore13SettableModelP
++ _symbolic SDySSSaySSGG
++ _symbolic SDySS_____G 8JMAPCore16PushSubscriptionV
++ _symbolic SDySS_____G 8JMAPCore16PushSubscriptionV3NewV
++ _symbolic SDySS_____G 8JMAPCore16PushSubscriptionV6UpdateV
++ _symbolic SDySS_____G 8JMAPCore4JSONO
++ _symbolic SDySS_____G 8JMAPCore8SetErrorO
++ _symbolic SDySS_____G 8JMAPMail15EmailSubmissionV14DeliveryStatusV
++ _symbolic SDySS_____G 8JMAPMail15EmailSubmissionV3SetV7CreatedV
++ _symbolic SDySS_____G 8JMAPMail15EmailSubmissionV8SetErrorO
++ _symbolic SDySS_____G 8JMAPMail5EmailV3SetV7CreatedV
++ _symbolic SDySS_____G 8JMAPMail5EmailV6ImportV4ItemV
++ _symbolic SDySS_____G 8JMAPMail5EmailV6UpdateV
++ _symbolic SDySS_____G 8JMAPMail5EmailV8SetErrorO
++ _symbolic SDySS_____G 8JMAPMail5EmailV9BodyValueV
++ _symbolic SDySS_____GSg 8JMAPMail15EmailSubmissionV14DeliveryStatusV
++ _symbolic SDySS_____GSg 8JMAPMail5EmailV9BodyValueV
++ _symbolic SDySSxG
++ _symbolic SDy__________G 8JMAPCore10CapabilityV AA4JSONO
++ _symbolic SDy__________y_____GG 8JMAPCore10CapabilityV AA2IDV AA7AccountV
++ _symbolic SDy_____y_____GABG 8JMAPCore2IDV AA7AccountV
++ _symbolic SDy_____y_____GABSgG 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic SDy_____y_____GABSgG 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic SDy_____y_____GABSgG 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic SDy_____y_____GACG 8JMAPCore2IDV AA4BlobO
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV AF8SetErrorO
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV 8JMAPMail5EmailV AF8SetErrorO
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV AA16PushSubscriptionV AA8SetErrorO
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV AA16PushSubscriptionV AE6UpdateV
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV AA4BlobO 8JMAPMail5EmailV5ParseV06ParsedE0V
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV AA4BlobO AA8SetErrorO
++ _symbolic SDy_____y_____G_____G 8JMAPCore2IDV AA7AccountV 8JMAPMail15EmailPushConfigV
++ _symbolic SDy_____yxG6Update_____QzG 8JMAPCore2IDV AA13SettableModelP
++ _symbolic SDy_____yxG8SetError_____QzG 8JMAPCore2IDV AA13SettableModelP
++ _symbolic SDy_____yxGxSgG 8JMAPCore2IDV
++ _symbolic SE_SHp
++ _symbolic SS14subscriptionID_SS16verificationCodet
++ _symbolic SS14subscriptionID_SS16verificationCodetSg
++ _symbolic SS3key______5valuet 8JMAPCore14MethodArgumentO
++ _symbolic SS3key______5valuet 8JMAPCore16PushSubscriptionV
++ _symbolic SS3key______5valuet 8JMAPCore16PushSubscriptionV3NewV
++ _symbolic SS3key______5valuet 8JMAPMail15EmailSubmissionV3NewV
++ _symbolic SS3key______5valuet 8JMAPMail15EmailSubmissionV3SetV7CreatedV
++ _symbolic SS3key______5valuet 8JMAPMail5EmailV3NewV
++ _symbolic SS3key______5valuet 8JMAPMail5EmailV4CopyV4ItemV
++ _symbolic SS3key______5valuet 8JMAPMail5EmailV6ImportV4ItemV
++ _symbolic SS3key______5valuet 8JMAPMail7MailboxV3NewV
++ _symbolic SS4host_Si4portt
++ _symbolic SSSg10existingId_t
++ _symbolic SSSg11description_t
++ _symbolic SSSg11serverError_t
++ _symbolic SSSgSg
++ _symbolic SS______t 8JMAPCore14MethodArgumentO
++ _symbolic SS______t 8JMAPCore16PushSubscriptionV
++ _symbolic SS______t 8JMAPCore16PushSubscriptionV3NewV
++ _symbolic SS______t 8JMAPCore16PushSubscriptionV6UpdateV
++ _symbolic SS______t 8JMAPCore4JSONO
++ _symbolic SS______t 8JMAPMail15EmailSubmissionV3SetV7CreatedV
++ _symbolic SaySSGSg10properties_t
++ _symbolic Say_____G 15IMAP2Connection9MechanismO
++ _symbolic Say_____G 8JMAPCore10CapabilityV
++ _symbolic Say_____G 8JMAPCore4JSONO
++ _symbolic Say_____G 8JMAPCore4JSONO10InvocationV
++ _symbolic Say_____G 8JMAPMail15EmailSubmissionV7AddressV
++ _symbolic Say_____G 8JMAPMail5EmailV6HeaderV
++ _symbolic Say_____G 8JMAPMail5EmailV7AddressV
++ _symbolic Say_____G 8JMAPMail5EmailV7PartialV
++ _symbolic Say_____G 8JMAPMail5EmailV8BodyPartV
++ _symbolic Say_____G 8JMAPMail7MailboxV5RightO
++ _symbolic Say_____GSg 8JMAPMail5EmailV6HeaderV
++ _symbolic Say_____GSg 8JMAPMail5EmailV7AddressV
++ _symbolic Say_____GSg 8JMAPMail5EmailV8BodyPartV
++ _symbolic Say______pG 8JMAPCore6MethodP
++ _symbolic Say_____y_____GG 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV 8JMAPMail6ThreadV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV 8JMAPMail8IdentityV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic Say_____y_____GG 8JMAPCore2IDV AA4BlobO
++ _symbolic Say_____y_____GG 8JMAPCore6FilterO 8JMAPMail5EmailV
++ _symbolic Say_____y_____GG8notFound_t 8JMAPCore2IDV AA4BlobO
++ _symbolic Say_____y_____GGSg 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic Say_____y_____GGSg 8JMAPCore2IDV 8JMAPMail6ThreadV
++ _symbolic Say_____y_____GGSg 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic Say_____y_____GGSg 8JMAPCore2IDV 8JMAPMail8IdentityV
++ _symbolic Say_____y_____GGSg 8JMAPCore2IDV AA4BlobO
++ _symbolic Say_____y_x_GG 8JMAPCore4JMAPO12QueryChangesV9AddedItemV
++ _symbolic Say_____yxGG 8JMAPCore2IDV
++ _symbolic Say_____yxGG 8JMAPCore6FilterO
++ _symbolic Say_____yxGGSg 8JMAPCore10ComparatorV
++ _symbolic SccySS______pG s5ErrorP
++ _symbolic ShySSGSg
++ _symbolic ShySSGSg10mailboxIDs_Si12messageCountt
++ _symbolic Shy_____G 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportO6OptionO
++ _symbolic Shy_____G 15IMAP2Connection9MechanismO
++ _symbolic Shy_____G 8JMAPCore10CapabilityV
++ _symbolic Shy_____G 8JMAPCore16PushSubscriptionV
++ _symbolic Shy_____G 8JMAPMail5EmailV7KeywordV
++ _symbolic Shy_____G 8JMAPMail7MailboxV5RightO
++ _symbolic Shy_____GSg 8JMAPMail5EmailV7KeywordV
++ _symbolic Shy_____y_____GG 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic Shy_____y_____GG 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic Shy_____y_____GG 8JMAPCore2IDV AA4BlobO
++ _symbolic Shy_____y_____GGSg 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic Shy_____y_____GGSg 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic Shy_____yxGG 8JMAPCore2IDV
++ _symbolic ShyxG
++ _symbolic ShyxG3add_AA6removet
++ _symbolic Si13maxRecipients_t
++ _symbolic Si7maxSize_t
++ _symbolic So12NSURLRequestC
++ _symbolic So12NSURLRequestCSgIeyBhy_
++ _symbolic So12NSURLSessionC
++ _symbolic So16NSURLSessionTaskC
++ _symbolic So17NSHTTPURLResponseC
++ _symbolic So46EDSearchableIndexDownloadStatisticsPersistenceCSg
++ _symbolic _____ 12NIOIMAPCore212NIOBSDSocketO
++ _symbolic _____ 12NIOIMAPCore212NIOBSDSocketO11OptionLevelV
++ _symbolic _____ 12NIOIMAPCore212NIOBSDSocketO13AddressFamilyV
++ _symbolic _____ 12NIOIMAPCore212NIOBSDSocketO14ProtocolFamilyV
++ _symbolic _____ 12NIOIMAPCore212NIOBSDSocketO6OptionV
++ _symbolic _____ 12NIOIMAPCore213SocketAddressO
++ _symbolic _____ 12NIOIMAPCore213SocketAddressO04IPv4C0V
++ _symbolic _____ 12NIOIMAPCore213SocketAddressO04IPv6C0V
++ _symbolic _____ 12NIOIMAPCore213SocketAddressO04UnixbC0V
++ _symbolic _____ 12NIOIMAPCore216NIONetworkDeviceV
++ _symbolic _____ 12NIOIMAPCore216NIONetworkDeviceV7Backing33_0376AFE35F6C75FF3DBC73C1B95A56ACLLC
++ _symbolic _____ 12NIOIMAPCore218SocketAddressErrorO
++ _symbolic _____ 12NIOIMAPCore218SocketAddressErrorO25FailedToParseIPByteBufferV
++ _symbolic _____ 12NIOIMAPCore219NIONetworkInterfaceC
++ _symbolic _____ 12NIOIMAPCore23BoxC
++ _symbolic _____ 12NIOIMAPCore26SystemO
++ _symbolic _____ 12NIOIMAPCore27IOErrorV
++ _symbolic _____ 12NIOIMAPCore27IOErrorV18FailureDescriptionO
++ _symbolic _____ 12NIOIMAPCore27IOErrorV5Error33_CF036C1866A83216E800C0068578574BLLO
++ _symbolic _____ 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportO6OptionO
++ _symbolic _____ 15IMAP2Connection13GetJMAPAccessV
++ _symbolic _____ 15IMAP2Connection9MechanismO
++ _symbolic _____ 15IMAP2Connection9MechanismO4KindO
++ _symbolic _____ 15IMAP2Connection9MechanismO4SASLO
++ _symbolic _____ 15IMAP2Connection9MechanismO4SASLO4KindO
++ _symbolic _____ 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV
++ _symbolic _____ 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysO
++ _symbolic _____ 7Message18JMAPPushSubscriberV
++ _symbolic _____ 7Message18JMAPPushSubscriberV7FailureO
++ _symbolic _____ 7Message18JMAPPushSubscriberV7PayloadO
++ _symbolic _____ 7Message20JMAPPushRegistrationC
++ _symbolic _____ 7Message26SameOriginRedirectDelegate33_2E5593978000CC81741F5B785C5DDC7BLLC
++ _symbolic _____ 8JMAPCore10CapabilityV
++ _symbolic _____ 8JMAPCore10ComparatorV
++ _symbolic _____ 8JMAPCore10ComparatorV10CodingKeys33_72D0B01425954BFB78D79698C13A7A21LLO
++ _symbolic _____ 8JMAPCore10JMAPClientC
++ _symbolic _____ 8JMAPCore10JMAPClientC11UploadErrorO
++ _symbolic _____ 8JMAPCore10JMAPClientC13DownloadErrorO
++ _symbolic _____ 8JMAPCore10JMAPClientC18URLSessionDelegate33_433B19AE96FC22D7151227C4178DE445LLC
++ _symbolic _____ 8JMAPCore10JMAPClientC9SendErrorO
++ _symbolic _____ 8JMAPCore10MethodNameV
++ _symbolic _____ 8JMAPCore10QueryErrorO
++ _symbolic _____ 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLO
++ _symbolic _____ 8JMAPCore11InvalidJSON33_FF95C8E0554A4C7616348B10C9623214LLV
++ _symbolic _____ 8JMAPCore11MethodErrorO
++ _symbolic _____ 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLO
++ _symbolic _____ 8JMAPCore11MethodErrorO4Kind33_4E3BC2C06D97E2052DCFF4CF04801E10LLO
++ _symbolic _____ 8JMAPCore12AnyCodingKey33_747912AEB736F16445334A0E302B906ALLV
++ _symbolic _____ 8JMAPCore12CapabilitiesV
++ _symbolic _____ 8JMAPCore12CapabilitiesV4CoreV
++ _symbolic _____ 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLO
++ _symbolic _____ 8JMAPCore12MethodCallIDV
++ _symbolic _____ 8JMAPCore12ResultsErrorO
++ _symbolic _____ 8JMAPCore14MethodArgumentO
++ _symbolic _____ 8JMAPCore14MethodArgumentO9ReferenceV
++ _symbolic _____ 8JMAPCore15ResultReferenceV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3GetV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3GetV8ResponseV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3NewV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3SetV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3SetV8ResponseV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushSubscriptionV4KeysV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV4KeysV06CodingD033_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushSubscriptionV6UpdateV
++ _symbolic _____ 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____ 8JMAPCore16PushVerificationV
++ _symbolic _____ 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLO
++ _symbolic _____ 8JMAPCore17QueryChangesErrorO
++ _symbolic _____ 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLO
++ _symbolic _____ 8JMAPCore17RequestCodingKeys33_517317D6213C1DAA9030A5053767B049LLO
++ _symbolic _____ 8JMAPCore2IDV
++ _symbolic _____ 8JMAPCore2IDV07InvalidB033_A289252FAF18B53725F7A394737F552DLLV
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE5EmailV
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE6ThreadV
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD11MailAccountVRszlE7MailboxV
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD17SubmissionAccountVRszlE05EmailD0V
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD17SubmissionAccountVRszlE8IdentityV
++ _symbolic _____ 8JMAPCore2IDV8JMAPMailAD23VacationResponseAccountVRszlE0dE0V
++ _symbolic _____ 8JMAPCore2IDVA2A7AccountVRszlE4BlobV
++ _symbolic _____ 8JMAPCore4BlobO
++ _symbolic _____ 8JMAPCore4BlobO4CopyV
++ _symbolic _____ 8JMAPCore4BlobO4CopyV8ResponseV
++ _symbolic _____ 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____ 8JMAPCore4BlobO6UploadV
++ _symbolic _____ 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____ 8JMAPCore4JMAPO
++ _symbolic _____ 8JMAPCore4JMAPO12QueryChangesV
++ _symbolic _____ 8JMAPCore4JMAPO12QueryChangesV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO12QueryChangesV8ResponseV10CodingKeysO
++ _symbolic _____ 8JMAPCore4JMAPO12QueryChangesV9AddedItemV
++ _symbolic _____ 8JMAPCore4JMAPO12QueryChangesV9AddedItemV10CodingKeys33_102C23892CC06C91C9450A2AA5DFAA63LLO
++ _symbolic _____ 8JMAPCore4JMAPO3GetV
++ _symbolic _____ 8JMAPCore4JMAPO3GetV5ErrorO
++ _symbolic _____ 8JMAPCore4JMAPO3GetV5ErrorO10CodingKeys33_60D54C2882D7A9696E6D24AF8ED43CB2LLO
++ _symbolic _____ 8JMAPCore4JMAPO3GetV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO3GetV8ResponseV10CodingKeysO
++ _symbolic _____ 8JMAPCore4JMAPO3SetV
++ _symbolic _____ 8JMAPCore4JMAPO3SetV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO3SetV8ResponseV10CodingKeys33_4E57A96F6E7BBD3C5F2ABB673D2AA8AALLO
++ _symbolic _____ 8JMAPCore4JMAPO4CopyV
++ _symbolic _____ 8JMAPCore4JMAPO4CopyV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO4CopyV8ResponseV10CodingKeys33_B103604E800B5DA177D902F7E7123376LLO
++ _symbolic _____ 8JMAPCore4JMAPO5QueryV
++ _symbolic _____ 8JMAPCore4JMAPO5QueryV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO5QueryV8ResponseV10CodingKeysO
++ _symbolic _____ 8JMAPCore4JMAPO7ChangesV
++ _symbolic _____ 8JMAPCore4JMAPO7ChangesV5ErrorO
++ _symbolic _____ 8JMAPCore4JMAPO7ChangesV5ErrorO10CodingKeys33_361A769F2BC15ABFB6154B907DF58522LLO
++ _symbolic _____ 8JMAPCore4JMAPO7ChangesV8ResponseV
++ _symbolic _____ 8JMAPCore4JMAPO7ChangesV8ResponseV10CodingKeysO
++ _symbolic _____ 8JMAPCore4JSONO
++ _symbolic _____ 8JMAPCore4JSONO10InvocationV
++ _symbolic _____ 8JMAPCore4JSONO8ResponseV
++ _symbolic _____ 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLO
++ _symbolic _____ 8JMAPCore5StateV
++ _symbolic _____ 8JMAPCore6FilterO
++ _symbolic _____ 8JMAPCore6FilterO10CodingKeys33_85BE5CC51277829FAB259E015A10E7EFLLO
++ _symbolic _____ 8JMAPCore6FilterO8Operator33_85BE5CC51277829FAB259E015A10E7EFLLO
++ _symbolic _____ 8JMAPCore7AccountV
++ _symbolic _____ 8JMAPCore7AccountV10CodingKeysO
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE10SubmissionV
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE16VacationResponseV
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE16VacationResponseV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE4MailV
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE9EmailPushV
++ _symbolic _____ 8JMAPCore7AccountV8JMAPMailE9EmailPushV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____ 8JMAPCore7JMAPSetV
++ _symbolic _____ 8JMAPCore7JMAPSetV3Key33_39C28FB69F0941E411BE4C18CDF3F645LLV
++ _symbolic _____ 8JMAPCore7RequestV
++ _symbolic _____ 8JMAPCore7SessionV
++ _symbolic _____ 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLO
++ _symbolic _____ 8JMAPCore8ArgumentO
++ _symbolic _____ 8JMAPCore8DataTypeV
++ _symbolic _____ 8JMAPCore8SetErrorO
++ _symbolic _____ 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLO
++ _symbolic _____ 8JMAPCore9CollationV
++ _symbolic _____ 8JMAPCore9CopyErrorO
++ _symbolic _____ 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLO
++ _symbolic _____ 8JMAPCore9SetUpdateO
++ _symbolic _____ 8JMAPCore9SetUpdateO12AnyCodingKey33_37B2ADF8CC3C0246645E32CFB4AFA27FLLV
++ _symbolic _____ 8JMAPCore9SortOrderO
++ _symbolic _____ 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV
++ _symbolic _____ 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysO
++ _symbolic _____ 8JMAPMail11MailAccountV
++ _symbolic _____ 8JMAPMail15EmailPushConfigV
++ _symbolic _____ 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____ 8JMAPMail15EmailPushConfigV7UrgencyO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV10CodingKeysO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV10UndoStatusO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV14DeliveryStatusV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV14DeliveryStatusV9DeliveredV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV14DeliveryStatusV9DisplayedV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3NewV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3SetV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3SetV7CreatedV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3SetV8ResponseV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV6UpdateV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV7AddressV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV8EnvelopeV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV8SetErrorO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail15EmailSubmissionV9ConditionV
++ _symbolic _____ 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____ 8JMAPMail16VacationResponseV
++ _symbolic _____ 8JMAPMail16VacationResponseV10CodingKeysO
++ _symbolic _____ 8JMAPMail16VacationResponseV3NewV
++ _symbolic _____ 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____ 8JMAPMail16VacationResponseV6UpdateV
++ _symbolic _____ 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____ 8JMAPMail17SubmissionAccountV
++ _symbolic _____ 8JMAPMail23VacationResponseAccountV
++ _symbolic _____ 8JMAPMail5EmailV
++ _symbolic _____ 8JMAPMail5EmailV10CodingKeysO
++ _symbolic _____ 8JMAPMail5EmailV11DispositionV
++ _symbolic _____ 8JMAPMail5EmailV12QueryChangesV
++ _symbolic _____ 8JMAPMail5EmailV3NewV
++ _symbolic _____ 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV3SetV
++ _symbolic _____ 8JMAPMail5EmailV3SetV7CreatedV
++ _symbolic _____ 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysO
++ _symbolic _____ 8JMAPMail5EmailV3SetV8ResponseV
++ _symbolic _____ 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV4CopyV
++ _symbolic _____ 8JMAPMail5EmailV4CopyV4ItemV
++ _symbolic _____ 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV4CopyV8ResponseV
++ _symbolic _____ 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV5ParseV
++ _symbolic _____ 8JMAPMail5EmailV5ParseV06ParsedB0V
++ _symbolic _____ 8JMAPMail5EmailV5ParseV06ParsedB0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV5ParseV8ResponseV
++ _symbolic _____ 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV5QueryV
++ _symbolic _____ 8JMAPMail5EmailV6HeaderV
++ _symbolic _____ 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV6ImportV
++ _symbolic _____ 8JMAPMail5EmailV6ImportV4ItemV
++ _symbolic _____ 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV6ImportV8ResponseV
++ _symbolic _____ 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV6UpdateV
++ _symbolic _____ 8JMAPMail5EmailV7AddressV
++ _symbolic _____ 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV7KeywordV
++ _symbolic _____ 8JMAPMail5EmailV7PartialV
++ _symbolic _____ 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV8BodyPartV
++ _symbolic _____ 8JMAPMail5EmailV8BodyPartV10CodingKeysO
++ _symbolic _____ 8JMAPMail5EmailV8SetErrorO
++ _symbolic _____ 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV9BodyValueV
++ _symbolic _____ 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail5EmailV9ConditionV
++ _symbolic _____ 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____ 8JMAPMail6ThreadV
++ _symbolic _____ 8JMAPMail6ThreadV10CodingKeysO
++ _symbolic _____ 8JMAPMail7MailboxV
++ _symbolic _____ 8JMAPMail7MailboxV10CodingKeysO
++ _symbolic _____ 8JMAPMail7MailboxV3NewV
++ _symbolic _____ 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____ 8JMAPMail7MailboxV3SetV
++ _symbolic _____ 8JMAPMail7MailboxV4RoleV
++ _symbolic _____ 8JMAPMail7MailboxV5QueryV
++ _symbolic _____ 8JMAPMail7MailboxV5RightO
++ _symbolic _____ 8JMAPMail7MailboxV6UpdateV
++ _symbolic _____ 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____ 8JMAPMail7MailboxV8SetErrorO
++ _symbolic _____ 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____ 8JMAPMail7MailboxV9ConditionV
++ _symbolic _____ 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____ 8JMAPMail8IdentityV
++ _symbolic _____ 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____ 8JMAPMail8IdentityV3NewV
++ _symbolic _____ 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____ 8JMAPMail8IdentityV6UpdateV
++ _symbolic _____ 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____ 8JMAPMail8IdentityV8SetErrorO
++ _symbolic _____ 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____ 8JMAPMail9EmailPushV
++ _symbolic _____ 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____ 9EmailCore13ECWebPushKeysV
++ _symbolic _____ So9NSDecimala
++ _symbolic _____3key______5valuet 8JMAPCore10CapabilityV AA4JSONO
++ _symbolic _____3key______y_____G5valuet 8JMAPCore10CapabilityV AA2IDV AA7AccountV
++ _symbolic _____7address_SS4hostt So11sockaddr_inV
++ _symbolic _____7address_SS4hostt So12sockaddr_in6V
++ _symbolic _____Iegr_ 7Message12RunningSyncsV11RequestKindO
++ _symbolic _____Sg 10Foundation10URLRequestV
++ _symbolic _____Sg 10Foundation3URLV8TemplateV
++ _symbolic _____Sg 12NIOIMAPCore213SocketAddressO
++ _symbolic _____Sg 15IMAP2Connection0B6ActionO
++ _symbolic _____Sg 15IMAP2Connection9MechanismO
++ _symbolic _____Sg 15IMAP2Connection9MechanismO4KindO
++ _symbolic _____Sg 16IMAP2Persistence11SyncRequestV2IDV
++ _symbolic _____Sg 16IMAP2Persistence8ActionIDV
++ _symbolic _____Sg 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV
++ _symbolic _____Sg 7Message18JMAPPushSubscriberV
++ _symbolic _____Sg 7Message20JMAPPushRegistrationC
++ _symbolic _____Sg 8JMAPCore16PushSubscriptionV
++ _symbolic _____Sg 8JMAPCore16PushSubscriptionV4KeysV
++ _symbolic _____Sg 8JMAPCore4JSONO
++ _symbolic _____Sg 8JMAPCore8SetErrorO
++ _symbolic _____Sg 8JMAPCore9CollationV
++ _symbolic _____Sg 8JMAPMail15EmailSubmissionV
++ _symbolic _____Sg 8JMAPMail15EmailSubmissionV10UndoStatusO
++ _symbolic _____Sg 8JMAPMail15EmailSubmissionV8EnvelopeV
++ _symbolic _____Sg 8JMAPMail5EmailV
++ _symbolic _____Sg 8JMAPMail5EmailV11DispositionV
++ _symbolic _____Sg 8JMAPMail5EmailV7KeywordV
++ _symbolic _____Sg 8JMAPMail5EmailV7PartialV
++ _symbolic _____Sg 8JMAPMail5EmailV8BodyPartV
++ _symbolic _____Sg 8JMAPMail7MailboxV4RoleV
++ _symbolic _____Sg 9EmailCore13ECWebPushKeysV
++ _symbolic _____SgSg 10Foundation4DateV
++ _symbolic _____SgSg 8JMAPMail7MailboxV4RoleV
++ _symbolic _____SgSg_ACt 10Foundation4DateV
++ _symbolic _____SgXw 7Message20JMAPPushRegistrationC
++ _symbolic _____SgXwz_Xx 7Message20JMAPPushRegistrationC
++ _symbolic _____Sg_ABt 15IMAP2Connection9MechanismO
++ _symbolic _____Sg_ABt 8JMAPCore16PushSubscriptionV
++ _symbolic _____Sg_ABt 8JMAPMail15EmailSubmissionV
++ _symbolic _____Sg_ABt 8JMAPMail5EmailV
++ _symbolic _____Sg_ABt 8JMAPMail5EmailV8BodyPartV
++ _symbolic _____Sg_Say_____G_____t 15IMAP2Connection9MechanismO4KindO 12NIOIMAPCore210CapabilityV 0A8Protocol8ServerIDV
++ _symbolic _____Sg_Say_____Gt 15IMAP2Connection9MechanismO4KindO 12NIOIMAPCore210CapabilityV
++ _symbolic _____Sg______Sgt 15IMAP2Connection14HandshakeReplyO AA20UnauthenticatedStateO6UpdateO
++ _symbolic _____Sgz_Xx 16IMAP2Persistence11SyncRequestV2IDV
++ _symbolic ______A7At s6UInt16V
++ _symbolic ______AAt 15IMAP2Connection0B6ActionO
++ _symbolic ______AAt 15IMAP2Connection20UnauthenticatedStateO6UpdateO
++ _symbolic ______AAt 8JMAPCore14MethodArgumentO
++ _symbolic ___________Say_____GSgt 15IMAP2Connection9MechanismO4KindO 12NIOIMAPCore212ResponseTextV AF10CapabilityV
++ _symbolic ___________Sg8responset 15IMAP2Connection9MechanismO 12NIOIMAPCore212ResponseTextV
++ _symbolic ___________SgSay_____G_____t 15IMAP2Connection6EnableV AA9MechanismO4KindO 12NIOIMAPCore210CapabilityV 0A8Protocol8ServerIDV
++ _symbolic ___________t 10Foundation3URLV8TemplateV12VariableNameV AE5ValueV
++ _symbolic ___________t 8JMAPCore10CapabilityV AA4JSONO
++ _symbolic ___________t 8JMAPCore12MethodCallIDV AA4JSONO10InvocationV
++ _symbolic ______p 8JMAPCore6MethodP
++ _symbolic ______p So12MFAPSManagerP
++ _symbolic ______p s7CVarArgP
++ _symbolic ______p______t s9CodingKeyP s13DecodingErrorO7ContextV
++ _symbolic _____y7Account_____QzG 8JMAPCore2IDV AA5ModelP
++ _symbolic _____yS2SG s18_DictionaryStorageC
++ _symbolic _____ySSG s11_SetStorageC
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore14MethodArgumentO
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore16PushSubscriptionV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore16PushSubscriptionV3NewV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore16PushSubscriptionV6UpdateV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore4JSONO
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPCore8SetErrorO
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPMail15EmailSubmissionV3SetV7CreatedV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPMail15EmailSubmissionV8SetErrorO
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPMail5EmailV3SetV7CreatedV
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPMail5EmailV8SetErrorO
++ _symbolic _____ySS_____G s18_DictionaryStorageC 8JMAPMail5EmailV9BodyValueV
++ _symbolic _____ySS______tG s23_ContiguousArrayStorageC 8JMAPCore14MethodArgumentO
++ _symbolic _____ySS______tG s23_ContiguousArrayStorageC 8JMAPCore4JSONO
++ _symbolic _____ySay_____GG s16IndexingIteratorV 8JMAPMail5EmailV7PartialV
++ _symbolic _____yShy_____y_____GGG 8JMAPCore15ResultReferenceV AA2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____yShy_____y_____GGG 8JMAPCore15ResultReferenceV AA2IDV 8JMAPMail5EmailV
++ _symbolic _____yShy_____y_____GGG 8JMAPCore15ResultReferenceV AA2IDV 8JMAPMail6ThreadV
++ _symbolic _____yShy_____y_____GGG 8JMAPCore15ResultReferenceV AA2IDV 8JMAPMail7MailboxV
++ _symbolic _____yShy_____y_____GGG 8JMAPCore15ResultReferenceV AA2IDV 8JMAPMail8IdentityV
++ _symbolic _____yShy_____y_____GGG s12LazySequenceV 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____yShy_____y_____GGGSg 8JMAPCore8ArgumentO AA2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____yShy_____y_____GGGSg 8JMAPCore8ArgumentO AA2IDV 8JMAPMail5EmailV
++ _symbolic _____yShy_____y_____GGGSg 8JMAPCore8ArgumentO AA2IDV 8JMAPMail6ThreadV
++ _symbolic _____yShy_____y_____GGGSg 8JMAPCore8ArgumentO AA2IDV 8JMAPMail7MailboxV
++ _symbolic _____yShy_____y_____GGGSg 8JMAPCore8ArgumentO AA2IDV 8JMAPMail8IdentityV
++ _symbolic _____yShy_____y_____GGSSG s15LazyMapSequenceV 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____yShy_____yxGGGSg 8JMAPCore8ArgumentO AA2IDV
++ _symbolic _____y__SSG 10Foundation3URLV13ParseStrategyV09ComponentcD0O
++ _symbolic _____y__SiG 10Foundation3URLV13ParseStrategyV09ComponentcD0O
++ _symbolic _____y_____7address_SS4hosttG 12NIOIMAPCore23BoxC So11sockaddr_inV
++ _symbolic _____y_____7address_SS4hosttG 12NIOIMAPCore23BoxC So12sockaddr_in6V
++ _symbolic _____y_____G 12NIOIMAPCore23BoxC So11sockaddr_unV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail11MailAccountV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail16VacationResponseV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail17SubmissionAccountV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail23VacationResponseAccountV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail6ThreadV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____G 8JMAPCore2IDV 8JMAPMail8IdentityV
++ _symbolic _____y_____G 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic _____y_____G 8JMAPCore2IDV AA4BlobO
++ _symbolic _____y_____G 8JMAPCore2IDV AA7AccountV
++ _symbolic _____y_____G 8JMAPCore5StateV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____G 8JMAPCore5StateV 8JMAPMail5EmailV
++ _symbolic _____y_____G 8JMAPCore5StateV AA7SessionV
++ _symbolic _____y_____G 8JMAPCore6FilterO 8JMAPMail5EmailV
++ _symbolic _____y_____G 8JMAPCore7JMAPSetV 8JMAPMail5EmailV7KeywordV
++ _symbolic _____y_____G s11_SetStorageC 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportO6OptionO
++ _symbolic _____y_____G s11_SetStorageC 15IMAP2Connection9MechanismO
++ _symbolic _____y_____G s11_SetStorageC 8JMAPCore10CapabilityV
++ _symbolic _____y_____G s11_SetStorageC 8JMAPMail5EmailV7KeywordV
++ _symbolic _____y_____G s11_SetStorageC 8JMAPMail7MailboxV5RightO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV4KeysV06CodingG033_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7AccountV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7AccountV8JMAPMailE16VacationResponseV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7AccountV8JMAPMailE9EmailPushV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail16VacationResponseV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV5ParseV06ParsedE0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV8BodyPartV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail6ThreadV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail7MailboxV10CodingKeysO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedDecodingContainerV 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore10QueryErrorO10CodingKeys33_2FF067E4AB13F55C642FE57769EC455ELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore11MethodErrorO10CodingKeys33_4E3BC2C06D97E2052DCFF4CF04801E10LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore12AnyCodingKey33_747912AEB736F16445334A0E302B906ALLV
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore12CapabilitiesV4CoreV10CodingKeys33_E9C68D8E32E45207E66AD7B971A3BDEDLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV3GetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV3NewV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV3SetV8ResponseV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV4KeysV06CodingG033_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushSubscriptionV6UpdateV10CodingKeys33_747912AEB736F16445334A0E302B906ALLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore16PushVerificationV10CodingKeys33_3B4017F9D07EB0CE33E47E8028532A22LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore17QueryChangesErrorO10CodingKeys33_6FEA058776B8050E6035C13528B82AA6LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore17RequestCodingKeys33_517317D6213C1DAA9030A5053767B049LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore4BlobO4CopyV8ResponseV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore4BlobO6UploadV10CodingKeys33_ED6D6D1E1ECD1CEBC7D5C4653DDC0C0BLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore4JSONO8ResponseV10CodingKeys33_FF95C8E0554A4C7616348B10C9623214LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7AccountV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7AccountV8JMAPMailE10SubmissionV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7AccountV8JMAPMailE16VacationResponseV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7AccountV8JMAPMailE4MailV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7AccountV8JMAPMailE9EmailPushV10CodingKeys33_C78B63F47A7ED9B4BA9160EEB560DF77LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore7SessionV10CodingKeys33_3650CA371AE26636EB63A15D6150B4A9LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore8SetErrorO10CodingKeys33_25BAA9CB4118FC004930343877F62091LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPCore9CopyErrorO10CodingKeys33_C7F177FBA6E392B86A3349D91B63DDFELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailPushConfigV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV14DeliveryStatusV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV3NewV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV3SetV7CreatedV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV3SetV8ResponseV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV6UpdateV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV7AddressV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV8EnvelopeV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV8SetErrorO10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail15EmailSubmissionV9ConditionV10CodingKeys33_BD7EC878927C56A96F74922C54329E07LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail16VacationResponseV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail16VacationResponseV3NewV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail16VacationResponseV6UpdateV10CodingKeys33_7723ED3D0420E58520A863A05434DEF1LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV3NewV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV3SetV7CreatedV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV3SetV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV4CopyV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV4CopyV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV5ParseV06ParsedE0V10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV5ParseV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV6HeaderV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV6ImportV4ItemV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV6ImportV8ResponseV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV7AddressV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV7PartialV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV8BodyPartV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV8SetErrorO10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV9BodyValueV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail5EmailV9ConditionV10CodingKeys33_2A7F24392AE9B218083433867CB242BCLLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail6ThreadV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail7MailboxV10CodingKeysO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail7MailboxV3NewV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail7MailboxV6UpdateV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail7MailboxV8SetErrorO10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail7MailboxV9ConditionV10CodingKeys33_EDA560C17CC8764102570A67FD538EEELLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail8IdentityV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail8IdentityV3NewV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail8IdentityV6UpdateV10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail8IdentityV8SetErrorO10CodingKeys33_F3177479C168E6F1A97CE83C83416408LLO
++ _symbolic _____y_____G s22KeyedEncodingContainerV 8JMAPMail9EmailPushV10CodingKeys33_746048790427EAFEDAAEB28BCA0114D1LLO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 12NIOIMAPCore216NIONetworkDeviceV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 15IMAP2Connection9MechanismO
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8JMAPCore10CapabilityV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8JMAPCore12MethodCallIDV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC 8JMAPCore4JSONO10InvocationV
++ _symbolic _____y_____G s23_ContiguousArrayStorageC s11AnyHashableV
++ _symbolic _____y_____G3key_ABSg5valuet 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____G3key_ABSg5valuet 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic _____y_____G3key_ABSg5valuet 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic _____y_____G3key______5valuet 8JMAPCore2IDV 8JMAPMail7MailboxV AF6UpdateV
++ _symbolic _____y_____G3key______5valuet 8JMAPCore2IDV AA16PushSubscriptionV AE6UpdateV
++ _symbolic _____y_____G3key______5valuet 8JMAPCore2IDV AA4BlobO 8JMAPMail5EmailV5ParseV06ParsedE0V
++ _symbolic _____y_____GSg 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic _____y_____GSg 8JMAPCore2IDV 8JMAPMail6ThreadV
++ _symbolic _____y_____GSg 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____GSg 8JMAPCore2IDV AA4BlobO
++ _symbolic _____y_____GSg 8JMAPCore5StateV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____GSg 8JMAPCore5StateV 8JMAPMail5EmailV
++ _symbolic _____y_____GSg 8JMAPCore6FilterO 8JMAPMail5EmailV
++ _symbolic _____y_____GSg 8JMAPCore9SetUpdateO 8JMAPMail5EmailV7KeywordV
++ _symbolic _____y_____GSgSg 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____G_ABSgt 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____G_ABSgt 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic _____y_____G_ABSgt 8JMAPCore2IDV AA16PushSubscriptionV
++ _symbolic _____y_____G______t 8JMAPCore2IDV AA16PushSubscriptionV AE6UpdateV
++ _symbolic _____y_____G______t 8JMAPCore2IDV AA4BlobO 8JMAPMail5EmailV5ParseV06ParsedE0V
++ _symbolic _____y_____G______t 8JMAPCore2IDV AA7AccountV 8JMAPMail15EmailPushConfigV
++ _symbolic _____y______G 8JMAPCore4JMAPO12QueryChangesV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y______G 8JMAPCore4JMAPO12QueryChangesV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO12QueryChangesV 8JMAPMail7MailboxV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail16VacationResponseV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail6ThreadV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail7MailboxV
++ _symbolic _____y______G 8JMAPCore4JMAPO3GetV 8JMAPMail8IdentityV
++ _symbolic _____y______G 8JMAPCore4JMAPO3SetV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y______G 8JMAPCore4JMAPO3SetV 8JMAPMail16VacationResponseV
++ _symbolic _____y______G 8JMAPCore4JMAPO3SetV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO3SetV 8JMAPMail7MailboxV
++ _symbolic _____y______G 8JMAPCore4JMAPO3SetV 8JMAPMail8IdentityV
++ _symbolic _____y______G 8JMAPCore4JMAPO4CopyV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO5QueryV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y______G 8JMAPCore4JMAPO5QueryV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO5QueryV 8JMAPMail7MailboxV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail16VacationResponseV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail5EmailV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail6ThreadV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail7MailboxV
++ _symbolic _____y______G 8JMAPCore4JMAPO7ChangesV 8JMAPMail8IdentityV
++ _symbolic _____y_______G 8JMAPCore4JMAPO12QueryChangesV8ResponseV 8JMAPMail5EmailV
++ _symbolic _____y_______G 8JMAPCore4JMAPO3SetV8ResponseV 8JMAPMail7MailboxV
++ _symbolic _____y_______G 8JMAPCore4JMAPO5QueryV8ResponseV 8JMAPMail5EmailV
++ _symbolic _____y_______G 8JMAPCore4JMAPO5QueryV8ResponseV 8JMAPMail7MailboxV
++ _symbolic _____y__________G s18_DictionaryStorageC 10Foundation3URLV8TemplateV12VariableNameV AG5ValueV
++ _symbolic _____y__________G s18_DictionaryStorageC 8JMAPCore10CapabilityV AC4JSONO
++ _symbolic _____y__________G s6ResultOsRi_zRi0_zrlE 8JMAPCore16PushSubscriptionV3GetV8ResponseV AC11MethodErrorO
++ _symbolic _____y__________G s6ResultOsRi_zRi0_zrlE 8JMAPCore16PushSubscriptionV3SetV8ResponseV AC11MethodErrorO
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 10Foundation3URLV8TemplateV12VariableNameV AG5ValueV
++ _symbolic _____y___________tG s23_ContiguousArrayStorageC 8JMAPCore12MethodCallIDV AC4JSONO10InvocationV
++ _symbolic _____y______pG s23_ContiguousArrayStorageC 8JMAPCore6MethodP
++ _symbolic _____y_____yAAy_____y_____y_____y_____GGG_____SgGGAJG s15LazyMapSequenceV s0a6FilterC0V s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AI3UIDV 16IMAP2Persistence0H10ToDownloadV
++ _symbolic _____y_____yAAy_____y_____y_____y_____y_____GGGG_____SgGGALG s15LazyMapSequenceV s0a6FilterC0V s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AK3UIDV 16IMAP2Persistence0I10ToDownloadV
++ _symbolic _____y_____y_____GACSgG s18_DictionaryStorageC 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV
++ _symbolic _____y_____y_____GACSgG s18_DictionaryStorageC 8JMAPCore2IDV 8JMAPMail5EmailV
++ _symbolic _____y_____y_____GACSgG s18_DictionaryStorageC 8JMAPCore2IDV AC16PushSubscriptionV
++ _symbolic _____y_____y_____GACSg_G SD4KeysV 8JMAPCore2IDV AC16PushSubscriptionV
++ _symbolic _____y_____y_____GADG s18_DictionaryStorageC 8JMAPCore2IDV AC4BlobO
++ _symbolic _____y_____y_____GG 8JMAPCore7JMAPSetV AA2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____y_____GG s11_SetStorageC 8JMAPCore2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____y_____GG s11_SetStorageC 8JMAPCore2IDV AC16PushSubscriptionV
++ _symbolic _____y_____y_____GGSg 8JMAPCore9SetUpdateO AA2IDV 8JMAPMail7MailboxV
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV 8JMAPMail15EmailSubmissionV AH8SetErrorO
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV 8JMAPMail5EmailV AH8SetErrorO
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV AC16PushSubscriptionV AC8SetErrorO
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV AC16PushSubscriptionV AG6UpdateV
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV AC4BlobO 8JMAPMail5EmailV5ParseV06ParsedG0V
++ _symbolic _____y_____y_____G_____G s18_DictionaryStorageC 8JMAPCore2IDV AC4BlobO AC8SetErrorO
++ _symbolic _____y_____y_____y_____GGG s18ReversedCollectionV s12LazySequenceV 12NIOIMAPCore220MessageIdentifierSetV AE3UIDV
++ _symbolic _____y_____y_____y_____y_____GGGG s5SliceV s18ReversedCollectionV s12LazySequenceV 12NIOIMAPCore220MessageIdentifierSetV AG3UIDV
++ _symbolic _____y_____y_____y_____y_____GGG_____SgG s15LazyMapSequenceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AG3UIDV 16IMAP2Persistence0G10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____GGGGG s16IndexingIteratorV s5SliceV s18ReversedCollectionV s12LazySequenceV 12NIOIMAPCore220MessageIdentifierSetV AI3UIDV
++ _symbolic _____y_____y_____y_____y_____y_____GGGG_____SgG s15LazyMapSequenceV s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AI3UIDV 16IMAP2Persistence0H10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____GGGG_____Sg_G s15LazyMapSequenceV8IteratorV s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AK3UIDV 16IMAP2Persistence0I10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____GGG_____SgGG s18LazyFilterSequenceV s0a3MapC0V s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AI3UIDV 16IMAP2Persistence0H10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____y_____GGGG_____SgGG s18LazyFilterSequenceV s0a3MapC0V s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AK3UIDV 16IMAP2Persistence0I10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____y_____GGGG_____SgG_G s18LazyFilterSequenceV8IteratorV s0a3MapC0V s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AM3UIDV 16IMAP2Persistence0J10ToDownloadV
++ _symbolic _____y_____y_____y_____y_____y_____y_____y_____GGGG_____SgGGAM_G s15LazyMapSequenceV8IteratorV s0a6FilterC0V AB s5SliceV s18ReversedCollectionV s0aC0V 12NIOIMAPCore220MessageIdentifierSetV AM3UIDV 16IMAP2Persistence0J10ToDownloadV
++ _symbolic _____y_____y_xGG 8JMAPCore5StateV AA4JMAPO5QueryV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO12QueryChangesV8ResponseV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO3GetV5ErrorO
++ _symbolic _____y_x_G 8JMAPCore4JMAPO3GetV8ResponseV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO3SetV8ResponseV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO4CopyV8ResponseV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO5QueryV8ResponseV
++ _symbolic _____y_x_G 8JMAPCore4JMAPO7ChangesV5ErrorO
++ _symbolic _____y_x_G 8JMAPCore4JMAPO7ChangesV8ResponseV
++ _symbolic _____yxG 8JMAPCore15ResultReferenceV
++ _symbolic _____yxG 8JMAPCore2IDV
++ _symbolic _____yxG 8JMAPCore5StateV
++ _symbolic _____yxGSg 8JMAPCore2IDV
++ _symbolic _____yxGSg 8JMAPCore5StateV
++ _symbolic _____yxGSg 8JMAPCore6FilterO
++ _symbolic y_____c 10Foundation3URLV
++ _symbolic ytIeAgHr_
++ _sysconf
++ _type_layout_string 12NIOIMAPCore212NIOBSDSocketO13AddressFamilyV
++ _type_layout_string 12NIOIMAPCore213SocketAddressO
++ _type_layout_string 12NIOIMAPCore213SocketAddressO04IPv4C0V
++ _type_layout_string 12NIOIMAPCore213SocketAddressO04IPv6C0V
++ _type_layout_string 12NIOIMAPCore213SocketAddressO04UnixbC0V
++ _type_layout_string 12NIOIMAPCore216NIONetworkDeviceV
++ _type_layout_string 12NIOIMAPCore218SocketAddressErrorO
++ _type_layout_string 12NIOIMAPCore218SocketAddressErrorO25FailedToParseIPByteBufferV
++ _type_layout_string 12NIOIMAPCore27IOErrorV
++ _type_layout_string 12NIOIMAPCore27IOErrorV18FailureDescriptionO
++ _type_layout_string 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportO
++ _type_layout_string 15IMAP2Connection9MechanismO
++ _type_layout_string 15IMAP2Connection9MechanismO4SASLO
++ _type_layout_string 7Message12WebPushVAPID33_2E5593978000CC81741F5B785C5DDC7BLLV
++ _type_layout_string 7Message18JMAPPushSubscriberV
++ _type_layout_string 7Message18JMAPPushSubscriberV7FailureO
++ _type_layout_string 7Message18JMAPPushSubscriberV7PayloadO
++ _type_layout_string 8JMAPCore10MethodNameV
++ _type_layout_string 8JMAPCore12CapabilitiesV
++ _type_layout_string 8JMAPCore12CapabilitiesV4CoreV
++ _type_layout_string 8JMAPCore12MethodCallIDV
++ _type_layout_string 8JMAPCore13CopyableModelRzlAA4JMAPO4CopyV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore13SettableModelRzlAA4JMAPO3SetV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore14MethodArgumentO
++ _type_layout_string 8JMAPCore14MethodArgumentO9ReferenceV
++ _type_layout_string 8JMAPCore14QueryableModelRzlAA4JMAPO12QueryChangesV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore14QueryableModelRzlAA4JMAPO12QueryChangesV9AddedItemVy_x_G
++ _type_layout_string 8JMAPCore14QueryableModelRzlAA4JMAPO5QueryV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore14QueryableModelRzlAA6FilterOyxG
++ _type_layout_string 8JMAPCore16PushSubscriptionV3GetV8ResponseV
++ _type_layout_string 8JMAPCore16PushSubscriptionV3SetV8ResponseV
++ _type_layout_string 8JMAPCore16PushSubscriptionV4KeysV
++ _type_layout_string 8JMAPCore16PushVerificationV
++ _type_layout_string 8JMAPCore2IDVy8JMAPMail15EmailSubmissionVG
++ _type_layout_string 8JMAPCore2IDVy8JMAPMail5EmailVG
++ _type_layout_string 8JMAPCore2IDVy8JMAPMail7MailboxVG
++ _type_layout_string 8JMAPCore2IDVyAA16PushSubscriptionVG
++ _type_layout_string 8JMAPCore4BlobO4CopyV8ResponseV
++ _type_layout_string 8JMAPCore4BlobO6UploadV
++ _type_layout_string 8JMAPCore4JSONO10InvocationV
++ _type_layout_string 8JMAPCore4JSONO8ResponseV
++ _type_layout_string 8JMAPCore5ModelRzlAA4JMAPO3GetV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore5ModelRzlAA4JMAPO7ChangesV8ResponseVy_x_G
++ _type_layout_string 8JMAPCore7AccountV
++ _type_layout_string 8JMAPCore7AccountV8JMAPMailE10SubmissionV
++ _type_layout_string 8JMAPCore7AccountV8JMAPMailE4MailV
++ _type_layout_string 8JMAPCore7AccountVRszlAA2IDVAaCRszlE4BlobVyAC_G
++ _type_layout_string 8JMAPCore8DataTypeV
++ _type_layout_string 8JMAPCore8SetErrorO
++ _type_layout_string 8JMAPCore9CollationV
++ _type_layout_string 8JMAPMail10RightsJSON33_EDA560C17CC8764102570A67FD538EEELLV
++ _type_layout_string 8JMAPMail11MailAccountV
++ _type_layout_string 8JMAPMail11MailAccountVRszl8JMAPCore2IDVAaCRszlE5EmailVyAC_G
++ _type_layout_string 8JMAPMail11MailAccountVRszl8JMAPCore2IDVAaCRszlE6ThreadVyAC_G
++ _type_layout_string 8JMAPMail11MailAccountVRszl8JMAPCore2IDVAaCRszlE7MailboxVyAC_G
++ _type_layout_string 8JMAPMail15EmailPushConfigV
++ _type_layout_string 8JMAPMail15EmailSubmissionV14DeliveryStatusV
++ _type_layout_string 8JMAPMail15EmailSubmissionV3NewV
++ _type_layout_string 8JMAPMail15EmailSubmissionV3SetV8ResponseV
++ _type_layout_string 8JMAPMail15EmailSubmissionV6UpdateV
++ _type_layout_string 8JMAPMail15EmailSubmissionV7AddressV
++ _type_layout_string 8JMAPMail15EmailSubmissionV8EnvelopeV
++ _type_layout_string 8JMAPMail15EmailSubmissionV8SetErrorO
++ _type_layout_string 8JMAPMail17SubmissionAccountV
++ _type_layout_string 8JMAPMail17SubmissionAccountVRszl8JMAPCore2IDVAaCRszlE05EmailB0VyAC_G
++ _type_layout_string 8JMAPMail17SubmissionAccountVRszl8JMAPCore2IDVAaCRszlE8IdentityVyAC_G
++ _type_layout_string 8JMAPMail23VacationResponseAccountV
++ _type_layout_string 8JMAPMail23VacationResponseAccountVRszl8JMAPCore2IDVAaCRszlE0bC0VyAC_G
++ _type_layout_string 8JMAPMail5EmailV3SetV7CreatedV
++ _type_layout_string 8JMAPMail5EmailV3SetV8ResponseV
++ _type_layout_string 8JMAPMail5EmailV4CopyV8ResponseV
++ _type_layout_string 8JMAPMail5EmailV5ParseV8ResponseV
++ _type_layout_string 8JMAPMail5EmailV6HeaderV
++ _type_layout_string 8JMAPMail5EmailV6ImportV8ResponseV
++ _type_layout_string 8JMAPMail5EmailV6UpdateV
++ _type_layout_string 8JMAPMail5EmailV7AddressV
++ _type_layout_string 8JMAPMail5EmailV8BodyPartV
++ _type_layout_string 8JMAPMail5EmailV8SetErrorO
++ _type_layout_string 8JMAPMail5EmailV9BodyValueV
++ _type_layout_string 8JMAPMail6ThreadV
++ _type_layout_string 8JMAPMail7MailboxV
++ _type_layout_string 8JMAPMail7MailboxV3NewV
++ _type_layout_string 8JMAPMail7MailboxV6UpdateV
++ _type_layout_string 8JMAPMail7MailboxV8SetErrorO
++ _type_layout_string 8JMAPMail7MailboxV9ConditionV
++ _type_layout_string 8JMAPMail8IdentityV
++ _type_layout_string 8JMAPMail8IdentityV3NewV
++ _type_layout_string 8JMAPMail8IdentityV6UpdateV
++ _type_layout_string 8JMAPMail8IdentityV8SetErrorO
++ _type_layout_string 8JMAPMail9EmailPushV
++ _type_layout_string Rvz8JMAPCore6MethodRzlAA7RequestVyxxQp_QPG
++ _type_layout_string SHRzSYRzs8SendableRzSS8RawValueSYRtzl8JMAPCore7JMAPSetV3Key33_39C28FB69F0941E411BE4C18CDF3F645LLVyx_G
++ _type_layout_string SHRzSYRzs8SendableRzSS8RawValueSYRtzl8JMAPCore7JMAPSetVyxG
++ _type_layout_string SHRzSYRzs8SendableRzSS8RawValueSYRtzl8JMAPCore9SetUpdateO12AnyCodingKey33_37B2ADF8CC3C0246645E32CFB4AFA27FLLVyx_G
++ _type_layout_string SHRzSYRzs8SendableRzSS8RawValueSYRtzl8JMAPCore9SetUpdateOyxG
++ _type_layout_string So14MFMessageFlagsV
++ _type_layout_string l8JMAPCore10ComparatorVyxG
++ _type_layout_string l8JMAPCore15ResultReferenceVyxG
++ _type_layout_string l8JMAPCore2IDVyxG
++ _type_layout_string l8JMAPCore5StateVyxG
+- -[GmailAccount specialUseAttributeForType:]
+- -[GmailAccount specialUseAttributesForMailbox:]
+- -[IMAPAccount specialUseAttributeForType:]
+- -[IMAPAccount specialUseAttributesForMailbox:]
+- -[MFAccountAutoFetchController fetchOneTimeCodeForAccount:completion:]
+- -[MFCertificateTrustInfo trustEvaluation]
+- -[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]
+- -[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMin:block:]
+- -[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalUsingBatchesForMailbox:excluding:inLatest:dateReceivedMin:kind:block:]
+- -[MFMailboxUid descendantWithExtraAttribute:]
+- -[MFSearchableIndexManager_iOS downloadRequestQueue]
+- -[MFSearchableIndexManager_iOS initWithDatabase:messagePersistence:richLinkPersistence:hookRegistry:]
+- GCC_except_table213
+- GCC_except_table218
+- GCC_except_table265
+- GCC_except_table269
+- GCC_except_table270
+- GCC_except_table280
+- GCC_except_table285
+- GCC_except_table312
+- GCC_except_table324
+- GCC_except_table330
+- GCC_except_table336
+- GCC_except_table337
+- GCC_except_table368
+- GCC_except_table369
+- GCC_except_table370
+- GCC_except_table372
+- GCC_except_table414
+- GCC_except_table442
+- GCC_except_table447
+- GCC_except_table452
+- GCC_except_table453
+- GCC_except_table454
+- GCC_except_table456
+- GCC_except_table457
+- GCC_except_table458
+- GCC_except_table459
+- GCC_except_table483
+- GCC_except_table492
+- GCC_except_table493
+- GCC_except_table497
+- GCC_except_table498
+- GCC_except_table499
+- GCC_except_table502
+- GCC_except_table503
+- GCC_except_table516
+- GCC_except_table520
+- GCC_except_table530
+- GCC_except_table531
+- GCC_except_table532
+- GCC_except_table533
+- GCC_except_table534
+- GCC_except_table535
+- GCC_except_table537
+- GCC_except_table562
+- GCC_except_table564
+- GCC_except_table565
+- GCC_except_table566
+- GCC_except_table567
+- GCC_except_table568
+- _EDSearchableIndexTransactionItemsNeedDownloadToReindex
+- _EDSearchableIndexTransactionItemsNeedReindex
+- _EMFetchTypePush
+- _OBJC_CLASS_$_EDSearchableIndexDownloadRequestQueue
+- _OBJC_IVAR_$_MFCertificateTrustInfo._trustEvaluation
+- _OBJC_IVAR_$_MFCertificateTrustInfo._uncommentedSender
+- _OBJC_IVAR_$_MFCertificateTrustInfo._unevaluatedTrust
+- __OBJC_$_CLASS_METHODS_IMAPAccount(URLComponents)
+- __OBJC_$_INSTANCE_METHODS_IMAPAccount
+- ___127-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalUsingBatchesForMailbox:excluding:inLatest:dateReceivedMin:kind:block:]_block_invoke
+- ___137-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]_block_invoke
+- ___137-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]_block_invoke_2
+- ___137-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]_block_invoke_3
+- ___137-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]_block_invoke_4
+- ___42-[IMAPAccount specialUseAttributeForType:]_block_invoke
+- ___46-[IMAPAccount specialUseAttributesForMailbox:]_block_invoke
+- ___70-[MFAccountAutoFetchController fetchOneTimeCodeForAccount:completion:]_block_invoke
+- ___block_descriptor_40_ea8_32bs_e25_v16?0"<MFTaskManager>"8ls32l8
+- ___block_descriptor_40_ea8_32s_e12_v24?0Q8^B16ls32l8
+- ___block_descriptor_40_ea8_32s_e42_B40?0{_MFMessageRemoteIDAndGlobal=IIqqq}8ls32l8
+- ___block_descriptor_48_ea8_32r_e42_B40?0{_MFMessageRemoteIDAndGlobal=IIqqq}8lr32l8
+- ___block_descriptor_48_ea8_32s40s_e24_v32?0{_NSRange=QQ}8^B24ls32l8s40l8
+- ___block_descriptor_80_ea8_32s40s48s56r64r_e42_B40?0{_MFMessageRemoteIDAndGlobal=IIqqq}8ls32l8s40l8s48l8r56l8r64l8
+- ___block_descriptor_88_ea8_32s40s48s56s64r72r_e42_B40?0{_MFMessageRemoteIDAndGlobal=IIqqq}8ls32l8s40l8s48l8s56l8r64l8r72l8
+- ___block_descriptor_96_ea8_32s40bs_e41_B16?0"EDPersistenceDatabaseConnection"8ls32l8s40l8
+- ___swift_exist.box.addr_destructor.10Tm
+- ___swift_memcpy114_8
+- ___swift_memcpy242_8
+- ___swift_memcpy272_8
+- ___swift_memcpy43_8
+- _associated conformance 13IMAP2Behavior5StateV6RemoteV6ServerV17ListStatusSupportOSHAASQ
+- _associated conformance 15IMAP2Connection13MechanismKindO8SASLKindOSHAASQ
+- _associated conformance 15IMAP2Connection13MechanismKindOSHAASQ
+- _associated conformance 15IMAP2Connection13MechanismKindOSLAASQ
+- _get_enum_tag_for_layout_string 13IMAP2Protocol20PushRegistrationInfoVSg
+- _get_enum_tag_for_layout_string 15IMAP2Connection0B6ActionO
+- _get_enum_tag_for_layout_string 15IMAP2Connection13MechanismKindO
+- _get_enum_tag_for_layout_string 15IMAP2Connection13MechanismKindO8SASLKindO
+- _get_enum_tag_for_layout_string 15IMAP2Connection20UnauthenticatedStateO6UpdateO
+- _os_unfair_recursive_lock_lock_with_options
+- _specialUseAttributeForType:.map
+- _specialUseAttributeForType:.onceToken
+- _specialUseAttributesForMailbox:.knownSpecialAttributes
+- _specialUseAttributesForMailbox:.onceToken
+- _symbolic SaySo20EDPersistedMessageIDCG
+- _symbolic Say_____G 15IMAP2Connection13MechanismKindO
+- _symbolic Say_____G So37EDSearchableIndexDownloadRequestQueueC11EmailDaemonE0C0V
+- _symbolic Shy_____G 15IMAP2Connection13MechanismKindO
+- _symbolic Shy_____G s6UInt32V
+- _symbolic So37EDSearchableIndexDownloadRequestQueueCSg
+- _symbolic _____ 15IMAP2Connection13MechanismKindO
+- _symbolic _____ 15IMAP2Connection13MechanismKindO8SASLKindO
+- _symbolic _____Iegg_ 7Message24MailboxPersistenceHelperC18FindMessagesResultO
+- _symbolic _____Sg 15IMAP2Connection13MechanismKindO
+- _symbolic _____Sg_ABt 15IMAP2Connection13MechanismKindO
+- _symbolic ______Say_____GSgt 12NIOIMAPCore212ResponseTextV AA10CapabilityV
+- _symbolic ______Say_____G_____t 15IMAP2Connection6EnableV 12NIOIMAPCore210CapabilityV 0A8Protocol8ServerIDV
+- _symbolic ___________Sg8responset 15IMAP2Connection13MechanismKindO 12NIOIMAPCore212ResponseTextV
+- _symbolic _____y_____G s11_SetStorageC 15IMAP2Connection13MechanismKindO
+- _symbolic _____y_____G s23_ContiguousArrayStorageC 15IMAP2Connection13MechanismKindO
+- _type_layout_string 15IMAP2Connection0B6ActionO
+- _type_layout_string 15IMAP2Connection13MechanismKindO
+- _type_layout_string 15IMAP2Connection13MechanismKindO8SASLKindO
+- _type_layout_string 15IMAP2Connection20UnauthenticatedStateO6UpdateO
+- _type_layout_string So20NSDataWritingOptionsV
+CStrings:
++ "  web push topics: {%@}\n"
++ " Push Notification Keys"
++ " response "
++ "#SMIMEErrors Configuring trust returned %d"
++ "#Warning credential renewal failed: %@"
++ "#aps-push Failed to get a Web Push URL for topic '%@': %@"
++ "#aps-push Received notification for account %{public}@ naming %lu mailbox(es), matched %lu"
++ "#aps-push Requesting a Web Push URL for topic '%@'"
++ "#aps-push Unable to request a Web Push URL for topic '%@'."
++ "%@, %@"
++ "(ID<PushSubscription>, Update)"
++ "(String, New)"
++ "-[MFSearchableIndexManager_iOS test_tearDown]"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECFlagChangeMessageActionResults.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECTransferMessageAction.h"
++ "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.3.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECTransferMessageActionResults.h"
++ ": Broken strerror, unknown error: "
++ "<%{public}@> client:%{public}@"
++ "@type"
++ "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_"
++ "AND"
++ "APSURLTokenInfo"
++ "Attempting renewal of credentials for account: %{public}@"
++ "B48@?0{EDMessageRemoteIDAndGlobal=IIqqqq}8"
++ "Bearer "
++ "CalendarEventNotification"
++ "Could not create power assertion for %{public}s sync"
++ "Credential renewal for account %{public}@  %@"
++ "Current thread is main"
++ "Current thread must be main"
++ "Email/queryChanges"
++ "EmailSubmission/changes"
++ "EmailSubmission/get"
++ "EmailSubmission/query"
++ "EmailSubmission/queryChanges"
++ "EmailSubmission/set"
++ "Error adding remote_id column to mailboxes table: %{public}@"
++ "Error for error we use to determind to heal with another account or not: %{public}@, should heal? %@"
++ "Expected \"EmailPush\", got \""
++ "Expected \"PushVerification\", got \""
++ "Failed to delete JMAP push keys for account %{public}@: %{public}@"
++ "ID<PushSubscription>"
++ "Identity/changes"
++ "Informations we got back from Ace DB: %@, %i, %i"
++ "JMAPCore.URLSessionDelegate"
++ "JMAPCore/Capability.swift"
++ "JMAPCore/ID.swift"
++ "JMAPCore/JSON.swift"
++ "MFAPSManagerErrorDomain"
++ "MFAccountHealer.m"
++ "MFSearchableIndexManager_iOS.m"
++ "Mailbox/queryChanges"
++ "Message.SameOriginRedirectDelegate"
++ "Message/IMAPAccount+Swift.swift"
++ "Message/JMAPPushSubscriber.swift"
++ "NIOIMAPCore2/SocketAddresses.swift"
++ "ParticipantIdentity"
++ "PushSubscription"
++ "PushSubscription/get"
++ "PushSubscription/set"
++ "RaveBResetAttachmentIndexingCursor"
++ "RaveCAddMailboxRemoteID"
++ "RaveCBaseline"
++ "SearchSnippet/get"
++ "ShareNotification"
++ "Unable to find account that is related to this SMTP server: %@:%i %i"
++ "User allow us to heal their account to: %@:%i %i"
++ "VacationResponse"
++ "VacationResponse/changes"
++ "VacationResponse/get"
++ "VacationResponse/set"
++ "[%.*hhx-%.*X] APNS: JMAP push is handling this account."
++ "[%.*hhx-%.*X] JMAP push: %ld new message(s)."
++ "[%.*hhx-%.*X] JMAP push: %ld of %ld mailbox(es) have no server id."
++ "[%.*hhx-%.*X] JMAP push: already registered."
++ "[%.*hhx-%.*X] JMAP push: couldn’t decrypt the payload."
++ "[%.*hhx-%.*X] JMAP push: couldn’t store the Web Push keys: %@."
++ "[%.*hhx-%.*X] JMAP push: couldn’t verify the subscription: %@."
++ "[%.*hhx-%.*X] JMAP push: created a subscription. Waiting for the verification push."
++ "[%.*hhx-%.*X] JMAP push: no fresh OAuth token. Leaving push to IMAP."
++ "[%.*hhx-%.*X] JMAP push: no verification push arrived. Registering again."
++ "[%.*hhx-%.*X] JMAP push: registration failed: %@. Falling back to IMAP push."
++ "[%.*hhx-%.*X] JMAP push: synced the mailboxes the push named."
++ "[%.*hhx-%.*X] JMAP push: syncing the inbox."
++ "[%.*hhx-%.*X] JMAP push: the push named no mailbox we registered for."
++ "[%.*hhx-%.*X] JMAP push: the verification push arrived before the subscription. Holding it."
++ "[%.*hhx-%.*X] JMAP push: this user agent can’t register for APS push."
++ "[%.*hhx-%.*X] JMAP push: unrecognized payload."
++ "[%.*hhx-%.*X] JMAP push: updated the existing subscription."
++ "[%.*hhx-%.*X] JMAP push: verification for a subscription we don’t know about."
++ "[%.*hhx-%.*X] JMAP push: verified."
++ "[%.*hhx-%.*X] Setting remote ID for mailbox '%{sensitive,mask.mailbox}s'."
++ "[%.*hhx-%.*X] [OTC] Clearing out previous sync #%u"
++ "[%.*hhx-%.*X] [OTC] Expecting a one-time code (sync #%u)"
++ "[%.*hhx-%.*X] [OTC] No one-time code sync to close."
++ "[%.*hhx-%.*X] [OTC] No primary mailbox to expect a one-time code in."
++ "[%.*hhx-%{public}s] Reporting JMAP access URL."
++ "[%.*hhx-%{public}s] Unexpected gotJMAPAccess"
++ "[%.*hhx] Did send action %s: report JMAP access URL."
++ "[%.*hhx] Ignoring %{public}s sync #%u without mailboxes."
++ "[%.*hhx] One-time code sync %{public}s keeping %ld mailbox(es)"
++ "[%.*hhx] One-time code sync %{public}s keeping mailbox {%.*hx} '%{sensitive,mask.mailbox}s'"
++ "[%.*hhx] Server support: move: %{BOOL}d, Gmail labels: %{BOOL}d, cond-store: %{BOOL}d, message-seq-numbers: %{BOOL}d special-use: %{BOOL}d list-status: %{BOOL}d status-mod-seq: %{BOOL}d mailbox-id: %{BOOL}d"
++ "accountCapabilities"
++ "accountId"
++ "accountNotFound"
++ "accountNotSupportedByMethod"
++ "accountReadOnly"
++ "added"
++ "after"
++ "allInThreadHaveKeyword"
++ "apiUrl"
++ "application/json"
++ "applicationServerKey"
++ "attachments"
++ "before"
++ "blobId"
++ "bodyValues"
++ "canCalculateChanges"
++ "canceled"
++ "cannotCalculateChanges"
++ "collation"
++ "collationAlgorithms"
++ "com.apple.email.jmap-push."
++ "com.apple.mail"
++ "conditions"
++ "copied"
++ "created"
++ "deliveryStatus"
++ "description"
++ "destroyFromIfInState"
++ "destroyed"
++ "deviceClientId"
++ "downloadUrl"
++ "dsnBlobIds"
++ "email"
++ "emailId"
++ "emailIds"
++ "envelope"
++ "eventSourceUrl"
++ "existingId"
++ "expires"
++ "failed"
++ "fetchAllBodyValues"
++ "fetchHTMLBodyValues"
++ "fetchTextBodyValues"
++ "filter"
++ "final"
++ "forbidden"
++ "forbiddenMailFrom"
++ "fromAccountId"
++ "fromAccountNotFound"
++ "fromAccountNotSupportedByMethod"
++ "fromDate"
++ "gettingJMAPAccess"
++ "hasAnyRole"
++ "hasAttachment"
++ "hasMoreChanges"
++ "headers"
++ "high"
++ "htmlBody"
++ "htmlSignature"
++ "i;unicode-casemap"
++ "identityId"
++ "identityIds"
++ "ids"
++ "inMailboxOtherThan"
++ "inReplyTo"
++ "inet_ntop(addressFamily:addressBytes:addressDescription:addressDescriptionLength:)"
++ "inet_pton(addressFamily:addressDescription:address:)"
++ "invalidArguments"
++ "invalidProperties"
++ "invalidRecipients"
++ "invalidResultReference"
++ "isAscending"
++ "isEnabled"
++ "isEncodingProblem"
++ "isPersonal"
++ "isReadOnly"
++ "isSubscribed"
++ "jmapPush"
++ "keys"
++ "keywords"
++ "language"
++ "list"
++ "location"
++ "low"
++ "mailboxIds"
++ "maxBodyValueBytes"
++ "maxCallsInRequest"
++ "maxConcurrentRequests"
++ "maxConcurrentUpload"
++ "maxMailboxesPerEmail"
++ "maxRecipients"
++ "maxSize"
++ "maxSizeAttachmentsPerEmail"
++ "maxSizeMailboxName"
++ "mayCreateTopLevelMailbox"
++ "mayDelete"
++ "mdnBlobIds"
++ "messageId"
++ "methodCalls"
++ "methodResponses"
++ "myRights"
++ "newQueryState"
++ "newState"
++ "noneInThreadHaveKeyword"
++ "normal"
++ "notCopied"
++ "notCreated"
++ "notDestroyed"
++ "notFound"
++ "notParsable"
++ "notUpdated"
++ "oldQueryState"
++ "oldState"
++ "onDestroyRemoveEmails"
++ "onSuccessDestroyEmail"
++ "onSuccessDestroyOriginal"
++ "onSuccessUpdateEmail"
++ "oneTimeCode"
++ "operator"
++ "parentId"
++ "parsed"
++ "partId"
++ "payload"
++ "pending"
++ "preview"
++ "primaryAccounts"
++ "property"
++ "pushSubscriptionId"
++ "queryState"
++ "receivedAt"
++ "references"
++ "removed"
++ "replyTo"
++ "role"
++ "sendAt"
++ "sentAt"
++ "serverFail"
++ "serverPartialFail"
++ "sessionState"
++ "someInThreadHaveKeyword"
++ "sortOrder"
++ "state"
++ "subParts"
++ "submissionExtensions"
++ "textBody"
++ "textSignature"
++ "threadId"
++ "threadIds"
++ "toDate"
++ "tooManyMailboxes"
++ "tooManyRecipients"
++ "totalEmails"
++ "totalThreads"
++ "types"
++ "unauthenticated(gettingJMAPAccess)"
++ "undoStatus"
++ "unknownMethod"
++ "unreadEmails"
++ "unreadThreads"
++ "unsupportedFilter"
++ "updateJMAPAccessURL"
++ "updated"
++ "uploadUrl"
++ "urgency"
++ "urn:ietf:params:jmap:blob"
++ "urn:ietf:params:jmap:calendars"
++ "urn:ietf:params:jmap:contacts"
++ "urn:ietf:params:jmap:core"
++ "urn:ietf:params:jmap:emailpush"
++ "urn:ietf:params:jmap:error:"
++ "urn:ietf:params:jmap:mail"
++ "urn:ietf:params:jmap:mdn"
++ "urn:ietf:params:jmap:principals"
++ "urn:ietf:params:jmap:principals:availability"
++ "urn:ietf:params:jmap:principals:owner"
++ "urn:ietf:params:jmap:quota"
++ "urn:ietf:params:jmap:sieve"
++ "urn:ietf:params:jmap:smimeverify"
++ "urn:ietf:params:jmap:submission"
++ "urn:ietf:params:jmap:vacationresponse"
++ "urn:ietf:params:jmap:webpush-vapid"
++ "using"
++ "v24@?0@\"APSURLToken\"8@\"NSError\"16"
++ "v24@?0Q8@\"MFError\"16"
++ "verificationCode"
++ "very-low"
++ "waitingForOneTimeCode"
+- " LIMIT %llu"
+- " messages.date_received <= %llu"
+- " messages.date_received >= %llu"
+- "(server_messages.remote_id < %llu OR %llu <= server_messages.remote_id)"
+- ",%llu"
+- "-[MFMailMessageLibrary _enumerateMessageRemoteIDAndGlobalForMailbox:excluding:inLatest:dateReceivedMax:dateReceivedMin:limit:kind:block:]"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECFlagChangeMessageActionResults.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECTransferMessageAction.h"
+- "/AppleInternal/Library/BuildRoots/<BUILDROOT>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.Internal.sdk/System/Library/PrivateFrameworks/EmailCore.framework/Headers/ECTransferMessageActionResults.h"
+- "B40@?0{_MFMessageRemoteIDAndGlobal=IIqqq}8"
+- "EXISTS (  SELECT global_message_id     FROM message_attachments LEFT OUTER     JOIN searchable_attachments ON message_attachments.rowid = searchable_attachments.attachment_id     WHERE message_attachments.global_message_id = messages.global_message_id       AND searchable_attachments.attachment_id IS NULL       AND message_attachments.attachment IS NOT NULL )"
+- "Message/PersistenceAdaptor+LogNewestMessages.swift"
+- "Message/RunningSyncs.swift"
+- "SELECT messages.global_message_id, server_messages.remote_id, messages.size, messages.date_received, messages.ROWID FROM (SELECT * FROM messages WHERE mailbox == %llu AND deleted = '0'       ORDER BY date_received DESC LIMIT %llu) AS messages INNER JOIN server_messages ON messages.ROWID = server_messages.message LEFT OUTER JOIN searchable_messages ON messages.searchable_message = searchable_messages.ROWID WHERE %@ ORDER BY messages.date_received DESC"
+- "SELECT messages.global_message_id, server_messages.remote_id, messages.size, messages.date_received, messages.ROWID FROM messages INNER JOIN server_messages ON messages.ROWID = server_messages.message LEFT OUTER JOIN searchable_messages ON messages.searchable_message = searchable_messages.ROWID WHERE messages.mailbox == %llu AND %@ ORDER BY messages.date_received DESC"
+- "[%.*hhx-%.*X] [%{sensitive,mask.mailbox}s] Download-and-index queue is missing."
+- "[%.*hhx-%.*X] [%{sensitive,mask.mailbox}s] Found 0 recent messages within dateLimit. Retrying with broader date limit (oldestDate=%s, excludeCount=%ld)."
+- "[%.*hhx-%.*X] [%{sensitive,mask.mailbox}s] Gave up on %ld message(s) larger than the index-download budget (%lld bytes); excluded from future backfill scans."
+- "[%.*hhx-%.*X] [%{sensitive,mask.mailbox}s] Retry without dateLimit returned %ld messages (excludeCount=%ld, oldestDate=%s)"
+- "[%.*hhx] Ignoring push sync #%u without mailboxes."
+- "[%.*hhx] Server support: move: %{BOOL}d, Gmail labels: %{BOOL}d, cond-store: %{BOOL}d, message-seq-numbers: %{BOOL}d special-use: %{BOOL}d list-status: %{BOOL}d status-mod-seq: %{BOOL}d"
+- "[%{public}s] Unable to find primary mailbox for fetching one-time-code."
+- "_enumerateMessageRemoteIDAndGlobalUsingBatchesForMailbox took %.3g s (%zi iterations)"
+- "list-status-highest-mod-seq"
+- "messages.deleted = '0'"
+- "messages.searchable_message IS NULL"
+- "searchable_messages.message_body_indexed = 0"
+- "searchable_messages.transaction_id IN (%@, %@)"
+- "self"
+- "server_messages.remote_id NOT IN (%@)"
+- "v24@?0Q8^B16"
+```

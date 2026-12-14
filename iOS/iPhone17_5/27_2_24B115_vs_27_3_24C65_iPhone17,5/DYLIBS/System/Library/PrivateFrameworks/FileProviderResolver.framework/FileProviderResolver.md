@@ -1,0 +1,20 @@
+## FileProviderResolver
+
+> `/System/Library/PrivateFrameworks/FileProviderResolver.framework/FileProviderResolver`
+
+```diff
+
+-4838.42.2.0.0
+-  __TEXT.__text: 0x15200
++4838.60.56.0.0
++  __TEXT.__text: 0x15270
+   __TEXT.__objc_methlist: 0x100
+   __TEXT.__const: 0x540
+   __TEXT.__swift5_typeref: 0x319
+Functions:
+~ sub_1dffbc8c8 -> sub_205b258c8 : 116 -> 128
+~ sub_1dffc8fc8 -> sub_205b31fd4 : 268 -> 292
+~ sub_1dffc90d4 -> sub_205b320f8 : 268 -> 292
+~ sub_1dffc91e0 -> sub_205b3221c : 296 -> 320
+~ sub_1dffc9908 -> sub_205b3295c : 500 -> 528
+```
