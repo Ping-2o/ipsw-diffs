@@ -9,6 +9,8 @@ import json
 import os
 import re
 import subprocess
+import sys
+import urllib.parse
 
 OS_ORDER = [
     "iOS",
@@ -23,16 +25,30 @@ OS_ORDER = [
 ]
 
 OS_META = {
-    "iOS":      {"desc": "iPhone and iPod touch firmware", "default_device": "iPhone18,1"},
+    "iOS":      {"desc": "iPhone, iPod touch, and Studio Display firmware", "default_device": "iPhone18,1"},
     "iPadOS":   {"desc": "iPad firmware", "default_device": "iPad16,6"},
     "macOS":    {"desc": "Apple Silicon Mac Universal IPSWs", "default_device": "Mac17,6"},
     "watchOS":  {"desc": "Apple Watch firmware", "default_device": "Watch7,11"},
     "tvOS":     {"desc": "Apple TV firmware", "default_device": "AppleTV5,3"},
     "visionOS": {"desc": "Apple Vision Pro firmware", "default_device": "RealityDevice14,1"},
     "audioOS":  {"desc": "HomePod and HomePod mini firmware", "default_device": "AudioAccessory6,1"},
-    "bridgeOS": {"desc": "T2 Security Chip and Studio Display firmware", "default_device": "iBridge2,1"},
+    "bridgeOS": {"desc": "T2 Security Chip firmware", "default_device": "iBridge2,1"},
     "HomeView": {"desc": "Apple Home Hub / HomeAccessory firmware", "default_device": "HomeAccessory17,1"},
 }
+
+
+def clean_str(val) -> str:
+    if val is None:
+        return ""
+    return str(val).strip()
+
+
+def normalize_date(val) -> str:
+    s = clean_str(val)
+    if not s:
+        return ""
+    s = s.split("T", 1)[0].strip()
+    return s if re.match(r"^\d{4}(-\d{2}(-\d{2})?)?$", s) else ""
 
 
 def pretty_version(raw: str) -> str:
@@ -41,21 +57,37 @@ def pretty_version(raw: str) -> str:
 
 
 def major_of(version: str, build: str) -> str:
-    m = re.match(r"^(\d+)", version or "")
-    if m:
-        return m.group(1)
-    m_b = re.match(r"^(\d+)", build or "")
+    v = clean_str(version)
+    if v and v.lower() != "manual":
+        m = re.match(r"^(\d+)", v)
+        if m:
+            return m.group(1)
+    m_b = re.match(r"^(\d+)", clean_str(build))
     return m_b.group(1) if m_b else "unknown"
 
 
 def build_sort_key(build: str):
     """Order release builds above beta/seed builds within the same build train."""
-    m = re.match(r"^(\d+)([A-Z])(\d+)([a-z]*)$", build or "")
+    m = re.match(r"^(\d+)([A-Z])(\d+)([a-z]*)$", clean_str(build))
     if m:
-        suffix = m.group(4)
-        is_release = 1 if not suffix else 0
-        return (int(m.group(1)), m.group(2), is_release, int(m.group(3)), suffix)
-    return (0, "", 0, 0, build or "")
+        train_num, train_letter, num_s, suffix = m.groups()
+        num = int(num_s)
+        is_release = 0 if (suffix and num >= 5000) else 1
+        return (int(train_num), train_letter, is_release, num, suffix)
+    return (0, "", 0, 0, clean_str(build))
+
+
+def is_newer_or_equal_build(new_build: str, new_rel: str, cur_build: str, cur_rel: str) -> bool:
+    """Compare two builds, using normalized release date only when both are present."""
+    if new_rel and cur_rel and new_rel != cur_rel:
+        return new_rel > cur_rel
+    return build_sort_key(new_build) >= build_sort_key(cur_build)
+
+
+def is_strictly_newer_build(new_build: str, new_rel: str, cur_build: str, cur_rel: str) -> bool:
+    if new_rel and cur_rel and new_rel != cur_rel:
+        return new_rel > cur_rel
+    return build_sort_key(new_build) > build_sort_key(cur_build)
 
 
 def parse_endpoint(token: str):
@@ -72,8 +104,9 @@ def load_database(path: str) -> dict:
                 loaded = json.load(f)
             if isinstance(loaded, dict):
                 return loaded
-        except Exception:
-            pass
+            print(f"::warning::{path} is not a JSON object; initializing empty DB", file=sys.stderr)
+        except Exception as exc:
+            print(f"::warning::Failed to read {path}: {exc}; initializing empty DB", file=sys.stderr)
     return {"schema_version": 1, "updated_at": "", "platforms": {}, "diffs": []}
 
 
@@ -92,10 +125,14 @@ def migrate_legacy_cache(platforms: dict):
             if isinstance(data, dict):
                 dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(dev_id, {})
                 for maj, info in data.items():
-                    if isinstance(info, dict) and info.get("build") and maj not in dev_tracks:
-                        dev_tracks[maj] = info
-        except Exception:
-            pass
+                    if isinstance(info, dict) and clean_str(info.get("build")) and maj not in dev_tracks:
+                        dev_tracks[maj] = {
+                            "version": clean_str(info.get("version")),
+                            "build": clean_str(info.get("build")),
+                            "released": normalize_date(info.get("released")),
+                        }
+        except Exception as exc:
+            print(f"::warning::Failed to migrate legacy cache {path}: {exc}", file=sys.stderr)
 
 
 def merge_leg_updates(platforms: dict) -> dict:
@@ -104,24 +141,49 @@ def merge_leg_updates(platforms: dict) -> dict:
         try:
             with open(path, "r", encoding="utf-8") as f:
                 upd = json.load(f)
-            os_name = upd.get("os")
-            dev = upd.get("device")
+            if not isinstance(upd, dict):
+                continue
+            os_name = clean_str(upd.get("os"))
+            dev = clean_str(upd.get("device"))
             if os_name not in OS_META or not dev:
                 continue
-            if upd.get("path"):
-                leg_updates[upd["path"]] = upd
-            nv = upd.get("next_version", "")
-            nb = upd.get("next_build", "")
-            nm = upd.get("next_major", "")
-            nr = upd.get("next_released", "")
-            if nb and nv != "manual" and nm and nm != "manual":
-                platforms[os_name].setdefault("baselines", {}).setdefault(dev, {})[nm] = {
-                    "version": nv,
-                    "build": nb,
-                    "released": nr,
-                }
-        except Exception:
-            pass
+
+            status = clean_str(upd.get("status"))
+            do_diff = bool(upd.get("do_diff"))
+            upd_path = clean_str(upd.get("path")).replace("\\", "/").rstrip("/")
+
+            # Skip failed/incomplete diff records whose output path is empty
+            if do_diff and not upd_path:
+                print(f"::warning::Skipping incomplete diff update {path} (missing path)", file=sys.stderr)
+                continue
+
+            if upd_path:
+                upd["path"] = upd_path
+                leg_updates[upd_path] = upd
+
+            nv = clean_str(upd.get("next_version"))
+            nb = clean_str(upd.get("next_build"))
+            nm = clean_str(upd.get("next_major"))
+            nr = normalize_date(upd.get("next_released"))
+            if nb and nv.lower() != "manual" and nm and nm.lower() not in ("manual", "unknown"):
+                dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(dev, {})
+                cur = dev_tracks.get(nm)
+                cur_build = clean_str(cur.get("build")) if isinstance(cur, dict) else ""
+                cur_rel = normalize_date(cur.get("released")) if isinstance(cur, dict) else ""
+                cur_ver = clean_str(cur.get("version")) if isinstance(cur, dict) else ""
+                if (
+                    not cur_build
+                    or status == "baseline_reset"
+                    or is_newer_or_equal_build(nb, nr, cur_build, cur_rel)
+                ):
+                    same_build = (nb == cur_build) and status != "baseline_reset"
+                    dev_tracks[nm] = {
+                        "version": nv or (cur_ver if same_build else ""),
+                        "build": nb,
+                        "released": nr or (cur_rel if same_build else ""),
+                    }
+        except Exception as exc:
+            print(f"::warning::Failed to process leg update {path}: {exc}", file=sys.stderr)
     return leg_updates
 
 
@@ -140,19 +202,22 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
     leg_updates = merge_leg_updates(platforms) if include_leg_updates else {}
 
     existing_by_path = {
-        d["path"]: d for d in db.get("diffs", []) if isinstance(d, dict) and "path" in d
+        clean_str(d.get("path")).rstrip("/"): d
+        for d in db.get("diffs", [])
+        if isinstance(d, dict) and clean_str(d.get("path"))
     }
 
-    tree_files = subprocess.check_output(
-        ["git", "ls-tree", "-r", "--name-only", "HEAD"], text=True
-    ).splitlines()
+    raw_tree = subprocess.check_output(
+        ["git", "-c", "core.quotepath=false", "ls-tree", "-r", "--name-only", "-z", "HEAD"]
+    )
+    tree_files = [entry.decode("utf-8", errors="replace") for entry in raw_tree.split(b"\0") if entry]
 
     dir_files = {}
     for rel in tree_files:
         parts = rel.split("/")
         if len(parts) < 3 or parts[0] not in OS_META:
             continue
-        if len(parts) >= 3 and ("__vs_" in parts[1] or "_vs_" in parts[1]):
+        if "__vs_" in parts[1] or "_vs_" in parts[1]:
             diff_dir = "/".join(parts[:2])
             dir_files.setdefault(diff_dir, []).append(parts[-1])
         elif len(parts) >= 4 and ("__vs_" in parts[2] or "_vs_" in parts[2]):
@@ -180,30 +245,26 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
         upd_rec = leg_updates.get(diff_dir, {})
         report_path = f"{diff_dir}/README.md" if "README.md" in files else diff_dir
 
-        pv = (
-            upd_rec.get("prev_version")
-            if upd_rec.get("prev_version") not in (None, "", "manual")
-            else (prev_rec.get("prev_version") or prev_ver)
-        )
-        nv = (
-            upd_rec.get("next_version")
-            if upd_rec.get("next_version") not in (None, "", "manual")
-            else (prev_rec.get("next_version") or next_ver)
-        )
-        rel_date = upd_rec.get("next_released") or prev_rec.get("released", "")
+        upd_pv = clean_str(upd_rec.get("prev_version"))
+        upd_nv = clean_str(upd_rec.get("next_version"))
+        pv = upd_pv if upd_pv and upd_pv.lower() != "manual" else (clean_str(prev_rec.get("prev_version")) or prev_ver)
+        nv = upd_nv if upd_nv and upd_nv.lower() != "manual" else (clean_str(prev_rec.get("next_version")) or next_ver)
+        rel_date = normalize_date(upd_rec.get("next_released")) or normalize_date(prev_rec.get("released"))
 
-        resolved_dev = upd_rec.get("device") or (
-            prev_rec.get("device") if has_device_dir else dev_id
-        ) or dev_id
+        resolved_dev = (
+            clean_str(upd_rec.get("device"))
+            or (clean_str(prev_rec.get("device")) if has_device_dir else dev_id)
+            or dev_id
+        )
 
         rec = {
             "id": diff_dir,
             "os": os_name,
             "device": resolved_dev,
             "prev_version": pv,
-            "prev_build": upd_rec.get("prev_build") or prev_rec.get("prev_build") or prev_build,
+            "prev_build": clean_str(upd_rec.get("prev_build")) or clean_str(prev_rec.get("prev_build")) or prev_build,
             "next_version": nv,
-            "next_build": upd_rec.get("next_build") or prev_rec.get("next_build") or next_build,
+            "next_build": clean_str(upd_rec.get("next_build")) or clean_str(prev_rec.get("next_build")) or next_build,
             "released": rel_date,
             "path": diff_dir,
             "report": report_path,
@@ -213,25 +274,31 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
         # Seed missing/older baseline only from device-scoped (<OS>/<device>/<diff>) folders
         if has_device_dir:
             maj = major_of(rec["next_version"], rec["next_build"])
-            dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(rec["device"], {})
-            cur = dev_tracks.get(maj)
-            rec_rank = (rec["released"] or "0000-00-00", build_sort_key(rec["next_build"]))
-            cur_rank = (
-                (cur.get("released") or "0000-00-00", build_sort_key(cur.get("build", "")))
-                if cur
-                else None
-            )
-            if cur_rank is None or rec_rank > cur_rank:
-                dev_tracks[maj] = {
-                    "version": rec["next_version"] or (cur.get("version", "") if cur else ""),
-                    "build": rec["next_build"],
-                    "released": (cur.get("released", "") if cur else "") or rec["released"],
-                }
+            if maj != "unknown":
+                dev_tracks = platforms[os_name].setdefault("baselines", {}).setdefault(rec["device"], {})
+                cur = dev_tracks.get(maj)
+                cur_build = clean_str(cur.get("build")) if isinstance(cur, dict) else ""
+                cur_rel = normalize_date(cur.get("released")) if isinstance(cur, dict) else ""
+                cur_ver = clean_str(cur.get("version")) if isinstance(cur, dict) else ""
+                if not cur_build or is_strictly_newer_build(rec["next_build"], rec["released"], cur_build, cur_rel):
+                    same_build = rec["next_build"] == cur_build
+                    dev_tracks[maj] = {
+                        "version": rec["next_version"] or (cur_ver if same_build else ""),
+                        "build": rec["next_build"],
+                        "released": rec["released"] or (cur_rel if same_build else ""),
+                    }
+                elif rec["next_build"] == cur_build:
+                    # Backfill missing metadata for the same baseline build
+                    dev_tracks[maj] = {
+                        "version": cur_ver or rec["next_version"],
+                        "build": cur_build,
+                        "released": cur_rel or rec["released"],
+                    }
 
     all_diffs.sort(
         key=lambda d: (
             d["os"],
-            d.get("released") or "0000-00-00",
+            normalize_date(d.get("released")) or "0000-00-00",
             build_sort_key(d["next_build"]),
             d["path"],
         ),
@@ -249,19 +316,27 @@ def reconcile(db: dict, include_leg_updates: bool) -> dict:
     return db
 
 
+def md_url(path: str) -> str:
+    return urllib.parse.quote(path, safe="/,_-.")
+
+
+def md_cell(text: str) -> str:
+    return clean_str(text).replace("|", "\\|")
+
+
 def render_readme(db: dict, repo: str) -> str:
     platforms = db.get("platforms", {})
     all_diffs = db.get("diffs", [])
 
     diffs_by_os = {o: [] for o in OS_ORDER}
     for d in all_diffs:
-        if d["os"] in diffs_by_os:
+        if d.get("os") in diffs_by_os:
             diffs_by_os[d["os"]].append(d)
 
     for o in diffs_by_os:
         diffs_by_os[o].sort(
             key=lambda d: (
-                d.get("released") or "0000-00-00",
+                normalize_date(d.get("released")) or "0000-00-00",
                 build_sort_key(d["next_build"]),
                 d["path"],
             ),
@@ -325,29 +400,29 @@ def render_readme(db: dict, repo: str) -> str:
             set(p_baselines.keys())
             | {d["device"] for d in os_diffs if d["device"] != "Legacy"}
         )
-        dev_str = ", ".join(f"`{d}`" for d in devs) if devs else "—"
+        dev_str = ", ".join(f"`{md_cell(d)}`" for d in devs) if devs else "—"
 
         best_entry = None
         for _, tracks in p_baselines.items():
             for maj, info in tracks.items():
-                rel = info.get("released") or ""
-                bld = info.get("build") or ""
-                ver = info.get("version") or ""
+                rel = normalize_date(info.get("released"))
+                bld = clean_str(info.get("build"))
+                ver = clean_str(info.get("version"))
                 key = (rel or "0000-00-00", int(maj) if str(maj).isdigit() else -1, build_sort_key(bld))
                 if best_entry is None or key > best_entry[0]:
                     best_entry = (key, ver, bld, rel)
 
         if best_entry:
             _, ver, bld, rel = best_entry
-            ver_part = f"**{ver}** " if ver else ""
+            ver_part = f"**{md_cell(ver)}** " if ver else ""
             rel_part = f" ({rel})" if rel else ""
-            latest_base_str = f"{ver_part}`{bld}`{rel_part}"
+            latest_base_str = f"{ver_part}`{md_cell(bld)}`{rel_part}"
         else:
             latest_base_str = "—"
 
         if os_diffs:
             top = os_diffs[0]
-            latest_link = f"[`{top['prev_build']}` -> `{top['next_build']}`]({top['report']})"
+            latest_link = f"[`{md_cell(top['prev_build'])}` -> `{md_cell(top['next_build'])}`]({md_url(top['report'])})"
         else:
             latest_link = "Pending"
 
@@ -379,10 +454,10 @@ def render_readme(db: dict, repo: str) -> str:
                 tracks = p_baselines[dev_id]
                 for maj in sorted(tracks.keys(), key=lambda x: int(x) if str(x).isdigit() else -1, reverse=True):
                     info = tracks[maj]
-                    ver = info.get("version") or "—"
-                    bld = info.get("build") or "—"
-                    rel = info.get("released") or "—"
-                    out.append(f"| `{dev_id}` | `{maj}.x` | **{ver}** | `{bld}` | {rel} |")
+                    ver = md_cell(info.get("version")) or "—"
+                    bld = md_cell(info.get("build")) or "—"
+                    rel = normalize_date(info.get("released")) or "—"
+                    out.append(f"| `{md_cell(dev_id)}` | `{md_cell(maj)}.x` | **{ver}** | `{bld}` | {rel} |")
             out.append("")
 
         out.append("### Diff History")
@@ -393,18 +468,18 @@ def render_readme(db: dict, repo: str) -> str:
             devs = sorted(p_baselines.keys()) or [p_data.get("default_device", "Default")]
             for dev_id in devs:
                 out.append(
-                    f"| `{dev_id}` | Baseline Tracked | Next build release will automatically generate a diff |"
+                    f"| `{md_cell(dev_id)}` | Baseline Tracked | Next build release will automatically generate a diff |"
                 )
             out.append("")
             continue
 
         def format_row(d: dict) -> str:
-            pv = d["prev_version"] or "—"
-            nv = d["next_version"] or "—"
+            pv = md_cell(d["prev_version"]) or "—"
+            nv = md_cell(d["next_version"]) or "—"
             rep_label = "Markdown" if d["report"].endswith(".md") else "Report"
             return (
-                f"| `{d['device']}` | {pv} | `{d['prev_build']}` | **{nv}** | **`{d['next_build']}`** | "
-                f"[{rep_label}]({d['report']}) / [Directory]({d['path']}) |"
+                f"| `{md_cell(d['device'])}` | {pv} | `{md_cell(d['prev_build'])}` | **{nv}** | **`{md_cell(d['next_build'])}`** | "
+                f"[{rep_label}]({md_url(d['report'])}) / [Directory]({md_url(d['path'])}) |"
             )
 
         recent = os_diffs[:15]
