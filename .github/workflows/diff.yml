@@ -81,11 +81,13 @@ jobs:
       - name: Checkout database, scripts & cache
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 5
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            database.json
-            scripts
-            .cache
+            /database.json
+            /scripts/
+            /.cache/
 
       - id: refs
         env:
@@ -101,13 +103,13 @@ jobs:
             exit 1
           fi
 
-          appledb_sha="$(git ls-remote https://github.com/littlebyteorg/appledb.git HEAD | awk '{print $1}')"
-          symbolicator_sha="$(git ls-remote https://github.com/blacktop/symbolicator.git HEAD | awk '{print $1}')"
-
+          appledb_sha="$(git ls-remote https://github.com/littlebyteorg/appledb.git HEAD | awk '{print $1}' || true)"
           if [ -z "$appledb_sha" ]; then
             echo "::error::Failed to resolve littlebyteorg/appledb HEAD SHA"
             exit 1
           fi
+
+          symbolicator_sha="$(git ls-remote https://github.com/blacktop/symbolicator.git HEAD | awk '{print $1}' || true)"
 
           {
             echo "ipsw_tag=${ipsw_tag}"
@@ -119,8 +121,6 @@ jobs:
       - name: Reconcile & push database.json
         run: |
           set -euo pipefail
-          cp scripts/reconcile.py "$RUNNER_TEMP/reconcile.py"
-
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
@@ -128,8 +128,12 @@ jobs:
           for attempt in 1 2 3 4 5; do
             git fetch origin "${GITHUB_REF_NAME}"
             git reset --hard "origin/${GITHUB_REF_NAME}"
-            python3 "$RUNNER_TEMP/reconcile.py" --reconcile
-            git add database.json
+            if [ ! -f scripts/reconcile.py ]; then
+              echo "::error::scripts/reconcile.py not found on origin/${GITHUB_REF_NAME}"
+              exit 1
+            fi
+            python3 scripts/reconcile.py --reconcile
+            git add -- database.json
             if git diff --cached --quiet; then
               echo "database.json already synchronized"
               pushed=1
@@ -155,26 +159,32 @@ jobs:
           devices="${DEVICES:-}"
 
           default_devices_for_os() {
-            jq -r --arg o "$1" '.platforms[$o].default_device // empty' database.json
+            [ -f database.json ] || return 0
+            jq -r --arg o "$1" '
+              .platforms[$o].default_device as $d
+              | if ($d | type) == "array" then ($d | join(" "))
+                elif ($d | type) == "string" then $d
+                else "" end
+            ' database.json
           }
 
           os_for_device() {
             case "$1" in
-              iPhone*|iPod*)          echo "iOS" ;;
-              iPad*)                  echo "iPadOS" ;;
-              Mac*)                   echo "macOS" ;;
-              Watch*)                 echo "watchOS" ;;
-              AppleTV*)               echo "tvOS" ;;
-              RealityDevice*)         echo "visionOS" ;;
-              AudioAccessory*)        echo "audioOS" ;;
-              iBridge*|AppleDisplay*) echo "bridgeOS" ;;
-              HomeAccessory*)         echo "HomeView" ;;
-              *)                      echo "" ;;
+              iPhone*|iPod*|AppleDisplay*) echo "iOS" ;;
+              iPad*)                       echo "iPadOS" ;;
+              Mac*)                        echo "macOS" ;;
+              Watch*)                      echo "watchOS" ;;
+              AppleTV*)                    echo "tvOS" ;;
+              RealityDevice*)              echo "visionOS" ;;
+              AudioAccessory*)             echo "audioOS" ;;
+              iBridge*)                    echo "bridgeOS" ;;
+              HomeAccessory*)              echo "HomeView" ;;
+              *)                           echo "" ;;
             esac
           }
 
-          # `ipsw dl appledb --os` only accepts the 9 standard OS names; leave
-          # empty for HomeView so downstream steps route through `ipsw.me`.
+          # `ipsw dl appledb --os` accepts the 8 standard OS names; leave empty
+          # for HomeView so downstream steps route through `ipsw.me`.
           appledb_os_for_os() {
             case "$1" in
               HomeView) echo "" ;;
@@ -191,8 +201,13 @@ jobs:
               echo "::error::Invalid device identifier '$dev' (must match ^[A-Za-z0-9,]+$)"
               exit 1
             fi
-            if [ "$os" = "all" ] && [ -z "$(os_for_device "$dev")" ]; then
+            inferred_os="$(os_for_device "$dev")"
+            if [ "$os" = "all" ] && [ -z "$inferred_os" ]; then
               echo "::error::Unrecognized device prefix '$dev' when os=all; select a specific OS explicitly"
+              exit 1
+            fi
+            if [ "$os" != "all" ] && [ -n "$inferred_os" ] && [ "$inferred_os" != "$os" ]; then
+              echo "::error::Device '$dev' belongs to $inferred_os, not $os"
               exit 1
             fi
           done
@@ -203,6 +218,7 @@ jobs:
             target_oses=("$os")
           fi
 
+          declare -A seen_legs=()
           legs='[]'
           for target_os in "${target_oses[@]}"; do
             matched=()
@@ -214,7 +230,6 @@ jobs:
                     matched+=("$dev")
                   fi
                 done
-                # When custom devices are specified in os=all mode, skip OSes with no match
                 if [ "${#matched[@]}" -eq 0 ]; then
                   continue
                 fi
@@ -234,6 +249,12 @@ jobs:
             appledb_os="$(appledb_os_for_os "$target_os")"
             for dev in "${matched[@]}"; do
               [ -z "$dev" ] && continue
+              leg_key="${target_os}:${dev}"
+              if [ -n "${seen_legs[$leg_key]+x}" ]; then
+                echo "Skipping duplicate leg: ${target_os} ${dev}"
+                continue
+              fi
+              seen_legs["$leg_key"]=1
               echo "${target_os} (${appledb_os:-ipsw.me}) leg: ${dev}"
               legs="$(jq -c --arg o "$target_os" --arg ao "$appledb_os" --arg d "$dev" \
                 '. + [{os:$o, appledb_os:$ao, device:$d, output:($o + "/" + ($d | gsub(","; "_")))}]' <<<"$legs")"
@@ -262,11 +283,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 5
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            database.json
-            .db-updates
-            ${{ matrix.output }}
+            /database.json
+            /.db-updates/
+            /${{ matrix.output }}/
 
       # Cache ipsw binary in user space (~/.local/bin/ipsw)
       - name: Cache ipsw
@@ -284,7 +307,7 @@ jobs:
           mkdir -p "$HOME/.local/bin"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           if [ "${{ steps.cache-ipsw.outputs.cache-hit }}" != "true" ]; then
-            curl -fsSL -o /tmp/ipsw.deb "$IPSW_URL"
+            curl -fsSL --retry 3 --retry-delay 2 -o /tmp/ipsw.deb "$IPSW_URL"
             rm -rf "$RUNNER_TEMP/ipsw-pkg"
             dpkg-deb -x /tmp/ipsw.deb "$RUNNER_TEMP/ipsw-pkg"
             bin_path="$(find "$RUNNER_TEMP/ipsw-pkg" -type f -name ipsw | head -n1)"
@@ -299,6 +322,7 @@ jobs:
 
       # Exact-SHA AppleDB cache (no restore-keys so stale snapshots never mask new builds)
       - name: Cache AppleDB
+        id: cache-appledb
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.config/ipsw
@@ -310,6 +334,8 @@ jobs:
         env:
           MATRIX_OS: ${{ matrix.os }}
           APPLEDB_OS: ${{ matrix.appledb_os }}
+          APPLEDB_SHA: ${{ needs.prepare.outputs.appledb_sha }}
+          APPLEDB_CACHE_HIT: ${{ steps.cache-appledb.outputs.cache-hit }}
           DEVICE: ${{ matrix.device }}
           BOOTSTRAP_DIFF: ${{ github.event.inputs.bootstrap_diff }}
           INCLUDE_BETAS: ${{ github.event.inputs.include_betas }}
@@ -318,10 +344,9 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          # Ensure a usable local AppleDB checkout. ipsw's own refresh runs
-          # `git pull --rebase`, which fails hard (exit 128) on the shallow
-          # checkout restored from cache once upstream history diverges; heal
-          # the checkout here and let every ipsw query use --no-update.
+          # Keep the local AppleDB checkout pinned to the exact APPLEDB_SHA
+          # resolved in `prepare` so all parallel legs see the same snapshot
+          # and the cache key always matches the cached commit.
           if [ -n "$APPLEDB_OS" ]; then
             appledb_dir="$HOME/.config/ipsw/appledb"
             find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
@@ -329,12 +354,25 @@ jobs:
               git -C "$appledb_dir" rebase --abort 2>/dev/null || true
               git -C "$appledb_dir" reset --hard 2>/dev/null || true
               git -C "$appledb_dir" clean -fdx 2>/dev/null || true
-              if git -C "$appledb_dir" fetch --depth 1 origin HEAD 2>/dev/null; then
-                git -C "$appledb_dir" reset --hard FETCH_HEAD 2>/dev/null || true
+              cur_sha="$(git -C "$appledb_dir" rev-parse HEAD 2>/dev/null || echo "")"
+              if [ "$APPLEDB_CACHE_HIT" != "true" ] || [ "$cur_sha" != "$APPLEDB_SHA" ]; then
+                if git -C "$appledb_dir" fetch --depth 1 origin "$APPLEDB_SHA" 2>/dev/null; then
+                  git -C "$appledb_dir" checkout --detach --force FETCH_HEAD
+                elif git -C "$appledb_dir" fetch --depth 1 origin HEAD 2>/dev/null; then
+                  git -C "$appledb_dir" checkout --detach --force FETCH_HEAD
+                fi
               fi
             fi
             if [ ! -d "$appledb_dir/.git" ]; then
-              git clone --depth 1 https://github.com/littlebyteorg/appledb.git "$appledb_dir" || true
+              mkdir -p "$(dirname "$appledb_dir")"
+              git init "$appledb_dir"
+              git -C "$appledb_dir" remote add origin https://github.com/littlebyteorg/appledb.git
+              if git -C "$appledb_dir" fetch --depth 1 origin "$APPLEDB_SHA" 2>/dev/null; then
+                git -C "$appledb_dir" checkout --detach --force FETCH_HEAD
+              else
+                rm -rf "$appledb_dir"
+                git clone --depth 1 https://github.com/littlebyteorg/appledb.git "$appledb_dir" || true
+              fi
             fi
           fi
 
@@ -344,7 +382,9 @@ jobs:
           import os
           import re
           import subprocess
+          import sys
           import urllib.request
+          import uuid
 
           matrix_os = os.environ["MATRIX_OS"]
           appledb_os = os.environ.get("APPLEDB_OS", "").strip()
@@ -356,29 +396,61 @@ jobs:
           diff_output = os.environ["DIFF_OUTPUT"]
           gh_output = os.environ["GITHUB_OUTPUT"]
 
-          def major_of(version: str, build: str) -> str:
-              m = re.match(r"^(\d+)", version or "")
-              if m:
-                  return m.group(1)
-              m_b = re.match(r"^(\d+)", build or "")
-              return m_b.group(1) if m_b else "unknown"
+          def clean_str(val) -> str:
+              if val is None:
+                  return ""
+              return str(val).strip()
+
+          def normalize_date(val) -> str:
+              s = clean_str(val)
+              if not s:
+                  return ""
+              s = s.split("T", 1)[0].strip()
+              return s if re.match(r"^\d{4}(-\d{2}(-\d{2})?)?$", s) else ""
+
+          def major_of(version: str, build: str, allow_build_fallback: bool = True) -> str:
+              v = clean_str(version)
+              if v and v.lower() != "manual":
+                  m = re.match(r"^(\d+)", v)
+                  if m:
+                      return m.group(1)
+              if allow_build_fallback:
+                  m_b = re.match(r"^(\d+)", clean_str(build))
+                  if m_b:
+                      return m_b.group(1)
+              return "unknown"
 
           def build_sort_key(build: str):
-              m = re.match(r"^(\d+)([A-Z])(\d+)([a-z]*)$", build or "")
+              m = re.match(r"^(\d+)([A-Z])(\d+)([a-z]*)$", clean_str(build))
               if m:
-                  suffix = m.group(4)
-                  is_release = 1 if not suffix else 0
-                  return (int(m.group(1)), m.group(2), is_release, int(m.group(3)), suffix)
-              return (0, "", 0, 0, build or "")
+                  train_num, train_letter, num_s, suffix = m.groups()
+                  num = int(num_s)
+                  # Apple beta/seed builds use 5xxx numbering with a trailing letter.
+                  # Keep them below releases/RCs in the same train while sorting
+                  # non-5xxx suffixed builds (e.g. 24C101a, 24C102a) by number.
+                  is_release = 0 if (suffix and num >= 5000) else 1
+                  return (int(train_num), train_letter, is_release, num, suffix)
+              return (0, "", 0, 0, clean_str(build))
 
           def is_prerelease(version: str, build: str, data: dict = None) -> bool:
-              if data and (data.get("beta") or data.get("rc")):
+              if data and (data.get("beta") or data.get("rc") or data.get("internal")):
                   return True
-              if re.search(r"(beta|rc|seed)", version or "", re.IGNORECASE):
+              if re.search(r"\b(beta|rc|seed|dev)\b", clean_str(version), re.IGNORECASE):
                   return True
-              if re.match(r"^\d+[A-Z]\d+[a-z]+$", build or ""):
+              m = re.match(r"^\d+[A-Z](\d+)([a-z]+)$", clean_str(build))
+              if m and int(m.group(1)) >= 5000:
                   return True
               return False
+
+          def extract_json_object(raw: str) -> dict:
+              start = raw.find("{")
+              end = raw.rfind("}")
+              if start == -1 or end == -1 or end < start:
+                  raise json.JSONDecodeError("no JSON object found", raw, 0)
+              obj = json.loads(raw[start : end + 1])
+              if not isinstance(obj, dict):
+                  raise ValueError("JSON payload is not an object")
+              return obj
 
           def diff_exists_for_device(next_bld: str) -> bool:
               in_db = any(
@@ -387,8 +459,15 @@ jobs:
                   and d.get("next_build") == next_bld
                   for d in db.get("diffs", [])
               )
-              on_disk = bool(glob.glob(os.path.join(diff_output, f"*_{next_bld}")))
+              on_disk = any(
+                  os.path.isdir(p) and os.path.isfile(os.path.join(p, "README.md"))
+                  for p in glob.glob(os.path.join(diff_output, f"*_{next_bld}"))
+              )
               return in_db or on_disk
+
+          def write_output(f, key: str, value: str) -> None:
+              delim = f"__EOF_{uuid.uuid4().hex}__"
+              f.write(f"{key}<<{delim}\n{value}\n{delim}\n")
 
           db = {"platforms": {}, "diffs": []}
           if os.path.exists("database.json"):
@@ -403,141 +482,190 @@ jobs:
           )
 
           # Collect available IPSW builds for (os, device)
-          builds = []
-          if appledb_os:
-              os_files_root = None
-              home_ipsw = os.path.expanduser("~/.config/ipsw")
-              for root, dirs, _ in os.walk(home_ipsw):
-                  if "osFiles" in dirs:
-                      os_files_root = os.path.join(root, "osFiles", appledb_os)
-                      break
+          all_builds = []
+          used_show_latest_fallback = False
+          source_error = ""
 
-              if os_files_root and os.path.isdir(os_files_root):
+          if appledb_os:
+              os_files_root = os.path.expanduser(f"~/.config/ipsw/appledb/osFiles/{appledb_os}")
+              if not os.path.isdir(os_files_root):
+                  home_ipsw = os.path.expanduser("~/.config/ipsw")
+                  for root, dirs, _ in os.walk(home_ipsw):
+                      if "osFiles" in dirs:
+                          candidate = os.path.join(root, "osFiles", appledb_os)
+                          if os.path.isdir(candidate):
+                              os_files_root = candidate
+                              break
+
+              if os.path.isdir(os_files_root):
                   for root, _, files in os.walk(os_files_root):
                       for fn in files:
                           if not fn.endswith(".json"):
                               continue
+                          fp = os.path.join(root, fn)
                           try:
-                              with open(os.path.join(root, fn), "r", encoding="utf-8") as f:
+                              with open(fp, "r", encoding="utf-8") as f:
                                   data = json.load(f)
+                              if not isinstance(data, dict):
+                                  continue
                               if device not in data.get("deviceMap", []):
                                   continue
-                              ver = str(data.get("version", ""))
-                              bld = str(data.get("build", ""))
-                              if not include_betas and is_prerelease(ver, bld, data):
+                              ver = clean_str(data.get("version"))
+                              bld = clean_str(data.get("build"))
+                              if not bld:
                                   continue
-                              has_ipsw = False
-                              for src in data.get("sources", []):
-                                  if src.get("type") == "ipsw" and device in src.get("deviceMap", []):
-                                      if any(l.get("active", True) for l in src.get("links", [])):
-                                          has_ipsw = True
-                                          break
+                              has_ipsw = any(
+                                  src.get("type") == "ipsw"
+                                  and device in src.get("deviceMap", [])
+                                  and any(l.get("active", True) and clean_str(l.get("url")) for l in src.get("links", []))
+                                  for src in data.get("sources", [])
+                              )
                               if not has_ipsw:
                                   continue
-                              builds.append({
+                              all_builds.append({
                                   "version": ver,
                                   "build": bld,
-                                  "released": str(data.get("released", "")),
+                                  "released": normalize_date(data.get("released")),
+                                  "prerelease": is_prerelease(ver, bld, data),
                               })
-                          except Exception:
-                              pass
+                          except Exception as exc:
+                              print(f"::warning::Failed to parse {fp}: {exc}", file=sys.stderr)
 
-              if not builds:
+              if not all_builds:
+                  used_show_latest_fallback = True
+                  cmd = [
+                      "ipsw", "dl", "appledb",
+                      "--os", appledb_os,
+                      "--device", device,
+                      "--show-latest",
+                      "--no-update",
+                      "--no-color",
+                  ]
+                  if not include_betas:
+                      cmd.append("--release")
                   try:
-                      raw = subprocess.check_output(
-                          ["ipsw", "dl", "appledb", "--os", appledb_os, "--device", device, "--show-latest", "--no-update", "--no-color"],
-                          text=True,
-                          stderr=subprocess.DEVNULL,
-                      )
-                      info = json.loads(raw)
-                      if info.get("build"):
-                          builds.append({
-                              "version": str(info.get("version", "")),
-                              "build": str(info.get("build", "")),
-                              "released": str(info.get("released", "")),
+                      raw = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL)
+                      info = extract_json_object(raw)
+                      bld = clean_str(info.get("build"))
+                      if bld:
+                          ver = clean_str(info.get("version"))
+                          all_builds.append({
+                              "version": ver,
+                              "build": bld,
+                              "released": normalize_date(info.get("released")),
+                              "prerelease": is_prerelease(ver, bld, info),
                           })
-                  except subprocess.CalledProcessError:
-                      pass
+                  except (subprocess.CalledProcessError, json.JSONDecodeError, ValueError) as exc:
+                      source_error = f"AppleDB fallback failed: {exc}"
           else:
-              url = f"https://api.ipsw.me/v4/device/{device}"
-              with urllib.request.urlopen(url, timeout=30) as resp:
-                  payload = json.loads(resp.read().decode("utf-8"))
-              for fw in payload.get("firmwares", []):
-                  ver = str(fw.get("version", ""))
-                  bld = str(fw.get("buildid", ""))
-                  if not bld:
-                      continue
-                  if not include_betas and is_prerelease(ver, bld):
-                      continue
-                  builds.append({
-                      "version": ver,
-                      "build": bld,
-                      "released": str(fw.get("releasedate", "")).split("T")[0],
-                  })
+              url = f"https://api.ipsw.me/v4/device/{device}?type=ipsw"
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as resp:
+                      payload = json.loads(resp.read().decode("utf-8"))
+                  for fw in payload.get("firmwares", []):
+                      ver = clean_str(fw.get("version"))
+                      bld = clean_str(fw.get("buildid"))
+                      if not bld:
+                          continue
+                      all_builds.append({
+                          "version": ver,
+                          "build": bld,
+                          "released": normalize_date(fw.get("releasedate")),
+                          "prerelease": is_prerelease(ver, bld),
+                      })
+              except Exception as exc:
+                  if manual_prev and manual_next:
+                      print(f"::warning::ipsw.me lookup failed ({exc}); continuing with manual pair", file=sys.stderr)
+                  else:
+                      source_error = f"ipsw.me lookup failed: {exc}"
 
-          dedup = {}
-          for b in builds:
-              if b["build"]:
-                  dedup[b["build"]] = b
-
+          all_by_build = {b["build"]: b for b in all_builds if b["build"]}
+          filtered_builds = [
+              b for b in all_by_build.values()
+              if include_betas or not b["prerelease"]
+          ]
           ordered = sorted(
-              dedup.values(),
-              key=lambda x: (x.get("released") or "0000-00-00", build_sort_key(x.get("build", ""))),
+              filtered_builds,
+              key=lambda x: (build_sort_key(x.get("build", "")), x.get("released") or ""),
           )
           by_build = {b["build"]: b for b in ordered}
 
           pending_diffs = []
           baseline_updates = []
           notes = []
+          error_status = ""
 
-          # Case 1: Manual override
-          if manual_next:
-              next_info = by_build.get(manual_next, {"version": "manual", "build": manual_next, "released": ""})
-              next_major = major_of(next_info["version"], manual_next)
-              if manual_prev:
-                  prev_info = by_build.get(manual_prev, {"version": "manual", "build": manual_prev, "released": ""})
-                  pending_diffs.append({
-                      "status": "manual_diff",
-                      "reason": f"Manual override {manual_prev} -> {manual_next}",
-                      "prev_build": manual_prev,
-                      "prev_version": prev_info["version"] or "manual",
-                      "next_build": manual_next,
-                      "next_version": next_info["version"] or "manual",
-                      "next_major": next_major,
-                      "next_released": next_info["released"],
-                  })
+          if source_error and not ordered and not (manual_prev and manual_next):
+              notes.append(source_error)
+              error_status = "source_error"
+          elif manual_prev and not manual_next:
+              notes.append(f"prev_build ({manual_prev}) was supplied without next_build; supply next_build")
+              error_status = "manual_error"
+          elif manual_next:
+              if manual_prev and manual_prev == manual_next:
+                  notes.append(f"manual prev_build and next_build are identical ({manual_next})")
+                  error_status = "manual_error"
               else:
-                  base = baselines.get(next_major)
-                  if base and base.get("build") and base["build"] != manual_next:
+                  next_info = all_by_build.get(
+                      manual_next,
+                      {"version": "manual", "build": manual_next, "released": ""},
+                  )
+                  next_major = major_of(next_info["version"], manual_next, allow_build_fallback=False)
+                  if next_major == "unknown":
+                      next_major = "manual"
+                  if manual_prev:
+                      prev_info = all_by_build.get(
+                          manual_prev,
+                          {"version": "manual", "build": manual_prev, "released": ""},
+                      )
                       pending_diffs.append({
                           "status": "manual_diff",
-                          "reason": f"Manual target {base['build']} -> {manual_next}",
-                          "prev_build": base["build"],
-                          "prev_version": base.get("version", "manual"),
+                          "reason": f"Manual override {manual_prev} -> {manual_next}",
+                          "prev_build": manual_prev,
+                          "prev_version": prev_info["version"] or "manual",
                           "next_build": manual_next,
                           "next_version": next_info["version"] or "manual",
                           "next_major": next_major,
                           "next_released": next_info["released"],
                       })
                   else:
-                      same_major = [b for b in ordered if major_of(b["version"], b["build"]) == next_major]
-                      idx = next((i for i, b in enumerate(same_major) if b["build"] == manual_next), -1)
-                      if idx > 0:
-                          prev_item = same_major[idx - 1]
+                      base = baselines.get(next_major) if next_major != "manual" else None
+                      if base and base.get("build") and base["build"] != manual_next:
                           pending_diffs.append({
                               "status": "manual_diff",
-                              "reason": f"Manual target {prev_item['build']} -> {manual_next}",
-                              "prev_build": prev_item["build"],
-                              "prev_version": prev_item["version"],
+                              "reason": f"Manual target {base['build']} -> {manual_next}",
+                              "prev_build": base["build"],
+                              "prev_version": clean_str(base.get("version")) or "manual",
                               "next_build": manual_next,
-                              "next_version": next_info["version"],
+                              "next_version": next_info["version"] or "manual",
                               "next_major": next_major,
                               "next_released": next_info["released"],
                           })
                       else:
-                          notes.append(f"No baseline or prior build found for manual target {manual_next}; supply prev_build")
+                          same_major = (
+                              [b for b in ordered if major_of(b["version"], b["build"]) == next_major]
+                              if next_major != "manual"
+                              else []
+                          )
+                          idx = next((i for i, b in enumerate(same_major) if b["build"] == manual_next), -1)
+                          if idx > 0:
+                              prev_item = same_major[idx - 1]
+                              pending_diffs.append({
+                                  "status": "manual_diff",
+                                  "reason": f"Manual target {prev_item['build']} -> {manual_next}",
+                                  "prev_build": prev_item["build"],
+                                  "prev_version": prev_item["version"],
+                                  "next_build": manual_next,
+                                  "next_version": next_info["version"],
+                                  "next_major": next_major,
+                                  "next_released": next_info["released"],
+                              })
+                          else:
+                              notes.append(f"No baseline or prior build found for manual target {manual_next}; supply prev_build")
+                              error_status = "manual_error"
           elif not ordered:
               notes.append(f"No IPSW builds returned for {matrix_os} ({device})")
+              error_status = "no_builds"
           else:
               # Group builds by major version and evaluate all active major tracks
               by_major = {}
@@ -545,7 +673,15 @@ jobs:
                   maj = major_of(b["version"], b["build"])
                   by_major.setdefault(maj, []).append(b)
 
-              latest_overall_major = major_of(ordered[-1]["version"], ordered[-1]["build"])
+              for maj in by_major:
+                  by_major[maj].sort(
+                      key=lambda x: (build_sort_key(x.get("build", "")), x.get("released") or "")
+                  )
+
+              latest_overall_major = max(
+                  by_major.keys(),
+                  key=lambda m: (int(m) if str(m).isdigit() else -1, build_sort_key(by_major[m][-1]["build"])),
+              )
               candidate_majors = sorted(
                   set(baselines.keys()) | {latest_overall_major},
                   key=lambda m: int(m) if str(m).isdigit() else -1,
@@ -564,9 +700,9 @@ jobs:
                   base = baselines.get(maj)
 
                   if base and base.get("build"):
-                      pb = base["build"]
-                      pv = base.get("version", "")
-                      pr = base.get("released", "")
+                      pb = clean_str(base["build"])
+                      pv = clean_str(base.get("version"))
+                      pr = normalize_date(base.get("released"))
 
                       if pb == nb:
                           notes.append(f"{maj}.x: up to date at {nv} ({nb})")
@@ -580,11 +716,14 @@ jobs:
                           notes.append(f"{maj}.x: latest {nb} is not newer than baseline {pb}; skipped")
                           continue
 
-                      if by_build and pb not in by_build:
+                      if pb not in all_by_build:
+                          if used_show_latest_fallback:
+                              notes.append(f"{maj}.x: only latest build {nb} available from fallback; cannot verify baseline {pb}")
+                              continue
                           notes.append(f"{maj}.x: baseline {pb} has no IPSW for {device}; resetting baseline to {nv} ({nb})")
                           baseline_updates.append({
-                              "status": "baseline_recorded",
-                              "reason": f"Baseline {pb} unavailable for {device}; updated to {nv} ({nb})",
+                              "status": "baseline_reset",
+                              "reason": f"Baseline {pb} unavailable for {device}; reset to {nv} ({nb})",
                               "next_build": nb,
                               "next_version": nv,
                               "next_major": maj,
@@ -608,7 +747,7 @@ jobs:
                           "status": "diff",
                           "reason": f"New {matrix_os} {maj}.x build: {pb} -> {nb}",
                           "prev_build": pb,
-                          "prev_version": pv,
+                          "prev_version": pv or all_by_build[pb]["version"],
                           "next_build": nb,
                           "next_version": nv,
                           "next_major": maj,
@@ -639,12 +778,20 @@ jobs:
                           })
 
           do_diff = "true" if pending_diffs else "false"
+          all_reasons = (
+              [p["reason"] for p in pending_diffs]
+              + [b["reason"] for b in baseline_updates]
+              + notes
+          )
           if pending_diffs:
               status = pending_diffs[0]["status"]
-              reason = "; ".join(p["reason"] for p in pending_diffs)
+              reason = "; ".join(all_reasons)
           elif baseline_updates:
               status = baseline_updates[0]["status"]
-              reason = "; ".join(b["reason"] for b in baseline_updates)
+              reason = "; ".join(all_reasons)
+          elif error_status:
+              status = error_status
+              reason = "; ".join(notes)
           else:
               status = "up_to_date" if notes else "no_action"
               reason = "; ".join(notes) if notes else "No new builds"
@@ -652,11 +799,11 @@ jobs:
           print(f"Decision: status={status} | {reason}")
 
           with open(gh_output, "a", encoding="utf-8") as f:
-              f.write(f"do_diff={do_diff}\n")
-              f.write(f"status={status}\n")
-              f.write(f"reason={reason}\n")
-              f.write(f"pending_diffs={json.dumps(pending_diffs, separators=(',', ':'))}\n")
-              f.write(f"baseline_updates={json.dumps(baseline_updates, separators=(',', ':'))}\n")
+              write_output(f, "do_diff", do_diff)
+              write_output(f, "status", status)
+              write_output(f, "reason", reason)
+              write_output(f, "pending_diffs", json.dumps(pending_diffs, separators=(",", ":")))
+              write_output(f, "baseline_updates", json.dumps(baseline_updates, separators=(",", ":")))
           PY
 
       - name: Free up disk space
@@ -692,6 +839,7 @@ jobs:
             sudo apt-get install -y --no-install-recommends \
               fuse3 aria2 libfuse3-dev libbz2-dev libattr1-dev zlib1g-dev cmake g++ git
             src="$RUNNER_TEMP/apfs-fuse"
+            rm -rf "$src"
             git clone --quiet https://github.com/sgan81/apfs-fuse.git "$src"
             git -C "$src" checkout --quiet "$APFS_FUSE_SHA"
             git -C "$src" submodule update --init --recursive --quiet
@@ -703,7 +851,12 @@ jobs:
             rm -rf "$src"
           fi
           command -v aria2c
-          "$HOME/.local/bin/apfs-fuse" --help >/dev/null 2>&1 || true
+          test -x "$HOME/.local/bin/apfs-fuse"
+          if ldd "$HOME/.local/bin/apfs-fuse" | grep -q "not found"; then
+            ldd "$HOME/.local/bin/apfs-fuse"
+            echo "::error::apfs-fuse is missing shared libraries"
+            exit 1
+          fi
 
       - name: Cache symbolicator signatures
         id: cache-symbolicator
@@ -721,8 +874,15 @@ jobs:
           set -euo pipefail
           dir="$RUNNER_TEMP/symbolicator"
           if [ -d "$dir/.git" ]; then
-            git -C "$dir" pull --ff-only --quiet
+            if git -C "$dir" fetch --depth 1 origin HEAD 2>/dev/null; then
+              git -C "$dir" reset --hard FETCH_HEAD
+              git -C "$dir" clean -fdx
+            else
+              rm -rf "$dir"
+              git clone --quiet --depth 1 https://github.com/blacktop/symbolicator.git "$dir"
+            fi
           else
+            rm -rf "$dir"
             git clone --quiet --depth 1 https://github.com/blacktop/symbolicator.git "$dir"
           fi
 
@@ -732,7 +892,7 @@ jobs:
           set -euo pipefail
           swapdir=/mnt
           df "$swapdir" >/dev/null 2>&1 || swapdir=/
-          avail_g="$(df -P "$swapdir" | awk 'NR==2 {print int($4/1024/1024)}')"
+          avail_g="$(df -Pk "$swapdir" | awk 'NR==2 {print int($4/1024/1024)}')"
           size_g=$(( avail_g - 10 )); [ "$size_g" -gt 28 ] && size_g=28
           if [ "$size_g" -lt 8 ]; then
             echo "::warning::Only ${avail_g}G free on ${swapdir}; skipping swap (diff may OOM)"
@@ -756,27 +916,34 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          shopt -s nullglob
           device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
 
-          resolve_ipsw_url() {
+          # Prints zero or more candidate URLs, one per line (preferred first).
+          resolve_ipsw_urls() {
             local build="$1"
             if [ -n "$APPLEDB_OS" ]; then
-              local url=""
-              url="$(python3 - "$HOME/.config/ipsw" "$APPLEDB_OS" "$DEVICE" "$build" <<'PY'
+              local urls=""
+              urls="$(python3 - "$HOME/.config/ipsw" "$APPLEDB_OS" "$DEVICE" "$build" <<'PY'
           import json, os, sys
 
           home_ipsw, appledb_os, device, target_build = sys.argv[1:5]
-          os_root = None
-          for root, dirs, _ in os.walk(home_ipsw):
-              if "osFiles" in dirs:
-                  os_root = os.path.join(root, "osFiles", appledb_os)
-                  break
+          os_root = os.path.join(home_ipsw, "appledb", "osFiles", appledb_os)
+          if not os.path.isdir(os_root):
+              for root, dirs, _ in os.walk(home_ipsw):
+                  if "osFiles" in dirs:
+                      candidate = os.path.join(root, "osFiles", appledb_os)
+                      if os.path.isdir(candidate):
+                          os_root = candidate
+                          break
 
-          if not os_root or not os.path.isdir(os_root):
+          if not os.path.isdir(os_root):
               sys.exit(0)
 
-          for root, _, files in os.walk(os_root):
-              for fn in files:
+          seen = set()
+          for root, dirs, files in os.walk(os_root):
+              dirs.sort()
+              for fn in sorted(files):
                   if not fn.endswith(".json"):
                       continue
                   try:
@@ -790,30 +957,37 @@ jobs:
                       continue
                   for src in data.get("sources", []):
                       if src.get("type") == "ipsw" and device in src.get("deviceMap", []):
-                          links = [l for l in src.get("links", []) if l.get("active", True) and l.get("url")]
+                          links = [
+                              l for l in src.get("links", [])
+                              if l.get("active", True) and isinstance(l.get("url"), str) and l["url"].strip()
+                          ]
                           links.sort(key=lambda l: 0 if l.get("preferred") else 1)
-                          if links:
-                              print(links[0]["url"])
-                              sys.exit(0)
+                          for l in links:
+                              u = l["url"].strip()
+                              if u not in seen:
+                                  seen.add(u)
+                                  print(u)
+                  if seen:
+                      sys.exit(0)
           PY
               )"
-              if [ -n "$url" ]; then
-                printf '%s\n' "$url"
+              if [ -n "$urls" ]; then
+                printf '%s\n' "$urls"
                 return 0
               fi
               find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
               # --no-update never touches git; --api needs no local checkout.
               for query_flag in --no-update --api; do
-                url="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls "$query_flag" --no-color 2>/dev/null \
-                  | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true)"
-                if [ -n "$url" ]; then
-                  printf '%s\n' "$url"
+                urls="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls "$query_flag" --no-color 2>/dev/null \
+                  | grep -oE 'https?://[^[:space:]]+\.ipsw(\?[^[:space:]]*)?' | awk '!seen[$0]++' || true)"
+                if [ -n "$urls" ]; then
+                  printf '%s\n' "$urls"
                   return 0
                 fi
               done
             else
               ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
-                | grep -oE 'https?://[^[:space:]]+\.ipsw' | head -n1 || true
+                | grep -oE 'https?://[^[:space:]]+\.ipsw(\?[^[:space:]]*)?' | awk '!seen[$0]++' || true
             fi
           }
 
@@ -828,6 +1002,8 @@ jobs:
               --min-split-size=1M \
               --max-tries=5 \
               --retry-wait=3 \
+              --continue=true \
+              --auto-file-renaming=false \
               --file-allocation=none \
               --console-log-level=warn \
               --summary-interval=15 \
@@ -839,6 +1015,7 @@ jobs:
             local build="$1"
             local out_dir="$2"
             echo "Falling back to ipsw dl for $build"
+            rm -f "$out_dir"/*.ipsw "$out_dir"/*.aria2
             if [ -n "$APPLEDB_OS" ]; then
               if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --no-update; then
                 ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --api
@@ -846,6 +1023,22 @@ jobs:
             else
               ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
             fi
+          }
+
+          download_build() {
+            local build="$1"
+            local urls_blob="$2"
+            local out_dir="$3"
+            local url
+            while IFS= read -r url; do
+              [ -z "$url" ] && continue
+              if download_with_aria2 "$build" "$url" "$out_dir"; then
+                return 0
+              fi
+              echo "::warning::aria2c failed for $build ($url); trying next source"
+              rm -f "$out_dir"/*.ipsw "$out_dir"/*.aria2
+            done <<< "$urls_blob"
+            fallback_ipsw_dl "$build" "$out_dir"
           }
 
           count="$(jq 'length' <<<"$PENDING_DIFFS")"
@@ -865,44 +1058,41 @@ jobs:
             mkdir -p "$prev_dir" "$next_dir"
 
             # Resolve URLs sequentially before parallel aria2c downloads to avoid git lock contention
-            prev_url="$(resolve_ipsw_url "$prev_build")"
-            next_url="$(resolve_ipsw_url "$next_build")"
+            prev_urls="$(resolve_ipsw_urls "$prev_build")"
+            next_urls="$(resolve_ipsw_urls "$next_build")"
 
-            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build (aria2c parallel)"
-            if [ -n "$prev_url" ] && [ -n "$next_url" ]; then
-              download_with_aria2 "$prev_build" "$prev_url" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
-              pid_prev=$!
-              download_with_aria2 "$next_build" "$next_url" "$next_dir" >"$RUNNER_TEMP/dl_next.log" 2>&1 &
-              pid_next=$!
+            echo "::group::Download ${APPLEDB_OS:-$MATRIX_OS} $prev_build and $next_build (parallel)"
+            download_build "$prev_build" "$prev_urls" "$prev_dir" >"$RUNNER_TEMP/dl_prev.log" 2>&1 &
+            pid_prev=$!
+            download_build "$next_build" "$next_urls" "$next_dir" >"$RUNNER_TEMP/dl_next.log" 2>&1 &
+            pid_next=$!
 
-              rc=0
-              wait "$pid_prev" || rc=$?
-              cat "$RUNNER_TEMP/dl_prev.log"
-              [ "$rc" -eq 0 ] || exit "$rc"
+            rc_prev=0
+            rc_next=0
+            wait "$pid_prev" || rc_prev=$?
+            wait "$pid_next" || rc_next=$?
 
-              wait "$pid_next" || rc=$?
-              cat "$RUNNER_TEMP/dl_next.log"
-              [ "$rc" -eq 0 ] || exit "$rc"
-            else
-              if [ -n "$prev_url" ]; then
-                download_with_aria2 "$prev_build" "$prev_url" "$prev_dir"
-              else
-                fallback_ipsw_dl "$prev_build" "$prev_dir"
-              fi
-              if [ -n "$next_url" ]; then
-                download_with_aria2 "$next_build" "$next_url" "$next_dir"
-              else
-                fallback_ipsw_dl "$next_build" "$next_dir"
-              fi
-            fi
+            echo "--- ${prev_build} download log ---"
+            cat "$RUNNER_TEMP/dl_prev.log"
+            echo "--- ${next_build} download log ---"
+            cat "$RUNNER_TEMP/dl_next.log"
             echo "::endgroup::"
 
-            for check_dir in "$prev_dir" "$next_dir"; do
-              if ! compgen -G "$check_dir/*.ipsw" > /dev/null; then
-                echo "::error::No IPSW file downloaded in $check_dir for ${APPLEDB_OS:-$MATRIX_OS} ($DEVICE)"
-                exit 1
-              fi
-            done
+            if [ "$rc_prev" -ne 0 ] || [ "$rc_next" -ne 0 ]; then
+              echo "::error::Download failed (prev=$rc_prev next=$rc_next)"
+              exit 1
+            fi
+
+            prev_ipsws=("$prev_dir"/*.ipsw)
+            next_ipsws=("$next_dir"/*.ipsw)
+            if [ "${#prev_ipsws[@]}" -ne 1 ]; then
+              echo "::error::Expected 1 IPSW in $prev_dir for ${prev_build}, found ${#prev_ipsws[@]}"
+              exit 1
+            fi
+            if [ "${#next_ipsws[@]}" -ne 1 ]; then
+              echo "::error::Expected 1 IPSW in $next_dir for ${next_build}, found ${#next_ipsws[@]}"
+              exit 1
+            fi
 
             echo "::group::Diff $prev_build -> $next_build"
             mkdir -p "$DIFF_OUTPUT"
@@ -919,13 +1109,24 @@ jobs:
               --signatures "$RUNNER_TEMP/symbolicator/kernel" \
               --block-list "__TEXT.__info_plist" \
               --block-list "__AUTH_CONST.__auth_ptr" \
-              "$prev_dir"/*.ipsw \
-              "$next_dir"/*.ipsw
+              "${prev_ipsws[0]}" \
+              "${next_ipsws[0]}"
             echo "::endgroup::"
 
             rm -rf "$prev_dir" "$next_dir"
 
-            diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${next_build}" | head -n1 || true)"
+            diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${prev_build}*_${next_build}" | head -n1 || true)"
+            if [ -z "$diff_dir" ]; then
+              mapfile -t candidates < <(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${next_build}" | sort)
+              if [ "${#candidates[@]}" -eq 1 ]; then
+                diff_dir="${candidates[0]}"
+              fi
+            fi
+            if [ -z "$diff_dir" ] || [ ! -d "$diff_dir" ]; then
+              echo "::error::Could not locate generated diff directory for ${prev_build} -> ${next_build} under ${DIFF_OUTPUT}"
+              exit 1
+            fi
+
             mkdir -p .db-updates
             jq -n \
               --arg os "$MATRIX_OS" \
@@ -957,7 +1158,6 @@ jobs:
         env:
           MATRIX_OS: ${{ matrix.os }}
           DEVICE: ${{ matrix.device }}
-          DO_DIFF: ${{ steps.detect.outputs.do_diff }}
           BASELINE_UPDATES: ${{ steps.detect.outputs.baseline_updates }}
           PENDING_DIFFS: ${{ steps.detect.outputs.pending_diffs }}
           GITHUB_TOKEN: ${{ github.token }}
@@ -998,20 +1198,30 @@ jobs:
               }' > ".db-updates/${MATRIX_OS}-${device_key}-baseline-${next_major}.json"
           done
 
+          paths_to_add=()
+          [ -d "$DIFF_OUTPUT" ] && paths_to_add+=("$DIFF_OUTPUT")
+          [ -d .db-updates ] && paths_to_add+=(.db-updates)
+          if [ "${#paths_to_add[@]}" -eq 0 ]; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A
+          git add -A -- "${paths_to_add[@]}"
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
           fi
 
-          if [ "$DO_DIFF" = "true" ]; then
-            summary_builds="$(jq -r 'map("\(.prev_build) -> \(.next_build)") | join(", ")' <<<"$PENDING_DIFFS")"
-            msg="Automated Diff of ${MATRIX_OS} ${DEVICE} (${summary_builds})"
+          diff_summary="$(jq -r 'map("\(.prev_build) -> \(.next_build)") | join(", ")' <<<"$PENDING_DIFFS")"
+          base_summary="$(jq -r 'map("\(.next_build)") | join(", ")' <<<"$BASELINE_UPDATES")"
+          if [ -n "$diff_summary" ] && [ -n "$base_summary" ]; then
+            msg="Automated Diff of ${MATRIX_OS} ${DEVICE} (${diff_summary}; baselines: ${base_summary})"
+          elif [ -n "$diff_summary" ]; then
+            msg="Automated Diff of ${MATRIX_OS} ${DEVICE} (${diff_summary})"
           else
-            summary_builds="$(jq -r 'map("\(.next_build)") | join(", ")' <<<"$BASELINE_UPDATES")"
-            msg="chore(${MATRIX_OS} ${DEVICE}): record baseline ${summary_builds}"
+            msg="chore(${MATRIX_OS} ${DEVICE}): record baseline ${base_summary}"
           fi
           git commit -m "$msg"
 
@@ -1022,7 +1232,11 @@ jobs:
               break
             fi
             echo "push failed (attempt $attempt); rebasing"
-            git pull --rebase --autostash
+            if ! git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort 2>/dev/null || true
+              echo "::error::Rebase failed on attempt $attempt"
+              exit 1
+            fi
           done
 
           [ "$pushed" = "1" ] || { echo "::error::Failed to push leg changes after 5 attempts"; exit 1; }
@@ -1044,7 +1258,7 @@ jobs:
   # per-system root README.md dashboard via scripts/reconcile.py.
   dashboard:
     needs: [prepare, diff]
-    if: ${{ always() && needs.prepare.result == 'success' }}
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
     permissions:
       contents: write
     runs-on: ubuntu-latest
@@ -1052,39 +1266,43 @@ jobs:
       - name: Checkout database, scripts & leg deltas
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.ref_name }}
           fetch-depth: 5
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            database.json
-            scripts
-            .db-updates
+            /database.json
+            /README.md
+            /scripts/
+            /.db-updates/
 
       - name: Update database.json, generate README.md & push
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
-          cp scripts/reconcile.py "$RUNNER_TEMP/reconcile.py"
-
-          mkdir -p "$RUNNER_TEMP/db-updates"
-          if [ -d .db-updates ]; then
-            cp -a .db-updates/. "$RUNNER_TEMP/db-updates/"
-          fi
-
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
           pushed=0
           for attempt in 1 2 3 4 5; do
+            # Always regenerate from the latest origin/<ref> so leg deltas
+            # pushed by `diff` (or concurrent runs) are never overwritten.
             git fetch origin "${GITHUB_REF_NAME}"
             git reset --hard "origin/${GITHUB_REF_NAME}"
-            rm -rf .db-updates
-            if [ -n "$(ls -A "$RUNNER_TEMP/db-updates" 2>/dev/null)" ]; then
-              mkdir -p .db-updates
-              cp -a "$RUNNER_TEMP/db-updates/." .db-updates/
+            if [ ! -f scripts/reconcile.py ]; then
+              echo "::error::scripts/reconcile.py not found on origin/${GITHUB_REF_NAME}"
+              exit 1
             fi
-            python3 "$RUNNER_TEMP/reconcile.py" --dashboard --repo "$GITHUB_REPOSITORY"
+            python3 scripts/reconcile.py --dashboard --repo "$GITHUB_REPOSITORY"
+            had_db_updates=0
+            if git ls-files -- .db-updates | grep -q .; then
+              had_db_updates=1
+            fi
             rm -rf .db-updates
-            git add -A
+            git add -- database.json README.md
+            if [ "$had_db_updates" = "1" ]; then
+              git add -u -- .db-updates
+            fi
             if git diff --cached --quiet; then
               echo "database.json and README.md are already up to date"
               pushed=1
