@@ -2,7 +2,7 @@
 
 Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and filesystem diffs across Apple platforms — powered by [`blacktop/ipsw`](https://github.com/blacktop/ipsw) and backed by [`database.json`](database.json).
 
-![Total Diffs](https://img.shields.io/badge/Total_Diffs-194-blue?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-9-black?style=flat-square) ![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-10-success?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026--12--15_18%3A59%3A58_UTC-informational?style=flat-square)
+![Total Diffs](https://img.shields.io/badge/Total_Diffs-194-blue?style=flat-square) ![Platforms](https://img.shields.io/badge/Platforms-9-black?style=flat-square) ![Tracked Devices](https://img.shields.io/badge/Tracked_Devices-10-success?style=flat-square) ![Last Sync](https://img.shields.io/badge/Updated-2026--12--22_15%3A42%3A01_UTC-informational?style=flat-square)
 
 > **On-Demand Diffs:** Trigger a comparison anytime from [**Actions -> Diff**](https://github.com/Ping-2o/ipsw-diffs/actions/workflows/diff.yml).
 
@@ -16,7 +16,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 | :--- | :--- | :--- | :---: | :--- |
 | [**iOS**](#ios) | `iPhone17,5`, `iPhone18,1` | **27.3 beta 3** `24C5058a` (2026-11-30) | **162** | [`24C5049f` -> `24C5058a`](iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a/README.md) |
 | [**iPadOS**](#ipados) | `iPad16,6` | **27.3 beta 3** `24C5058a` (2026-11-30) | **2** | [`24C5049f` -> `24C5058a`](iPadOS/iPad16_6/27_3_24C5049f_vs_27_3_24C5058a/README.md) |
-| [**macOS**](#macos) | `Mac17,6` | **27.2.26B5086k** `Mac18,5` (2026-11-30T00:00:00Z) | **25** | [`26A5421a` -> `26A5425a`](macOS/27_0_26A5421a_vs_27_0_26A5425a/README.md) |
+| [**macOS**](#macos) | `Mac17,6` | **27.2.26B5086k** `Mac18,5` (2026-11-30) | **25** | [`26A5421a` -> `26A5425a`](macOS/27_0_26A5421a_vs_27_0_26A5425a/README.md) |
 | [**watchOS**](#watchos) | `Watch7,11` | **27.2.1** `24S132` (2026-11-09) | **1** | [`24S118` -> `24S132`](watchOS/Watch7_11/27_2_24S118_vs_27_2_1_24S132/README.md) |
 | [**tvOS**](#tvos) | `AppleTV5,3` | **26.6.1.23L781** `AppleTV5,3` | **1** | [`23L773` -> `AppleTV5,3`](tvOS/AppleTV5_3/26_6_23L773_vs_26_6_1_23L781_AppleTV5,3/README.md) |
 | [**visionOS**](#visionos) | `RealityDevice14,1` | **27.3 beta 3** `24N5307a` (2026-11-30) | **2** | [`24N5298d` -> `24N5307a`](visionOS/RealityDevice14_1/27_3_24N5298d_vs_27_3_24N5307a/README.md) |
@@ -28,7 +28,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 
 ## iOS
 
-*iPhone and iPod touch firmware*
+*iPhone, iPod touch, and Studio Display firmware*
 
 ### Active Baselines
 
@@ -244,7 +244,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 
 | Device | Major | Version | Build | Released |
 | :--- | :---: | :--- | :---: | :--- |
-| `Mac17,6` | `27.x` | **27.2.26B5086k** | `Mac18,5` | 2026-11-30T00:00:00Z |
+| `Mac17,6` | `27.x` | **27.2.26B5086k** | `Mac18,5` | 2026-11-30 |
 | `Mac17,6` | `26.x` | **26.7.1** | `25G313` | — |
 | `Mac17,6` | `15.x` | **15.5** | `24F5042g` | — |
 
@@ -352,7 +352,7 @@ Automated binary, kernelcache, `dyld_shared_cache`, entitlement, launchd, and fi
 
 ## bridgeOS
 
-*T2 Security Chip and Studio Display firmware*
+*T2 Security Chip firmware*
 
 ### Active Baselines
 
