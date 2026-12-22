@@ -1096,28 +1096,51 @@ jobs:
 
             echo "::group::Diff $prev_build -> $next_build"
             mkdir -p "$DIFF_OUTPUT"
-            ipsw diff --output "$DIFF_OUTPUT" \
-              --device "$DEVICE" \
-              --markdown \
-              --fw \
-              --launchd \
-              --feat \
-              --strs \
-              --ent \
-              --files \
-              --starts \
-              --signatures "$RUNNER_TEMP/symbolicator/kernel" \
-              --block-list "__TEXT.__info_plist" \
-              --block-list "__AUTH_CONST.__auth_ptr" \
-              "${prev_ipsws[0]}" \
-              "${next_ipsws[0]}"
+            before_dirs="$RUNNER_TEMP/dirs_before.txt"
+            after_dirs="$RUNNER_TEMP/dirs_after.txt"
+            find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d | sort > "$before_dirs"
+
+            ipsw_diff_args=(
+              --output "$DIFF_OUTPUT"
+              --markdown
+              --fw
+              --launchd
+              --feat
+              --strs
+              --ent
+              --files
+              --starts
+              --signatures "$RUNNER_TEMP/symbolicator/kernel"
+              --block-list "__TEXT.__info_plist"
+              --block-list "__AUTH_CONST.__auth_ptr"
+            )
+            # Upstream ipsw-diffs only needs --device for Universal macOS IPSWs
+            if [ "$MATRIX_OS" = "macOS" ]; then
+              ipsw_diff_args+=(--device "$DEVICE")
+            fi
+
+            echo "Running: ipsw -V diff ${ipsw_diff_args[*]} ${prev_ipsws[0]} ${next_ipsws[0]}"
+            start_ts=$(date +%s)
+            set +e
+            ipsw -V diff "${ipsw_diff_args[@]}" "${prev_ipsws[0]}" "${next_ipsws[0]}"
+            diff_rc=$?
+            set -e
+            echo "ipsw diff finished: rc=${diff_rc}, elapsed=$(( $(date +%s) - start_ts ))s"
+            echo "=== Contents of $DIFF_OUTPUT ==="
+            ls -la "$DIFF_OUTPUT"
+            find "$DIFF_OUTPUT" -maxdepth 2 -mindepth 1 | sort
             echo "::endgroup::"
+            [ "$diff_rc" -eq 0 ] || exit "$diff_rc"
 
             rm -rf "$prev_dir" "$next_dir"
 
-            diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${prev_build}*_${next_build}" | head -n1 || true)"
+            find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d | sort > "$after_dirs"
+            diff_dir="$(comm -13 "$before_dirs" "$after_dirs" | head -n1 || true)"
             if [ -z "$diff_dir" ]; then
-              mapfile -t candidates < <(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*_${next_build}" | sort)
+              diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${prev_build}*${next_build}*" | head -n1 || true)"
+            fi
+            if [ -z "$diff_dir" ]; then
+              mapfile -t candidates < <(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${next_build}*" | sort)
               if [ "${#candidates[@]}" -eq 1 ]; then
                 diff_dir="${candidates[0]}"
               fi
