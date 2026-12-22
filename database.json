@@ -373,6 +373,18 @@
       "report": "iPadOS/iPad16_6/27_3_24C5058a_vs_27_3_24C65_iPad16,6/README.md"
     },
     {
+      "device": "iPhone17,5",
+      "id": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5",
+      "next_build": "24D5036h",
+      "next_version": "27.4 beta",
+      "os": "iOS",
+      "path": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5",
+      "prev_build": "24A435",
+      "prev_version": "27.0 RC",
+      "released": "2026-12-15",
+      "report": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5/README.md"
+    },
+    {
       "device": "iPhone18,1",
       "id": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a",
       "next_build": "24C5058a",
@@ -2258,18 +2270,6 @@
     },
     {
       "device": "iPhone17,5",
-      "id": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5",
-      "next_build": "iPhone17,5",
-      "next_version": "27.4.24D5036h",
-      "os": "iOS",
-      "path": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5",
-      "prev_build": "24C65",
-      "prev_version": "27.3",
-      "released": "",
-      "report": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5/README.md"
-    },
-    {
-      "device": "iPhone17,5",
       "id": "iOS/iPhone17_5/27_3_24C65_vs_27_3_24C69_iPhone17,5",
       "next_build": "iPhone17,5",
       "next_version": "27.3.24C69",
@@ -2378,9 +2378,9 @@
             "version": "18.4"
           },
           "27": {
-            "build": "iPhone17,5",
-            "released": "",
-            "version": "27.3.24C65"
+            "build": "24D5036h",
+            "released": "2026-12-15",
+            "version": "27.4 beta"
           }
         },
         "iPhone18,1": {
@@ -2506,5 +2506,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-22T15:42:01Z"
+  "updated_at": "2026-12-22T16:14:43Z"
 }
