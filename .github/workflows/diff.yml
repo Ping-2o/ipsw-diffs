@@ -291,33 +291,57 @@ jobs:
             /.db-updates/
             /${{ matrix.output }}/
 
-      # Cache ipsw binary in user space (~/.local/bin/ipsw)
+      # Cache ipsw binary in user space (~/.local/bin/ipsw).
+      # Prefix bumped to `ipsw-bin-` so any previously cached non-ELF file is bypassed.
       - name: Cache ipsw
         id: cache-ipsw
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.local/bin/ipsw
-          key: ipsw-${{ runner.os }}-${{ needs.prepare.outputs.ipsw_tag }}
+          key: ipsw-bin-${{ runner.os }}-${{ needs.prepare.outputs.ipsw_tag }}
 
       - name: Install ipsw
         env:
           IPSW_URL: ${{ needs.prepare.outputs.ipsw_url }}
         run: |
           set -euo pipefail
+          is_elf() {
+            [ -f "$1" ] || return 1
+            python3 -c 'import sys; f=open(sys.argv[1],"rb"); sys.exit(0 if f.read(4)==b"\x7fELF" else 1)' "$1"
+          }
+
           mkdir -p "$HOME/.local/bin"
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
-          if [ "${{ steps.cache-ipsw.outputs.cache-hit }}" != "true" ]; then
+
+          if [ "${{ steps.cache-ipsw.outputs.cache-hit }}" != "true" ] || ! is_elf "$HOME/.local/bin/ipsw"; then
+            echo "Downloading ipsw package from $IPSW_URL"
             curl -fsSL --retry 3 --retry-delay 2 -o /tmp/ipsw.deb "$IPSW_URL"
             rm -rf "$RUNNER_TEMP/ipsw-pkg"
             dpkg-deb -x /tmp/ipsw.deb "$RUNNER_TEMP/ipsw-pkg"
-            bin_path="$(find "$RUNNER_TEMP/ipsw-pkg" -type f -name ipsw | head -n1)"
+
+            bin_path=""
+            while IFS= read -r candidate; do
+              if is_elf "$candidate"; then
+                bin_path="$candidate"
+                break
+              fi
+            done < <(
+              find "$RUNNER_TEMP/ipsw-pkg" -type f \( -path '*/usr/bin/ipsw' -o -path '*/usr/local/bin/ipsw' -o -path '*/bin/ipsw' \) | sort
+              find "$RUNNER_TEMP/ipsw-pkg" -type f -name ipsw | sort
+            )
+
             if [ -z "$bin_path" ]; then
-              echo "::error::ipsw binary not found inside extracted .deb package"
+              echo "::error::ELF ipsw binary not found inside extracted .deb package"
+              find "$RUNNER_TEMP/ipsw-pkg" -maxdepth 5 -ls || true
               exit 1
             fi
+            echo "Installing ELF binary from $bin_path"
             install -m 0755 "$bin_path" "$HOME/.local/bin/ipsw"
             rm -rf /tmp/ipsw.deb "$RUNNER_TEMP/ipsw-pkg"
           fi
+
+          ls -lh "$HOME/.local/bin/ipsw"
+          file "$HOME/.local/bin/ipsw" || true
           "$HOME/.local/bin/ipsw" version
 
       # Exact-SHA AppleDB cache (no restore-keys so stale snapshots never mask new builds)
@@ -919,6 +943,18 @@ jobs:
           shopt -s nullglob
           device_key="$(printf '%s' "$DEVICE" | tr ',' '_')"
 
+          ipsw_bin="$(command -v ipsw || true)"
+          if [ -z "$ipsw_bin" ]; then
+            echo "::error::ipsw not found in PATH"
+            exit 1
+          fi
+          if ! python3 -c 'import sys; f=open(sys.argv[1],"rb"); sys.exit(0 if f.read(4)==b"\x7fELF" else 1)' "$ipsw_bin"; then
+            echo "::error::$ipsw_bin is not an ELF binary"
+            file "$ipsw_bin" || true
+            ls -lh "$ipsw_bin" || true
+            exit 1
+          fi
+
           # Prints zero or more candidate URLs, one per line (preferred first).
           resolve_ipsw_urls() {
             local build="$1"
@@ -978,7 +1014,7 @@ jobs:
               find "$HOME/.config/ipsw" -path '*/.git/*.lock' -delete 2>/dev/null || true
               # --no-update never touches git; --api needs no local checkout.
               for query_flag in --no-update --api; do
-                urls="$(ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls "$query_flag" --no-color 2>/dev/null \
+                urls="$("$ipsw_bin" dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --urls "$query_flag" --no-color 2>/dev/null \
                   | grep -oE 'https?://[^[:space:]]+\.ipsw(\?[^[:space:]]*)?' | awk '!seen[$0]++' || true)"
                 if [ -n "$urls" ]; then
                   printf '%s\n' "$urls"
@@ -986,7 +1022,7 @@ jobs:
                 fi
               done
             else
-              ipsw dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
+              "$ipsw_bin" dl ipsw --device "$DEVICE" --build "$build" --urls --no-color 2>/dev/null \
                 | grep -oE 'https?://[^[:space:]]+\.ipsw(\?[^[:space:]]*)?' | awk '!seen[$0]++' || true
             fi
           }
@@ -1017,11 +1053,11 @@ jobs:
             echo "Falling back to ipsw dl for $build"
             rm -f "$out_dir"/*.ipsw "$out_dir"/*.aria2
             if [ -n "$APPLEDB_OS" ]; then
-              if ! ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --no-update; then
-                ipsw dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --api
+              if ! "$ipsw_bin" dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --no-update; then
+                "$ipsw_bin" dl appledb --os "$APPLEDB_OS" --device "$DEVICE" --build "$build" --output "$out_dir" --confirm --api
               fi
             else
-              ipsw dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
+              "$ipsw_bin" dl ipsw --device "$DEVICE" --build "$build" --output "$out_dir" --confirm
             fi
           }
 
@@ -1120,10 +1156,10 @@ jobs:
               ipsw_diff_args+=(--device "$DEVICE")
             fi
 
-            echo "Running: ipsw -V diff ${ipsw_diff_args[*]} ${prev_ipsws[0]} ${next_ipsws[0]}"
+            echo "Running: $ipsw_bin -V diff ${ipsw_diff_args[*]} ${prev_ipsws[0]} ${next_ipsws[0]}"
             start_ts=$(date +%s)
             set +e
-            ipsw -V diff "${ipsw_diff_args[@]}" "${prev_ipsws[0]}" "${next_ipsws[0]}"
+            "$ipsw_bin" -V diff "${ipsw_diff_args[@]}" "${prev_ipsws[0]}" "${next_ipsws[0]}"
             diff_rc=$?
             set -e
             diff_elapsed=$(( $(date +%s) - start_ts ))
@@ -1137,15 +1173,10 @@ jobs:
             if [ -z "$diff_dir" ]; then
               diff_dir="$(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${prev_build}*${next_build}*" | head -n1 || true)"
             fi
-            if [ -z "$diff_dir" ]; then
-              mapfile -t candidates < <(find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d -name "*${next_build}*" | sort)
-              if [ "${#candidates[@]}" -eq 1 ]; then
-                diff_dir="${candidates[0]}"
-              fi
-            fi
             if [ -z "$diff_dir" ] || [ ! -d "$diff_dir" ]; then
               echo "=== DIAGNOSTICS ==="
-              echo "ipsw version: $("$HOME/.local/bin/ipsw" version 2>&1 || true)"
+              echo "ipsw_bin=${ipsw_bin}"
+              echo "ipsw version: $("$ipsw_bin" version 2>&1 || true)"
               echo "diff_rc=${diff_rc} elapsed=${diff_elapsed}s"
               echo "abs_diff_output=${abs_diff_output}"
               echo "--- ls -la $DIFF_OUTPUT ---"
