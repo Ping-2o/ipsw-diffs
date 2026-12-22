@@ -2367,7 +2367,7 @@
         }
       },
       "default_device": "iBridge2,1",
-      "description": "T2 Security Chip and Studio Display firmware"
+      "description": "T2 Security Chip firmware"
     },
     "iOS": {
       "baselines": {
@@ -2427,7 +2427,7 @@
         }
       },
       "default_device": "iPhone18,1",
-      "description": "iPhone and iPod touch firmware"
+      "description": "iPhone, iPod touch, and Studio Display firmware"
     },
     "iPadOS": {
       "baselines": {
@@ -2506,5 +2506,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-15T18:59:58Z"
+  "updated_at": "2026-12-22T15:42:01Z"
 }
