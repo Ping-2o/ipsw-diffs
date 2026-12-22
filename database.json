@@ -385,6 +385,18 @@
       "report": "iOS/iPhone17_5/27_3_24C65_vs_27_4_24D5036h_iPhone17,5/README.md"
     },
     {
+      "device": "iPhone17,5",
+      "id": "iOS/iPhone17_5/27_0_24A435_vs_27_4_24D5036h",
+      "next_build": "24D5036h",
+      "next_version": "27.4 beta",
+      "os": "iOS",
+      "path": "iOS/iPhone17_5/27_0_24A435_vs_27_4_24D5036h",
+      "prev_build": "24A435",
+      "prev_version": "27.0 RC",
+      "released": "2026-12-15",
+      "report": "iOS/iPhone17_5/27_0_24A435_vs_27_4_24D5036h/README.md"
+    },
+    {
       "device": "iPhone18,1",
       "id": "iOS/iPhone18_1/27_3_24C5049f_vs_27_3_24C5058a",
       "next_build": "24C5058a",
@@ -2506,5 +2518,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-22T16:14:43Z"
+  "updated_at": "2026-12-22T16:35:30Z"
 }
