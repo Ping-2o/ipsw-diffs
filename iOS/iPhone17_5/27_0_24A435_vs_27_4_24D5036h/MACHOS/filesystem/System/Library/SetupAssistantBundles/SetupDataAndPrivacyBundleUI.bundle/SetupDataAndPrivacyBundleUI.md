@@ -1,0 +1,44 @@
+## SetupDataAndPrivacyBundleUI
+
+> `/System/Library/SetupAssistantBundles/SetupDataAndPrivacyBundleUI.bundle/SetupDataAndPrivacyBundleUI`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__objc_methlist`
+- `__TEXT.__const`
+- `__TEXT.__constg_swiftt`
+- `__TEXT.__swift5_typeref`
+- `__TEXT.__swift_as_entry`
+- `__TEXT.__swift_as_ret`
+- `__TEXT.__swift_as_cont`
+- `__TEXT.__unwind_info`
+- `__TEXT.__eh_frame`
+- `__DATA_CONST.__const`
+- `__DATA_CONST.__cfstring`
+- `__DATA_CONST.__auth_ptr`
+- `__DATA.__objc_const`
+- `__DATA.__objc_selrefs`
+- `__DATA.__objc_data`
+- `__DATA.__data`
+
+```diff
+
+ 7.0.0.0.0
+-  __TEXT.__text: 0x6180
++  __TEXT.__text: 0x61b0
+   __TEXT.__auth_stubs: 0x910
+   __TEXT.__objc_stubs: 0x640
+   __TEXT.__objc_methlist: 0x34c
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 7310C468-6DC5-3990-B70F-37F869F78624
++  UUID: 0A30A8C9-200B-3256-892A-E2A0840A73D1
+   Functions: 125
+   Symbols:   351
+   CStrings:  180
+Functions:
+~ sub_4450 : 324 -> 360
+~ sub_49ec -> sub_4a10 : 116 -> 128
+```

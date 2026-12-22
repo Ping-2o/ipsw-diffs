@@ -1,0 +1,33 @@
+## PacketFilter
+
+> `/System/Library/PrivateFrameworks/PacketFilter.framework/PacketFilter`
+
+```diff
+
+-118.0.0.0.0
++120.40.2.0.0
+   __TEXT.__text: 0x8648
+   __TEXT.__const: 0x50
+   __TEXT.__cstring: 0x23d0
+
+   __AUTH_CONST.__const: 0x168
+   __AUTH_CONST.__cfstring: 0x20
+   __AUTH_CONST.__auth_got: 0x0
+-  __DATA.__data: 0x3d8
+-  __DATA.__bss: 0x20
+-  __DATA_DIRTY.__data: 0x40
+-  __DATA_DIRTY.__bss: 0x40
++  __DATA.__data: 0x3c8
++  __DATA.__bss: 0x10
++  __DATA_DIRTY.__data: 0x50
++  __DATA_DIRTY.__bss: 0x50
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+   - /System/Library/Frameworks/Security.framework/Security
+   - /usr/lib/libSystem.B.dylib
+-  UUID: 9DDFAB61-417E-35A8-9024-190781CA745C
++  UUID: 97F6128A-AAF6-3633-A075-8E2BB89C004E
+   Functions: 135
+   Symbols:   384
+   CStrings:  366
+```

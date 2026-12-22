@@ -1,0 +1,52 @@
+## _Photos_AppIntents
+
+> `/System/Library/Frameworks/_Photos_AppIntents.framework/_Photos_AppIntents`
+
+```diff
+
+-912.0.235.0.0
+-  __TEXT.__text: 0x3f88
+-  __TEXT.__const: 0x772
++930.0.120.0.0
++  __TEXT.__text: 0x4168
++  __TEXT.__const: 0x792
+   __TEXT.__swift5_typeref: 0x360
+   __TEXT.__cstring: 0xf4
+   __TEXT.__constg_swiftt: 0x6c
+
+   __TEXT.__swift5_capture: 0x10
+   __TEXT.__swift5_proto: 0x64
+   __TEXT.__swift5_types: 0x8
+-  __TEXT.__swift_as_entry: 0x10
+-  __TEXT.__swift_as_ret: 0xc
++  __TEXT.__swift_as_entry: 0x14
++  __TEXT.__swift_as_ret: 0x10
+   __TEXT.__swift_as_cont: 0x4
+-  __TEXT.__unwind_info: 0x240
+-  __TEXT.__eh_frame: 0xc8
++  __TEXT.__unwind_info: 0x258
++  __TEXT.__eh_frame: 0x120
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_methname: 0x0
+
+   __DATA_CONST.__objc_selrefs: 0x70
+   __DATA_CONST.__got: 0x0
+   __AUTH_CONST.__const: 0xf8
+-  __AUTH_CONST.__auth_got: 0x3c0
++  __AUTH_CONST.__auth_got: 0x3d0
+   __DATA.__data: 0x220
+   __DATA.__bss: 0xc80
+   __DATA.__common: 0x18
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: CDA766DE-0338-384C-988B-2745485DE09A
+-  Functions: 164
++  UUID: F6EEECFC-EF9C-345C-9891-3AC3B49E9874
++  Functions: 167
+   Symbols:   205
+   CStrings:  11
+ 
+```

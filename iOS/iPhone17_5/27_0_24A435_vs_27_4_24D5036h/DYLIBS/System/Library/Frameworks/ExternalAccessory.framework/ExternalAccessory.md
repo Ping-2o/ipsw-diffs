@@ -1,0 +1,35 @@
+## ExternalAccessory
+
+> `/System/Library/Frameworks/ExternalAccessory.framework/ExternalAccessory`
+
+```diff
+
+-462.0.0.0.0
++462.40.2.0.0
+   __TEXT.__text: 0x10024
+   __TEXT.__objc_methlist: 0x15ec
+   __TEXT.__cstring: 0x54f2
+
+   __AUTH_CONST.__objc_doubleobj: 0x10
+   __AUTH_CONST.__auth_got: 0x5a8
+   __DATA.__objc_ivar: 0x1d4
+-  __DATA.__data: 0x270
++  __DATA.__data: 0x50
+   __DATA.__bss: 0x140
+   __DATA.__common: 0x18
+   __DATA_DIRTY.__objc_data: 0x370
+-  __DATA_DIRTY.__data: 0x48
++  __DATA_DIRTY.__data: 0x268
+   __DATA_DIRTY.__bss: 0x98
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/Foundation.framework/Foundation
+
+   - /usr/lib/swift/libswiftObjectiveC.dylib
+   - /usr/lib/swift/libswiftXPC.dylib
+   - /usr/lib/swift/libswift_Builtin_float.dylib
+-  UUID: 3E651FD7-C7DD-363A-B1C6-63EDE116A54A
++  UUID: F200867F-FDE7-3C10-9D53-46D2B086F3BA
+   Functions: 523
+   Symbols:   1233
+   CStrings:  478
+```

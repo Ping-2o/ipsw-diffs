@@ -1,0 +1,58 @@
+## PreviewsServices
+
+> `/System/Library/PrivateFrameworks/PreviewsServices.framework/PreviewsServices`
+
+```diff
+
+-24.0.45.1.0
+-  __TEXT.__text: 0xa51c
++24.30.10.0.0
++  __TEXT.__text: 0xa528
+   __TEXT.__objc_methlist: 0x2fc
+-  __TEXT.__const: 0x7f6
+-  __TEXT.__cstring: 0x326
++  __TEXT.__const: 0x7ee
++  __TEXT.__cstring: 0x321
+   __TEXT.__gcc_except_tab: 0x28
+-  __TEXT.__oslogstring: 0x5fa
++  __TEXT.__oslogstring: 0x5f3
++  __TEXT.__constg_swiftt: 0x398
+   __TEXT.__swift5_typeref: 0x35a
+   __TEXT.__swift5_fieldmd: 0x2cc
+-  __TEXT.__constg_swiftt: 0x398
+-  __TEXT.__swift5_reflstr: 0x1db
++  __TEXT.__swift5_types: 0x30
++  __TEXT.__swift5_capture: 0xb8
++  __TEXT.__swift5_reflstr: 0x1d4
++  __TEXT.__swift5_assocty: 0x18
+   __TEXT.__swift5_builtin: 0x3c
+   __TEXT.__swift5_mpenum: 0x20
+-  __TEXT.__swift5_capture: 0xb8
+   __TEXT.__swift5_protos: 0x14
+   __TEXT.__swift5_proto: 0x34
+-  __TEXT.__swift5_types: 0x30
+-  __TEXT.__swift5_assocty: 0x18
+-  __TEXT.__unwind_info: 0x2c8
++  __TEXT.__unwind_info: 0x2b0
+   __TEXT.__eh_frame: 0x68
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+
+   __DATA_CONST.__got: 0x130
+   __AUTH_CONST.__const: 0x748
+   __AUTH_CONST.__cfstring: 0x40
+-  __AUTH_CONST.__objc_const: 0xc50
++  __AUTH_CONST.__objc_const: 0xf40
+   __AUTH_CONST.__auth_got: 0x5a8
+   __AUTH.__objc_data: 0x1b8
+   __AUTH.__data: 0x258
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 00E891AF-EEA5-37E8-8CF6-C795024821F4
++  UUID: A2E750C0-7813-3726-9DF4-814547122CD0
+   Functions: 286
+   Symbols:   389
+   CStrings:  58
+```

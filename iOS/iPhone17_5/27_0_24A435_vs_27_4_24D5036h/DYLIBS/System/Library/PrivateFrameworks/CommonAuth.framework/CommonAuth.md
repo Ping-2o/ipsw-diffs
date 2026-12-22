@@ -1,0 +1,34 @@
+## CommonAuth
+
+> `/System/Library/PrivateFrameworks/CommonAuth.framework/CommonAuth`
+
+```diff
+
+-725.0.12.0.0
++725.80.8.0.0
+   __TEXT.__text: 0x6664
+   __TEXT.__const: 0x15c
+   __TEXT.__cstring: 0x76f
+
+   __DATA_CONST.__got: 0x0
+   __AUTH_CONST.__const: 0xb0
+   __AUTH_CONST.__auth_got: 0x0
+-  __DATA.__data: 0x77a
++  __DATA.__data: 0x2a
++  __DATA_DIRTY.__data: 0x750
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libheimdal-asn1.dylib
+   - /usr/lib/libicucore.A.dylib
+-  UUID: A45952E5-3557-3C3D-9212-00C69F2415F9
++  UUID: 7D957DF5-AAD6-300C-8A48-DCB659ABBEED
+   Functions: 146
+   Symbols:   211
+   CStrings:  124
+Functions:
+~ _heim_ntlm_free_buf -> _heim_ntlm_unparse_flags : 48 -> 44
+~ _heim_ntlm_free_targetinfo -> _heim_ntlm_free_buf : 108 -> 48
+~ _heim_ntlm_encode_targetinfo -> _heim_ntlm_free_targetinfo : 536 -> 108
+~ _encode_ti_string -> _heim_ntlm_encode_targetinfo : 120 -> 536
+~ _heim_ntlm_decode_targetinfo -> _encode_ti_string : 496 -> 120
+~ sub_258e13bd0 -> _heim_ntlm_decode_targetinfo : 44 -> 496
+```

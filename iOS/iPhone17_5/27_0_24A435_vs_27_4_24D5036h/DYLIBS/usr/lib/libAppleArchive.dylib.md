@@ -1,0 +1,51 @@
+## libAppleArchive.dylib
+
+> `/usr/lib/libAppleArchive.dylib`
+
+```diff
+
+-469.0.0.0.0
+-  __TEXT.__text: 0x83790
+-  __TEXT.__cstring: 0x13496
++469.80.3.0.0
++  __TEXT.__text: 0x83d84
++  __TEXT.__cstring: 0x13577
+   __TEXT.__const: 0x920
+   __TEXT.__oslogstring: 0x31
+-  __TEXT.__unwind_info: 0xd78
++  __TEXT.__unwind_info: 0xd80
+   __TEXT.__auth_stubs: 0x0
+   __DATA_CONST.__const: 0x158
+   __DATA_CONST.__got: 0x0
+
+   - /usr/lib/libbz2.1.0.dylib
+   - /usr/lib/libcompression.dylib
+   - /usr/lib/liblzma.5.dylib
+-  UUID: E943DD2A-E11B-38A4-BB86-A3C260E498C4
+-  Functions: 1072
+-  Symbols:   1311
+-  CStrings:  2911
++  UUID: E04E8160-1417-3D94-855A-5EA95CAFC071
++  Functions: 1075
++  Symbols:   1314
++  CStrings:  2924
+ 
+Symbols:
++ _concatSourcePath
++ _patch_verify_header
++ _rawimg_init_algorithm
+CStrings:
++ "bad chunk position"
++ "bad fork compressed"
++ "bad fork flags"
++ "bad image size"
++ "bad page index"
++ "bad stream position"
++ "bad variant size"
++ "chunks too large"
++ "concatSourcePath"
++ "no variants"
++ "patch_verify_header"
++ "rawimg_check_memory"
++ "variant too large"
+```

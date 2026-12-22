@@ -1,0 +1,26 @@
+## HearingModeService_Private
+
+> `/System/Library/PrivateFrameworks/HearingModeService_Private.framework/HearingModeService_Private`
+
+```diff
+
+-40.41.1.1.10
++42.6.0.0.0
+   __TEXT.__text: 0x12cd8
+   __TEXT.__objc_methlist: 0xc84
+   __TEXT.__const: 0x86
+
+   - /System/Library/PrivateFrameworks/CoreUtils.framework/CoreUtils
+   - /System/Library/PrivateFrameworks/HearingModeService.framework/HearingModeService
+   - /System/Library/PrivateFrameworks/HearingUtilities.framework/HearingUtilities
++  - /System/Library/PrivateFrameworks/OSEligibility.framework/OSEligibility
+   - /System/Library/PrivateFrameworks/PersonalAudio.framework/PersonalAudio
+   - /System/Library/PrivateFrameworks/ToneLibrary.framework/ToneLibrary
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 68F8460B-FB33-369E-9C4B-9AECDD110C8D
++  UUID: 37993121-EA2A-3C57-A19C-68DC9C0648C0
+   Functions: 462
+   Symbols:   664
+   CStrings:  458
+```

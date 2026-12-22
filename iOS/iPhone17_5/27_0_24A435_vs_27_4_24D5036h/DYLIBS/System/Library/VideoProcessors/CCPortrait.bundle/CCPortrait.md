@@ -1,0 +1,33 @@
+## CCPortrait
+
+> `/System/Library/VideoProcessors/CCPortrait.bundle/CCPortrait`
+
+```diff
+
+-764.22.13.0.0
++764.80.6.0.0
+   __TEXT.__text: 0x415e0
+   __TEXT.__objc_methlist: 0x3034
+   __TEXT.__const: 0x2b8
+
+   __AUTH.__objc_data: 0x370
+   __DATA.__objc_ivar: 0x3f8
+   __DATA.__data: 0x2b8
+-  __DATA.__bss: 0x108
++  __DATA.__bss: 0xf8
+   __DATA_DIRTY.__objc_data: 0xbe0
+-  __DATA_DIRTY.__bss: 0xf8
++  __DATA_DIRTY.__bss: 0x108
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+   - /System/Library/Frameworks/CoreImage.framework/CoreImage
+
+   - /System/Library/PrivateFrameworks/Espresso.framework/Espresso
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 9EA58D73-0BD9-3D43-9D98-0AB3A8F4CA92
++  UUID: ED1D0509-5E23-3539-93DC-76180F8E8DA2
+   Functions: 1437
+   Symbols:   445
+   CStrings:  1350
+```

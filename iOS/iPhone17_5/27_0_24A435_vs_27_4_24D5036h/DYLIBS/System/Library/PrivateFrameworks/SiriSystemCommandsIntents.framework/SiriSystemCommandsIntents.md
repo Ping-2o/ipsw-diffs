@@ -1,0 +1,27 @@
+## SiriSystemCommandsIntents
+
+> `/System/Library/PrivateFrameworks/SiriSystemCommandsIntents.framework/SiriSystemCommandsIntents`
+
+```diff
+
+ 3600.3.1.0.0
+-  __TEXT.__text: 0x2cac8
++  __TEXT.__text: 0x2cb74
+   __TEXT.__objc_methlist: 0x3e4
+   __TEXT.__const: 0x20a8
+   __TEXT.__constg_swiftt: 0xfcc
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 9A2E4630-4818-3149-8F81-D163C40F60F4
+-  Functions: 1204
+-  Symbols:   586
++  UUID: 82034F80-5A13-3D4E-9159-56E4CE89DF66
++  Functions: 1203
++  Symbols:   585
+   CStrings:  181
+ 
+Symbols:
+- _OUTLINED_FUNCTION_80
+```

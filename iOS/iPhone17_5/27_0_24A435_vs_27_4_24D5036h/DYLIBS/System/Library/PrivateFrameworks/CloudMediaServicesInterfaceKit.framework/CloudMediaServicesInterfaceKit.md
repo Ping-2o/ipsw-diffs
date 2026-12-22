@@ -1,0 +1,39 @@
+## CloudMediaServicesInterfaceKit
+
+> `/System/Library/PrivateFrameworks/CloudMediaServicesInterfaceKit.framework/CloudMediaServicesInterfaceKit`
+
+```diff
+
+-261.0.0.0.0
++261.30.3.0.0
+   __TEXT.__text: 0x16384
+   __TEXT.__objc_methlist: 0x1ab4
+-  __TEXT.__const: 0x720
++  __TEXT.__const: 0x72a
+   __TEXT.__gcc_except_tab: 0x198
+   __TEXT.__cstring: 0x2ae3
+   __TEXT.__oslogstring: 0x983
+
+   __TEXT.__objc_classname: 0x0
+   __TEXT.__objc_methname: 0x0
+   __TEXT.__objc_methtype: 0x0
+-  __DATA_CONST.__const: 0x1778
++  __DATA_CONST.__const: 0x1788
+   __DATA_CONST.__objc_classlist: 0xc0
+   __DATA_CONST.__objc_catlist: 0x130
+   __DATA_CONST.__objc_protolist: 0x40
+
+   - /System/Library/PrivateFrameworks/MediaRemote.framework/MediaRemote
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 9C26BABC-CC8D-3A3B-AC93-D820CDF95B47
++  UUID: 5BF88B76-8285-352F-A56B-A60E562A9AED
+   Functions: 597
+-  Symbols:   1762
++  Symbols:   1764
+   CStrings:  527
+ 
+Symbols:
++ __oidAppleExtendedKeyUsageSWUpdateSigning
++ _oidAppleExtendedKeyUsageSWUpdateSigning
+```

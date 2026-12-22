@@ -1,0 +1,25 @@
+## libLogRedirect.dylib
+
+> `/usr/lib/libLogRedirect.dylib`
+
+### Sections with Same Size but Changed Content
+
+- `__TEXT.__const`
+
+```diff
+
+-64578.57.1.0.0
++64578.81.1.0.0
+   __TEXT.__text: 0x24d8
+   __TEXT.__auth_stubs: 0x290
+   __TEXT.__init_offsets: 0x4
+
+   __DATA.__common: 0x18
+   __DATA.__bss: 0x21ac
+   - /usr/lib/libSystem.B.dylib
+-  UUID: 6FBECECD-CE5C-3506-B275-A62FDFDA8333
++  UUID: AC9FBCDD-E802-31D0-ADE6-7F15656ECFFC
+   Functions: 25
+   Symbols:   99
+   CStrings:  66
+```

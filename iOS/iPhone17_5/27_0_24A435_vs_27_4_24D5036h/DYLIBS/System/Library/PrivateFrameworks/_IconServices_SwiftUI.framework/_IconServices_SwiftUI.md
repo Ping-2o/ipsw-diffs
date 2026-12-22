@@ -1,0 +1,39 @@
+## _IconServices_SwiftUI
+
+> `/System/Library/PrivateFrameworks/_IconServices_SwiftUI.framework/_IconServices_SwiftUI`
+
+```diff
+
+-792.102.0.0.0
+-  __TEXT.__text: 0xe87c
++793.2.7.0.0
++  __TEXT.__text: 0xe928
+   __TEXT.__const: 0xe38
+   __TEXT.__constg_swiftt: 0x540
+   __TEXT.__swift5_typeref: 0x5e0
+
+   __AUTH_CONST.__const: 0x5b0
+   __AUTH_CONST.__cfstring: 0x100
+   __AUTH_CONST.__auth_got: 0x610
+-  __DATA.__data: 0x168
+-  __DATA.__bss: 0x200
++  __DATA.__data: 0x178
++  __DATA.__bss: 0x180
+   __DATA_DIRTY.__data: 0x498
+-  __DATA_DIRTY.__bss: 0xd00
++  __DATA_DIRTY.__bss: 0xd80
+   __DATA_DIRTY.__common: 0x48
+   - /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+   - /System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
+
+   - /usr/lib/swift/libswift_Concurrency.dylib
+   - /usr/lib/swift/libswiftos.dylib
+   - /usr/lib/swift/libswiftsimd.dylib
+-  UUID: 5B58166F-A81A-3EF6-9838-A2D1EC8AA528
+-  Functions: 340
++  UUID: 132F3989-F30B-3120-B534-832086286C16
++  Functions: 342
+   Symbols:   305
+   CStrings:  30
+ 
+```

@@ -1,0 +1,37 @@
+## Search
+
+> `/System/Library/PrivateFrameworks/Search.framework/Search`
+
+```diff
+
+-2459.105.0.0.0
+-  __TEXT.__text: 0x24a50
++2465.3.1.0.0
++  __TEXT.__text: 0x24cfc
+   __TEXT.__objc_methlist: 0x2490
+   __TEXT.__const: 0x130
+   __TEXT.__gcc_except_tab: 0x550
+   __TEXT.__cstring: 0x2e09
+-  __TEXT.__oslogstring: 0x16bf
+-  __TEXT.__unwind_info: 0xa08
++  __TEXT.__oslogstring: 0x1712
++  __TEXT.__unwind_info: 0xa18
+   __TEXT.__objc_stubs: 0x0
+   __TEXT.__auth_stubs: 0x0
+   __TEXT.__objc_classname: 0x0
+
+   - /usr/lib/libMobileGestalt.dylib
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: FB903FBC-5AD3-3FD1-94ED-65902D82F0EF
+-  Functions: 1063
++  UUID: 6AF27BF7-97FC-3FEF-BC0B-18BA6E70DA66
++  Functions: 1066
+   Symbols:   2117
+-  CStrings:  713
++  CStrings:  715
+ 
+CStrings:
++ "Dropping bundleID of unexpected class:%@"
++ "Ignoring bundleIDs of unexpected class:%@"
+```

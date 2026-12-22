@@ -1,0 +1,32 @@
+## PearlEventFilter
+
+> `/System/Library/HIDPlugins/PearlEventFilter.plugin/PearlEventFilter`
+
+```diff
+
+-980.0.26.0.0
+-  __TEXT.__text: 0x26a0
++980.80.3.0.0
++  __TEXT.__text: 0x2768
+   __TEXT.__objc_methlist: 0x11c
+-  __TEXT.__cstring: 0x273
++  __TEXT.__cstring: 0x2cd
+   __TEXT.__const: 0x30
+   __TEXT.__gcc_except_tab: 0x64
+   __TEXT.__oslogstring: 0x3b8
+
+   - /usr/lib/libSystem.B.dylib
+   - /usr/lib/libc++.1.dylib
+   - /usr/lib/libobjc.A.dylib
+-  UUID: 0763BE94-0A95-3AE6-BDB5-821651684156
+-  Functions: 56
++  UUID: 4C747E59-C9CB-3D42-A7A7-F6D288510CF4
++  Functions: 58
+   Symbols:   82
+-  CStrings:  52
++  CStrings:  54
+ 
+CStrings:
++ "com.apple.servicespaymentkit.inapp.dismissed"
++ "com.apple.servicespaymentkit.inapp.presented"
+```
