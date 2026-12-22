@@ -1094,14 +1094,15 @@ jobs:
               exit 1
             fi
 
-            echo "::group::Diff $prev_build -> $next_build"
+            echo "=== Diff $prev_build -> $next_build ==="
             mkdir -p "$DIFF_OUTPUT"
+            abs_diff_output="$(realpath -m "$DIFF_OUTPUT")"
             before_dirs="$RUNNER_TEMP/dirs_before.txt"
             after_dirs="$RUNNER_TEMP/dirs_after.txt"
             find "$DIFF_OUTPUT" -maxdepth 1 -mindepth 1 -type d | sort > "$before_dirs"
 
             ipsw_diff_args=(
-              --output "$DIFF_OUTPUT"
+              --output "$abs_diff_output"
               --markdown
               --fw
               --launchd
@@ -1125,11 +1126,8 @@ jobs:
             ipsw -V diff "${ipsw_diff_args[@]}" "${prev_ipsws[0]}" "${next_ipsws[0]}"
             diff_rc=$?
             set -e
-            echo "ipsw diff finished: rc=${diff_rc}, elapsed=$(( $(date +%s) - start_ts ))s"
-            echo "=== Contents of $DIFF_OUTPUT ==="
-            ls -la "$DIFF_OUTPUT"
-            find "$DIFF_OUTPUT" -maxdepth 2 -mindepth 1 | sort
-            echo "::endgroup::"
+            diff_elapsed=$(( $(date +%s) - start_ts ))
+            echo "ipsw diff finished: rc=${diff_rc}, elapsed=${diff_elapsed}s"
             [ "$diff_rc" -eq 0 ] || exit "$diff_rc"
 
             rm -rf "$prev_dir" "$next_dir"
@@ -1146,9 +1144,22 @@ jobs:
               fi
             fi
             if [ -z "$diff_dir" ] || [ ! -d "$diff_dir" ]; then
+              echo "=== DIAGNOSTICS ==="
+              echo "ipsw version: $("$HOME/.local/bin/ipsw" version 2>&1 || true)"
+              echo "diff_rc=${diff_rc} elapsed=${diff_elapsed}s"
+              echo "abs_diff_output=${abs_diff_output}"
+              echo "--- ls -la $DIFF_OUTPUT ---"
+              ls -la "$DIFF_OUTPUT" || true
+              echo "--- find $DIFF_OUTPUT (maxdepth 3) ---"
+              find "$DIFF_OUTPUT" -maxdepth 3 -mindepth 1 2>/dev/null | sort || true
+              echo "--- ls -la . ---"
+              ls -la . || true
               echo "::error::Could not locate generated diff directory for ${prev_build} -> ${next_build} under ${DIFF_OUTPUT}"
               exit 1
             fi
+
+            diff_dir="${diff_dir#"$PWD"/}"
+            echo "Detected diff directory: ${diff_dir}"
 
             mkdir -p .db-updates
             jq -n \
